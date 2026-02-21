@@ -1,0 +1,2545 @@
+CTENOPELMATINAE Förster,1869
+CHRIONOTINI Uchida,1957
+
+Chrionota Uchida,1957
+  townesi Uchida,1957
+
+Olethrodotis Förster,1869
+    Taschenbergia Schmiedeknecht,1888
+  modesta (Gravenhorst,1829) (Mesoleptus)
+      evolans (Gravenhorst,1829) (Tryphon)
+      microtamia (Gravenhorst,1829) (Phytodietus)
+    modesta nigriventris (Strobl,1902) (Cryptopimpla)
+
+CTENOPELMATINI Förster,1869
+
+Ctenopelma Holmgren,1857
+    Diedrus Förster,1869
+    Eryma Förster,1869  [homonym]
+    Xaniopelma Tschek,1869
+    Zachresta Förster,1869
+    Holmgrenia Kriechbaumer,1877  [homonym]
+    Kriechbaumeria Dalla Torre,1885
+    Polyomorus Kriechbaumer,1894
+    Neoeryma Ashmead,1898
+    Polyhomorus Schulz,1906
+    Pseudobanchus Szépligeti,1911
+  acantholydae Barron,1981
+  albidum Barron,1981
+  albipes Barron,1981
+  alpigenum (Strobl,1903) (Notopygus)
+  altitudinis (Heinrich,1953) (Xaniopelma)
+      tenuitor Aubert,1987
+  areolatum (Davis,1897) (Diedrus)
+  balsameae Barron,1981
+  bicolor Barron,1981
+  boreale Holmgren,1857
+  boreoalpinum Heinrich,1949
+  brevicorne Kuzin,1950
+      fuscipenne Uchida,1955  [homonym]
+  cephalciae Barron,1981
+  crassicorne Walley,1941
+  croceum Walley,1941
+  elegantulum Schmiedeknecht,1913
+  erythrocephalae Barron,1981
+  fascipenne Barron,1981
+  flammator Aubert,1985
+  fulvescens Barron,1981
+  karafutonis (Matsumura,1911) (Ischnus)
+  labradorense (Davis,1897) (Diedrus)
+  lapponicum Holmgren,1857
+      clypeatum Holmgren,1857
+  latigaster Barron,1981
+  longicrus Barron,1981
+  luciferum (Gravenhorst,1829) (Mesochorus)
+      affine Holmgren,1857
+      caudatum Holmgren,1857
+      fuscipenne Holmgren,1857
+      insigne (Woldstedt,1878) (Zachresta)
+      tokioense Uchida,1930
+  melanothoracicum Sheng,2009
+  neurotomae Barron,1981
+  nigriceps Barron,1981
+  nigricorne (Provancher,1886) (Mesoleptus)
+  nigripenne (Gravenhorst,1829) (Exetastes)
+      elegans (Szépligeti,1901) (Polyblastus)
+      freygessneri Gehrs,1908
+      pilosum Lange,1911
+      nigroscutellatum Kiss,1929
+  nigrum Holmgren,1857
+      sericans (Tschek,1869) (Xaniopelma)
+      stygium (Kriechbaumer,1891) (Eryma)
+  orientale Kasparyan,2004
+  parvator Aubert,1985
+  petiolatum Barron,1981
+  rufescentis Sheng,2009
+  ruficeps Barron,1981
+  ruficorne Holmgren,1857
+  ruficoxator Aubert,1987
+  rufifemur Barron,1981
+  rufigaster Barron,1981
+  rufiventre (Gravenhorst,1829) (Mesoleptus)
+      involutor (Gravenhorst,1829) (Tryphon)
+      verticinum Thomson,1883
+  sanguineum (Provancher,1875) (Tryphon)
+  tenuigaster Barron,1981
+  tomentosum (Desvignes,1856) (Campoplex)
+      luteum Holmgren,1857
+      xanthostigma Holmgren,1857
+      variabile Tschek,1869
+      pulchrum (Kriechbaumer,1877) (Holmgrenia)
+      gagatinum (Kriechbaumer,1894) (Polyomorus)
+      athimi Kriechbaumer,1896
+      braunsii Pfankuch,1904
+      dispar Ulbricht,1916  [infra-subspecies]
+
+Homaspis Förster,1869
+    Nehomaspis Heinrich,1949  [not available]
+  albipes Davis,1897
+      nigripes Cushman,1915
+  analis (Holmgren,1857) (Notopygus)
+      defectiva (Tschek,1869) (Ctenopelma)
+      pectator Aubert,1989
+  areolata Barron,1990
+  brevis Barron,1990
+  cavata Barron,1990
+  cephalciae Barron,1990
+  cristata Barron,1990
+  divergator Aubert,1987
+  interrupta (Provancher,1874) (Paniscus)
+      rhadinus Davis,1897
+  kraussei Ulbricht,1921
+  kurilensis Uchida,1930
+  narrator (Gravenhorst,1829) (Mesoleptus)
+      senilis (Zetterstedt,1838) (Bassus)  [homonym]
+      lugubris Ulbricht,1921  [infra-subspecies]
+  pectinata Barron,1990
+  petiolata Barron,1990
+  rufina (Gravenhorst,1829) (Mesoleptus)
+      robusta (Thomson,1894) (Notopygus)
+  sibirica Kasparyan,2004
+  slossonae Cushman,1922
+      slossonae Ashmead,1897  [nomen nudum]
+  sorbariae Sheng & Sun,2014
+  subalpina Schmiedeknecht,1913
+      medialis Ulbricht,1921  [infra-subspecies]
+      semirufa Habermehl,1925
+      nigriventris Gregor,1928  [infra-subspecies]
+      alpina (Heinrich,1949) (Nehomaspis)
+  transbaikalitor Aubert,1985
+  varicolor (Thomson,1894) (Notopygus)
+      variicolor Dalla Torre,1901  [homonym]
+
+Notopygus Holmgren,1857
+    Antipygus Tschek,1869
+  carpathicus Kasparyan,2002
+  cultus (Cresson,1868) (Mesoleptus)
+      cymbaformus (Davis,1897) (Prosmorus)
+  emarginatus Holmgren,1857
+      sinifer Ulbricht,1922
+  eurus Kasparyan,2002
+  excavatus Davis,1897
+  flavicornis Holmgren,1857
+  fulvipes Vollenhoven,1878
+  insignis Kriechbaumer,1891
+  longiventris Sun & Sheng,2014
+  lucidulus Kasparyan,2002
+  megerlei (Tschek,1869) (Antipygus)
+  minkii Vollenhoven,1878
+      bicarinatus Teunissen,1953
+  nigricornis Kriechbaumer,1891
+      niger Gehrs,1908
+      kraemeri Heinrich,1949
+  raricolor (Aubert,1985) (Homaspis)
+  scutellatus Cushman,1915
+  virginiensis Cushman,1915
+  xanthocerus Kriechbaumer,1891
+
+Rhorodes Aubert,1970
+  petiolator Aubert,1970
+
+Satous Townes,1970
+  constrictus Townes,1970
+  rudis Townes,1970
+
+Xenoschesis (Xenoschesis) Förster,1869
+    Homobia Förster,1869
+    Glyptocentrus Kriechbaumer,1894
+  aethiops (Gravenhorst,1829) (Exetastes)
+      nigripes Schmiedeknecht,1910
+  cinctiventris (Ashmead,1896) (Colpotrochia)
+      clypeata (Ashmead,1897) (Pyracmon)  [nomen nudum]
+      abbreviata (Davis,1898) (Exetastes)
+      longitarsis (Ashmead,1906) (Erigloea)  [nomen nudum]
+      slossonae Cushman,1915
+  crassicornis Uchida,1928
+  flavopicta (Strobl,1903) (Notopygus)
+  fulvipes (Gravenhorst,1829) (Exetastes)
+      ruficornis (Rudow,1883) (Exetastes)
+      ruficornis (Rudow,1886) (Exetastes)  [homonym]
+      varicoxa Heinrich,1949
+    fulvipes nigricornis Heinrich,1949
+  mordax (Thomson,1883) (Notopygus)
+    mordax lydivora Strand,1914
+  nigricoxa (Strobl,1903) (Notopygus)
+      funebris (Habermehl,1923) (Xaniopelma)
+  tianzhuensis Sheng & Sun,2013
+  weii Sheng & Sun,2013
+
+Xenoschesis (Polycinetis) Förster,1869
+    Erigloea Förster,1869
+    Prosmorus Förster,1869
+    Polycinetus Thomson,1893
+  crassitarsus Walley,1935
+  fulvicornis (Kriechbaumer,1891) (Erigloea)
+      gagatina (Kriechbaumer,1891) (Erigloea)
+  gracilis Cushman,1915
+  inareolata Sheng & Sun,2013
+  limata (Cresson,1864) (Tryphon)
+  nitida Walley,1935
+  solitaria (Davis,1897) (Polycinetus)
+  truncata Sheng & Sun,2013
+  ustulata (Desvignes,1856) (Tryphon)
+      resplendens (Holmgren,1857) (Notopygus)
+      polita (Kriechbaumer,1891) (Erigloea)
+      montana (Habermehl,1922) (Hadrodactylus)
+
+EURYPROCTINI Thomson,1883
+
+Anisotacrus Schmiedeknecht,1913
+  albinotatus Kasparyan,2007
+  bipunctatus (Gravenhorst,1829) (Mesoleptus)
+      tenellus (Holmgren,1857) (Mesoleius)
+  iyoensis (Uchida,1953) (Mesoleptus)
+  konishii Kasparyan,2007
+  kurilensis Kasparyan,2007
+  popofensis (Ashmead,1902) (Hypocryptus)
+  spatiosus (Davis,1897) (Sychnoleter)
+  truncatus (Davis,1897) (Clepsiporthus)
+  xanthostigma (Gravenhorst,1829) (Mesoleptus)
+      vividus (Woldstedt,1874) (Mesoleptus)
+    xanthostigma caucasitor Aubert,1998
+
+Cataptygma Townes,1970
+  arcuatum Townes,1970
+  balteatum Townes,1970
+  pectorale Townes,1970
+
+Denticeria Gauld,1984
+  cardaleae Gauld,1984
+
+Euryproctus Holmgren,1857
+    Hypocryptus Förster,1869
+    Sychnoleter Förster,1869
+    Xenonastes Förster,1869
+    Fovaya Cameron,1903
+  albitarsis Strobl,1903
+  albocinctus Davis,1897
+  albopunctus Davis,1897
+  alpinus Holmgren,1857
+      exareolatus Thomson,1889
+  annulatipes (Provancher,1886) (Mesoleptus)
+  annulatus (Gravenhorst,1829) (Mesoleptus)
+      annulator (Stephens,1835) (Mesoleptus)
+  annulicornis (Cameron,1903) (Fovaya)
+  arbustorum Holmgren,1857
+  bituminosus Davis,1897
+  bivinctus Holmgren,1857
+  boreator Aubert,1998
+  caucasiator Aubert,1998
+  clavatus (Provancher,1883) (Exetastes)
+  coxalis Costa,1888
+  crassicornis Thomson,1889
+  curvator Davis,1897
+      annulatus (Provancher,1875) (Tryphon)  [homonym]
+  dakotaensis Davis,1897
+  depressus (Provancher,1875) (Mesoleptus)
+  foveolatus Uchida,1955
+  geniculosus (Gravenhorst,1829) (Mesoleptus)
+  holmgreni Kerrich,1942
+    holmgreni helveticator Aubert,1969
+  inferus Thomson,1889
+  japonicus (Ashmead,1906) (Sychnoleter)
+  latigaster (Provancher,1886) (Mesostenus)
+  longicornis (Provancher,1874) (Mesostenus)
+      longipes (Provancher,1875) (Mesoleptus)
+      moyeni (Provancher,1875) (Tryphon)
+      perditus (Provancher,1886) (Mesoleptus)
+  luteicornis (Gravenhorst,1829) (Tryphon)
+  maidli Habermehl,1926
+  mundus (Gravenhorst,1820) (Ichneumon)
+      aberrans Woldstedt,1877
+      testaceicornis (Brischke,1892) (Mesoleptus)
+      strandi (Gregor,1937) (Mesoleptus)
+  nemoralis (Geoffroy,1785) (Ichneumon)
+      digitator (Thunberg,1822) (Ichneumon)
+      affinis (Holmgren,1856) (Mesoleptus)
+      tuberculatus Holmgren,1857
+      vafer Woldstedt,1874
+      foersteri Kriechbaumer,1897
+    nemoralis suborbitalis (Stephens,1835) (Mesoleptus)  [? status]
+  niger Habermehl,1926
+  numidicus Schmiedeknecht,1900
+      tunetanus (Habermehl,1930) (Pantorhaestes)
+  parvulus Thomson,1883
+  petiolatus Davis,1897
+  plantator (Thunberg,1822) (Ichneumon)
+      albipes Holmgren,1857
+  postfurcalis Strobl,1903
+  puritanicus Davis,1897
+  ramis Davis,1897
+      sessilis Davis,1897
+  ratzeburgi (Gorski,1852) (Tryphon)
+      sinister Brischke,1871
+      nitidulus Thomson,1889
+      phygadeuontoides (Kriechbaumer,1896) (Polyblastus)
+      pictus Habermehl,1925
+  sentinis Davis,1897
+      rufopictus Davis,1897
+  spinipes (Cameron,1907) (Fovaya)
+  striatus (Cameron,1906) (Tranosema)
+      spilostoma (Cameron,1906) (Tranosema)
+  trochantellator Aubert,1998
+  turcator Aubert,1979
+
+Gunomeria Schmiedeknecht,1907
+  macrodactylus (Holmgren,1856) (Mesoleptus)
+  sordida (Gravenhorst,1829) (Mesoleptus)
+      scutellata (Bridgman,1886) (Mesoleptus)
+
+Hadrodactylus Förster,1869
+    Dizemon Förster,1869
+    Narcopoea Förster,1869
+    Zemiodes Förster,1869
+    Meropaches Schmiedeknecht,1913
+  arkit Kasparyan,2011
+  bidentulus Thomson,1883
+    bidentulus orientator Aubert,1995
+  caucasicus Kasparyan,2011
+  confusus (Holmgren,1858) (Mesoleptus)
+      albicoxa Thomson,1883
+  coxatus Davis,1897
+  elongatus (Cresson,1868) (Mesoleptus)
+  faciator (Thunberg,1822) (Ichneumon)
+      gracilis (Holmgren,1856) (Mesoleptus)  [homonym]
+      curtus (Holmgren,1857) (Mesoleptus)
+  femoralis (Holmgren,1857) (Mesoleptus)
+      intrepidus Kriechbaumer,1891
+      nigricoxa (Thomson,1894) (Mesoleptus)
+      thomsoni Schmiedeknecht,1913
+  femoratus (Davis,1897) (Catoglyptus)
+  flavicornis (Provancher,1879) (Mesoleptus)
+  flavifrons (Fabricius,1798) (Ophion)
+      flavifrontator (Thunberg,1822) (Ichneumon)
+  flavofacialis Horstmann,2000
+  fugax (Gravenhorst,1829) (Mesoleptus)
+      ventralis (Curtis,1837) (Mesoleptus)
+      marginatus (Bridgman,1886) (Mesoleptus)
+      alticola (Strobl,1903) (Mesoleptus)
+      branderi Jussila,1967
+    fugax nigriventris Habermehl,1925
+  genalis Thomson,1883
+      pygmaeus Habermehl,1925
+  gracilipes Thomson,1883
+      meridionator Villemant,1982
+  gracilis (Stephens,1835) (Mesoleptus)
+  graminicola Idar,1979
+  idari Kasparyan & Shaw,2009
+  incarnator (Aubert,1985) (Xenoschesis)
+      almator Aubert,1996
+  inceptus (Cresson,1868) (Mesoleptus)
+      propinquus (Cresson,1868) (Mesoleptus)
+      sanctihyacinthi (Provancher,1875) (Mesoleptus)
+      coloradensis (Davis,1897) (Zemiodes)
+  indefessus (Gravenhorst,1820) (Ichneumon)
+      tarsator Thomson,1883
+  insignis Kriechbaumer,1891
+      varicoxa (Thomson,1894) (Mesoleptus)
+      variicoxa Dalla Torre,1901  [homonym]
+  larvatus Kriechbaumer,1891
+      barbatus (Szépligeti,1901) (Mesoleptus)  [homonym]
+      bulsanensis (Schmiedeknecht,1913) (Meropaches)
+  laurentianus (Provancher,1875) (Tryphon)
+  longicornis (Cresson,1864) (Mesoleptus)
+  magnacornis (Davis,1897) (Zemiodes)
+  nigricaudatus Sheng, Yang & Sun,1995
+  nigrifemur Thomson,1883
+  nitidus Kasparyan,2011
+  orientalis Uchida,1930
+  paludicola (Holmgren,1856) (Mesoleptus)
+      subalpinus Schmiedeknecht,1913
+      sachalinensis Uchida,1930
+  petiolaris Sheng & Sun,2014
+  rectinervis Roman,1909
+  seldoviae (Ashmead,1902) (Hypocryptus)
+      femoratus Davis,1897  [homonym]
+  seminiger (Provancher,1874) (Paniscus)
+      ruficornis Davis,1897
+  semirufus (Holmgren,1858) (Mesoleptus)
+      erythropus (Kriechbaumer,1891) (Mesoleptus)
+      pubescens Ulbricht,1922
+  sibiricus Kasparyan,2011
+  slavonicus Kiss,1924
+  spiraculator Idar,1979
+  taigensis Kasparyan,2011
+  tianzhuensis Sheng,2004
+  tibialis (Ashmead,1902) (Hypocryptus)
+  tiphae (Geoffroy,1785) (Ichneumon)
+      luteolus (Gmelin,1790) (Ichneumon)  [homonym]
+      laticeps Thomson,1883
+    tiphae balcanicus Seyrig,1927
+  townesi Idar,1983
+  variegatipes (Ashmead,1902) (Hypocryptus)
+  villosulus Thomson,1883
+  vulneratus (Zetterstedt,1838) (Tryphon)
+
+Hypamblys Förster,1869
+    Apystus Förster,1869
+  albicruris (Gravenhorst,1829) (Mesoleptus)
+  albifacies (Provancher,1888) (Mesostenus)
+  albopictus (Gravenhorst,1829) (Tryphon)
+      transfuga (Holmgren,1857) (Mesoleius)
+      instabilis (Ruthe,1859) (Tryphon)
+      glacialis (Ashmead,1902) (Calliphrurus)
+      popofensis (Ashmead,1902) (Calliphrurus)
+      gymnonychi (Rohwer,1920) (Mesoleius)
+  auberti Kasparyan,2007
+  carmenae Gauld,1997
+  conformis (Walley,1933) (Ipoctonus)
+  dejongi Teunissen,1953
+  glaciator Aubert,2007
+  innotator Aubert,1998
+  muli Kasparyan,2007
+  romani Habermehl,1925
+      slaviceki Gregor,1935
+      inversus (Teunissen,1953) (Ipoctoninus)
+  selkup Kasparyan,2007
+  variabilis Teunissen,1953
+
+Hyperallus Förster,1869
+    Gastroporus Förster,1869
+  buriaticus Kasparyan,2007
+  caliroae Viereck,1911
+      caliroae (Rohwer,1915) (Polyterus)  [homonym]
+      virginiensis Townes,1945
+
+Hypsantyx Pfankuch,1906
+  lituratoria (Linnaeus,1761) (Ichneumon)
+      tenthredinum (Scharfenberg,1805) (Ichneumon)  [homonym]
+      impressa (Gravenhorst,1829) (Tryphon)
+      crassicornis (Zetterstedt,1838) (Pimpla)
+
+Megaceria Szépligeti,1908
+  opheltes Szépligeti,1908
+  pagana (Morley,1913) (Tetragonalys)
+  rufiventris (Brullé,1846) (Macrus)
+
+Mesoleptidea Viereck,1912
+    Gnathonophorus Schmiedeknecht,1912
+  cingulata (Gravenhorst,1829) (Mesoleptus)  [conserved]
+      bidens (Fabricius,1798) (Ichneumon)
+      bidentor (Thunberg,1822) (Ichneumon)
+      pectoralis (Gravenhorst,1829) (Mesoleptus)
+      submarginata (Stephens,1835) (Mesoleptus)
+      undecimnotata (Desvignes,1856) (Mesoleptus)
+      amoena (Holmgren,1857) (Mesoleptus)
+  decens (Cresson,1868) (Mesoleptus)
+  flavifrons (Cresson,1864) (Mesoleptus)
+  hilaris (Gravenhorst,1829) (Mesoleptus)
+  hohenwartensis (Schmiedeknecht,1913) (Mesoleptus)
+  hungarica (Kiss,1929) (Mesoleptus)  [? status]
+  kodiakensis (Ashmead,1902) (Hypocryptus)
+  melanobasis (Kriechbaumer,1896) (Mesoleptus)  [? status]
+  mellea (Cresson,1868) (Mesoleptus)
+  moricei (Schmiedeknecht,1913) (Gnathonophorus)
+    moricei occidentalis (Seyrig,1927) (Gnathonophorus)
+  petiolator (Zetterstedt,1838) (Bassus)
+  prosoleuca (Gravenhorst,1820) (Ichneumon)
+      tricolor (Fabricius,1793) (Ichneumon)  [homonym]
+      neglecta (Holmgren,1857) (Mesoleptus)
+      glacialis (Woldstedt,1874) (Mesoleptus)
+      similis (Brischke,1878) (Mesoleptus)
+      holmgreni (Thomson,1893) (Mesoleptus)
+      nigriventris (Habermehl,1925) (Mesoleptus)
+      rufiventris (Ulbricht,1926) (Mesoleptus)  [infra-subspecies] [homonym]
+  stalii (Holmgren,1858) (Mesoleptus)
+  sylvatica (Woldstedt,1874) (Mesoleptus)
+  unalaskae (Ashmead,1902) (Mesoleptus)
+
+Occapes (Occapes) Townes,1970
+  hinzi Jussila,1996
+  selandriae (Brischke,1878) (Polyblastus)
+  sierrae Townes,1970
+
+Occapes (Virginipes) Aubert,1998
+  distinctor Aubert,1998
+
+Pantorhaestes Förster,1869
+    Trophoctonus Förster,1869
+  assiduus (Cresson,1868) (Mesoleptus)
+    assiduus excavatus (Davis,1897) (Erigloea)
+  hispanicus Schmiedeknecht,1913
+  xanthostomus (Gravenhorst,1829) (Tryphon)
+      ochrostomus (Gravenhorst,1829) (Tryphon)
+      rufocinctus (Gravenhorst,1829) (Mesoleptus)
+      hilarellus (Holmgren,1858) (Euryproctus)
+      alpinus (Strobl,1904) (Euryproctus)  [homonym]
+      intensicolor (Heinrich,1953) (Dialges)
+    xanthostomus alpinator (Aubert,1970) (Trophoctonus)
+    xanthostomus baueri Habermehl,1930
+    xanthostomus frontalis (Davis,1897) (Dialges)
+        rivalis (Davis,1897) (Dialges)
+        tricolor (Davis,1897) (Dialges)
+
+Pedinopa Townes,1970
+  ochracea Townes,1970
+
+Phobetes Förster,1869
+    Ipoctonus Förster,1869  [homonym]
+    Philotymma Förster,1869
+    Phobetus Thomson,1889  [homonym]
+    Griphodes Kriechbaumer,1894
+    Ipoctoninus Hincks,1944
+    Phobetellus Hincks,1944
+  abbreviator (Aubert,1963) (Phobetellus)
+    abbreviator styriator Aubert,1989
+  albiannularis Sheng & Ding,2012
+  alexi Gauld,1997
+  alpinator Aubert,1976
+  atomator (Müller,1776) (Ichneumon)
+      croaticus (Kiss,1926) (Brischkea)
+      melanurus (Ulbricht,1926) (Ipoctonus)  [infra-subspecies]
+  atricoxator Aubert,2007
+  bienvenidai Gauld,1997
+  caligatus (Kriechbaumer,1894) (Griphodes)
+  cerinostomus (Gravenhorst,1829) (Mesoleptus)
+      basalis (Teunissen,1953) (Phobetellus)
+    cerinostomus moldavitor Aubert,1998
+  chrysostomus (Gravenhorst,1820) (Ichneumon)
+  contrerasi Gauld,1997
+  dauricus Kasparyan,2007
+  egregius (Davis,1897) (Mesoleptus)
+  erasi Gauld,1997
+  eulogioi Gauld,1997
+  femorator (Thomson,1894) (Phobetus)
+      subalpinus (Strobl,1903) (Euryproctus)
+  floryae Gauld,1997
+  fuscicornis (Holmgren,1856) (Tryphon)
+      fulviventris (Thomson,1894) (Phobetus)
+  guilleni Gauld,1997
+  henanensis Sheng & Ding,2012
+  hidalgoi Gauld,1997
+  huanrenensis Sheng & Sun,2014
+  khualaza Kasparyan,2007
+  latipes (Thomson,1894) (Phobetus)
+      transsylvanicus (Kiss,1924) (Eclytus)
+  leptocerus (Gravenhorst,1820) (Ichneumon)
+      stigmaticus (Brischke,1878) (Mesoleptus)
+      schmiedeknechti (Lange,1911) (Hadrodactylus)
+      aigneri (Kiss,1926) (Brischkea)
+    leptocerus erythrogaster (Constantineanu & Constantineanu,1970) (Philotymma)
+    leptocerus rugulosus (Constantineanu & Constantineanu,1970) (Philotymma)
+  liopleuris (Thomson,1889) (Euryproctus)
+  maltezi Gauld,1997
+  meridionellator (Aubert,1966) (Ipoctoninus)
+  niger Sheng & Sun,2014
+  nigriceps (Gravenhorst,1829) (Tryphon)
+      praetermissus (Woldstedt,1874) (Mesoleptus)
+      ogasawarai (Uchida,1930) (Mesoleptus)
+      shibuyai (Uchida,1930) (Mesoleptus)
+  nigriventris (Teunissen,1953) (Ipoctoninus)
+  nitidithorax (Strobl,1901) (Mesoleptus)
+  opacus Sheng & Sun,2014
+  pastranai Gauld,1997
+  petiolator Kasparyan,2007
+  platycampi Kasparyan,2007
+  rufigaster (Provancher,1886) (Tryphon)
+  rufipes (Thomson,1894) (Phobetus)
+      chrysostomus (Thomson,1889) (Euryproctus)
+  sapporensis (Uchida,1930) (Mesoleptus)
+  sauteri (Uchida,1932) (Mesoleptus)
+  splendidissimus (Strobl,1903) (Euryproctus)
+  striatus (Davis,1897) (Mesoleptus)
+      scrupulosus (Davis,1897) (Mesoleptus)
+      torpens (Davis,1897) (Mesoleptus)
+      balteatus (Cushman,1919) (Mesoleius)
+  szepligetii (Kiss,1924) (Habrodemus)
+  taihorinensis (Uchida,1932) (Mesoleptus)
+  thomsoni (Schmiedeknecht,1913) (Phobetus)
+  uniformis (Provancher,1879) (Mesoleptus)
+      unicolor (Provancher,1874) (Campoplex)  [homonym]
+
+Syndipnus Förster,1869
+    Polypystis Förster,1869
+    Tlemon Förster,1869
+    Dicksonia Holmgren,1880
+    Neastus Holmgren,1883
+  abbreviatus Roman,1909
+  alaskensis Walley,1940
+  alpicola (Strobl,1903) (Euryproctus)
+  alpicolor Aubert,1998
+  alutaceus (Holmgren,1857) (Trematopygus)
+      alutaceus (Woldstedt,1874) (Mesoleius)  [homonym]
+  angulatus Roman,1909
+    angulatus nigripes Roman,1909
+  angulinervis (Roman,1914) (Anaglymmus)
+  arcticus (Holmgren,1880) (Dicksonia)
+      nigriventris Roman,1909
+  atricornis (Thomson,1883) (Euryproctus)
+  beerensis Roman,1934
+  birulai Roman,1926
+  conformis (Holmgren,1857) (Trematopygus)
+      rufiventris Habermehl,1923
+  delicatus (Ashmead,1902) (Tlemon)
+  flaviventris Roman,1909
+  gaspesianus (Provancher,1879) (Tryphon)
+  hercynicus Habermehl,1935
+  laeviceps (Holmgren,1883) (Neastus)
+  lateralis (Gravenhorst,1829) (Tryphon)
+      punctiscuta Thomson,1894
+  lilianeator Aubert,2007
+  lindemansi Teunissen,1953
+  macrocerus (Thomson,1883) (Euryproctus)
+    macrocerus rufigaster Constantineanu & Constantineanu,1970
+  maculiventris Roman,1909
+  pannicularius (Holmgren,1857) (Mesoleius)
+  phygadeuontoides Walley,1945
+  polyblastoides (Kriechbaumer,1897) (Mesoleius)
+  probatus Walley,1940
+  rubiginosus Walley,1940
+  saotis Kasparyan,2003
+  sternoleucus (Gravenhorst,1829) (Mesoleptus)
+      pectoralis Thomson,1894
+  ungavae Walley,1940
+
+Synodites Förster,1869
+    Camponastes Förster,1869
+    Lathrophagus Förster,1869
+    Listrota Förster,1869
+    Polyterus Förster,1869
+    Sarcorychus Förster,1869
+    Sychnoportus Förster,1869
+    Zootrephes Förster,1869
+    Zootrephus Thomson,1890
+    Synodytes Thomson,1893
+    Anaglymmus Roman,1914
+  alpigenator Aubert,1998
+  amoenus (Roman,1909) (Syndipnus)
+      alpinus (Roman,1909) (Syndipnus)
+  basilicus (Davis,1897) (Camponastes)
+  bipunctatus (Strobl,1903) (Polyblastus)  [? status]
+  breviusculus (Fonscolombe,1849) (Tryphon)
+      delicatus (Fonscolombe,1849) (Tryphon)
+      buccatus (Holmgren,1857) (Mesoleius)
+    breviusculus italicator Aubert,1976
+  breviventris (Gravenhorst,1829) (Hemiteles)
+  canadensis (Harrington,1894) (Phobetes)
+  carinatus (Holmgren,1857) (Mesoleius)
+  consors (Davis,1897) (Mesoleius)
+  decipiens (Woldstedt,1877) (Mesoleius)
+      subscaber (Thomson,1894) (Syndipnus)
+  discolor (Holmgren,1857) (Trematopygus)
+      facialis (Thomson,1894) (Spudaeus)
+      incisus (Roman,1914) (Anaglymmus)
+  erosus (Holmgren,1857) (Trematopygus)
+  fasciellus (Holmgren,1857) (Mesoleius)
+  fluminensis (Strobl,1901) (Euryproctus)
+  franconiaensis (Davis,1897) (Polyterus)
+  genalis (Habermehl,1925) (Hypamblys)
+  hilaris (Woldstedt,1880) (Bassus)
+  humeralis (Gravenhorst,1829) (Tryphon)
+  leucopygus (Holmgren,1869) (Mesoleius)
+      arctophylax (Marshall,1877) (Mesoleius)
+    leucopygus lapponicus (Roman,1909) (Syndipnus)
+  lineiger (Thomson,1894) (Syndipnus)
+  masculinus (Kiss,1929) (Scopesus)
+  notatus (Gravenhorst,1829) (Tryphon)
+      bimaculatus (Desvignes,1856) (Tryphon)
+      assimilis (Holmgren,1858) (Tryphon)
+      aberrans (Brischke,1871) (Polyblastus)
+      hungaricus (Kiss,1924) (Ipoctonus)
+    notatus carenatus Constantineanu & Constantineanu,1970
+  olympiae (Ashmead,1896) (Mesoleius)
+      rufopectus (Ashmead,1898) (Sychnoportus)
+  orbitalis (Thomson,1894) (Syndipnus)
+    orbitalis alpinator Aubert,1976
+  parviceps (Thomson,1894) (Syndipnus)
+  salinus (Kiss,1924) (Mesoleptus)
+  virginiensis (Ashmead,1890) (Bassus)
+      puritanicus (Davis,1897) (Mesoleius)
+      albipectus (Walley,1937) (Polyterus)
+
+Synomelix Förster,1869
+  albipes (Gravenhorst,1829) (Tryphon)
+      sieboldii Kriechbaumer,1897
+      kriechbaumeri Schmiedeknecht,1913
+    albipes facialis Teunissen,1953
+  faciator Idar,1983
+  fasciata (Davis,1897) (Dialges)
+  longitarsis (Ashmead,1902) (Sychnoportus)
+  obesa (Davis,1897) (Stiphrosomus)
+  perfida (Woldstedt,1874) (Tryphon)
+      curvula (Thomson,1894) (Syndipnus)
+  signatipes (Cresson,1868) (Tryphon)
+
+Zemiophora Förster,1869
+    Zemiophorus Thomson,1893
+  scutulata (Hartig,1838) (Tryphon)
+      brischkei (Holmgren,1871) (Mesoleius)
+      nobilis (Habermehl,1909) (Otlophorus)
+    scutulata rufa (Teunissen,1953) (Zemiophorus)
+
+MESOLEIINI Thomson,1883
+
+Alcochera Förster,1869
+    Nemesoleius Heinrich,1949
+  aequalis Sheng,1998
+  albicervicalis Sheng & Fan,1995
+  flavipes (Gravenhorst,1829) (Tryphon)
+  nikkoensis (Uchida,1930) (Mesoleius)
+  unica Sheng & Sun,2013
+
+Alexeter Förster,1869
+    Adranes Förster,1869  [homonym]
+    Zemiophron Förster,1869
+  albicoxis (Strobl,1903) (Mesoleius)
+  albilabris (Thomson,1894) (Mesoleius)
+  albocoxatus (Strobl,1903) (Euryproctus)
+  angularis (Uchida,1952) (Genarches)
+  attenuatus (Bridgman,1887) (Mesoleius)
+  canaliculatus (Provancher,1874) (Paniscus)
+      albotarsatus (Provancher,1874) (Paniscus)
+  clavator (Müller,1776) (Ichneumon)
+      venosus (Gmelin,1790) (Ichneumon)
+    clavator maculatus (Teunissen,1953) (Mesoleius)  [homonym]
+  coxalis (Brischke,1871) (Mesoleptus)
+      inconspicuus Schmiedeknecht,1914
+      rufus Kiss,1926
+  daisetsuzanus Uchida,1930
+  difficilis (Davis,1897) (Rhaestes)
+  dorogawensis Uchida,1930
+  fallax (Holmgren,1857) (Mesoleius)
+  gracilentus (Holmgren,1857) (Mesoleptus)
+  hypargyrici (Hinz,1996) (Mesoleius)
+  improbus (Holmgren,1857) (Mesoleius)
+  innoxius (Cresson,1879) (Mesoleptus)
+  lucens (Provancher,1874) (Campoplex)
+      riparius (Davis,1897) (Mesoleptus)
+      affinis (Ashmead,1902) (Hadrodactylus)  [nomen nudum]
+  luteifrons (Cresson,1868) (Mesoleptus)
+  mixticolor (Heinrich,1953) (Mesoleius)
+  montanoi Gauld,1997
+  multicolor (Gravenhorst,1829) (Tryphon)
+      dives (Holmgren,1857) (Mesoleius)
+      napaeus (Holmgren,1857) (Mesoleius)
+      transsylvanicus (Kiss,1926) (Mesoleius)
+    multicolor exareolatus (Habermehl,1925) (Mesoleius)
+    multicolor nigristigma (Strand,1920) (Mesoleius)
+  nebulator (Thunberg,1822) (Ichneumon)
+      melanocephalus (Gravenhorst,1829) (Mesoleptus)
+      gracilipes (Curtis,1837) (Mesoleptus)
+      paludicola Habermehl,1922
+  niger (Gravenhorst,1829) (Tryphon)
+      femoralis Ulbricht,1916  [infra-subspecies]
+    niger alienus Heinrich,1953
+    niger rufiventris (Teunissen,1953) (Mesoleius)
+  notatus Davis,1897
+  obscuricolor Heinrich,1953
+  padillai Gauld,1997
+  rapidator Aubert,1998
+  rapinator (Gravenhorst,1829) (Tryphon)
+      laevissimus (Strobl,1903) (Mesoleius)
+  salgadoi Gauld,1997
+  scapularis (Cresson,1868) (Mesoleptus)
+  segmentarius (Fabricius,1787) (Ichneumon)
+      fraternarius (Thunberg,1822) (Ichneumon)
+      maxillarius (Thunberg,1822) (Ichneumon)
+      sectator (Thunberg,1822) (Ichneumon)
+      ruficornis (Gravenhorst,1829) (Mesoleptus)
+      mutator (Zetterstedt,1838) (Tryphon)
+      comptus (Holmgren,1857) (Mesoleius)
+      lugubris (Woldstedt,1874) (Mesoleptus)
+      rufomaculatus Pfankuch,1906  [infra-subspecies]
+      sibricus Kiss,1926
+      rufopetiolatus Kiss,1933
+    segmentarius pictus Habermehl,1925
+  shakojiensis Uchida,1930
+
+Anoncus Townes,1970
+  bipunctatus (Brischke,1892) (Mesoleius)  [homonym]
+  borealis (Holmgren,1857) (Mesoleius)
+  brachypus (Thomson,1894) (Mesoleius)
+  brevitarsis (Thomson,1894) (Mesoleius)
+  confusus (Ashmead,1902) (Calliphrurus)
+  femorator (Thomson,1894) (Mesoleius)
+  flavicaudatus (Holmgren,1857) (Mesoleius)
+  gallicola Kasparyan & Kopelke,2009
+  gracilicornis (Holmgren,1857) (Mesoleius)
+      celator (Holmgren,1876) (Mesoleius)
+  linitus (Holmgren,1857) (Mesoleius)
+  loderi (Hinz,1961) (Mesoleius)
+  marginellus (Gravenhorst,1829) (Tryphon)
+      sanguinosus (Holmgren,1857) (Mesoleius)
+      facetus (Holmgren,1876) (Mesoleius)
+      areolaris (Kiss,1933) (Mesoleius)  [nomen nudum]
+  perplexus (Ashmead,1902) (Calliphrurus)
+  referendus (Heinrich,1953) (Mesoleius)
+  simulans (Holmgren,1857) (Mesoleius)
+  sincerus (Holmgren,1857) (Mesoleius)
+  sobrinus (Holmgren,1876) (Mesoleius)
+  stipator (Holmgren,1857) (Mesoleius)
+  striatus (Davis,1897) (Mesoleius)
+      regalis (Davis,1897) (Dizemon)
+  zebratus (Davis,1897) (Mesoleptus)
+  zonifer (Heinrich,1951) (Mesoleius)
+
+Arbelus Townes,1970
+  athaliaeperda (Curtis,1860) (Bassus)
+      athaliiperdus (Marshall,1872) (Bassus)
+  idahoensis (Davis,1897) (Mesoleius)
+  intimatus (Davis,1897) (Mesoleptus)
+  nuperus (Davis,1897) (Mesoleius)
+  sanguinipes (Thomson,1894) (Spudaeus)
+
+Atithasus Förster,1869
+  bimaculatus (Ashmead,1896) (Grypocentrus)
+      stellarius Davis,1897
+
+Azelus Förster,1869
+    Epachthes Förster,1869  [homonym]
+    Paraplesius Förster,1869
+    Epachtus Thomson,1894
+  erythropalpus (Gmelin,1790) (Ichneumon)
+      laterator (Thunberg,1822) (Ichneumon)
+      triangulatus (Bridgman,1886) (Perilissus)
+      bipunctatus (Szépligeti,1901) (Mesoleius)  [homonym]
+      csikii (Kiss,1926) (Barytarbes)
+
+Barytarbes Förster,1869
+    Hybristes Förster,1869  [homonym]
+    Isodiaeta Förster,1869
+    Polytrera Förster,1869
+    Barytarbus Thomson,1883
+    Polytreres Thomson,1892
+    Apholium Townes,1970
+  adpropinquator (Gravenhorst,1829) (Tryphon)
+  annulipes (Thomson,1883) (Mesoleius)
+  antennatus (Provancher,1877) (Mesoleius)
+  colon (Gravenhorst,1829) (Tryphon)
+      ventosus (Holmgren,1876) (Mesoleius)
+  compos (Davis,1897) (Alexeter)
+  flavicornis (Thomson,1892) (Mesoleius)
+      segmentarius (Perkins,1962) (Isodiaeta)  [not available]
+    flavicornis sultanator Aubert,1989
+  flavoscutellatus (Thomson,1892) (Mesoleius)
+  fulvus Sheng & Schönitzer,2008
+  hilarellus Schmiedeknecht,1914
+  himertoides Teunissen,1953
+  honestus (Cresson,1868) (Mesoleptus)
+      albifrons (Cresson,1868) (Mesoleptus)
+  illuminator Aubert,1969
+  laeviusculus (Thomson,1883) (Mesoleius)
+  lalashanensis (Kusigemati,1990) (Apholium)
+  leptobasis (Townes,1970) (Apholium)
+  pectoralis (Brischke,1871) (Mesoleius)
+  provancheri (Cushman,1917) (Mesoleptus)
+      variabilis (Provancher,1883) (Mesoleptus)  [homonym]
+  ruficornis Ulbricht,1926
+  superbus Schmiedeknecht,1914
+
+Barytarbodes Aubert,1996
+  tenebrator (Aubert,1987) (Perilissus)
+  turcator Aubert,1996
+
+Campodorus Förster,1869
+    Phagesorus Förster,1869
+    Cuboscopesis Heinrich,1952
+  abietinus (Teunissen,1945) (Mesoleius)
+  aequabilis (Holmgren,1876) (Mesoleius)
+  agarcin Kasparyan,2005
+  aglaia (Teunissen,1953) (Mesoleius)
+  alaskensis (Ashmead,1902) (Calliphrurus)
+  almaatensis Kasparyan,2005
+  alticola (Holmgren,1857) (Mesoleius)
+  amictus (Holmgren,1857) (Mesoleius)
+  aquilonaris (Walkley,1958) (Mesoleius)
+      frigidus (Ashmead,1902) (Calliphrurus)  [homonym]
+  arctor Kasparyan,2006
+  astutus (Holmgren,1876) (Mesoleius)
+  atripes Kasparyan,2006
+  atrofemorator Kasparyan,2006
+  autumnalis (Woldstedt,1874) (Mesoleius)
+  barbator Kasparyan,2006
+  belokobylskii Kasparyan,2005
+  boreator Kasparyan,2006
+  bovei (Holmgren,1880) (Mesoleius)
+  caligatus (Gravenhorst,1829) (Tryphon)
+      nemati (Ratzeburg,1852) (Tryphon)
+  callidulus (Holmgren,1857) (Mesoleius)
+  ciliator Kasparyan,2006
+  ciliatus (Holmgren,1857) (Mesoleius)
+  circumspectus (Holmgren,1876) (Mesoleius)
+  clypealis (Thomson,1894) (Mesoleius)
+  clypeatus (Ashmead,1902) (Calliphrurus)
+  commotus (Holmgren,1876) (Mesoleius)
+      perturbatus (Holmgren,1876) (Mesoleius)
+  contiguus (Roman,1909) (Mesoleius)
+  convexus (Davis,1897) (Mesoleius)
+  corrugatus (Holmgren,1876) (Mesoleius)
+  crassipes (Thomson,1894) (Mesoleius)
+  crassitarsus (Uchida,1935) (Otlophorus)
+  curtitarsis (Thomson,1894) (Mesoleius)
+  dauricus Kasparyan,2005
+  deletus (Thomson,1894) (Mesoleius)
+  difformis (Holmgren,1876) (Mesoleius)
+  dorsalis (Gravenhorst,1829) (Tryphon)
+  elegans (Parfitt,1882) (Mesoleius)
+      pineti (Thomson,1894) (Mesoleius)
+  elini Jussila,1996
+  epachthoides (Heinrich,1952) (Cuboscopesis)
+  euurae (Ashmead,1890) (Bassus)
+  exiguus (Holmgren,1876) (Mesoleius)
+  fennicus (Jussila,1965) (Mesoleius)
+  flavescens Kasparyan,2003
+  flavicinctus (Gmelin,1790) (Ichneumon)
+      flavocinctus (Gravenhorst,1829) (Tryphon)
+      pleuralis (Thomson,1893) (Mesoleius)
+  flavomaculatus Kasparyan,2005
+  formosus (Gravenhorst,1829) (Tryphon)
+  fraudator (Holmgren,1857) (Mesoleius)
+  fuscotrochanteratus (Strobl,1903) (Mesoleius)
+  gallicator Kasparyan,2006
+  gallicus (Thomson,1894) (Mesoleius)
+  genator Kasparyan,2006
+  gilvilabris Townes,1973
+      contractus (Davis,1897) (Mesoleius)  [homonym]
+  glyptus (Thomson,1894) (Mesoleius)
+  gracilipes (Holmgren,1857) (Mesoleius)
+      taeniopus (Holmgren,1857) (Mesoleius)
+  haematodes (Gravenhorst,1829) (Tryphon)
+      alni (Woldstedt,1874) (Mesoleius)
+  hamulus (Gravenhorst,1829) (Tryphon)
+      nobilis (Holmgren,1857) (Mesoleius)
+  holmgreni (Schmiedeknecht,1924) (Mesoleius)
+      apathyi (Kiss,1924) (Saotis)
+  hyperboreus (Holmgren,1857) (Mesoleius)
+  ignavus (Holmgren,1857) (Mesoleius)
+  immarginatus (Thomson,1894) (Mesoleius)
+  incidens (Thomson,1894) (Mesoleius)
+  infidus (Woldstedt,1877) (Mesoleius)
+      mandibularis (Thomson,1894) (Spudaeus)
+      castaneus (Habermehl,1925) (Otlophorus)
+  insularis (Ashmead,1902) (Zootrephes)
+  kukakensis (Ashmead,1902) (Calliphrurus)
+  kunashiricus Kasparyan,2003
+  labytnangi Kasparyan,2006
+  laevipectus (Thomson,1894) (Mesoleius)
+  latiscapus (Thomson,1894) (Mesoleius)
+  liosternus (Thomson,1894) (Mesoleius)
+  lituratus (Holmgren,1857) (Mesoleius)
+      sahlbergi (Woldstedt,1874) (Mesoleius)
+  lobatus (Thomson,1894) (Mesoleius)
+  longicaudatus Hinz,1969
+  longicornutus (Dalla Torre,1901) (Mesoleius)
+      longicornis (Brischke,1892) (Mesoleius)  [homonym]
+  lucidator Kasparyan,2006
+  luctuosus (Holmgren,1857) (Mesoleius)
+  maculicollis (Stephens,1835) (Tryphon)
+      vigens (Holmgren,1857) (Mesoleius)
+  marginalis (Geoffroy,1785) (Ichneumon)
+      limbarius (Olivier,1792) (Ichneumon)
+      histrio (Fabricius,1793) (Ichneumon)  [homonym]
+      limbarius (Fonscolombe,1854) (Lissonota)  [homonym]
+      lepidus (Giraud,1872) (Mesoleius)
+      ornatus (Habermehl,1925) (Mesoleius)
+  marginator Kasparyan,2006
+  mediosanguineus (Heinrich,1950) (Mesoleius)
+  melanogaster (Holmgren,1857) (Mesoleius)
+  melanopygus Kasparyan,2006
+  meridionalis (Holmgren,1856) (Mesoleius)
+  micropunctatus (Uchida,1942) (Trematopygus)
+  minutator Kasparyan,2006
+  mixtus (Holmgren,1857) (Mesoleius)
+    mixtus tenera (Roman,1909) (Mesoleius)
+  modestus (Holmgren,1876) (Mesoleius)
+  molestus (Holmgren,1857) (Mesoleius)
+  mollis (Gravenhorst,1829) (Tryphon)
+  monticola (Holmgren,1857) (Mesoleius)
+  mordax Kasparyan,2006
+  nematicida (Horstmann,1984) (Mesoleius)
+      nemati (Thomson,1894) (Mesoleius)  [homonym]
+      trochanteratus (Kriechbaumer,1896) (Mesoleius)  [homonym]
+      vitosaensis (Gregor,1933) (Mesoleius)  [infra-subspecies]
+  nigridens (Thomson,1894) (Spudaeus)
+  nigriventris Kasparyan,2005
+  nikandrovskii Kasparyan,2006
+  nubilis (Holmgren,1857) (Mesoleius)
+  obscurator Kasparyan,2003
+  obtusus (Holmgren,1857) (Mesoleius)
+      conformis (Holmgren,1857) (Mesoleius)
+  orientalis Kasparyan,1998
+  patagiatus (Holmgren,1876) (Mesoleius)
+  pectinator Kasparyan,2003
+  pequenitor Kasparyan,2006
+  perspicuus (Holmgren,1857) (Mesoleius)
+  pervicax (Holmgren,1876) (Mesoleius)
+  picens (Davis,1897) (Holmgrenia)
+  pictipes (Habermehl,1923) (Mesoleius)
+  polaris Jussila,1996
+  riphaeus Kasparyan,2005
+  rubens (Teunissen,1953) (Mesoleius)
+  rubidus (Thomson,1883) (Mesoleius)
+  sakhalinator Kasparyan,2006
+  sanguinator Kasparyan,2005
+  savinskii Kasparyan,2003
+  scapularis (Stephens,1835) (Tryphon)
+      humerellus (Thomson,1894) (Mesoleius)
+  semipunctus (Teunissen,1945) (Mesoleius)
+  sexcarinatus (Ashmead,1902) (Polyterus)
+  signator (Roman,1909) (Mesoleius)
+  spurius (Holmgren,1857) (Mesoleius)
+  stenocerus (Thomson,1893) (Spudaeus)
+      tarsator (Roman,1909) (Mesoleius)
+  subarctor Kasparyan,2006
+  subfasciatus (Holmgren,1857) (Mesoleius)
+  suomi Kasparyan,2006
+  suspicax (Holmgren,1876) (Mesoleius)
+  taigator Kasparyan,2006
+  tenebrosus (Roman,1909) (Mesoleius)
+  tenuitarsis (Thomson,1894) (Mesoleius)
+  thalia (Teunissen,1953) (Mesoleius)
+  torvus (Holmgren,1876) (Mesoleius)
+  transbaikalicus Kasparyan,2005
+  tristis (Holmgren,1857) (Mesoleius)
+  ucrainicus Kasparyan,2005
+  ultimus Jussila,2006
+  ussuriensis Kasparyan,2005
+  variegatus (Jurine,1807) (Anomalon)
+      sanguinicollis (Gravenhorst,1829) (Tryphon)
+      alpestris (Holmgren,1876) (Mesoleius)
+      infuscatus (Teunissen,1953) (Mesoleius)  [homonym]
+  versutus (Holmgren,1857) (Mesoleius)
+  vestergreni (Roman,1909) (Mesoleius)
+  vicinus (Holmgren,1857) (Mesoleius)
+  viduus (Holmgren,1857) (Mesoleius)
+      annulatus (Brischke,1878) (Trematopygus)
+  yakutator Kasparyan,2006
+
+Dentimachus Heinrich,1949
+  glabrus Kaur,1989
+  guanshanicus Sun & Sheng,2011
+  henanicus Sheng,2009
+  himalayaensis Kaur,1986
+  incarinalis Sheng & Sun,2013
+  nipponensis Kaur,1989
+  pallidimaculatus Kaur,1989
+  politus (Habermehl,1922) (Barytarbes)
+      ubusinensis (Gregor,1938) (Barytarbes)
+      morio Heinrich,1949
+  rufiabdominalis Kaur,1989
+
+Himerta Förster,1869
+    Clepsiporthus Förster,1869
+    Dolioctonus Förster,1869
+    Enoecetis Förster,1869
+    Ithagenes Förster,1869  [homonym]
+    Himertus Thomson,1883
+    Neoprotarchus Cushman,1924
+    Daisetsuzania Uchida,1930
+  albifrons (Uchida,1930) (Daisetsuzania)
+  alpina Leblanc,1989
+  annulata (Davis,1895) (Lampronota)
+      flavida (Davis,1897) (Clepsiporthus)
+      dakota (Cushman,1927) (Himertus)
+  atra (Cushman,1924) (Neoprotarchus)
+  bicolorata Leblanc,1989
+  bisannulata (Thomson,1883) (Euryproctus)
+      pfeifferi (Bauer,1939) (Himertus)
+    bisannulata anatolica (Schmiedeknecht,1913) (Himertus)
+  carinata Leblanc,1989
+  defectiva (Gravenhorst,1820) (Ichneumon)
+      varicornis (Gravenhorst,1829) (Tryphon)
+      variicornis Dalla Torre,1901  [homonym]
+      biannulata (Ulbricht,1922) (Barytarbes)
+      ihsseni (Bauer,1939) (Himertus)
+  epicnemia Leblanc,1989
+  eruga Leblanc,1989
+  foxleei Leblanc,1989
+  gelida Leblanc,1989
+  impuncta Sheng, Zhang & Hong,1998
+  infuscata Leblanc,1989
+  lineola Leblanc,1989
+  luteofacia Leblanc,1989
+  pacifica Leblanc,1989
+  picea Sheng,1999
+  pumila Leblanc,1989
+  rubiginosa (Cresson,1879) (Mesoleius)
+  rugopleura Leblanc,1989
+  scutellaris (Kriechbaumer,1897) (Enoecetis)
+  scutellata Leblanc,1989
+  sepulchralis (Holmgren,1876) (Mesoleius)
+      sexannulata (Kriechbaumer,1891) (Euryproctus)
+      alboannulata (Strobl,1903) (Euryproctus)
+  townesorum Leblanc,1989
+  unicolorata Leblanc,1989
+
+Hyperbatus Förster,1869
+  aemulus (Holmgren,1857) (Mesoleius)
+  marmoratus Luhman,1981
+  orbitalis (Thomson,1894) (Mesoleius)
+  segmentator (Holmgren,1857) (Mesoleius)
+      solitarius (Holmgren,1876) (Mesoleius)
+  sternoxanthus (Gravenhorst,1829) (Tryphon)
+      languidulus (Holmgren,1857) (Mesoleius)
+      pulchellus (Holmgren,1857) (Mesoleius)
+  subtilis (Holmgren,1857) (Mesoleius)
+
+Lagarotis Förster,1869
+    Daspletis Förster,1869
+    Dysantes Förster,1869
+    Nythophona Förster,1869
+    Oneista Förster,1869
+    Lagarotus Thomson,1892
+  alpina (Strobl,1903) (Mesoleius)
+      erythrocerops Heinrich,1949
+  debitor (Thunberg,1822) (Ichneumon)
+      insolens (Gravenhorst,1829) (Tryphon)
+    debitor montalpina Heinrich,1952
+    debitor nigriventris (Habermehl,1925) (Lagarotus)
+  didyma (Thomson,1894) (Mesoleius)
+  erythrocera (Gravenhorst,1829) (Tryphon)
+  nivalis (Roman,1939) (Lagarotus)
+  pubescens (Holmgren,1857) (Mesoleius)
+  semicaligata (Gravenhorst,1820) (Ichneumon)
+      longicornis (Woldstedt,1874) (Mesoleius)
+      nigricans (Pfankuch,1925) (Lagarotus)  [infra-subspecies]
+    semicaligata nigriventris (Habermehl,1925) (Lagarotus)  [homonym]
+  simulator Heinrich,1952
+  subalpina Heinrich,1952
+  ustulata (Holmgren,1857) (Mesoleius)
+      foersteri (Holmgren,1857) (Mesoleius)
+      bohemani (Kriechbaumer,1892) (Oneista)
+
+Lamachus Förster,1869
+    Adexioma Förster,1869
+    Zaphthora Förster,1869
+    Bathyglyptus Schmiedeknecht,1913  [homonym]
+    Torocampus Schmiedeknecht,1913
+  albopictus Cushman,1937
+  alpinator Aubert,1970
+    alpinator thomsoni Fitton,1982
+        longiventris (Thomson,1894) (Mesoleius)  [homonym]
+  angularius (Davis,1897) (Adexioma)
+      oregon Cushman,1939
+  australis (Schmiedeknecht,1914) (Bathyglyptus)
+  coalitorius (Thunberg,1822) (Ichneumon)
+      variabilis (Ratzeburg,1844) (Tryphon)
+      ophthalmicus (Holmgren,1857) (Mesoleius)
+      marginatus (Brischke,1871) (Mesoleius)
+      spectabilis (Holmgren,1876) (Mesoleius)
+    coalitorius alpigena Heinrich,1953
+  consimilis (Holmgren,1857) (Mesoleius)
+  contortionis Davis,1897
+      diprioni (Rohwer,1915) (Lagarotis)
+  cruralis (Gravenhorst,1829) (Tryphon)
+  dispar (Holmgren,1857) (Mesoleius)
+  eques (Hartig,1838) (Tryphon)
+      silvarum (Holmgren,1876) (Mesoleius)
+      aterrimus (Schönwiese,1934) (Torocampus)
+  frutetorum (Hartig,1838) (Tryphon)
+      lophyrum (Hartig,1838) (Tryphon)
+      nigrescens Kiss,1926
+      altipeta Heinrich,1953
+  gelriae Teunissen,1953
+  gilpiniae Uchida,1955
+  iwatai Momoi,1962
+  jusseli Schmiedeknecht,1914
+  lophyri (Ashmead,1898) (Neoeryma)
+  nigrus Sheng & Sun,2012
+  pini (Bridgman,1882) (Mesoleius)
+      caledonicus Laidlaw,1933
+  rufiabdominalis Sheng & Sun,2012
+  ruficoxalis (Cushman,1919) (Labrossyta)
+  sheni Sheng & Sun,2007
+  splenditor Aubert,1989
+  transiens (Ratzeburg,1852) (Tryphon)
+      intermedius (Ratzeburg,1848) (Tryphon)  [homonym]
+      periscelius (Kriechbaumer,1890) (Mesoleius)
+      castaneiventris (Thomson,1894) (Mesoleius)
+  tsugae Cushman,1939
+  virginianus (Rohwer,1915) (Lagarotis)
+  virgultorum (Gravenhorst,1829) (Tryphon)
+      flavoscutellatus (Strobl,1903) (Notopygus)
+      albotibialis (Habermehl,1909) (Barytarbes)
+
+Leipula Townes,1970
+  angusta Townes,1970
+  lata Townes,1970
+
+Mesoleius Holmgren,1856
+    Allocritus Förster,1869
+    Cryptocentrus Walsh,1873  [homonym]
+    Alfkenia Pfankuch,1906
+    Mesolius Pfankuch,1906
+    Habrodemus Schmiedeknecht,1913
+  abbreviatus Brischke,1871  [? status]
+  abdominalis Brischke,1871  [? status]
+  aceris Kasparyan & Shaw,2003
+  admirabilis Kasparyan,2000
+    admirabilis barabashi Kasparyan,2000
+  affinis Brischke,1892
+  agilis Brischke,1871
+  albopictus Brischke,1892  [homonym]
+      brischkei Dalla Torre,1901  [homonym]
+  albotibialis Strobl,1903
+  alekhinoi Kasparyan,2000
+  altalpinus Bauer,1985
+  altissimus Bauer,1985
+  analis Brischke,1878  [? status]
+  annulatus Brischke,1871  [? status]
+  ardonator Kasparyan,2000
+  arduus Kasparyan,2000
+  armillatorius (Gravenhorst,1807) (Ichneumon)
+      luteifrons (Gravenhorst,1829) (Tryphon)
+      flavipes Brischke,1871
+      similis Brischke,1892  [homonym]
+      scutellatus Bridgman,1893  [nomen nudum]
+      bilineolatus Strobl,1903
+      chyzeri (Kiss,1926) (Perilissus)
+      alboscutum Teunissen,1953
+  articularis Davis,1897
+  assiduus Holmgren,1876
+      forsii (Roman,1912) (Spudaeus)
+  ater Kasparyan,2001
+  atratus Kasparyan,2000
+  audax Davis,1897
+  aulicus (Gravenhorst,1829) (Tryphon)
+    aulicus solowiyofkae (Matsumura,1911) (Aneuclis)
+  axillaris (Stephens,1835) (Tryphon)
+      amabilis Holmgren,1857
+      leptogaster Holmgren,1857
+      tenuiventris Holmgren,1858
+      erythrogaster Holmgren,1876
+  balearicus (Kriechbaumer,1894) (Tryphon)  [? status]
+  bipunctatus Brischke,1871  [? status]
+  bisignatus Costa,1888  [? status]
+  brachyacanthus Parfitt,1881  [? status]
+  breviformis Teunissen,1945
+  brevipalpis Thomson,1894
+  brevis Brischke,1871  [? status]
+  caninae Bridgman,1886
+  castaneus Habermehl,1925
+  chicoutimiensis Provancher,1888
+  cingulatus Brischke,1871  [? status]
+  clypearis Brischke,1878  [? status]
+  clypeator Kasparyan,2000
+  cognatus Brischke,1871
+    cognatus meridionator Aubert,1963
+  comeaui Townes,1945
+      canaliculatus (Provancher,1875) (Tryphon)  [homonym]
+  conformus Davis,1897
+  contractus Holmgren,1857
+  coriaceus Holmgren,1857
+  cressoni (Davis,1897) (Holmgrenia)
+  dubitator Kasparyan,2000
+  dubius Holmgren,1857
+      drewseni Holmgren,1858
+  dudinka Kasparyan,2001
+  dumeticola Teunissen,1945
+  efferus Holmgren,1876
+  ephippium Tschek,1869  [? status]
+  euphrosyne Teunissen,1953
+      annulifer Kasparyan,2000
+  excavatus (Provancher,1875) (Tryphon)  [homonym]
+  exsculptus Brischke,1871  [? status]
+  facialis Brischke,1878
+  faciator Kasparyan,2001
+  filicornis Holmgren,1876
+  flavoguttatus (Gravenhorst,1829) (Tryphon)
+  frenalis Thomson,1894
+  frigidor Kasparyan,2001
+  frigidus Holmgren,1857  [? status]
+  frontatus Thomson,1894
+  fulvator Kasparyan,2000
+  fuscipes Holmgren,1857
+  gelidor Kasparyan,2000
+  geniculatus Holmgren,1857
+      compar Marshall,1896
+  granulosus Kasparyan,2000
+  groenlandicus Roman,1930
+  grossulariae (Ratzeburg,1852) (Tryphon)
+      compressus (Ratzeburg,1852) (Tryphon)
+      septentrionalis (Ratzeburg,1852) (Tryphon)
+      discedens Holmgren,1857
+      contrarius Holmgren,1876
+      curvicrus Holmgren,1876
+      wahlbergii Holmgren,1876
+  hamulator Kasparyan,2000
+  hirtus Rudow,1882  [? status]
+  hypoleucus Teunissen,1945
+    hypoleucus rufotibialis Teunissen,1953
+  implicator Kasparyan,2000
+  incisus Thomson,1894
+  infuscator Kasparyan,2000
+  insidiosus (Cresson,1868) (Mesoleptus)
+      convergens Davis,1897
+      visoris Davis,1897
+  insularis Roman,1924  [? status]
+  integrator (Müller,1776) (Ichneumon)
+  intermedius (Gravenhorst,1829) (Tryphon)
+      sinuatus Thomson,1894
+    intermedius nigroscutellatus Habermehl,1925
+    intermedius ruficoxis Habermehl,1925
+  irkutensis Kasparyan,2000
+  jugicola Strobl,1903
+  juvenilis Holmgren,1857
+  khasura Kasparyan,2000
+  kiruna Kasparyan,2000
+  kola Kasparyan,2000
+  lapponator Kasparyan,2000
+  laricis Teunissen,1953
+  latipes Brischke,1871
+  lautaretor Kasparyan,2000
+  leucomelas Habermehl,1903
+  lindemansi Teunissen,1953
+      antennator Kasparyan,2000
+  londoko Kasparyan,2000
+  lunaris Brischke,1871  [? status]
+  maculator Kasparyan,2001
+  maculatus Brischke,1871  [? status]
+  melanius Roman,1909
+  melanoleucus (Gravenhorst,1829) (Tryphon)
+    melanoleucus amperis Heinrich,1949
+  melanurus Constantineanu,1973  [homonym]
+  mica Kasparyan,2001
+  minor (Ashmead,1902) (Calliphrurus)
+      affinis (Ashmead,1902) (Calliphrurus)  [homonym]
+      congener Walkley,1958
+  mollator Kasparyan,2000
+  montegratus Bauer,1985
+  nigrans Kasparyan,2001
+  nigromica Kasparyan,2001
+  nigropalpis Brischke,1871  [? status]
+  nimis Heinrich,1950
+  nivalis Holmgren,1857
+      aemulus (Ruthe,1859) (Tryphon)
+  notator Kasparyan,2001
+  obliquus Thomson,1894
+  obtusator Kasparyan,2001
+  omolon Kasparyan,2001
+  opticus (Gravenhorst,1829) (Tryphon)
+    opticus furax Holmgren,1857
+  palmeni Woldstedt,1874
+  parvus Holmgren,1857
+  perbellus Teunissen,1945
+  peronatus (Marshall,1876) (Bassus)
+      crassitarsis Thomson,1883
+  pertaesor Kasparyan,2001
+  pertinax Davis,1897
+  phyllotomae Cushman,1933
+  picticoxa Thomson,1894
+  pictus Brischke,1871
+  placidus Holmgren,1857
+  pulchranotus Davis,1897
+  pusio Holmgren,1857
+  pyriformis (Ratzeburg,1852) (Tryphon)
+      unifasciatus Holmgren,1857
+  robustus (Provancher,1883) (Eclytus)
+  roepkei Teunissen,1945
+  rufopectus (Provancher,1888) (Tryphon)
+  rugipleuris Heinrich,1952
+  saami Kasparyan,2001
+  scutellaris Rudow,1886  [? status]
+  seida Kasparyan,2000
+  sobicola Kasparyan,2001
+  spoliatus Teunissen,1945
+  stejnegeri Ashmead,1899
+  stenostigma Thomson,1894
+  strobli Habermehl,1925
+  styriacus Heinrich,1953
+  submarginatus (Cresson,1864) (Tryphon)
+  subroseus Thomson,1888
+      lineatorius (Thunberg,1822) (Ichneumon)  [homonym]
+  tarsalis (Cresson,1868) (Tryphon)
+  tasarensis Kasparyan,2001
+  tegulator Kasparyan,2001
+  tenthredinis Morley,1912
+      romani Teunissen,1945
+  terpeji Kasparyan,2001
+  thuringiacus Habermehl,1925
+  tibialis Holmgren,1857
+      elongatus Brischke,1871
+  tibiator Kasparyan,2000
+  tinctor Kasparyan,2001
+  titarensis Kasparyan,2001
+  tixi Kasparyan,2001
+  tolmachevi Kasparyan,2001
+  tornei Kasparyan,2001
+  torpescor Kasparyan,2001
+  tricoloripes Costa,1886  [? status]
+  trochanteratus Brischke,1871  [? status]
+  urbanus Teunissen,1945
+      ribesii Bauer,1961
+  ussuriensis Kasparyan,2000
+  varicoxa Thomson,1894
+
+Neostroblia Heinrich,1953
+  deficiens (Morley,1933) (Perilissus)
+  incessans (Davis,1897) (Rhaestes)
+  pseudoliturata (Strobl,1903) (Mesoleius)
+  ruficollis (Holmgren,1857) (Mesoleius)
+
+Otlophorus Förster,1869
+    Aeolometis Förster,1869
+    Dialges Förster,1869
+    Holmgrenia Förster,1869
+    Neales Förster,1869
+    Tachyporthus Förster,1869
+    Aelometis Thomson,1893
+    Otlophorinus Hincks,1944
+  anceps (Holmgren,1857) (Mesoleius)
+  carbonarius (Gravenhorst,1829) (Tryphon)
+  congruens (Holmgren,1858) (Mesoleius)
+  ephippiger (Holmgren,1876) (Mesoleius)
+  exareolator Aubert,2007
+  fissus (Provancher,1879) (Mesoleius)
+  hypomelas (Thomson,1894) (Mesoleius)
+  inflammator Aubert,1970
+  italicus (Gravenhorst,1829) (Scolobates)
+      corallinus (Vollenhoven,1873) (Scolobates)
+  lanceolatus (Davis,1897) (Holmgrenia)
+  melanocarus (Thomson,1894) (Mesoleius)
+  minutus (Rudow,1881) (Meniscus)
+  nervellator Aubert,2007
+  nigricoxator Aubert,2007
+  nigritarsus (Gravenhorst,1829) (Tryphon)
+  pictus Pfankuch,1906
+  pulverulentus (Holmgren,1857) (Mesoleius)
+  rufogibbosus (Kriechbaumer,1897) (Mesoleius)
+  senilis (Holmgren,1876) (Mesoleius)
+  smitsvanburgsti (Teunissen,1945) (Mesoleius)
+      affinis (Smits van Burgst,1913) (Mesoleius)  [homonym]
+  vepretorum (Gravenhorst,1829) (Tryphon)
+  vibei Jussila,2006
+
+Perispuda Förster,1869
+    Genarches Förster,1869
+    Zaplethis Förster,1869
+    Perispudus Thomson,1888
+  bibullata Sheng,1999
+  bignellii (Bridgman,1881) (Mesoleius)
+      flavitarsis (Thomson,1894) (Mesoleius)
+      sulphuripes (Strobl,1902) (Procinetus)
+  facialis (Gravenhorst,1829) (Mesoleptus)
+      cimbicis (Vollenhoven,1858) (Exetastes)
+      abiae (Vollenhoven,1873) (Coleocentrus)
+  khasiana (Cameron,1900) (Mesoleptus)
+  mesoxantha (Thomson,1894) (Mesoleius)
+  nigra Sheng,2009
+  sulphurata (Gravenhorst,1807) (Ichneumon)
+    sulphurata helvetica (Habermehl,1925) (Genarches)
+
+Protarchus Förster,1869
+    Zacalles Förster,1869
+    Protarchoides Cushman,1922
+  antiquus Statz,1936  [fossil]
+  atrofacies Leblanc,1999
+  bolbogaster Leblanc,1999
+  grandis (Thomson,1888) (Mesoleius)
+  heros (Holmgren,1857) (Mesoleius)
+  magnus (Davis,1897) (Zacalles)
+  melanurus (Thomson,1894) (Mesoleius)
+  mellipes (Provancher,1886) (Coleocentrus)
+      pallipes (Cushman,1927) (Protarchoides)
+  pallidicornis (Walley,1938) (Protarchoides)
+  sorbi (Ratzeburg,1844) (Tryphon)
+      longipes (Cushman,1902) (Protarchoides)
+      longipes (Ashmead,1902) (Psilosage)  [nomen nudum]
+      mandibularis (Cushman,1924) (Protarchoides)
+  testatorius (Thunberg,1822) (Ichneumon)
+      binarius (Thunberg,1822) (Ichneumon)  [homonym]
+      decorius (Thunberg,1822) (Ichneumon)
+      rufus (Gravenhorst,1829) (Tryphon)
+      conspicuus (Stephens,1835) (Tryphon)
+      rufulus (Stephens,1835) (Tryphon)
+
+Rhinotorus Förster,1869
+    Spudaea Förster,1869  [homonym]
+    Spudaeus Thomson,1883  [homonym]
+    Prospudaea Hincks,1944
+  alpinus (Roman,1909) (Spudaea)
+  brachycerus Kasparyan & Kopelke,2009
+  clypearis (Brischke,1888) (Trematopygus)  [? status]
+  compactor (Thunberg,1822) (Ichneumon)
+      atratus (Holmgren,1857) (Trematopygus)
+      quadriguttatus (Vollenhoven,1873) (Bassus)
+      albotrochanteratus (Strobl,1903) (Polyblastus)
+    compactor rufomedia (Teunissen,1953) (Mesoleius)
+  latvicus (Ozols,1928) (Spudaea)
+  leucostomus (Gravenhorst,1829) (Tryphon)
+      impressus (Brischke,1871) (Mesoleius)
+      subimpressus (Thomson,1894) (Spudaeus)
+  longicornis (Schmiedeknecht,1914) (Spudaea)
+  mesocastanus (Thomson,1894) (Spudaeus)
+  nasutus (Gravenhorst,1829) (Tryphon)
+      confusus (Thomson,1883) (Mesoleius)
+  ovalis (Davis,1897) (Spudaea)
+  similis (Brischke,1892) (Mesoleius)
+  umbrarum (Holmgren,1857) (Trematopygus)
+      obliteratus (Holmgren,1857) (Trematopygus)
+
+Saotis Förster,1869
+    Saotus Thomson,1883
+    Iskarus Kolarov,1987
+  albionis Kasparyan,2007
+  alpinator Kasparyan & Kopelke,2010
+  bilineata (Gravenhorst,1829) (Tryphon)
+      emarginata (Thomson,1883) (Mesoleius)
+      ulbrichti (Habermehl,1910) (Homotropus)
+  boreator Kasparyan & Kopelke,2010
+  brevispina (Thomson,1883) (Mesoleius)
+    brevispina lissor Kasparyan,2010
+  caucasica Kasparyan,2009
+  clypeata (Ashmead,1902) (Exolytus)
+  compressiuscula (Thomson,1883) (Mesoleius)
+  compressiventris (Strobl,1902) (Mesoleius)
+  dorsata (Thomson,1888) (Mesoleius)
+  erythropleura Kasparyan,2010
+  granulator Kasparyan & Kopelke,2010
+    granulator albator Kasparyan,2010
+  heteropus (Thomson,1883) (Mesoleius)
+  hoeli Roman,1933
+  longiventris (Thomson,1888) (Mesoleius)
+  mellipes (Provancher,1874) (Echthrus)
+  mirabilis Schmiedeknecht,1914
+      seleuciformis (Kolarov,1987) (Iskarus)
+  morleyi Fitton,1976
+      emarginata (Morley,1911) (Homocidus)  [homonym]
+      albiventris Kasparyan,2007
+  nigriscuta (Thomson,1888) (Mesoleius)
+  nigriventris (Thomson,1894) (Saotus)
+  pygidiator Kasparyan & Kopelke,2009
+    pygidiator arctor Kasparyan,2009
+    pygidiator ivan Kasparyan,2009
+    pygidiator nearctor Kasparyan,2009
+  renovata (Morley,1911) (Mesoleius)
+    renovata rufipes Kasparyan,2010
+  rufigaster Kasparyan,2010
+  salicis (Teunissen,1953) (Hypamblys)
+  subarctor Kasparyan & Kopelke,2010
+  tinctor Kasparyan,2010
+  tricolor (Thomson,1883) (Mesoleius)
+      liopleuris (Thomson,1888) (Mesoleius)
+  truncator Kasparyan,2010
+  varicoxa (Thomson,1894) (Saotus)
+      compressa (Szépligeti,1898) (Zootrephes)
+      flavopunctata Pfankuch,1906
+
+Scopesis Förster,1869
+    Scoparches Förster,1869
+    Scopesus Thomson,1893
+    Hyposyntactus Ashmead,1902
+  alpivagans Heinrich,1949
+  areolaris (Pfankuch,1921) (Scopesus)
+  bicolor (Gravenhorst,1829) (Tryphon)
+      praecatoria (Holmgren,1876) (Mesoleius)
+      longigena (Thomson,1894) (Mesoleius)
+  depressa (Thomson,1894) (Mesoleius)
+  flavopicta (Gravenhorst,1829) (Mesoleptus)
+      trimaculata (Stephens,1835) (Mesoleptus)
+      sziladyi (Kiss,1924) (Scopesus)
+  fraterna (Holmgren,1857) (Mesoleius)
+  frontator (Thunberg,1822) (Ichneumon)
+      rufolabris (Zetterstedt,1838) (Bassus)
+  gesticulator (Thunberg,1822) (Ichneumon)
+      longipes (Gravenhorst,1829) (Tryphon)
+      nigricollis (Gravenhorst,1829) (Tryphon)
+    gesticulator tarda (Provancher,1875) (Tryphon)
+        laeta (Cresson,1879) (Mesoleius)  [homonym]
+        nigropicta (Davis,1895) (Lampronota)
+        distincta (Davis,1897) (Mesoleptus)  [homonym]
+        nigralis (Davis,1897) (Mesoleptus)
+        picta (Davis,1897) (Mesoleptus)
+        vancouverensis (Dalla Torre,1901) (Mesoleptus)
+        flavifrons (Ashmead,1902) (Hyposyntactus)
+        monticola Ashmead,1902  [nomen nudum]
+        monticola Cushman,1922
+  guttiger (Holmgren,1857) (Mesoleius)
+  immatura (Gravenhorst,1829) (Tryphon)
+  macropus (Thomson,1894) (Mesoleius)
+  obscura (Holmgren,1857) (Mesoleius)
+  polita (Holmgren,1857) (Mesoleius)
+      imitator (Holmgren,1857) (Mesoleius)
+      pallifrons (Holmgren,1857) (Mesoleius)
+      pallidifrons Dalla Torre,1901
+  rubrotincta (Schmiedeknecht,1914) (Scopesus)
+    rubrotincta nigroscutellata (Habermehl,1925) (Scopesus)
+  rufonotata (Holmgren,1876) (Mesoleius)
+      thomsoni (Habermehl,1925) (Scopesus)
+    rufonotata fidelis (Davis,1897) (Mesoleius)
+    rufonotata fusca (Teunissen,1953) (Mesoleius)
+  sachalinensis (Uchida,1930) (Scopesus)
+  tarsatae Horstmann,2006
+  tegularis (Thomson,1894) (Mesoleius)
+  ulbrichti (Teunissen,1953) (Mesoleius)
+
+Semimesoleius Ozols,1963
+  exophthalmicus Ozols,1963
+
+Smicrolius Thomson,1893
+  parvicalcar (Thomson,1894) (Syndipnus)
+      infuscatus (Roman,1909) (Mesoleius)
+      parumpictus (Roman,1909) (Mesoleius)
+
+PERILISSINI Thomson,1883
+
+Absyrtus Holmgren,1859
+    Eczetesis Förster,1869
+  arealis Cushman,1924
+  decrepitus Brues,1910  [fossil]
+  paniscoides (Ashmead,1896) (Perilissus)
+  perilissoides Cushman,1924
+  veridicator Aubert,1979
+  vernalis Bauer,1961
+  vicinator (Thunberg,1822) (Ichneumon)
+      luteus Holmgren,1859
+      exareolatus Ulbricht,1926  [infra-subspecies]
+
+Aechmeta Townes,1970
+  indotata (Davis,1897) (Ctenopelma)
+  primosa (Davis,1897) (Ctenopelma)
+
+Bremiella Dalla Torre,1901
+    Bremia Kriechbaumer,1890  [homonym]
+    Agasthenopoda Schmiedeknecht,1912
+  pulchella (Kriechbaumer,1890) (Bremia)
+      australis (Schmiedeknecht,1913) (Agasthenopoda)
+
+Coelorhachis Townes,1966
+  decorosa (Cresson,1868) (Mesoleptus)
+  edithae Gauld,1997
+  felipei Gauld,1997
+  gloriae Gauld,1997
+  heineri Gauld,1997
+
+Jorgeus Gauld,1997
+  genesisii Gauld,1997
+  jimenezi Gauld,1997
+
+Labrossyta Förster,1869
+    Labrossytus Thomson,1893
+    Lapaphras Cameron,1902
+    Liotryphon Strobl,1903  [homonym]
+  castellana (Seyrig,1928) (Polytrera)
+  cinctipes (Tosquinet,1896) (Polyblastus)
+  nigriceps (Cameron,1902) (Lapaphras)
+  scotoptera (Gravenhorst,1820) (Ichneumon)
+      fumata (Bridgman,1880) (Perilissus)
+
+Lathiponus Förster,1869
+    Polyselasmus Schmiedeknecht,1912
+    Ceratosaotis Gregor,1939
+  semiluctuosus (Vollenhoven,1878) (Eclytus)
+      frigidus (Woldstedt,1874) (Bassus)  [homonym]
+      bicolor (Brischke,1878) (Perilissus)
+      pulcherrimus (Thomson,1888) (Mesoleius)
+      ornatus (Gregor,1939) (Ceratosaotis)
+
+Lathrolestes (Lathrolestes) Förster,1869
+    Camporychus Förster,1869
+    Ecclinops Förster,1869
+    Homalomma Förster,1869
+    Laphyroscopus Förster,1869
+    Lathrolestus Thomson,1883
+    Luphyroscopus Thomson,1883
+    Tryphonopsis Brauns,1898
+    Ritzemabosia Smits van Burgst,1912
+    Culmina Benoit,1955
+  acinaces Reshchikov,2011
+  aitmatovi Reshchikov,2012
+  albicinctus (Habermehl,1922) (Perilissus)
+  anularius Reshchikov,2012
+  aquilus Barron,1994
+  asperatus Barron,1994
+  barroni Reshchikov,2010
+  bipunctatus (Bridgman,1886) (Grypocentrus)
+  breviremus Barron,1994
+  buccinator (Holmgren,1857) (Perilissus)
+      vollenhoveni (Gribodo,1880) (Perilissus)
+  bulbus Barron,1994
+  bullatus Barron,1994
+  carinatus Barron,1994
+  caudatus (Thomson,1883) (Lathrolestus)
+      nasoni Davis,1897
+      similis Davis,1897
+  citreus (Brischke,1878) (Perilissus)
+  clavipes Barron,1994
+  clypeatus (Zetterstedt,1838) (Tryphon)
+    clypeatus eriocraniae Seyrig,1928
+  constrictus (Provancher,1882) (Phygadeuon)
+      rufigaster Cushman,1933
+  convexus Barron,1994
+  cruentocaudus Reshchikov,2012
+  dentatus Barron,1994
+  ensator (Brauns,1898) (Tryphonopsis)
+      dilatatus (Nordenström,1905) (Lathrolestus)
+      ensatrix (Schulz,1906) (Tryphonopsis)
+  erugatus Barron,1994
+  erythrocephalus (Gravenhorst,1829) (Tryphon)
+      horvathi (Kiss,1926) (Perilissus)
+      ruficeps (Kiss,1926) (Perilissus)  [nomen nudum]
+  euryremus Barron,1994
+  fascialis Reshchikov,2011
+  fiedleri Reshchikov,2015
+  fissus Reshchikov,2010
+  foveafacialis Reshchikov,2010
+  frontator (Thomson,1883) (Perilissus)
+      frontatrix (Schulz,1906) (Ecclinops)
+  fumipennis Reshchikov,2012
+  gauldi Reshchikov, Veijalainen & Sääksjärvi,2012
+  gibbosus Barron,1994
+  grahami Reshchikov,2012
+  haroldi Gauld,1997
+  hovdensis Reshchikov,2012
+  irenea Gauld,1997
+  ivoriensis Reshchikov,2013
+  jennyae Gauld,1997
+  karenae Gauld,1997
+  kasparyani Reshchikov,2012
+  kerzhneri Reshchikov,2012
+  kozlovi Reshchikov,2012
+  kukulcanis Reshchikov,2011
+  kulingensis (Uchida,1940) (Prionopoda)
+  laevipleuris Reshchikov,2013
+  langelandi Reshchikov,2010
+  levaya Reshchikov,2012
+  lidae Reshchikov,2011
+  lucidulus (Holmgren,1857) (Perilissus)
+  luteolator (Gravenhorst,1829) (Mesoleptus)
+      gorskii (Ratzeburg,1852) (Tryphon)
+      mentalis (Davis,1897) (Polyoncus)
+      suburbis (Davis,1897) (Polyoncus)
+      nigriventris (Ashmead,1902) (Monoblastus)  [nomen nudum]
+  luteolus (Thomson,1883) (Lathrolestus)
+  macropygus (Holmgren,1857) (Perilissus)
+      soleatus (Holmgren,1857) (Perilissus)
+  meridionalis (Smits van Burgst,1912) (Ritzemabosia)
+  messae Barron,1994
+  minimus Teunissen,1953
+  mnemonicae (Rohwer,1914) (Sympherta)
+  morator Aubert,1984
+  moravicus (Habermehl,1923) (Perilissus)
+  nigricollis (Thomson,1883) (Perilissus)
+      minutus (Bridgman,1887) (Perilissus)
+  nigrifacies (Uchida,1932) (Monoblastus)
+  nigronitens Reshchikov,2012
+  nornae Reshchikov,2013
+  obliquus Reshchikov,2012
+  obscurellus (Davis,1897) (Spanotecnus)
+  ochraceus Barron,1994
+  oelandinus Reshchikov,2015
+  orbitalis (Gravenhorst,1829) (Tryphon)
+      bucculentus (Holmgren,1857) (Perilissus)
+  palatynus Reshchikov,2012
+  peisseli Reshchikov,2011
+  periclistae Barron,1994
+  pictilis (Holmgren,1857) (Perilissus)
+  pictus Cushman,1933
+      truncatus (Davis,1898) (Phytodietus)  [homonym]
+      cinctus Townes,1945
+  planus Barron,1994
+  platynus (Davis,1897) (Polyoncus)
+      unicus (Davis,1897) (Polyoncus)
+  pleuralis (Thomson,1883) (Lathrolestus)
+  profenusae Barron,1994
+  protenus Barron,1994
+  protrusus Barron,1994
+  pubescens Reshchikov,2012
+  quetzalcoatlus Reshchikov,2011
+  roerichi Reshchikov,2011
+  ruficaudus Reshchikov,2012
+  ruwenzoricus (Benoit,1955) (Culmina)
+  sachalinensis Reshchikov,2012
+  saliceti (Roman,1909) (Lathrolestus)
+  scutellatus (Ashmead,1890) (Prionopoda)
+      caliroae (Rohwer,1915) (Homalomma)
+      eriocampoides (Rohwer,1915) (Homalomma)
+  soperi Reshchikov,2010
+  sparsus Reshchikov,2012
+  striatus Barron,1994
+  syringe Reshchikov,2010
+  tepeyollotlis Reshchikov,2011
+  thomsoni Reshchikov,2010
+  tolstoyi Reshchikov,2012
+  tomostethi (Cushman,1935) (Perilissus)
+  tripunctor (Thunberg,1822) (Ichneumon)
+      distichor (Thunberg,1822) (Ichneumon)
+      longicornis (Brischke,1871) (Perilissus)
+      luteocephalus (Giraud,1872) (Perilissus)
+      singularis (Vollenhoven,1878) (Perilissus)
+      grandiceps (Thomson,1883) (Perilissus)
+  truncatus (Provancher,1888) (Mesochorus)
+      iladus (Davis,1897) (Spanotecnus)
+      metalli Cushman,1933
+      visscheri DeGant,1933
+  ungularis (Thomson,1883) (Lathrolestus)
+      citrofrontalis Schmiedeknecht,1912
+  verticalis (Brischke,1871) (Perilissus)
+      abdominalis (Brischke,1878) (Perilissus)
+      marginatus (Thomson,1883) (Lathrolestus)
+      nigriceps Hedwig,1958  [infra-subspecies]
+  xochiquetzalis Reshchikov,2011
+  zeugophorae Barron,1994
+  zoticus Reshchikov,2011
+
+Lathrolestes (Lathrolestodes) Aubert,1984
+  occultor Aubert,1984
+
+Lophyroplectus Thomson,1883
+  chinensis He & Chen,1995
+  nipponensis Cushman,1937
+  oblongopunctatus (Hartig,1838) (Paniscus)
+      luteator (Thunberg,1822) (Ichneumon)  [homonym]
+
+Metopheltes Uchida,1932
+  chinensis (Morley,1913) (Opheltes)
+  clypeoarmatus Reshchikov & van Achterberg,2014
+  petiolaris Uchida,1932
+
+Nanium Townes,1967
+  capitatum (Cresson,1864) (Tryphon)
+  huberthi Gauld,1997
+  mairenai Gauld,1997
+  nogueri Gauld,1997
+  oriasi Gauld,1997
+
+Neurogenia Roman,1910
+    Silavoga Cameron,1911
+    Perilissoides Uchida,1932
+    Incurvarion Kasparyan,2008
+  appendiculata (Tosquinet,1896) (Mesoleius)
+  auco Reshchikov & van Achterberg,2014
+  cubitalis (Uchida,1932) (Perilissoides)
+  fujianensis He,1985
+  gorochovi (Kasparyan,2008) (Incurvarion)
+  hunanensis He & Tong,1992
+  kamapura Reshchikov,2014
+  kapuri Jonathan,1974
+  laticeps Benoit,1955
+  longicornis (Cameron,1911) (Silavoga)
+  ocellaris Benoit,1955
+  sayama Reshchikov,2014
+  shennongjiaensis He,1985
+  testacea (Szépligeti,1908) (Prionopoda)
+  tuberculata He,1985
+
+Oetophorus Förster,1869
+    Symphobus Förster,1869
+  clavatus Barron,1997
+  cornutus Barron,1998
+  koreensis Barron,1998
+  maculatus Barron,1997
+  naevius (Gmelin,1790) (Ichneumon)
+      dilector (Thunberg,1822) (Ichneumon)
+      limitaris (Gravenhorst,1829) (Mesoleptus)
+  obscurus Barron,1997
+  pleuralis (Cresson,1864) (Tryphon)
+      stretchii (Cresson,1879) (Mesoleius)
+      nasoni Davis,1897
+  taiwanensis Barron,1998
+
+Opheltes Holmgren,1859
+    Nephopheltes Cushman,1924
+  glaucopterus (Linnaeus,1758) (Ichneumon)
+      fuscipennis (Gravenhorst,1829) (Paniscus)
+    glaucopterus apicalis (Matsumura,1912) (Astiphromma)
+        major Cushman,1924
+        fuscus Uchida,1928
+    glaucopterus barberi Cushman,1924
+        flavipennis (Provancher,1874) (Campoplex)  [homonym]
+        galbipennis Walkley,1958
+    glaucopterus nigrodorsalis Meyer,1922
+  japonicus (Cushman,1924) (Nephopheltes)
+      okadai Uchida,1942
+
+Peakelestes Gauld,1997
+  hirsutus Gauld,1997
+
+Perilimicron Aubert,1989
+  alticolator Aubert,1989
+
+Perilissus Förster,1855
+    Exacrodus Förster,1869
+    Ichnaeops Förster,1869
+    Polyoncus Förster,1869
+    Spanotecnus Förster,1869
+    Udenia Förster,1869
+    Daugna Seyrig,1935
+    Pseudochorus Rao,1953
+  albitarsis Thomson,1883
+      emarginatus Thomson,1883
+  alpestrator Aubert,1969
+  anatinus Barron,1992
+  araius Burks,1952
+  athaliae Uchida,1936
+  banaticus (Kiss,1924) (Prionopoda)
+      hungaricus (Kiss,1924) (Prionopoda)
+      amperis (Heinrich,1949) (Spanotecnus)
+  bellatorius Tosquinet,1896  [? status]
+  bicolor (Cresson,1864) (Mesoleptus)
+      ruficornis (Ashmead,1896) (Prionopoda)
+  brischkei Dalla Torre,1901  [? status]
+      sericeus Brischke,1871  [homonym]
+  buccatus Kriechbaumer,1896
+  cancellatus Barron,1992
+  cingulator (Morley,1913) (Hypocryptus)
+      populans (Morley,1913) (Exacrodus)
+      formosensis Uchida,1932
+      kuriani (Rao,1953) (Pseudochorus)
+  cingulatus Brischke,1888  [? status]
+  coloradensis (Ashmead,1896) (Prionopoda)
+  compressus Thomson,1883
+  concavus Barron,1992
+  concolor (Cresson,1864) (Mesoleptus)
+      concolor (Provancher,1875) (Cteniscus)  [homonym]
+      aethus Burks,1952
+  coxalis Thomson,1883
+  decoloratus (Cresson,1864) (Mesoleptus)
+      southwickii Ashmead,1896
+  discolor (Cresson,1864) (Mesoleptus)
+      unicolor (Cresson,1864) (Mesoleptus)
+      rufus (Provancher,1882) (Pyracmon)
+  dissimilitor Aubert,1987
+  dubius Jacobs & Tosquinet,1890
+  escazuae Gauld,1997
+  fenellae Brischke,1888  [? status]
+  flexuosus (Theobald,1937) (Exacrodus)  [fossil]
+  foersteri Woldstedt,1877  [? status]
+  galbipes Barron,1992
+  geniculatus (Uchida,1928) (Astiphromma)
+  gilvus Barron,1992
+  helvus Barron,1992
+  holmgreni Habermehl,1925
+    holmgreni obscuratus Habermehl,1925
+  impunctatus Barron,1992
+  luciae Gauld,1997
+  lutescens Holmgren,1857
+  maltractator Aubert,1987
+      seminiger Benoit,1955  [homonym]
+  maritimus Teunissen,1953
+  niger (Brischke,1890) (Spanotecnus)  [? status]
+  nigrolineatus (Gravenhorst,1829) (Tryphon)
+  nigropunctatus Brischke,1892  [? status]
+  nitor Aubert,1987
+  nudus Barron,1994
+  orientalis Morley,1913
+  ovipositor Aubert,1979
+  pallidus (Gravenhorst,1829) (Mesoleptus)
+  punctatissimus Strobl,1903
+  rubrator Aubert,1984
+  rubropunctatus (Strobl,1901) (Prionopoda)
+  rufoniger (Gravenhorst,1820) (Ichneumon)
+      vernalis (Gravenhorst,1820) (Ichneumon)
+      petulans (Gravenhorst,1829) (Tryphon)
+      stygius (Walker,1874) (Mesoleptus)
+      herrichii Kriechbaumer,1892
+    rufoniger altaitor Aubert,1987
+  rutilus Barron,1992
+  semifulvator Morley,1926
+      nyerinus Seyrig,1935
+  sericeus (Gravenhorst,1829) (Mesoleptus)
+      spiniger Thomson,1883
+  spatulatus Barron,1992
+  spilonotus (Stephens,1835) (Mesoleptus)
+      subcinctus Holmgren,1857
+      stigmaticus Woldstedt,1874
+      dissimilis Woldstedt,1878
+      thuringiacus Schmiedeknecht,1912
+      alpinus Habermehl,1935
+  testaceoides (Morley,1926) (Prionopoda)
+      alluaudi (Seyrig,1935) (Daugna)
+  townesi Burks,1952
+  triangularis Barron,1992
+  unguiculator Aubert,1987
+  variator (Müller,1776) (Ichneumon)
+      filicornis (Gravenhorst,1820) (Ichneumon)
+      interruptor (Thunberg,1822) (Ichneumon)
+      seminiger (Gravenhorst,1829) (Mesoleptus)
+
+Priopoda Holmgren,1856
+    Prionopoda Holmgren,1857  [not available]
+  apicaria (Geoffroy,1785) (Ichneumon)
+      luteola (Thunberg,1789) (Ichneumon)
+      glabrator (Thunberg,1822) (Ichneumon)
+      melana (Kiss,1926) (Prionopoda)
+    apicaria aegyptiator Shaumar,1966
+  auberti Sheng,1993
+  aurantiaca Sheng,2009
+  bellator Aubert,1987
+  biconcava Sheng & Sun,2012
+  dentata Sheng & Sun,2012
+  dorsopuncta Sheng & Sun,2012
+  impressa Reshchikov,2012
+  lisanevichi Reshchikov,2012
+  miyoshii (Uchida,1930) (Perilissus)
+  nepalensis Reshchikov,2012
+  nigrifacialis Sheng & Sun,2012
+  nigrimaculata Sheng & Sun,2014
+  otaruensis (Uchida,1930) (Prionopoda)
+  owaniensis (Uchida,1930) (Prionopoda)
+  sachalinensis (Uchida,1930) (Perilissus)
+  unicolor Sheng & Sun,2014
+  uniconcava Sheng & Sun,2012
+  vereshchagini Reshchikov,2012
+  xanthopauper Aubert,1979
+  xanthopsana (Gravenhorst,1829) (Mesoleptus)
+  xanthopsanator Aubert,1969
+
+Sialocara Townes,1970
+  cerasinum Townes,1970
+
+Synoecetes (Synoecetes) Förster,1869
+    Polyrhysia Förster,1869
+    Synagrypnus Förster,1869
+    Polyrhysius Thomson,1893
+  alpinator Aubert,1970
+  anterior (Thomson,1894) (Syndipnus)
+  blancoburgensis (Schmiedeknecht,1914) (Synagrypnus)
+  festivus (Cresson,1864) (Tryphon)
+      sedulus (Cresson,1868) (Mesoleptus)
+  tenuicornis (Gravenhorst,1829) (Tryphon)
+      ruficornis (Brischke,1871) (Polyblastus)
+
+Synoecetes (Glossorhachis) Aubert,1985
+  tunetanus (Schmiedeknecht,1900) (Tryphon)
+
+Tanzawana Watanabe & Kasparyan,2015
+  flavomaculata Watanabe & Kasparyan,2015
+
+Tetrambon Townes,1970
+  fuscipes Townes,1970
+  pallipes Townes,1970
+  platyura Townes,1970
+
+Trematopygodes Aubert,1968
+  americator Hinz & Horstmann,1998
+  aprilinus (Giraud,1872) (Trematopygus)
+      blancoburgensis (Schmiedeknecht,1912) (Lathrolestes)
+  auriculator Hinz,1980
+  californiae Hinz & Horstmann,1998
+  femorator Hinz,1980
+  frontosus (Davis,1897) (Labrossyta)
+  koreator Hinz & Horstmann,1998
+  luteator Hinz & Horstmann,1998
+  mactator Hinz & Horstmann,1998
+  minator Hinz & Horstmann,1998
+  oculatus (Davis,1897) (Oetophorus)
+  osflavus (Davis,1897) (Oetophorus)
+  propinquator Hinz & Horstmann,1998
+  rarus Horstmann,1990
+  rufipectus Hinz & Horstmann,1998
+  similator Hinz & Horstmann,1998
+  townesi Hinz & Horstmann,1998
+
+Xiomara Gauld,1997
+  grilloi Gauld,1997
+
+Zaplethocornia Schmiedeknecht,1912
+    Nictula Burks,1952
+    Parastadus Burks,1952
+  baikal Kasparyan,2007
+  caucasica Kasparyan,2007
+  exstinctor Aubert,1985
+  filicornutor Aubert,1976
+    filicornutor orientator Aubert,1989
+  fumipennis (Provancher,1875) (Westwoodia)
+  kasparyani Hinz,2000
+  longipes (Davis,1897) (Syndipnus)
+  opulenta (Davis,1897) (Erigloea)
+  procurator (Gravenhorst,1820) (Ichneumon)
+    procurator asiaminor Aubert,1989
+  robustor Kasparyan,2007
+
+PIONINI Smith & Shenefelt,1955
+
+Asthenara Förster,1869
+    Asthenarus Thomson,1889
+  atrator Kasparyan,2006
+  chiapas Kasparyan,2006
+  coahuila Kasparyan,2006
+  donlonae Gauld,1997
+  guerrero Kasparyan,2006
+  michoacan Kasparyan,2006
+  scabricula (Thomson,1894) (Catoglyptus)
+  socia (Holmgren,1857) (Euryproctus)
+      crassifemur (Thomson,1889) (Asthenarus)
+
+Austropion Gauld,1984
+  mandibularis Gauld,1984
+
+Cacomisthus Townes,1970
+  niger Townes,1970
+
+Celata Wang,1998
+  populus Wang,1998
+
+Glyptorhaestus Thomson,1894
+    Loxoneurus Schmiedeknecht,1913
+    Oocenteter Cushman,1935
+  boschmai Teunissen,1953
+  japonicus Hinz,1975
+  koreator Hinz,1975
+  nigrifemur Hinz,2000
+  periclistor Hinz,1975
+  pumilus Hinz,1975
+  punctatus (Thomson,1890) (Rhaestus)
+  punctulatus (Woldstedt,1877) (Mesoleius)
+      wuestneii (Thomson,1894) (Rhaestus)
+      thuringiacus (Schmiedeknecht,1913) (Loxoneurus)
+  selandrivorus (Giraud,1872) (Trematopygus)
+  tomostethi (Cushman,1935) (Oocenteter)
+
+Hodostates Förster,1869
+    Gnesia Förster,1869  [homonym]
+    Hodostatus Thomson,1883
+    Esigna Perkins,1962
+  brevis (Thomson,1883) (Hodostatus)
+      palustris (Habermehl,1925) (Polyblastus)  [homonym]
+  kotenkoi Kasparyan,2007
+  rotundatus (Davis,1897) (Trematopygus)
+      caliroae (Rohwer,1915) (Gnesia)
+
+Ischyrocnemis Holmgren,1858
+    Terozoa Förster,1869
+    Teratozoa Schulz,1906
+  goesi Holmgren,1858
+  quadridens (Perkins,1961) (Terozoa)
+
+Lethades Davis,1897
+  amauronemati (Hinz,1961) (Trematopygus)
+  buriator Aubert,1987
+  cingulator Hinz,1976
+  curvispina (Thomson,1883) (Trematopygus)
+      alpinus (Zetterstedt,1838) (Tryphon)  [suppressed]
+      flavifrons (Zetterstedt,1838) (Tryphon)  [suppressed]
+  erichsonii Hinz,1996
+  facialis (Brischke,1871) (Trematopygus)
+  imperfecti Hinz,1996
+  kukakensis (Ashmead,1902) (Trematopygus)
+  lapponator Hinz,1976
+  lapponicus (Holmgren,1857) (Trematopygus)
+  nigricoxis Sheng & Sun,2013
+  punctatissimus (Strobl,1903) (Polyblastus)
+      poloniae Hinz,1996
+  ruficoxalis Sheng & Sun,2013
+  scabriculus (Thomson,1883) (Trematopygus)
+  schaffneri (Hinz,1996) (Hodostates)
+  schmiedeknechti Hinz,1996
+  subcoriaceus (Strobl,1903) (Mesoleius)
+      laricis Hinz,1976
+  texanus (Ashmead,1890) (Adelognathus)
+
+Petilium Townes,1970
+  palliventre Townes,1970
+  tibiale Townes,1970
+
+Phaestus Förster,1869
+  anomalus (Brischke,1871) (Grypocentrus)
+      heterocerus (Thomson,1894) (Rhaestus)
+  nigriventris Roman,1937
+
+Pion Schiødte,1839
+    Catoglyptus Förster,1855
+  fortipes (Gravenhorst,1829) (Mesoleptus)
+      pictus (Pfankuch,1924) (Catoglyptus)  [infra-subspecies]
+      transsylvanicus (Kiss,1924) (Mesoleptus)
+      clarus (Kiss,1933) (Brischkea)
+  interstitialis Constantineanu & Constantineanu,1970
+  japonicus Watanabe,2016
+  nigripes Schiødte,1839
+      crassipes (Holmgren,1857) (Catoglyptus)
+  qinyuanensis Chen, Sheng & Miao,1998
+  schenkii (Jaennicke,1867) (Catoglyptus)  [? status]
+  stammeri Bauer,1958
+  yifengensis Sheng,2011
+
+Pionpherta Aubert,1993
+  superba (Schmiedeknecht,1900) (Catoglyptus)
+
+Rhaestus Thomson,1883
+    Rhaestes Förster,1869  [homonym]
+  femoralis Thomson,1894
+  grandis (Teunissen,1953) (Rhaestes)
+  lativentris (Holmgren,1858) (Grypocentrus)
+  ophthalmicus (Holmgren,1857) (Grypocentrus)
+  rufipes (Holmgren,1857) (Grypocentrus)
+      assimilis (Holmgren,1858) (Trematopygus)
+  testaceipes (Brischke,1892) (Perilissus)  [? status]
+
+Rhorus Förster,1869
+    Dolichoblastus Strobl,1903
+    Cyphanza Cameron,1909
+  abnormiceps (Roman,1909) (Monoblastus)
+  akdara Kasparyan,2015
+  alpinator Aubert,1965
+  alpinipunctor Aubert,1994
+  anglicator Aubert,1988
+  angulatus (Thomson,1888) (Monoblastus)
+  antennalis Kasparyan,2015
+  arkhyz Kasparyan,2014
+  austriator Aubert,1988
+  avacha Kasparyan,2014
+  bartelti Luhman,1981
+  binotatus (Kriechbaumer,1897) (Polyblastus)
+  borealis (Ashmead,1902) (Phthorima)
+      niger (Ashmead,1902) (Monoblastus)  [homonym]
+  boreator Kasparyan,2014
+  brevigena Kasparyan,2014
+  brunnifemur Kasparyan,2015
+  caucasicus Kasparyan,1985
+  chrysopus (Gmelin,1790) (Ichneumon)
+      caproni (Bridgman,1882) (Monoblastus)
+  chrysopygus (Roman,1909) (Monoblastus)
+  clapini (Provancher,1876) (Tryphon)
+  corsicator Aubert,1988
+  croesae Barron,1986
+  dandongicus Sheng & Sun,2014
+  dauricus Kasparyan,2012
+  dbari Kasparyan,2015
+  dentator Kasparyan,2012
+  dentatus Barron,1986
+  discrepans (Habermehl,1922) (Monoblastus)  [? status]
+  elongatus Barron,1986
+  ermolenkoi Kasparyan,2012
+  erranator Kasparyan,2012
+  eurus Kasparyan,2012
+  exstirpatorius (Gravenhorst,1829) (Tryphon)
+      laevigatus (Holmgren,1856) (Polyblastus)
+      levigatus (Dalla Torre,1901) (Monoblastus)  [homonym]
+  fasciatus (Gravenhorst,1829) (Tryphon)
+  femoralis (Holmgren,1857) (Polyblastus)
+  ferrugineus Barron,1986
+  flavopictus (Strobl,1903) (Monoblastus)
+      braunsi Habermehl,1903
+  fulvus Barron,1986
+  gamboai Gauld,1997
+  gaspesianulus Luhman,1981
+  gauldi Kasparyan,2014
+  goderdzi Kasparyan,2015
+  gracilitor Aubert,1983
+  hervieuxii (Provancher,1879) (Tryphon)
+      niger (Provancher,1883) (Mesoleius)  [homonym]
+      fusculosus (Davis,1897) (Trematopygus)
+      nigratus (Dalla Torre,1901) (Mesoleius)
+      caliroae (Viereck,1912) (Monoblastus)
+      eriocampoididis (Cushman,1915) (Trematopygus)
+  hissaricus Kasparyan,2015
+  humalai Kasparyan,2014
+  intermedius Kasparyan,2012
+  jaroslavlensis Kasparyan,2015
+  jussilai Kasparyan,2014
+  kamtshaticus Kasparyan,2012
+  khasura Kasparyan,2012
+  kirga Kasparyan,2012
+  kozyrevski Kasparyan,2012
+  kunashiri Kasparyan,2012
+  laophilus (Heinrich,1953) (Cyphanza)
+  lapponicus (Roman,1909) (Monoblastus)
+  laricis Kasparyan,2014
+  laticeps Kasparyan,2012
+  lena Kasparyan,2015
+  longicornis (Holmgren,1858) (Monoblastus)
+      glaber (Bridgman,1886) (Prionopoda)
+      flavomaculatus (Strobl,1903) (Ischyrocnemis)
+      longulus (Strobl,1904) (Monoblastus)
+      vitosaensis (Gregor,1933) (Monoblastus)  [infra-subspecies]
+  longigena (Thomson,1883) (Monoblastus)
+  macremphytae Barron,1986
+  maculatus Sheng & Sun,2014
+  maritimus Kasparyan,2015
+  melanogaster Kasparyan,2012
+  muli Kasparyan,2012
+  neustriae (Schrank,1802) (Ichneumon)  [? status]
+    neustriae nigriventris Teunissen,1953  [homonym]
+  neuter Aubert,1988
+  nigrifrons (Holmgren,1883) (Polyblastus)
+  nigrinus (Habermehl,1909) (Monoblastus)
+  nigritarsis (Hedwig,1956) (Dolichoblastus)
+  nigriventris (Strobl,1901) (Monoblastus)
+  olenek Kasparyan,2014
+  orientalis (Cameron,1909) (Monoblastus)
+      niger (Cameron,1909) (Cyphanza)  [homonym]
+      cameroni Townes,1970
+  palustris (Holmgren,1857) (Polyblastus)
+  pesenkoi Kasparyan,2012
+  petropolitanus Kasparyan,2015
+  pilosus (Davis,1897) (Eryma)
+  planarius Barron,1986
+  pristiphorae Kasparyan,2014
+  punctatissimus Kasparyan,2015
+  punctator Kasparyan,2012
+      gornotaiozhnyi Kasparyan,2012  [not available]
+  punctatus Barron,1986
+  punctus (Gravenhorst,1829) (Tryphon)
+      mesoxanthus (Gravenhorst,1829) (Tryphon)
+      scoticus (Desvignes,1856) (Tryphon)
+      spectabilis (Rudow,1882) (Ctenopelma)
+      conspicuus Kriechbaumer,1891
+      spectabilis Kriechbaumer,1891
+  ribesii Kasparyan,2015
+  robustus Kasparyan,2012
+  romani Kasparyan,2014
+  rufomediator Aubert,1994
+  sakha Kasparyan,2015
+  scapulator Kasparyan,2012
+  stentor Kasparyan,2012
+  stepposus Kasparyan,2015
+  subfasciatus (Stephens,1835) (Tryphon)
+  substitutor (Thunberg,1822) (Ichneumon)
+      haemorrhoicus (Hartig,1838) (Tryphon)
+      erythropygus (Holmgren,1858) (Monoblastus)
+  suecicus Kasparyan,2014
+  suomi Kasparyan,2015
+  takagii (Uchida,1931) (Monoblastus)
+      nigrianalis (Uchida,1931) (Monoblastus)
+  tibiator Kasparyan,2012
+  tinctor Kasparyan,2012
+  tristis (Provancher,1886) (Erromenus)
+  trochanteratus Kasparyan,2015
+  ucrainicus Kasparyan,2014
+  varifrons (Cresson,1868) (Tryphon)
+      frontalis (Cresson,1868) (Tryphon)
+      scutellaris (Cresson,1868) (Tryphon)
+      dufresnei (Provancher,1875) (Tryphon)
+      obscurellus (Cresson,1879) (Erromenus)
+      punctifrons (Davis,1897) (Monoblastus)
+      variifrons (Dalla Torre,1901) (Monoblastus)  [homonym]
+  versator Aubert,1994
+  xanthopygus Kasparyan,2014
+  zinovjevi Kasparyan,2012
+
+Scolomus Townes & Townes,1950
+    Apolophus Townes,1971
+  borealis (Townes,1971) (Apolophus)
+  magellanicus Walkley,1962
+  talamanca (Gauld & Sithole,2002) (Apolophus)
+  viridis Townes & Townes,1950
+
+Stipomoles Townes,1970
+  vittipes Townes,1970
+
+Sympherta Förster,1869
+    Atrestes Förster,1869
+    Campogenes Förster,1869
+    Stiphrosomus Förster,1869  [homonym]
+    Trapezocora Förster,1869
+    Provancherella Dalla Torre,1901
+    Eustiphrosomus Hincks,1944
+  aciculata (Davis,1897) (Monoblastus)
+  antilope (Gravenhorst,1829) (Mesoleptus)
+      irata (Gravenhorst,1829) (Tryphon)
+      pulchricornis (Holmgren,1857) (Catoglyptus)
+      scabra (Brischke,1871) (Catoglyptus)
+      nipponica (Uchida,1930) (Sychnoportus)
+    antilope alpicola (Heinrich,1949) (Stiphrosomus)
+    antilope sibirica Hinz,1991
+  burra (Cresson,1868) (Tryphon)
+      rhopalocera (Provancher,1875) (Baryceros)
+      larga (Provancher,1886) (Mesoleptus)
+  canaliculata (Thomson,1893) (Catoglyptus)
+  clinata (Walley,1937) (Stiphrosomus)
+  curvivenica Sheng,1998
+  facialis Hinz,1991
+      facialis (Hellén,1940) (Stiphrosomus)  [not available]
+  factor Hinz,1991
+  foveolator (Holmgren,1856) (Mesoleptus)
+  fucata (Cresson,1868) (Mesoleptus)
+      erecta (Provancher,1875) (Mesoleptus)
+      laeta (Provancher,1879) (Mesoleptus)  [homonym]
+      erythrogaster (Viereck,1908) (Syndipnus)
+    fucata nigropleuralis (Davis,1897) (Mesoleptus)
+  gallicator Aubert,1984
+  habermehli (Kiss,1929) (Perilissus)
+  irkutski Hinz,1991
+  jactator (Thunberg,1822) (Ichneumon)
+  kasparyani Hinz,1991
+    kasparyani sachalini Hinz,1991
+  montana (Gravenhorst,1829) (Mesoleptus)
+  nigritor Hinz,1991
+  obligator (Thunberg,1822) (Ichneumon)
+      fuscicornis (Gmelin,1790) (Ichneumon)  [homonym]
+      waltoni (Curtis,1837) (Mesoleptus)
+  orientalis Kusigemati,1989
+  recava Sheng & Sun,2014
+  rufiventris Hinz,1991
+  sareptae Hinz,1991
+  splendens (Strobl,1903) (Catoglyptus)
+  styriaca (Heinrich,1953) (Stiphrosomus)
+  sulcata (Thomson,1894) (Catoglyptus)
+  sulcatoides Hinz,1991
+  tenthredinarum Horstmann,1999
+      ambulator (Thunberg,1822) (Ichneumon)  [homonym]
+  townesi Hinz,1991
+  ullrichi (Tschek,1869) (Catoglyptus)
+
+Syntactus Förster,1869
+    Tromopoea Förster,1869
+    Brischkea Kriechbaumer,1897
+  delusor (Linnaeus,1758) (Ichneumon)
+      trochantericus (Geoffroy,1785) (Ichneumon)
+      parvulus (Kriechbaumer,1897) (Brischkea)
+  fusiformis (Thomson,1894) (Catoglyptus)
+  jiulianicus Sun & Sheng,2012
+  leleji Kasparyan,2007
+  minor (Holmgren,1857) (Catoglyptus)
+  minutus (Bridgman,1886) (Euryproctus)
+  varius (Holmgren,1858) (Trematopygus)
+
+Trematopygus Holmgren,1857
+    Amorphognathon Förster,1869
+    Aselasma Förster,1869
+    Campoporus Förster,1869
+    Rhigelus Förster,1869
+    Volucris Davis,1897
+  apertor Hinz,1986
+  bicolor Rudow,1883  [homonym] [? status]
+  chabarovski Hinz,1986
+  dubitor Hinz,1982
+  helleni Hinz,1982
+  hemikrikos Sheng & Su,1996
+  horvathi (Kiss,1926) (Polyblastus)
+  irkutski Hinz,1986
+  koreator Hinz,1986
+  lethierryi Thomson,1894
+    lethierryi graecator Aubert,1976
+  melanocerus (Gravenhorst,1829) (Tryphon)
+      kriechbaumeri Thomson,1894
+      thalhammeri Strobl,1901
+      romani Heinrich,1929
+  micrator Hinz,1986
+  nigricornis Holmgren,1857
+      dictator (Thunberg,1822) (Ichneumon)  [homonym]
+  rufator Hinz,1986
+  ruficornis (Zetterstedt,1838) (Bassus)
+      niger Holmgren,1857
+      kiotoensis (Uchida,1932) (Mesoleius)
+  rufiventris Rudow,1883  [? status]
+  semirufus (Cresson,1864) (Tryphon)
+      rufocinctus (Cresson,1864) (Tryphon)
+      tuberculifer (Provancher,1886) (Tryphon)
+  spiniger Hinz,1976
+  terebrator Hinz,1986
+  triangulator Aubert,1981
+  vellicans (Gravenhorst,1829) (Tryphon)
+      bicolor (Zetterstedt,1838) (Bassus)  [homonym]
+      ruficornis Holmgren,1857  [homonym]
+  vellicator Hinz,1986
+
+SCOLOBATINI Schmiedeknecht,1911
+
+Catucaba Graf, Kumagai & Dutra,1991
+  anaterrae Graf, Kumagai & Dutra,1991
+  montanica Zhaurova,2009
+
+Onarion Townes,1970
+  masneri Gauld,1997
+  plaumanni Townes,1970
+
+Physotarsus Townes,1966
+  adriani Gauld,1997
+  albus Zhaurova,2009
+  bonillai Gauld,1997
+  castilloi Gauld,1997
+  claviger Zhaurova,2009
+  concavus Zhaurova,2009
+  cordatus Zhaurova,2009
+  eliethi Gauld,1997
+  emarginatus Zhaurova,2009
+  fabioi Gauld,1997  [? status]
+  flavipennis Zhaurova,2009
+  foveatus Zhaurova,2009
+  gineus Zhaurova,2009
+  glabellus Zhaurova,2009
+  iquitos Reshchikov & Sääksjärvi,2015
+  jamesi Zhaurova,2009
+  leucohypopygus Zhaurova,2009
+  luteus Zhaurova,2009
+  maculipennis (Cresson,1874) (Tryphon)
+  melipennis Zhaurova,2009
+  melotarsus Zhaurova,2009
+  mishanensis Reshchikov & Sääksjärvi,2015
+  montezuma (Cameron,1886) (Mesoleius)
+      flavolineatus (Cameron,1904) (Scopesis)
+  niveus Zhaurova,2009
+  oculatus Zhaurova,2009
+  orellanensis Reshchikov & Sääksjärvi,2015
+  polleti Reshchikov & Sääksjärvi,2015
+  saltilloensis Reshchikov,2015
+  tambopata Reshchikov & Sääksjärvi,2015
+  tonicus Zhaurova,2009
+  truncatus Zhaurova,2009
+  tunchi Reshchikov,2016
+  varicornis (Cameron,1886) (Scolobates)
+      davidi Gauld,1997
+
+Scolobates Gravenhorst,1829
+    Aglyphus Giraud,1872
+    Parabraconia Schmiedeknecht,1914
+  auriculatus (Fabricius,1804) (Ichneumon)
+      auriculator (Thunberg,1822) (Ichneumon)
+      elevator (Thunberg,1822) (Ichneumon)  [homonym]
+      crassitarsus Gravenhorst,1829
+      hylotomae Kriechbaumer,1877
+      canadensis (Harrington,1892) (Prionopoda)
+      zonatus (Marshall,1898) (Microgaster)  [not available]
+      niger Roman,1917
+      nigrifacies Teunissen,1953
+  fennicus Schmiedeknecht,1912
+  longicornis Gravenhorst,1829
+  marshalli Vollenhoven,1878
+  melanothoracicus Sheng,2009
+  nigerrimus Ulbricht,1922
+  nigriabdominalis Uchida,1952
+  nigripennis Sichel,1860
+      nigripennis (Giraud,1872) (Aglyphus)  [homonym]
+      nigripennis (Schmiedeknecht,1925) (Parabraconia)  [homonym]
+  nigriventralis He & Tong,1992
+  pyrthosoma He & Tong,1992
+  ruficeps Uchida,1932
+    ruficeps mesothoracicus He & Tong,1992
+  rufiventris Ozols & Djanelidze,1966
+  testaceus Morley,1913
+
+Tasmabates Gauld,1984
+  capitatus Gauld,1984
+
+SELEUCINI Vikberg,2000
+
+Seleucus Holmgren,1860
+  cuneiformis Holmgren,1860
+
+WESTWOODIINI Townes,1970
+
+Dictyopheltes Gauld,1984
+  robustus Gauld,1984
+
+Gauldia Zhaurova,2009
+  levis Zhaurova,2009
+
+Hypopheltes Cushman,1924
+  pergae Cushman,1924
+
+Pergaphaga Gauld,1984
+  iangauldi Cammack & Wharton,2010
+  leaski Wharton,2010
+  nigra Gauld,1984
+  xanthops Wharton,2010
+
+Westwoodia Brullé,1846
+    Scolobatina Roman,1915
+  gauldi Wharton & Roeder,2008
+  longipes Gauld,1984
+      ruficeps (Roman,1915) (Scolobatina)  [homonym]
+  rodmani Wharton & Roeder,2008
+  romani Wharton & Roeder,2008
+  ruficeps Brullé,1846

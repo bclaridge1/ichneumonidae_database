@@ -1,0 +1,971 @@
+Statistics/Ctenopelmatinae/host
+Anobiidae-Claudius brullei
+     Campodorus scapularis (Stephens,1835)
+Araneidae-Meta merianae
+     Otlophorus carbonarius (Gravenhorst,1829)
+Arctiidae-Lithosia quadra
+     Syntactus delusor (Linnaeus,1758)
+Argidae-Aprosthema
+     Lathrolestes erythrocephalus (Gravenhorst,1829)
+Argidae-Arge berberidis
+     Perilissus rufoniger (Gravenhorst,1820); Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge clavicornis
+     Rhorus hervieuxii (Provancher,1879); Rhorus tristis (Provancher,1886)
+Argidae-Arge enodis
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge gracilicornis
+     Scolobates nigerrimus Ulbricht,1922
+Argidae-Arge nigripes
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge ochropa
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge pagana
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge pectoralis
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge rosarum
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge rustica
+     Lagarotis debitor (Thunberg,1822); Pion fortipes (Gravenhorst,1829)
+Argidae-Arge sorbi
+     Scolobates auriculatus (Fabricius,1804)
+Argidae-Arge ustulata
+     Priopoda apicaria (Geoffroy,1785); Scolobates auriculatus (Fabricius,1804)
+Argidae-Dielocerus lobatus
+     Physotarsus adriani Gauld,1997
+Argidae-Sterictiphora furcata
+     Rhorus binotatus (Kriechbaumer,1897)
+Argidae-Sterictiphora geminata
+     Lathrolestes luteolator (Gravenhorst,1829)
+Attelabidae-Byctiscus populi
+     Campodorus variegatus (Jurine,1807)
+Blasticotomidae-Blasticotoma filiceti (Athyrium)
+     Seleucus cuneiformis Holmgren,1860
+Cerambycidae-Cerambyx scopolii
+     Alexeter coxalis (Brischke,1871)
+Chloropidae-Lipara lucens
+     Campodorus variegatus (Jurine,1807)
+Choreutidae-Choreutis pariana
+     Euryproctus curvator Davis,1897
+Cimbicidae-Abia sericea
+     Perispuda facialis (Gravenhorst,1829); Perispuda sulphurata (Gravenhorst,1807)
+Cimbicidae-Agenocimbex elmina
+     Opheltes japonicus (Cushman,1924)
+Cimbicidae-Cimbex
+     Protarchus heros (Holmgren,1857)
+Cimbicidae-Cimbex americana
+     Opheltes glaucopterus (Linnaeus,1758); Rhorus clapini (Provancher,1876)
+Cimbicidae-Cimbex connata
+     Mesoleius opticus (Gravenhorst,1829); Opheltes glaucopterus (Linnaeus,1758); Protarchus sorbi (Ratzeburg,1844); Protarchus testatorius (Thunberg,1822); Rhorus punctus (Gravenhorst,1829)
+Cimbicidae-Cimbex femorata
+     Opheltes glaucopterus (Linnaeus,1758); Protarchus sorbi (Ratzeburg,1844); Protarchus testatorius (Thunberg,1822); Rhorus punctus (Gravenhorst,1829)
+Cimbicidae-Cimbex femorata japonica
+     Opheltes glaucopterus (Linnaeus,1758)
+Cimbicidae-Cimbex humeralis
+     Opheltes glaucopterus (Linnaeus,1758)
+Cimbicidae-Cimbex lutea
+     Opheltes glaucopterus (Linnaeus,1758); Phobetes nigriceps (Gravenhorst,1829); Scolobates longicornis Gravenhorst,1829
+Cimbicidae-Cimbex rostrata
+     Protarchus testatorius (Thunberg,1822)
+Cimbicidae-Cimbex taukushi
+     Opheltes glaucopterus (Linnaeus,1758)
+Cimbicidae-Palaeocimbex quadrimaculata
+     Opheltes glaucopterus (Linnaeus,1758); Phobetes nigriceps (Gravenhorst,1829)
+Cimbicidae-Pseudoclavellaria amerinae
+     Phobetes nigriceps (Gravenhorst,1829)
+Cimbicidae-Trichiosoma
+     Protarchus sorbi (Ratzeburg,1844)
+Cimbicidae-Trichiosoma betuleti
+     Ctenopelma nigrum Holmgren,1857; Euryproctus mundus (Gravenhorst,1820); Perilissus rufoniger (Gravenhorst,1820); Phobetes nigriceps (Gravenhorst,1829); Protarchus sorbi (Ratzeburg,1844); Rhorus punctus (Gravenhorst,1829)
+Cimbicidae-Trichiosoma lucorum
+     Phobetes nigriceps (Gravenhorst,1829); Protarchus testatorius (Thunberg,1822); Rhorus punctus (Gravenhorst,1829)
+Cimbicidae-Trichiosoma nanae
+     Protarchus testatorius (Thunberg,1822); Rhorus punctus (Gravenhorst,1829)
+Cimbicidae-Trichiosoma sachalinense
+     Rhorus exstirpatorius (Gravenhorst,1829); Rhorus punctus (Gravenhorst,1829)
+Cimbicidae-Trichiosoma sorbi
+     Euryproctus geniculosus (Gravenhorst,1829); Mesoleius hirtus Rudow,1882; Phobetes nigriceps (Gravenhorst,1829); Protarchus sorbi (Ratzeburg,1844); Protarchus testatorius (Thunberg,1822); Rhorus punctus (Gravenhorst,1829); Xenoschesis fulvicornis (Kriechbaumer,1891)
+Cimbicidae-Trichiosoma triangulum
+     Phobetes uniformis (Provancher,1879); Protarchus mellipes (Provancher,1886); Protarchus sorbi (Ratzeburg,1844); Protarchus testatorius (Thunberg,1822); Rhorus clapini (Provancher,1876)
+Cimbicidae-Trichiosoma triangulum lucorum
+     Protarchus testatorius (Thunberg,1822)
+Cimbicidae-Trichiosoma vitellina
+     Phobetes nigriceps (Gravenhorst,1829)
+Cimbicidae-Zaraea aenea
+     Perispuda facialis (Gravenhorst,1829)
+Cimbicidae-Zaraea fasciata
+     Himerta sepulchralis (Holmgren,1876)
+Cimbicidae-Zaraea inflata
+     Himerta epicnemia Leblanc,1989
+Curculionidae-Cryptorhynchus lapathi
+     Perilissus pallidus (Gravenhorst,1829)
+Cynipidae-Adleria kollari
+     Campodorus variegatus (Jurine,1807); Perilissus pallidus (Gravenhorst,1829)
+Diprionidae-Diprion
+     Mesoleius hypoleucus Teunissen,1945; Mesoleius pictus Brischke,1871
+Diprionidae-Diprion (Populus tremula)
+     Hypamblys albopictus (Gravenhorst,1829); Mesoleius assiduus Holmgren,1876
+Diprionidae-Diprion jingyuanensis
+     Lamachus gilpiniae Uchida,1955
+Diprionidae-Diprion nipponicus
+     Lamachus albopictus Cushman,1937
+Diprionidae-Diprion pini
+     Alexeter multicolor (Gravenhorst,1829); Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Lamachus dispar (Holmgren,1857); Lamachus eques (Hartig,1838); Lamachus frutetorum (Hartig,1838); Lamachus pini (Bridgman,1882); Lamachus transiens (Ratzeburg,1852); Lophyroplectus oblongopunctatus (Hartig,1838); Mesoleius aulicus (Gravenhorst,1829); Mesoleius intermedius (Gravenhorst,1829); Rhorus chrysopygus (Roman,1909); Rhorus substitutor (Thunberg,1822); Zemiophora scutulata (Hartig,1838)
+Diprionidae-Diprion simile
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Lophyroplectus oblongopunctatus (Hartig,1838)
+Diprionidae-Gilpinia abieticola
+     Lamachus coalitorius (Thunberg,1822)
+Diprionidae-Gilpinia frutetorum
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Lamachus eques (Hartig,1838); Lamachus frutetorum (Hartig,1838); Lamachus transiens (Ratzeburg,1852); Lophyroplectus oblongopunctatus (Hartig,1838); Zemiophora scutulata (Hartig,1838)
+Diprionidae-Gilpinia hercyniae
+     Alexeter multicolor (Gravenhorst,1829); Lamachus coalitorius (Thunberg,1822); Lamachus contortionis Davis,1897; Mesoleius aulicus (Gravenhorst,1829); Mesoleius tenthredinis Morley,1912
+Diprionidae-Gilpinia laricis
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus frutetorum (Hartig,1838)
+Diprionidae-Gilpinia pallida
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Lamachus frutetorum (Hartig,1838); Lophyroplectus oblongopunctatus (Hartig,1838); Pion nigripes Schiødte,1839; Rhorus substitutor (Thunberg,1822); Zemiophora scutulata (Hartig,1838)
+Diprionidae-Gilpinia polytoma
+     Alexeter multicolor (Gravenhorst,1829); Lamachus alpinator Aubert,1970; Lamachus coalitorius (Thunberg,1822); Lamachus contortionis Davis,1897; Lamachus frutetorum (Hartig,1838); Mesoleius intermedius (Gravenhorst,1829); Otlophorus vepretorum (Gravenhorst,1829); Zemiophora scutulata (Hartig,1838)
+Diprionidae-Gilpinia socia
+     Lamachus coalitorius (Thunberg,1822); Lamachus eques (Hartig,1838); Lophyroplectus oblongopunctatus (Hartig,1838)
+Diprionidae-Gilpinia tohii
+     Lamachus gilpiniae Uchida,1955
+Diprionidae-Gilpinia virens
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Lamachus transiens (Ratzeburg,1852); Zemiophora scutulata (Hartig,1838)
+Diprionidae-Macrodiprion nemoralis
+     Rhorus substitutor (Thunberg,1822)
+Diprionidae-Microdiprion pallipes
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus alpinator Aubert,1970; Lamachus eques (Hartig,1838); Rhorus substitutor (Thunberg,1822)
+Diprionidae-Monoctenus juniperi
+     Lamachus Förster,1869
+Diprionidae-Neodiprion abbotii
+     Lamachus lophyri (Ashmead,1898)
+Diprionidae-Neodiprion abietis
+     Lamachus contortionis Davis,1897; Lamachus lophyri (Ashmead,1898); Lamachus ruficoxalis (Cushman,1919)
+Diprionidae-Neodiprion huizeensis (Pinus armandi)
+     Lamachus nigrus Sheng & Sun,2012; Lamachus rufiabdominalis Sheng & Sun,2012
+Diprionidae-Neodiprion lecontei
+     Lamachus contortionis Davis,1897; Lamachus virginianus (Rohwer,1915)
+Diprionidae-Neodiprion nanulus
+     Lamachus lophyri (Ashmead,1898)
+Diprionidae-Neodiprion nanulus (Pinus)
+     Lamachus lophyri (Ashmead,1898)
+Diprionidae-Neodiprion sertifer
+     Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Lamachus consimilis (Holmgren,1857); Lamachus eques (Hartig,1838); Lamachus frutetorum (Hartig,1838); Lamachus gelriae Teunissen,1953; Lamachus iwatai Momoi,1962; Lophyroplectus nipponensis Cushman,1937; Lophyroplectus oblongopunctatus (Hartig,1838); Rhorus substitutor (Thunberg,1822); Synodites discolor (Holmgren,1857); Zemiophora scutulata (Hartig,1838)
+Diprionidae-Neodiprion sertifer (Pinus sylvestris)
+     Lamachus eques (Hartig,1838)
+Diprionidae-Neodiprion swainei
+     Lamachus lophyri (Ashmead,1898)
+Diprionidae-Neodiprion tsugae
+     Lamachus angularius (Davis,1897); Lamachus tsugae Cushman,1939; Rhorus varifrons (Cresson,1868)
+Drepanidae-Drepana falcataria
+     Absyrtus vicinator (Thunberg,1822)
+Drepanidae-Watsonalla binaria
+     Hypsantyx lituratoria (Linnaeus,1761)
+Elachistidae-Elachista poae
+     Lathrolestes bipunctatus (Bridgman,1886)
+Endromidae-Endromis versicolora
+     Absyrtus vicinator (Thunberg,1822)
+Eriocraniidae-Dyseriocrania auricyanea
+     Lathrolestes mnemonicae (Rohwer,1914)
+Eriocraniidae-Dyseriocrania griseocapitella
+     Lathrolestes mnemonicae (Rohwer,1914)
+Eriocraniidae-Eriocrania cicatricella
+     Lathrolestes clypeatus (Zetterstedt,1838)
+Eriocraniidae-Eriocrania salopiella
+     Lathrolestes clypeatus (Zetterstedt,1838)
+Eriocraniidae-Eriocrania sangii
+     Lathrolestes clypeatus (Zetterstedt,1838)
+Eriocraniidae-Eriocrania semipurpurella
+     Lathrolestes clypeatus (Zetterstedt,1838)
+Eriocraniidae-Eriocrania sparrmannella
+     Lathrolestes clypeatus (Zetterstedt,1838)
+Eriocraniidae-Eriocrania unimaculella
+     Lathrolestes clypeatus (Zetterstedt,1838)
+Geometridae-Abraxas grossulariata
+     Hyperbatus sternoxanthus (Gravenhorst,1829)
+Geometridae-Biston betularia
+     Hyperbatus sternoxanthus (Gravenhorst,1829)
+Geometridae-Bupalus piniarius
+     Lamachus frutetorum (Hartig,1838); Mesoleius opticus (Gravenhorst,1829)
+Geometridae-Mnesampela privata
+     Megaceria pagana (Morley,1913)
+Gracillariidae-Caloptilia stigmatella
+     Campodorus variegatus (Jurine,1807)
+Lasiocampidae-Dendrolimus albolineatus
+     Opheltes glaucopterus (Linnaeus,1758)
+Lasiocampidae-Dendrolimus sibiricus
+     Opheltes glaucopterus (Linnaeus,1758)
+Lasiocampidae-Dendrolimus superans
+     Opheltes glaucopterus (Linnaeus,1758)
+Lasiocampidae-Malacosoma neustria
+     Rhorus neustriae (Schrank,1802)
+Lymantriidae-Lymantria dispar
+     Opheltes glaucopterus (Linnaeus,1758)
+Lymantriidae-Orgyia antiqua
+     Perilissus araius Burks,1952
+Megalodontidae-Megalodontes klugi
+     Ctenopelma Holmgren,1857
+Megalopodidae-Zeugophora
+     Lathrolestes zeugophorae Barron,1994
+Noctuidae-Acronicta alni
+     Mesoleius opticus (Gravenhorst,1829)
+Noctuidae-Chortodes elymi
+     Mesoleptidea hilaris (Gravenhorst,1829)
+Noctuidae-Panolis flammea
+     Barytarbes flavoscutellatus (Thomson,1892); Mesoleius opticus (Gravenhorst,1829)
+Noctuidae-Xestia collina
+     Scopesis guttiger (Holmgren,1857)
+Pamphiliidae-Acantholyda erythrocephala
+     Ctenopelma erythrocephalae Barron,1981; Homaspis rufina (Gravenhorst,1829); Xenoschesis crassicornis Uchida,1928
+Pamphiliidae-Acantholyda erythrocephala (Pinus)
+     Xenoschesis fulvipes (Gravenhorst,1829)
+Pamphiliidae-Acantholyda erythrocephala (Pinus resinosa)
+     Homaspis interrupta (Provancher,1874)
+Pamphiliidae-Acantholyda erythrocephala (Pinus strobus)
+     Homaspis interrupta (Provancher,1874)
+Pamphiliidae-Acantholyda hieroglyphica
+     Xenoschesis fulvipes (Gravenhorst,1829)
+Pamphiliidae-Acantholyda luteomaculata
+     Homaspis albipes Davis,1897
+Pamphiliidae-Acantholyda maculiventris
+     Ctenopelma acantholydae Barron,1981; Homaspis slossonae Cushman,1922
+Pamphiliidae-Acantholyda parki (Pinus koraiensis)
+     Xenoschesis crassicornis Uchida,1928; Xenoschesis fulvipes (Gravenhorst,1829)
+Pamphiliidae-Acantholyda posticalis
+     Ctenopelma altitudinis (Heinrich,1953); Ctenopelma luciferum (Gravenhorst,1829); Ctenopelma nigrum Holmgren,1857; Homaspis narrator (Gravenhorst,1829); Homaspis rufina (Gravenhorst,1829); Xenoschesis fulvipes (Gravenhorst,1829)
+Pamphiliidae-Acantholyda posticalis (Pinus)
+     Xenoschesis fulvipes (Gravenhorst,1829)
+Pamphiliidae-Acantholyda zappei
+     Ctenopelma labradorense (Davis,1897)
+Pamphiliidae-Cephalcia
+     Ctenopelma cephalciae Barron,1981; Homaspis cephalciae Barron,1990; Homaspis rufina (Gravenhorst,1829); Homaspis subalpina Schmiedeknecht,1913; Notopygus nigricornis Kriechbaumer,1891
+Pamphiliidae-Cephalcia abietis
+     Ctenopelma nigrum Holmgren,1857; Homaspis kraussei Ulbricht,1921; Homaspis narrator (Gravenhorst,1829); Homaspis rufina (Gravenhorst,1829); Homaspis subalpina Schmiedeknecht,1913; Notopygus flavicornis Holmgren,1857; Notopygus nigricornis Kriechbaumer,1891; Xenoschesis fulvipes (Gravenhorst,1829); Xenoschesis mordax (Thomson,1883)
+Pamphiliidae-Cephalcia alpina
+     Ctenopelma luciferum (Gravenhorst,1829); Xenoschesis fulvipes (Gravenhorst,1829)
+Pamphiliidae-Cephalcia arvensis
+     Ctenopelma luciferum (Gravenhorst,1829); Homaspis narrator (Gravenhorst,1829); Homaspis subalpina Schmiedeknecht,1913; Xenoschesis aethiops (Gravenhorst,1829); Xenoschesis fulvipes (Gravenhorst,1829); Xenoschesis nigricoxa (Strobl,1903)
+Pamphiliidae-Cephalcia arvensis fallenii
+     Notopygus nigricornis Kriechbaumer,1891
+Pamphiliidae-Cephalcia californica
+     Ctenopelma fascipenne Barron,1981
+Pamphiliidae-Cephalcia fascipennis
+     Ctenopelma fascipenne Barron,1981
+Pamphiliidae-Cephalcia lariciphila
+     Ctenopelma nigrum Holmgren,1857; Homaspis kraussei Ulbricht,1921; Homaspis narrator (Gravenhorst,1829)
+Pamphiliidae-Cephalcia lariciphila (Larix decidua)
+     Ctenopelma luciferum (Gravenhorst,1829); Notopygus minkii Vollenhoven,1878
+Pamphiliidae-Cephalcia marginata (Larix decidua)
+     Notopygus minkii Vollenhoven,1878
+Pamphiliidae-Cephalcia tianmua
+     Anisotacrus Schmiedeknecht,1913
+Pamphiliidae-Neurotoma crataegi
+     Ctenopelma crassicorne Walley,1941
+Pamphiliidae-Neurotoma flaviventris
+     Mesoleius armillatorius (Gravenhorst,1807)
+Pamphiliidae-Neurotoma inconspicua
+     Ctenopelma neurotomae Barron,1981
+Pamphiliidae-Neurotoma sibirica
+     Notopygus emarginatus Holmgren,1857; Notopygus insignis Kriechbaumer,1891
+Pamphiliidae-Neurotoma sibirica (Sorbaria sorbifolia)
+     Homaspis sorbariae Sheng & Sun,2014
+Pamphiliidae-Pamphilius
+     Ctenopelma fulvescens Barron,1981
+Pamphiliidae-Pamphilius depressus
+     Homaspis narrator (Gravenhorst,1829); Xenoschesis ustulata (Desvignes,1856)
+Pamphiliidae-Pamphilius gyllenhalli
+     Xenoschesis fulvicornis (Kriechbaumer,1891)
+Pamphiliidae-Pamphilius hortorum
+     Xenoschesis ustulata (Desvignes,1856)
+Pamphiliidae-Pamphilius hortorum (Rubus)
+     Ctenopelma tomentosum (Desvignes,1856)
+Pamphiliidae-Pamphilius hypotrophicus
+     Ctenopelma ruficorne Holmgren,1857; Homaspis narrator (Gravenhorst,1829); Homaspis rufina (Gravenhorst,1829); Lagarotis semicaligata (Gravenhorst,1820); Xenoschesis fulvipes (Gravenhorst,1829); Xenoschesis mordax (Thomson,1883)
+Pamphiliidae-Pamphilius hypotrophicus scutellaris
+     Ctenopelma nigrum Holmgren,1857
+Pamphiliidae-Pamphilius latifrons
+     Homaspis analis (Holmgren,1857)
+Pamphiliidae-Pamphilius ochrocera
+     Homaspis slossonae Cushman,1922
+Pamphiliidae-Pamphilius pallipes
+     Notopygus emarginatus Holmgren,1857
+Pamphiliidae-Pamphilius pallipes (Betula)
+     Notopygus emarginatus Holmgren,1857
+Pamphiliidae-Pamphilius stramineipes
+     Mesoleius pyriformis (Ratzeburg,1852)
+Pamphiliidae-Pamphilius sylvaticus
+     Ctenopelma rufiventre (Gravenhorst,1829)
+Pamphiliidae-Pamphilius vafer
+     Ctenopelma boreoalpinum Heinrich,1949; Homaspis analis (Holmgren,1857); Homaspis kraussei Ulbricht,1921; Notopygus emarginatus Holmgren,1857
+Pergidae-Perga
+     Pergaphaga iangauldi Cammack & Wharton,2010
+Pergidae-Perga affinis
+     Pergaphaga nigra Gauld,1984
+Pergidae-Perga dorsalis (Eucalyptus camaldulensis)
+     Westwoodia romani Wharton & Roeder,2008
+Pergidae-Perga dorsalis (Eucalyptus leucoxylon)
+     Westwoodia romani Wharton & Roeder,2008
+Pergidae-Perga leaski (Eucalyptus leucoxylon)
+     Dictyopheltes Gauld,1984
+Pergidae-Pergagrapta bicolor (Eucalyptus dives)
+     Westwoodia ruficeps Brullé,1846
+Pergidae-Pergagrapta gravenhorsti
+     Pergaphaga Gauld,1984; Pergaphaga leaski Wharton,2010
+Pergidae-Pergagrapta polita (Eucalyptus propinqua)
+     Westwoodia ruficeps Brullé,1846
+Pergidae-Pergagrapta polita (Melaleuca quinquenervia)
+     Westwoodia ruficeps Brullé,1846
+Pergidae-Pseudoperga
+     Westwoodia ruficeps Brullé,1846
+Pergidae-Pseudoperga (Eucalyptus pauciflora)
+     Westwoodia ruficeps Brullé,1846
+Pergidae-Pseudoperga belinda (Eucalyptus)
+     Gauldia levis Zhaurova,2009
+Pieridae-Gonepteryx rhamni
+     Campodorus formosus (Gravenhorst,1829)
+Schreckensteiniidae-Schreckensteinia festaliella
+     Scolomus borealis (Townes,1971)
+Schreckensteiniidae-Schreckensteinia festaliella (Rubus fruticosus)
+     Scolomus borealis (Townes,1971)
+Sphecidae-Crossocerus podagricus
+     Perilissus holmgreni Habermehl,1925
+Sphecidae-Pemphredon rugifer
+     Campodorus variegatus (Jurine,1807)
+Sphingidae-Deilephila elpenor
+     Opheltes glaucopterus (Linnaeus,1758)
+Sphingidae-Mimas tiliae
+     Opheltes glaucopterus (Linnaeus,1758)
+Sphingidae-Smerinthus ocellatus
+     Scolobates auriculatus (Fabricius,1804); Scolobates longicornis Gravenhorst,1829
+Strigidae-Strix aluco
+     Rhorus suomi Kasparyan,2015
+Tenthredinidae-Aglaostigma fulvipes
+     Alexeter multicolor (Gravenhorst,1829); Phobetes leptocerus (Gravenhorst,1820); Rhorus chrysopus (Gmelin,1790)
+Tenthredinidae-Allantus albicornis
+     Perilissus rufoniger (Gravenhorst,1820)
+Tenthredinidae-Allantus cinctus
+     Perilissus compressus Thomson,1883; Perilissus holmgreni Habermehl,1925; Rhinotorus similis (Brischke,1892); Rhorus austriator Aubert,1988; Rhorus hervieuxii (Provancher,1879); Rhorus neustriae (Schrank,1802); Rhorus palustris (Holmgren,1857)
+Tenthredinidae-Allantus cingulatus
+     Alexeter niger (Gravenhorst,1829)
+Tenthredinidae-Allantus mellipes
+     Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Allantus rufocinctus
+     Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Allantus viennensis
+     Perilissus dissimilitor Aubert,1987
+Tenthredinidae-Amauronematus (Salix caprea)
+     Rhorus boreator Kasparyan,2014
+Tenthredinidae-Amauronematus amentorum (Salix caprea)
+     Saotis albionis Kasparyan,2007
+Tenthredinidae-Amauronematus amentorum (Salix repens)
+     Saotis albionis Kasparyan,2007
+Tenthredinidae-Amauronematus fallax
+     Lethades amauronemati (Hinz,1961); Mesoleius grossulariae (Ratzeburg,1852); Rhinotorus umbrarum (Holmgren,1857); Syndipnus alutaceus (Holmgren,1857)
+Tenthredinidae-Amauronematus nigratus
+     Oetophorus naevius (Gmelin,1790)
+Tenthredinidae-Amauronematus nigriventris
+     Oetophorus pleuralis (Cresson,1864)
+Tenthredinidae-Ametastegia equiseti
+     Perilissus spilonotus (Stephens,1835)
+Tenthredinidae-Ametastegia glabrata
+     Hypamblys albopictus (Gravenhorst,1829); Pantorhaestes xanthostomus (Gravenhorst,1829); Phobetes chrysostomus (Gravenhorst,1820); Phobetes nigriceps (Gravenhorst,1829); Phobetes rufipes (Thomson,1894); Phobetes striatus (Davis,1897)
+Tenthredinidae-Ametastegia glabrata (Rumex)
+     Perilissus spilonotus (Stephens,1835)
+Tenthredinidae-Aneugmenus padi
+     Mesoleius pyriformis (Ratzeburg,1852)
+Tenthredinidae-Anoplonyx destructor
+     Rhorus neuter Aubert,1988
+Tenthredinidae-Anoplonyx destructor (Larix)
+     Rhorus laricis Kasparyan,2014
+Tenthredinidae-Anoplonyx laricivorus
+     Hypamblys albopictus (Gravenhorst,1829); Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Anoplonyx occidens
+     Rhorus borealis (Ashmead,1902); Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Apethymus abdominalis
+     Glyptorhaestus punctulatus (Woldstedt,1877); Otlophorus minutus (Rudow,1881)
+Tenthredinidae-Apethymus braccatus
+     Glyptorhaestus punctulatus (Woldstedt,1877); Otlophorus minutus (Rudow,1881)
+Tenthredinidae-Apethymus serotinus
+     Glyptorhaestus punctulatus (Woldstedt,1877)
+Tenthredinidae-Ardis brunniventris
+     Campodorus formosus (Gravenhorst,1829); Lathrolestes caudatus (Thomson,1883)
+Tenthredinidae-Athalia proxima
+     Perilissus cingulator (Morley,1913)
+Tenthredinidae-Athalia rosae
+     Perilissus lutescens Holmgren,1857; Scolobates auriculatus (Fabricius,1804); Trematopygus vellicans (Gravenhorst,1829)
+Tenthredinidae-Athalia spinarum
+     Anoncus marginellus (Gravenhorst,1829); Arbelus athaliaeperda (Curtis,1860); Campodorus ciliatus (Holmgren,1857); Lagarotis semicaligata (Gravenhorst,1820); Mesoleius armillatorius (Gravenhorst,1807); Perilissus lutescens Holmgren,1857; Trematopygus vellicans (Gravenhorst,1829)
+Tenthredinidae-Athalia spinarum (Sinapis alba)
+     Perilissus lutescens Holmgren,1857
+Tenthredinidae-Athalia spinarum japonensis
+     Perilissus athaliae Uchida,1936
+Tenthredinidae-Brachythops flavens
+     Euryproctus geniculosus (Gravenhorst,1829)
+Tenthredinidae-Caliroa
+     Hodostates rotundatus (Davis,1897); Hyperallus caliroae Viereck,1911; Lathrolestes scutellatus (Ashmead,1890)
+Tenthredinidae-Caliroa annulipes
+     Euryproctus ratzeburgi (Gorski,1852); Hodostates brevis (Thomson,1883); Lathrolestes luteolator (Gravenhorst,1829); Otlophorus congruens (Holmgren,1858)
+Tenthredinidae-Caliroa cerasi
+     Euryproctus ratzeburgi (Gorski,1852); Hodostates brevis (Thomson,1883); Hypamblys albopictus (Gravenhorst,1829); Hyperallus caliroae Viereck,1911; Lathrolestes luteolator (Gravenhorst,1829); Otlophorus congruens (Holmgren,1858); Rhorus hervieuxii (Provancher,1879)
+Tenthredinidae-Caliroa cinxia
+     Euryproctus ratzeburgi (Gorski,1852); Hodostates brevis (Thomson,1883); Lathrolestes luteolator (Gravenhorst,1829); Otlophorus congruens (Holmgren,1858)
+Tenthredinidae-Caliroa liturata
+     Hyperallus caliroae Viereck,1911
+Tenthredinidae-Caliroa varipes
+     Euryproctus ratzeburgi (Gorski,1852); Lathrolestes luteolator (Gravenhorst,1829)
+Tenthredinidae-Cladius difformis
+     Mesoleius armillatorius (Gravenhorst,1807); Rhinotorus similis (Brischke,1892); Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Cladius pectinicornis
+     Rhinotorus latvicus (Ozols,1928); Rhorus binotatus (Kriechbaumer,1897); Rhorus neustriae (Schrank,1802); Rhorus punctatissimus Kasparyan,2015; Rhorus subfasciatus (Stephens,1835); Scopesis frontator (Thunberg,1822)
+Tenthredinidae-Croesus latipes
+     Campodorus caligatus (Gravenhorst,1829); Campodorus formosus (Gravenhorst,1829); Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Mesoleius aulicus (Gravenhorst,1829); Perilissus variator (Müller,1776); Rhinotorus compactor (Thunberg,1822)
+Tenthredinidae-Croesus latipes (Betula)
+     Campodorus astutus (Holmgren,1876)
+Tenthredinidae-Croesus latitarsus
+     Rhorus croesae Barron,1986; Rhorus macremphytae Barron,1986; Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Croesus septentrionalis
+     Alexeter clavator (Müller,1776); Campodorus caligatus (Gravenhorst,1829); Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Mesoleius aulicus (Gravenhorst,1829); Mesoleius grossulariae (Ratzeburg,1852); Rhinotorus compactor (Thunberg,1822)
+Tenthredinidae-Croesus varus
+     Rhinotorus compactor (Thunberg,1822)
+Tenthredinidae-Dineura pullior (Betula)
+     Rhorus petropolitanus Kasparyan,2015
+Tenthredinidae-Dineura rufa
+     Lathrolestes citreus (Brischke,1878)
+Tenthredinidae-Dolerus
+     Perilissus concolor (Cresson,1864)
+Tenthredinidae-Dolerus aeneus
+     Perilissus variator (Müller,1776)
+Tenthredinidae-Dolerus anthracinus
+     Trematopygus spiniger Hinz,1976
+Tenthredinidae-Dolerus asper
+     Hadrodactylus semirufus (Holmgren,1858)
+Tenthredinidae-Dolerus eglanteriae
+     Trematopygus ruficornis (Zetterstedt,1838)
+Tenthredinidae-Dolerus eversmanni
+     Hadrodactylus confusus (Holmgren,1858)
+Tenthredinidae-Dolerus genucinctus
+     Anoncus loderi (Hinz,1961); Euryproctus luteicornis (Gravenhorst,1829); Trematopygus vellicans (Gravenhorst,1829)
+Tenthredinidae-Dolerus germanicus
+     Hadrodactylus larvatus Kriechbaumer,1891
+Tenthredinidae-Dolerus gessneri
+     Anisotacrus xanthostigma (Gravenhorst,1829); Trematopygus dubitor Hinz,1982; Trematopygus ruficornis (Zetterstedt,1838)
+Tenthredinidae-Dolerus gonager
+     Azelus erythropalpus (Gmelin,1790)
+Tenthredinidae-Dolerus haematodes
+     Hadrodactylus bidentulus Thomson,1883; Perilissus variator (Müller,1776)
+Tenthredinidae-Dolerus labiosus
+     Trematopygus dubitor Hinz,1982
+Tenthredinidae-Dolerus madidus
+     Hadrodactylus femoralis (Holmgren,1857)
+Tenthredinidae-Dolerus niger
+     Perilissus variator (Müller,1776)
+Tenthredinidae-Dolerus nigratus
+     Anisotacrus xanthostigma (Gravenhorst,1829); Hadrodactylus bidentulus Thomson,1883; Hadrodactylus flavifrons (Fabricius,1798); Hadrodactylus flavofacialis Horstmann,2000; Trematopygus nigricornis Holmgren,1857
+Tenthredinidae-Dolerus palmatus
+     Hadrodactylus faciator (Thunberg,1822)
+Tenthredinidae-Dolerus picipes
+     Hadrodactylus bidentulus Thomson,1883
+Tenthredinidae-Dolerus pratensis
+     Anisotacrus xanthostigma (Gravenhorst,1829); Trematopygus vellicans (Gravenhorst,1829)
+Tenthredinidae-Dolerus pratorum
+     Azelus erythropalpus (Gmelin,1790)
+Tenthredinidae-Dolerus vestigialis
+     Azelus erythropalpus (Gmelin,1790); Euryproctus luteicornis (Gravenhorst,1829); Hadrodactylus faciator (Thunberg,1822); Occapes selandriae (Brischke,1878); Trematopygus vellicans (Gravenhorst,1829)
+Tenthredinidae-Empria candidata
+     Perilissus pallidus (Gravenhorst,1829); Priopoda apicaria (Geoffroy,1785)
+Tenthredinidae-Empria coryli
+     Perilissus discolor (Cresson,1864)
+Tenthredinidae-Empria tridens
+     Rhaestus rufipes (Holmgren,1857)
+Tenthredinidae-Endelomyia aethiops
+     Mesoleius caninae Bridgman,1886
+Tenthredinidae-Eriocampa ovata
+     Mesoleius aulicus (Gravenhorst,1829); Occapes selandriae (Brischke,1878); Oetophorus naevius (Gmelin,1790); Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Eriocampa umbratica
+     Hodostates brevis (Thomson,1883)
+Tenthredinidae-Eupareophora parca
+     Trematopygodes propinquator Hinz & Horstmann,1998
+Tenthredinidae-Eutomostethus luteiventris
+     Campodorus haematodes (Gravenhorst,1829); Mesoleius aulicus (Gravenhorst,1829)
+Tenthredinidae-Euura amerinae
+     Mesoleius nivalis Holmgren,1857
+Tenthredinidae-Euura atra
+     Alexeter segmentarius (Fabricius,1787); Hypsantyx lituratoria (Linnaeus,1761); Lagarotis debitor (Thunberg,1822); Mesoleptidea prosoleuca (Gravenhorst,1820); Syndipnus alutaceus (Holmgren,1857)
+Tenthredinidae-Fagineura crenativora
+     Tanzawana flavomaculata Watanabe & Kasparyan,2015
+Tenthredinidae-Fenella nigrita
+     Perilissus cingulatus Brischke,1888; Perilissus fenellae Brischke,1888
+Tenthredinidae-Fenusa
+     Lathrolestes ungularis (Thomson,1883)
+Tenthredinidae-Fenusa (Quercus)
+     Phaestus anomalus (Brischke,1871)
+Tenthredinidae-Fenusa carpinifoliae (Ulmus carpinifolia)
+     Lathrolestes luteolus (Thomson,1883)
+Tenthredinidae-Fenusa dohrnii
+     Lathrolestes nigricollis (Thomson,1883); Lathrolestes pictilis (Holmgren,1857)
+Tenthredinidae-Fenusa dohrnii (Alnus glutinosa)
+     Lathrolestes pictilis (Holmgren,1857)
+Tenthredinidae-Fenusa pumila
+     Lathrolestes nigricollis (Thomson,1883)
+Tenthredinidae-Fenusa pusilla
+     Lathiponus semiluctuosus (Vollenhoven,1878); Lathrolestes bipunctatus (Bridgman,1886); Lathrolestes macropygus (Holmgren,1857); Lathrolestes nigricollis (Thomson,1883); Lathrolestes pictilis (Holmgren,1857); Lathrolestes ungularis (Thomson,1883); Lathrolestes verticalis (Brischke,1871)
+Tenthredinidae-Fenusa pusilla (Betula)
+     Lathrolestes nigricollis (Thomson,1883)
+Tenthredinidae-Fenusa rubi
+     Lathrolestes verticalis (Brischke,1871); Synodites notatus (Gravenhorst,1829)
+Tenthredinidae-Fenusa ulmi
+     Lathrolestes bipunctatus (Bridgman,1886); Lathrolestes pictilis (Holmgren,1857)
+Tenthredinidae-Hemichroa alni
+     Rhorus substitutor (Thunberg,1822); Trematopygus nigricornis Holmgren,1857
+Tenthredinidae-Hemichroa australis
+     Hypamblys albopictus (Gravenhorst,1829); Rhorus substitutor (Thunberg,1822)
+Tenthredinidae-Hemichroa crocea
+     Campodorus astutus (Holmgren,1876); Hypamblys albopictus (Gravenhorst,1829); Hypsantyx lituratoria (Linnaeus,1761); Mesoleius aulicus (Gravenhorst,1829); Rhinotorus ovalis (Davis,1897)
+Tenthredinidae-Heterarthrus aceris (Acer pseudoplatanus)
+     Mesoleius aceris Kasparyan & Shaw,2003
+Tenthredinidae-Heterarthrus microcephalus
+     Lathrolestes pictilis (Holmgren,1857); Rhinotorus compactor (Thunberg,1822)
+Tenthredinidae-Heterarthrus nemoratus
+     Mesoleius phyllotomae Cushman,1933
+Tenthredinidae-Heterarthrus nemoratus (Betula)
+     Mesoleius phyllotomae Cushman,1933
+Tenthredinidae-Heterarthrus vagans
+     Lathrolestes luteolator (Gravenhorst,1829)
+Tenthredinidae-Hinatara recta
+     Phaestus nigriventris Roman,1937
+Tenthredinidae-Hinatara recta (Acer platanoides)
+     Phaestus nigriventris Roman,1937
+Tenthredinidae-Hoplocampa crataegi
+     Mesoleius aulicus (Gravenhorst,1829); Saotis bilineata (Gravenhorst,1829)
+Tenthredinidae-Hoplocampa fulvicornis
+     Mesoleius aulicus (Gravenhorst,1829); Saotis bilineata (Gravenhorst,1829)
+Tenthredinidae-Hoplocampa minuta
+     Saotis bilineata (Gravenhorst,1829)
+Tenthredinidae-Hoplocampa testudinea
+     Lathrolestes ensator (Brauns,1898); Lathrolestes verticalis (Brischke,1871)
+Tenthredinidae-Hoplocampa testudinea (Malus domestica)
+     Lathrolestes ensator (Brauns,1898)
+Tenthredinidae-Hoplocampa testudinea (Malus pumila)
+     Lathrolestes ensator (Brauns,1898)
+Tenthredinidae-Macremphytus tarsatus
+     Rhorus macremphytae Barron,1986
+Tenthredinidae-Macrophya albicincta
+     Absyrtus vernalis Bauer,1961; Euryproctus nemoralis (Geoffroy,1785); Rhorus chrysopus (Gmelin,1790); Sympherta antilope (Gravenhorst,1829); Sympherta tenthredinarum Horstmann,1999
+Tenthredinidae-Macrophya alboannulata
+     Absyrtus vernalis Bauer,1961; Rhorus chrysopus (Gmelin,1790); Sympherta antilope (Gravenhorst,1829)
+Tenthredinidae-Macrophya crassula
+     Barytarbes flavicornis (Thomson,1892); Sympherta antilope (Gravenhorst,1829)
+Tenthredinidae-Macrophya duodecimpunctata
+     Euryproctus plantator (Thunberg,1822); Scopesis frontator (Thunberg,1822)
+Tenthredinidae-Macrophya punctumalbum
+     Euryproctus ratzeburgi (Gorski,1852)
+Tenthredinidae-Macrophya ribis
+     Absyrtus vernalis Bauer,1961; Euryproctus annulatus (Gravenhorst,1829); Sympherta antilope (Gravenhorst,1829)
+Tenthredinidae-Mesoneura opaca
+     Campodorus formosus (Gravenhorst,1829); Campodorus hamulus (Gravenhorst,1829); Mesoleius armillatorius (Gravenhorst,1807); Mesoleius aulicus (Gravenhorst,1829); Rhorus fasciatus (Gravenhorst,1829)
+Tenthredinidae-Messa (Populus canescens)
+     Lathrolestes citreus (Brischke,1878)
+Tenthredinidae-Messa glaucopis
+     Lathrolestes citreus (Brischke,1878)
+Tenthredinidae-Messa nana
+     Lathrolestes occultor Aubert,1984
+Tenthredinidae-Messa populifoliella (Populus)
+     Lathrolestes messae Barron,1994
+Tenthredinidae-Messa tainanensis
+     Celata populus Wang,1998
+Tenthredinidae-Metallus gei
+     Lathrolestes verticalis (Brischke,1871)
+Tenthredinidae-Metallus pumilus
+     Lathrolestes verticalis (Brischke,1871); Synodites notatus (Gravenhorst,1829)
+Tenthredinidae-Metallus rohweri
+     Lathrolestes constrictus (Provancher,1882); Lathrolestes truncatus (Provancher,1888)
+Tenthredinidae-Monophadnoides geniculatus
+     Rhorus austriator Aubert,1988; Rhorus palustris (Holmgren,1857)
+Tenthredinidae-Monophadnus spinolae
+     Phobetes abbreviator (Aubert,1963)
+Tenthredinidae-Monostegia abdominalis
+     Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Monsoma pulveratum
+     Lathrolestes luteolator (Gravenhorst,1829); Perilissus pallidus (Gravenhorst,1829)
+Tenthredinidae-Nematinus fuscipennis
+     Mesoleius aulicus (Gravenhorst,1829)
+Tenthredinidae-Nematinus luteus
+     Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Nematus
+     Campodorus ignavus (Holmgren,1857); Saotis salicis (Teunissen,1953); Synodites amoenus (Roman,1909); Synodites carinatus (Holmgren,1857)
+Tenthredinidae-Nematus (Ribes rubrum)
+     Oetophorus naevius (Gmelin,1790)
+Tenthredinidae-Nematus (Salix)
+     Rhorus boreator Kasparyan,2014
+Tenthredinidae-Nematus aethiops
+     Synomelix albipes (Gravenhorst,1829)
+Tenthredinidae-Nematus arcticus
+     Synodites leucopygus (Holmgren,1869)
+Tenthredinidae-Nematus bergmanni
+     Campodorus variegatus (Jurine,1807)
+Tenthredinidae-Nematus cadderensis
+     Mesoleius peronatus (Marshall,1876)
+Tenthredinidae-Nematus cadderensis (Betula)
+     Mesoleius peronatus (Marshall,1876)
+Tenthredinidae-Nematus capreae
+     Campodorus caligatus (Gravenhorst,1829); Hypamblys albopictus (Gravenhorst,1829); Lethades facialis (Brischke,1871); Mesoleius aulicus (Gravenhorst,1829); Mesoleius opticus (Gravenhorst,1829); Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Nematus cirrhopus
+     Rhorus palustris (Holmgren,1857)
+Tenthredinidae-Nematus coeruleocarpus
+     Synodites lineiger (Thomson,1894)
+Tenthredinidae-Nematus cognata
+     Lathiponus semiluctuosus (Vollenhoven,1878); Synodites lineiger (Thomson,1894); Synomelix albipes (Gravenhorst,1829)
+Tenthredinidae-Nematus erythrogaster
+     Synodites olympiae (Ashmead,1896)
+Tenthredinidae-Nematus ferrugineus
+     Alexeter multicolor (Gravenhorst,1829); Lethades curvispina (Thomson,1883); Mesoleius assiduus Holmgren,1876; Rhorus substitutor (Thunberg,1822)
+Tenthredinidae-Nematus fulvicrus
+     Rhorus tristis (Provancher,1886)
+Tenthredinidae-Nematus fuscomaculatus
+     Lathiponus semiluctuosus (Vollenhoven,1878)
+Tenthredinidae-Nematus gracilis
+     Rhorus palustris (Holmgren,1857)
+Tenthredinidae-Nematus hortensis
+     Synomelix albipes (Gravenhorst,1829)
+Tenthredinidae-Nematus leucotrochus
+     Oetophorus naevius (Gmelin,1790)
+Tenthredinidae-Nematus leucotrochus (Ribes rubrum)
+     Rhorus ribesii Kasparyan,2015
+Tenthredinidae-Nematus limbatus
+     Rhorus tristis (Provancher,1886)
+Tenthredinidae-Nematus melanaspis
+     Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Lethades facialis (Brischke,1871); Mesoleius opticus (Gravenhorst,1829); Rhinotorus compactor (Thunberg,1822); Rhorus exstirpatorius (Gravenhorst,1829); Rhorus neustriae (Schrank,1802)
+Tenthredinidae-Nematus melanocephalus
+     Hyperbatus segmentator (Holmgren,1857); Mesoleius latipes Brischke,1871
+Tenthredinidae-Nematus oligospilus
+     Syndipnus probatus Walley,1940
+Tenthredinidae-Nematus palliatus
+     Rhinotorus clypearis (Brischke,1888)
+Tenthredinidae-Nematus pallipes
+     Lamachus eques (Hartig,1838); Lamachus frutetorum (Hartig,1838); Lophyroplectus oblongopunctatus (Hartig,1838); Zemiophora scutulata (Hartig,1838)
+Tenthredinidae-Nematus pavidus
+     Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Hypsantyx lituratoria (Linnaeus,1761); Lethades facialis (Brischke,1871); Mesoleius opticus (Gravenhorst,1829); Rhinotorus compactor (Thunberg,1822); Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Nematus pavidus (Salix fragilis)
+     Mesoleius opticus (Gravenhorst,1829)
+Tenthredinidae-Nematus pinguidorsum
+     Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Nematus reticulatus
+     Hyperbatus segmentator (Holmgren,1857)
+Tenthredinidae-Nematus ribesii
+     Anisotacrus bipunctatus (Gravenhorst,1829); Anoncus gracilicornis (Holmgren,1857); Campodorus variegatus (Jurine,1807); Hyperbatus segmentator (Holmgren,1857); Hypsantyx lituratoria (Linnaeus,1761); Lathiponus semiluctuosus (Vollenhoven,1878); Mesoleius armillatorius (Gravenhorst,1807); Mesoleius dubius Holmgren,1857; Mesoleius grossulariae (Ratzeburg,1852); Mesoleius melanoleucus (Gravenhorst,1829); Mesoleius urbanus Teunissen,1945; Oetophorus naevius (Gmelin,1790); Rhorus exstirpatorius (Gravenhorst,1829); Zemiophora scutulata (Hartig,1838)
+Tenthredinidae-Nematus ribesii (Ribes)
+     Oetophorus naevius (Gmelin,1790)
+Tenthredinidae-Nematus ribesii (Ribes rubrum)
+     Rhorus ribesii Kasparyan,2015
+Tenthredinidae-Nematus ribesii (Ribes uva-crispa)
+     Mesoleius urbanus Teunissen,1945
+Tenthredinidae-Nematus rumicis
+     Mesoleius aulicus (Gravenhorst,1829)
+Tenthredinidae-Nematus salicis
+     Campodorus variegatus (Jurine,1807); Hyperbatus segmentator (Holmgren,1857); Lathiponus semiluctuosus (Vollenhoven,1878); Lethades facialis (Brischke,1871); Mesoleius armillatorius (Gravenhorst,1807); Mesoleius opticus (Gravenhorst,1829); Perilissus variator (Müller,1776); Phobetes latipes (Thomson,1894)
+Tenthredinidae-Nematus salicis (Salix)
+     Hyperbatus segmentator (Holmgren,1857)
+Tenthredinidae-Nematus umbratus
+     Hypsantyx lituratoria (Linnaeus,1761); Oetophorus naevius (Gmelin,1790); Synodites carinatus (Holmgren,1857)
+Tenthredinidae-Nematus ventralis
+     Rhorus tristis (Provancher,1886); Rhorus varifrons (Cresson,1868); Syndipnus probatus Walley,1940; Synodites olympiae (Ashmead,1896)
+Tenthredinidae-Nematus virescens
+     Mesoleius opticus (Gravenhorst,1829)
+Tenthredinidae-Nematus viridis (Betula)
+     Campodorus variegatus (Jurine,1807)
+Tenthredinidae-Neopareophora litura
+     Rhorus hervieuxii (Provancher,1879)
+Tenthredinidae-Pachynematus (Lolium pratense)
+     Campodorus elegans (Parfitt,1882)
+Tenthredinidae-Pachynematus albipennis
+     Perilissus rufoniger (Gravenhorst,1820); Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Pachynematus extensicornis
+     Pantorhaestes xanthostomus (Gravenhorst,1829); Syndipnus lateralis (Gravenhorst,1829)
+Tenthredinidae-Pachynematus imperfectus
+     Lethades imperfecti Hinz,1996; Rhorus chrysopygus (Roman,1909); Rhorus lapponicus (Roman,1909)
+Tenthredinidae-Pachynematus kirbyi
+     Mesoleius melanoleucus (Gravenhorst,1829)
+Tenthredinidae-Pachynematus montanus
+     Rhorus neuter Aubert,1988; Rhorus palustris (Holmgren,1857)
+Tenthredinidae-Pachynematus scutellatus
+     Lethades subcoriaceus (Strobl,1903)
+Tenthredinidae-Pachynematus vagus
+     Syndipnus lateralis (Gravenhorst,1829)
+Tenthredinidae-Pachyprotasis antennata
+     Sympherta splendens (Strobl,1903)
+Tenthredinidae-Pachyprotasis simulans
+     Alexeter segmentarius (Fabricius,1787); Mesoleius agilis Brischke,1871; Rhorus chrysopus (Gmelin,1790)
+Tenthredinidae-Parna tenella
+     Lathrolestes citreus (Brischke,1878); Lathrolestes macropygus (Holmgren,1857)
+Tenthredinidae-Periclista albicollis
+     Lathrolestes periclistae Barron,1994; Lathrolestes truncatus (Provancher,1888)
+Tenthredinidae-Periclista albicollis (Quercus rubra)
+     Lathrolestes periclistae Barron,1994
+Tenthredinidae-Periclista albida
+     Campodorus formosus (Gravenhorst,1829); Campodorus holmgreni (Schmiedeknecht,1924); Glyptorhaestus periclistor Hinz,1975; Lathrolestes macropygus (Holmgren,1857); Trematopygodes aprilinus (Giraud,1872); Trematopygodes auriculator Hinz,1980; Trematopygodes rarus Horstmann,1990
+Tenthredinidae-Periclista albipennis
+     Occapes selandriae (Brischke,1878)
+Tenthredinidae-Periclista andrei
+     Trematopygodes femorator Hinz,1980
+Tenthredinidae-Periclista lineolata
+     Campodorus holmgreni (Schmiedeknecht,1924); Lathrolestes macropygus (Holmgren,1857)
+Tenthredinidae-Periclista melanocephala
+     Campodorus formosus (Gravenhorst,1829); Glyptorhaestus selandrivorus (Giraud,1872); Mesoleius armillatorius (Gravenhorst,1807); Trematopygodes aprilinus (Giraud,1872)
+Tenthredinidae-Periclista pubescens
+     Campodorus formosus (Gravenhorst,1829); Campodorus holmgreni (Schmiedeknecht,1924); Glyptorhaestus selandrivorus (Giraud,1872); Mesoleius armillatorius (Gravenhorst,1807); Occapes selandriae (Brischke,1878); Trematopygodes aprilinus (Giraud,1872)
+Tenthredinidae-Phyllocolpa
+     Saotis albionis Kasparyan,2007; Saotis boreator Kasparyan & Kopelke,2010; Saotis renovata (Morley,1911)
+Tenthredinidae-Phyllocolpa (Salix)
+     Saotis heteropus (Thomson,1883)
+Tenthredinidae-Phyllocolpa (Salix lapponum)
+     Saotis nigriscuta (Thomson,1888)
+Tenthredinidae-Phyllocolpa (Salix udensis)
+     Saotis renovata (Morley,1911)
+Tenthredinidae-Phyllocolpa acutiserra (Salix lapponum)
+     Saotis nigriscuta (Thomson,1888); Saotis subarctor Kasparyan & Kopelke,2010
+Tenthredinidae-Phyllocolpa anomaloptera (Salix caprea)
+     Saotis renovata (Morley,1911); Saotis tricolor (Thomson,1883)
+Tenthredinidae-Phyllocolpa erythropyga (Salix aurita)
+     Campodorus variegatus (Jurine,1807)
+Tenthredinidae-Phyllocolpa ischnocera (Salix myrsinifolia)
+     Saotis morleyi Fitton,1976; Saotis tricolor (Thomson,1883)
+Tenthredinidae-Phyllocolpa leucapsis
+     Saotis brevispina (Thomson,1883)
+Tenthredinidae-Phyllocolpa leucapsis (Salix cinerea)
+     Saotis morleyi Fitton,1976
+Tenthredinidae-Phyllocolpa leucosticta (Salix myrsinifolia)
+     Rhorus zinovjevi Kasparyan,2012
+Tenthredinidae-Phyllocolpa oblita (Salix fragilis)
+     Saotis tricolor (Thomson,1883)
+Tenthredinidae-Phyllocolpa plicadaphnoides (Salix daphnoides)
+     Saotis tricolor (Thomson,1883)
+Tenthredinidae-Phyllocolpa plicaglauca (Salix glauca)
+     Rhinotorus brachycerus Kasparyan & Kopelke,2009; Saotis morleyi Fitton,1976
+Tenthredinidae-Phyllocolpa plicaglauca (Salix glaucosericea)
+     Anoncus gallicola Kasparyan & Kopelke,2009; Saotis morleyi Fitton,1976
+Tenthredinidae-Phyllocolpa plicalapponum (Salix lapponum)
+     Rhinotorus brachycerus Kasparyan & Kopelke,2009; Saotis morleyi Fitton,1976
+Tenthredinidae-Phyllocolpa plicaphylicifolia (Salix phylicifolia)
+     Saotis subarctor Kasparyan & Kopelke,2010
+Tenthredinidae-Phyllocolpa polita (Salix purpurea)
+     Saotis tricolor (Thomson,1883)
+Tenthredinidae-Phyllocolpa scotaspis (Salix viminalis)
+     Saotis morleyi Fitton,1976
+Tenthredinidae-Phyllocolpa spirhelvetica (Salix helvetica)
+     Saotis morleyi Fitton,1976
+Tenthredinidae-Phymatocera aterrima
+     Hypamblys romani Habermehl,1925
+Tenthredinidae-Pikonema alaskensis
+     Himerta carinata Leblanc,1989; Hyperbatus marmoratus Luhman,1981; Rhorus bartelti Luhman,1981; Rhorus gaspesianulus Luhman,1981; Rhorus varifrons (Cresson,1868); Syndipnus gaspesianus (Provancher,1879); Syndipnus rubiginosus Walley,1940
+Tenthredinidae-Pikonema dimmocki
+     Rhorus bartelti Luhman,1981; Rhorus gaspesianulus Luhman,1981; Rhorus hervieuxii (Provancher,1879); Rhorus varifrons (Cresson,1868); Syndipnus rubiginosus Walley,1940
+Tenthredinidae-Platycampus (Corylus sieboldiana mandschurica)
+     Rhorus punctator Kasparyan,2012
+Tenthredinidae-Platycampus luridiventris
+     Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Hyperbatus sternoxanthus (Gravenhorst,1829); Mesoleius axillaris (Stephens,1835); Perilissus pallidus (Gravenhorst,1829)
+Tenthredinidae-Pontania breviserratae (Salix breviserrata)
+     Saotis pygidiator Kasparyan & Kopelke,2009
+Tenthredinidae-Pontania foetidae (Salix waldsteiniana)
+     Saotis pygidiator Kasparyan & Kopelke,2009
+Tenthredinidae-Pontania glabrifrons (Salix lanata)
+     Saotis granulator Kasparyan & Kopelke,2010
+Tenthredinidae-Pontania hastatae (Salix hastata)
+     Saotis granulator Kasparyan & Kopelke,2010
+Tenthredinidae-Pontania leucostigma
+     Saotis tricolor (Thomson,1883)
+Tenthredinidae-Pontania nivalis (Salix glauca)
+     Saotis granulator Kasparyan & Kopelke,2010
+Tenthredinidae-Pontania norvegica (Salix borealis)
+     Saotis granulator Kasparyan & Kopelke,2010
+Tenthredinidae-Pontania nudipectus (Salix phylicifolia)
+     Saotis boreator Kasparyan & Kopelke,2010; Saotis renovata (Morley,1911); Saotis subarctor Kasparyan & Kopelke,2010; Saotis tricolor (Thomson,1883)
+Tenthredinidae-Pontania obscura (Salix foetida)
+     Saotis alpinator Kasparyan & Kopelke,2010; Saotis boreator Kasparyan & Kopelke,2010
+Tenthredinidae-Pontania proxima
+     Campodorus variegatus (Jurine,1807); Rhorus exstirpatorius (Gravenhorst,1829); Saotis bilineata (Gravenhorst,1829)
+Tenthredinidae-Pontania purpureae
+     Saotis brevispina (Thomson,1883); Saotis renovata (Morley,1911)
+Tenthredinidae-Pontania purpureae (Salix purpurea)
+     Saotis renovata (Morley,1911)
+Tenthredinidae-Pontania resinicola
+     Campodorus euurae (Ashmead,1890)
+Tenthredinidae-Pontania varia (Salix myrsinifolia)
+     Saotis granulator Kasparyan & Kopelke,2010; Saotis pygidiator Kasparyan & Kopelke,2009
+Tenthredinidae-Pontania viminalis
+     Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Mesoleius aulicus (Gravenhorst,1829); Otlophorus pictus Pfankuch,1906; Saotis brevispina (Thomson,1883)
+Tenthredinidae-Priophorus morio
+     Campodorus difformis (Holmgren,1876)
+Tenthredinidae-Pristiphora abbreviata
+     Hypamblys albopictus (Gravenhorst,1829)
+Tenthredinidae-Pristiphora abietina
+     Campodorus clypealis (Thomson,1894); Campodorus liosternus (Thomson,1894); Campodorus modestus (Holmgren,1876); Hypsantyx lituratoria (Linnaeus,1761); Lamachus coalitorius (Thunberg,1822); Mesoleius aulicus (Gravenhorst,1829); Mesoleius dubius Holmgren,1857; Perilissus rufoniger (Gravenhorst,1820); Rhorus chrysopygus (Roman,1909); Rhorus nigrinus (Habermehl,1909); Saotis tricolor (Thomson,1883); Syndipnus angulinervis (Roman,1914)
+Tenthredinidae-Pristiphora alnivora
+     Lophyroplectus oblongopunctatus (Hartig,1838); Synodites discolor (Holmgren,1857)
+Tenthredinidae-Pristiphora appendiculata
+     Oetophorus naevius (Gmelin,1790); Perilissus variator (Müller,1776)
+Tenthredinidae-Pristiphora cincta
+     Synomelix faciator Idar,1983
+Tenthredinidae-Pristiphora conjugata
+     Campodorus modestus (Holmgren,1876); Mesoleius armillatorius (Gravenhorst,1807); Mesoleius grossulariae (Ratzeburg,1852); Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Pristiphora discoidalis
+     Campodorus variegatus (Jurine,1807)
+Tenthredinidae-Pristiphora erichsonii
+     Himerta impuncta Sheng, Zhang & Hong,1998; Hypamblys albopictus (Gravenhorst,1829); Lethades erichsonii Hinz,1996; Lethades facialis (Brischke,1871); Mesoleius aulicus (Gravenhorst,1829); Mesoleius tenthredinis Morley,1912; Perilissus lutescens Holmgren,1857; Perilissus variator (Müller,1776); Rhorus lapponicus (Roman,1909); Semimesoleius exophthalmicus Ozols,1963
+Tenthredinidae-Pristiphora geniculata
+     Rhorus exstirpatorius (Gravenhorst,1829); Rhorus pristiphorae Kasparyan,2014
+Tenthredinidae-Pristiphora gerula
+     Rhorus xanthopygus Kasparyan,2014
+Tenthredinidae-Pristiphora laricis
+     Hypsantyx lituratoria (Linnaeus,1761); Lethades subcoriaceus (Strobl,1903); Rhorus anglicator Aubert,1988
+Tenthredinidae-Pristiphora leechi
+     Rhorus varifrons (Cresson,1868)
+Tenthredinidae-Pristiphora moesta
+     Mesoleius aulicus (Gravenhorst,1829)
+Tenthredinidae-Pristiphora monogyniae
+     Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Pristiphora pulla
+     Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Pristiphora ruficornis
+     Perilissus variator (Müller,1776)
+Tenthredinidae-Pristiphora ruficornis (Crataegus)
+     Synomelix albipes (Gravenhorst,1829)
+Tenthredinidae-Pristiphora rufipes
+     Campodorus amictus (Holmgren,1857)
+Tenthredinidae-Pristiphora rufipes (Ribes)
+     Oetophorus naevius (Gmelin,1790)
+Tenthredinidae-Pristiphora testacea
+     Campodorus caligatus (Gravenhorst,1829); Hypamblys albopictus (Gravenhorst,1829); Hyperbatus segmentator (Holmgren,1857); Otlophorus vepretorum (Gravenhorst,1829)
+Tenthredinidae-Pristiphora wesmaeli
+     Rhorus lapponicus (Roman,1909)
+Tenthredinidae-Profenusa
+     Lathrolestes profenusae Barron,1994
+Tenthredinidae-Profenusa alumna
+     Lathrolestes luteolator (Gravenhorst,1829); Lathrolestes platynus (Davis,1897)
+Tenthredinidae-Profenusa pygmaea
+     Lathrolestes pictilis (Holmgren,1857); Lathrolestes ungularis (Thomson,1883)
+Tenthredinidae-Profenusa thomsoni
+     Lathrolestes luteolator (Gravenhorst,1829); Lathrolestes soperi Reshchikov,2010
+Tenthredinidae-Profenusa thomsoni (Betula)
+     Lathrolestes luteolator (Gravenhorst,1829)
+Tenthredinidae-Profenusa thomsoni (Betula papyrifera)
+     Lathrolestes thomsoni Reshchikov,2010
+Tenthredinidae-Rhadinoceraea micans
+     Lathrolestes tripunctor (Thunberg,1822)
+Tenthredinidae-Rhadinoceraea nodicornis
+     Alexeter hypargyrici (Hinz,1996); Lethades schaffneri (Hinz,1996)
+Tenthredinidae-Rhogogaster chlorosoma
+     Alexeter nebulator (Thunberg,1822); Euryproctus nemoralis (Geoffroy,1785); Mesoleptidea cingulata (Gravenhorst,1829); Sympherta foveolator (Holmgren,1856); Sympherta tenthredinarum Horstmann,1999
+Tenthredinidae-Rhogogaster punctulata
+     Alexeter multicolor (Gravenhorst,1829); Alexeter nebulator (Thunberg,1822); Sympherta foveolator (Holmgren,1856); Sympherta obligator (Thunberg,1822)
+Tenthredinidae-Rhogogaster viridis
+     Alexeter clavator (Müller,1776); Alexeter nebulator (Thunberg,1822); Euryproctus annulatus (Gravenhorst,1829); Euryproctus nemoralis (Geoffroy,1785); Mesoleptidea cingulata (Gravenhorst,1829); Sympherta foveolator (Holmgren,1856)
+Tenthredinidae-Scolioneura betuleti
+     Lathiponus semiluctuosus (Vollenhoven,1878); Lathrolestes macropygus (Holmgren,1857); Lathrolestes morator Aubert,1984; Lathrolestes verticalis (Brischke,1871); Phobetes nigriceps (Gravenhorst,1829)
+Tenthredinidae-Scolioneura betuleti (Betula verrucosa)
+     Lathrolestes macropygus (Holmgren,1857)
+Tenthredinidae-Selandria annulipes
+     Lathrolestes luteolator (Gravenhorst,1829)
+Tenthredinidae-Selandria hyalina
+     Rhorus palustris (Holmgren,1857)
+Tenthredinidae-Selandria melanosterna
+     Phobetes atomator (Müller,1776)
+Tenthredinidae-Selandria serva
+     Euryproctus geniculosus (Gravenhorst,1829); Mesoleius pyriformis (Ratzeburg,1852); Phobetes atomator (Müller,1776)
+Tenthredinidae-Siobla sturmii
+     Euryproctus annulatus (Gravenhorst,1829); Mesoleptidea prosoleuca (Gravenhorst,1820)
+Tenthredinidae-Stauronematus compressicornis
+     Mesoleius cognatus Brischke,1871; Rhorus exstirpatorius (Gravenhorst,1829)
+Tenthredinidae-Strongylogaster
+     Alexeter niger (Gravenhorst,1829)
+Tenthredinidae-Strongylogaster lineata
+     Alexeter niger (Gravenhorst,1829)
+Tenthredinidae-Strongylogaster macula
+     Syntactus varius (Holmgren,1858)
+Tenthredinidae-Strongylogaster mixta
+     Alexeter multicolor (Gravenhorst,1829); Alexeter niger (Gravenhorst,1829)
+Tenthredinidae-Strongylogaster multifasciata
+     Alexeter niger (Gravenhorst,1829)
+Tenthredinidae-Strongylogaster xanthocera
+     Alexeter niger (Gravenhorst,1829)
+Tenthredinidae-Taxonus agrorum
+     Priopoda xanthopsana (Gravenhorst,1829)
+Tenthredinidae-Tenthredo acerrima
+     Sympherta tenthredinarum Horstmann,1999
+Tenthredinidae-Tenthredo amoena
+     Rhorus exstirpatorius (Gravenhorst,1829); Sympherta tenthredinarum Horstmann,1999
+Tenthredinidae-Tenthredo arcuata
+     Lagarotis debitor (Thunberg,1822); Lagarotis semicaligata (Gravenhorst,1820)
+Tenthredinidae-Tenthredo bipunctula
+     Euryproctus nemoralis (Geoffroy,1785)
+Tenthredinidae-Tenthredo campestris
+     Xenoschesis fulvipes (Gravenhorst,1829)
+Tenthredinidae-Tenthredo fasciata
+     Lagarotis debitor (Thunberg,1822)
+Tenthredinidae-Tenthredo ferruginea
+     Mesoleptidea prosoleuca (Gravenhorst,1820)
+Tenthredinidae-Tenthredo livida
+     Mesoleptidea stalii (Holmgren,1858); Sympherta ullrichi (Tschek,1869)
+Tenthredinidae-Tenthredo mandibularis
+     Mesoleptidea stalii (Holmgren,1858)
+Tenthredinidae-Tenthredo marginella
+     Euryproctus nemoralis (Geoffroy,1785)
+Tenthredinidae-Tenthredo mesomela
+     Euryproctus ratzeburgi (Gorski,1852)
+Tenthredinidae-Tenthredo mioceras
+     Mesoleptidea stalii (Holmgren,1858)
+Tenthredinidae-Tenthredo notha
+     Scopesis bicolor (Gravenhorst,1829)
+Tenthredinidae-Tenthredo rossii
+     Sympherta tenthredinarum Horstmann,1999
+Tenthredinidae-Tenthredo rubricoxis
+     Absyrtus vicinator (Thunberg,1822); Rhorus chrysopus (Gmelin,1790); Sympherta montana (Gravenhorst,1829)
+Tenthredinidae-Tenthredo schaefferi perkinsi
+     Sympherta tenthredinarum Horstmann,1999
+Tenthredinidae-Tenthredo scrophulariae
+     Mesoleptidea prosoleuca (Gravenhorst,1820)
+Tenthredinidae-Tenthredo temula
+     Perilissus rufoniger (Gravenhorst,1820)
+Tenthredinidae-Tenthredopsis excisa
+     Alexeter multicolor (Gravenhorst,1829); Pion fortipes (Gravenhorst,1829)
+Tenthredinidae-Tenthredopsis litterata
+     Pion fortipes (Gravenhorst,1829)
+Tenthredinidae-Tenthredopsis nassata
+     Alexeter multicolor (Gravenhorst,1829); Pion nigripes Schiødte,1839
+Tenthredinidae-Tenthredopsis tarsata
+     Lamachus virgultorum (Gravenhorst,1829); Scopesis frontator (Thunberg,1822); Scopesis macropus (Thomson,1894)
+Tenthredinidae-Tenthredopsis tarsata (Brachypodium sylvaticum)
+     Scopesis tarsatae Horstmann,2006
+Tenthredinidae-Tomostethus multicinctus
+     Glyptorhaestus tomostethi (Cushman,1935); Lathrolestes tomostethi (Cushman,1935)
+Tenthredinidae-Tomostethus nigritus
+     Lathrolestes tripunctor (Thunberg,1822)
+Tenthredinidae-Trichiocampus populi
+     Metopheltes petiolaris Uchida,1932
+Tenthredinidae-Trichiocampus simplicicornis
+     Rhorus croesae Barron,1986
+Tenthredinidae-Trichiocampus ulmi
+     Campodorus viduus (Holmgren,1857); Rhinotorus leucostomus (Gravenhorst,1829)
+Tenthredinidae-Trichiocampus ulmi (Ulmus glabra)
+     Rhinotorus leucostomus (Gravenhorst,1829)
+Tenthredinidae-Trichiocampus viminalis
+     Campodorus caligatus (Gravenhorst,1829); Hypsantyx lituratoria (Linnaeus,1761); Mesoleius armillatorius (Gravenhorst,1807); Mesoleius aulicus (Gravenhorst,1829); Mesoleius intermedius (Gravenhorst,1829); Rhinotorus compactor (Thunberg,1822)
+Thaumetopoeidae-Thaumetopoea pityocampa
+     Xenoschesis fulvipes (Gravenhorst,1829)
+Tortricidae-Cydia pomonella
+     Perilissus spilonotus (Stephens,1835)
+Tortricidae-Cydia splendana
+     Mesoleptidea cingulata (Gravenhorst,1829)
+Tortricidae-Cydia strobilella
+     Perilissus pallidus (Gravenhorst,1829)
+Tortricidae-Epinotia nigricana
+     Mesoleptidea cingulata (Gravenhorst,1829)
+Tortricidae-Olethreutes exaeresima
+     Euryproctus curvator Davis,1897
+Tortricidae-Rhyacionia buoliana
+     Hypsantyx lituratoria (Linnaeus,1761)
+Tortricidae-Rhyacionia resinella
+     Mesoleius integrator (Müller,1776); Syntactus delusor (Linnaeus,1758)
+Vespidae-Dolichovespula maculata
+     Sympherta burra (Cresson,1868)
+Yponomeutidae-Yponomeuta padella
+     Alexeter multicolor (Gravenhorst,1829); Campodorus molestus (Holmgren,1857)

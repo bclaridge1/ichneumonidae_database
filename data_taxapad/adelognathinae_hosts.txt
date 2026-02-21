@@ -1,0 +1,89 @@
+Statistics/Adelognathinae/host
+Curculionidae-Taphrorychus bicolor
+     Adelognathus dorsalis (Gravenhorst,1829)
+Diprionidae-Diprion simile
+     Adelognathus marginellus Holmgren,1857
+Diprionidae-Gilpinia pallida
+     Adelognathus marginellus Holmgren,1857
+Diprionidae-Gilpinia socia
+     Adelognathus marginellus Holmgren,1857
+Diprionidae-Macrodiprion nemoralis
+     Adelognathus marginellus Holmgren,1857
+Diprionidae-Microdiprion pallipes
+     Adelognathus tetratinctorius (Thunberg,1822)
+Diprionidae-Neodiprion sertifer
+     Adelognathus marginellus Holmgren,1857
+Diprionidae-Neodiprion tsugae
+     Adelognathus dorsalis (Gravenhorst,1829)
+Pamphiliidae-Pamphilius betulae
+     Adelognathus nigrifrons Holmgren,1857
+Tenthredinidae-Apethymus filiformis
+     Adelognathus pallipes (Gravenhorst,1829)
+Tenthredinidae-Macremphytus testaceus
+     Adelognathus pallipes (Gravenhorst,1829)
+Tenthredinidae-Mesoneura opaca
+     Adelognathus tenthredinarum (Giraud,1872)
+Tenthredinidae-Nematus leucotrochus (Ribes uva-crispa)
+     Adelognathus leucotrochi Shaw & Wahl,2014
+Tenthredinidae-Nematus pallipes
+     Adelognathus marginellus Holmgren,1857
+Tenthredinidae-Periclista melanocephala
+     Adelognathus tenthredinarum (Giraud,1872)
+Tenthredinidae-Phyllocolpa
+     Adelognathus pusillus Holmgren,1857; Adelognathus trochanteratus Kasparyan,1986
+Tenthredinidae-Phyllocolpa (Salix)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Phyllocolpa alienata (Salix aurita)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa erythropyga (Salix aurita)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa leucapsis (Salix cinerea)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa leucosticta (Salix caprea)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa plicadaphnoides (Salix daphnoides)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa polita (Salix purpurea)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa prussica (Salix cinerea)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Phyllocolpa spirappendiculata (Salix appendiculata)
+     Adelognathus pusillus Holmgren,1857
+Tenthredinidae-Platycampus luridiventris
+     Adelognathus difformis Holmgren,1857
+Tenthredinidae-Pontania
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania arcticornis
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania crassipes
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania crassipes (Salix herbacea)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania glabrifrons (Salix lanata)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania lapponica
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania lapponica (Salix lapponum)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania nivalis
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania nivalis (Salix glauca)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania nudipectus (Salix phylicifolia)
+     Adelognathus trochanteratus Kasparyan,1986
+Tenthredinidae-Pontania pustulator
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania samolad
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania samolad (Salix lapponum)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania viminalis
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pontania viminalis (Salix myrsinifolia)
+     Adelognathus cubiceps Roman,1925
+Tenthredinidae-Pristiphora appendiculata
+     Adelognathus chrysopygus (Gravenhorst,1829)
+Tenthredinidae-Pristiphora appendiculata (Ribes uva-crispa)
+     Adelognathus chrysopygus (Gravenhorst,1829)
+Tenthredinidae-Pristiphora fulvipes
+     Adelognathus dorsalis (Gravenhorst,1829)

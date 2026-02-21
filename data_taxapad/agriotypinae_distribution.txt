@@ -1,0 +1,81 @@
+Statistics/Agriotypinae/country
+Austria
+     Agriotypus armatus Curtis,1832
+Belgium
+     Agriotypus armatus Curtis,1832
+China
+     Agriotypus changbaishanus Chao,1981; Agriotypus jilinensis Chao,1981; Agriotypus lui Chao,1986; Agriotypus maculiceps Chao,1992; Agriotypus succinctus (Chao,1992); Agriotypus tangi Chao,1992; Agriotypus townesi Chiu,1986; Agriotypus zhejiangensis He & Chen,1997; Agriotypus zhengi He & Chen,1991
+China-Fujian
+     Agriotypus lui Chao,1986; Agriotypus tangi Chao,1992
+China-Guizhou
+     Agriotypus maculiceps Chao,1992
+China-Hubei
+     Agriotypus zhengi He & Chen,1991
+China-Jilin
+     Agriotypus changbaishanus Chao,1981; Agriotypus jilinensis Chao,1981
+China-Liaoning
+     Agriotypus changbaishanus Chao,1981; Agriotypus succinctus (Chao,1992)
+China-Taiwan
+     Agriotypus townesi Chiu,1986
+China-Zhejiang
+     Agriotypus zhejiangensis He & Chen,1997
+Czech Republic
+     Agriotypus armatus Curtis,1832
+Czechoslovakia
+     Agriotypus armatus Curtis,1832
+Denmark
+     Agriotypus armatus Curtis,1832
+Finland
+     Agriotypus armatus Curtis,1832
+France
+     Agriotypus armatus Curtis,1832
+France-main
+     Agriotypus armatus Curtis,1832
+Germany
+     Agriotypus armatus Curtis,1832
+India
+     Agriotypus himalensis Mason,1971
+Italy (country)
+     Agriotypus armatus Curtis,1832
+Italy-main
+     Agriotypus armatus Curtis,1832
+Japan
+     Agriotypus armatus Curtis,1832; Agriotypus gracilis Waterston,1930; Agriotypus silvestris Konishi & Aoyagi,1994
+Japan-main
+     Agriotypus armatus Curtis,1832; Agriotypus gracilis Waterston,1930; Agriotypus silvestris Konishi & Aoyagi,1994
+Korea
+     Agriotypus armatus Curtis,1832
+Myanmar
+     Agriotypus kambaitensis Gupta & Chandra,1975
+Norway
+     Agriotypus armatus Curtis,1832
+Norway-main
+     Agriotypus armatus Curtis,1832
+Poland
+     Agriotypus armatus Curtis,1832
+Romania
+     Agriotypus armatus Curtis,1832
+Russia
+     Agriotypus armatus Curtis,1832; Agriotypus changbaishanus Chao,1981; Agriotypus silvestris Konishi & Aoyagi,1994
+Russia-Moscow Oblast
+     Agriotypus armatus Curtis,1832
+Russia-Primor'ye Kray
+     Agriotypus changbaishanus Chao,1981; Agriotypus silvestris Konishi & Aoyagi,1994
+Spain
+     Agriotypus armatus Curtis,1832
+Spain-main
+     Agriotypus armatus Curtis,1832
+Sweden
+     Agriotypus armatus Curtis,1832
+Switzerland
+     Agriotypus armatus Curtis,1832
+Turkey
+     Agriotypus armatus Curtis,1832
+United Kingdom
+     Agriotypus armatus Curtis,1832
+Vietnam
+     Agriotypus chaoi Bennett,2001; Agriotypus masneri Bennett,2001
+Yugoslavia
+     Agriotypus armatus Curtis,1832
+Yugoslavia-Serbia
+     Agriotypus armatus Curtis,1832

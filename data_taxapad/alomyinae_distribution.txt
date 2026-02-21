@@ -1,0 +1,121 @@
+Statistics/Alomyinae/country
+Austria
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Azerbaijan
+     Alomya telenga Abdinbekova,1961
+Belarus
+     Alomya punctalata (Schellenberg,1802)
+Belgium
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Brazil
+     Liaodontus maxfischeri Diller,1994; Wahliodontus wensaueri Schönitzer,1999
+Brazil-main
+     Liaodontus maxfischeri Diller,1994; Wahliodontus wensaueri Schönitzer,1999
+Bulgaria
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802)
+China
+     Alomya cheni He & Chen,1990; Megalomya emeishanensis He,1991; Megalomya hepialivora He,1991; Megalomya longiabdominalis Uchida,1940; Megalomya townesi He,1991
+China-Guangdong
+     Megalomya longiabdominalis Uchida,1940
+China-Guizhou
+     Megalomya emeishanensis He,1991
+China-Henan
+     Megalomya townesi He,1991
+China-Hong Kong
+     Megalomya longiabdominalis Uchida,1940
+China-Hunan
+     Megalomya hepialivora He,1991
+China-Jiangxi
+     Megalomya townesi He,1991
+China-Sichuan
+     Megalomya emeishanensis He,1991
+China-Yunnan
+     Alomya cheni He & Chen,1990
+China-Zhejiang
+     Megalomya hepialivora He,1991; Megalomya townesi He,1991
+Costa Rica
+     Hintelmannia elisabethae Diller & Schönitzer,1997; Maxodontus costaricator Diller,1994; Wahliodontus melzeri Schönitzer,1999; Wahliodontus nichoator Diller,1999
+Croatia
+     Alomya debellator (Fabricius,1775)
+Czech Republic
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya semiflava Stephens,1835
+Czechoslovakia
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Denmark
+     Alomya debellator (Fabricius,1775)
+Ecuador
+     Maxodontus ecuadorator Diller,1994; Wahliodontus wensaueri Schönitzer,1999
+Finland
+     Alomya debellator (Fabricius,1775); Alomya pygmaea Heinrich,1949; Alomya semiflava Stephens,1835
+France
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+France-main
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Georgia
+     Alomya debellator (Fabricius,1775)
+Germany
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya pygmaea Heinrich,1949; Alomya semiflava Stephens,1835
+Greece
+     Alomya punctalata (Schellenberg,1802)
+Greece-main
+     Alomya punctalata (Schellenberg,1802)
+Hungary
+     Alomya debellator (Fabricius,1775)
+Indonesia
+     Dessartodontus rufigaster (Tosquinet,1903)
+Indonesia-Java
+     Dessartodontus rufigaster (Tosquinet,1903)
+Ireland
+     Alomya debellator (Fabricius,1775)
+Italy (country)
+     Alomya debellator (Fabricius,1775)
+Italy-main
+     Alomya debellator (Fabricius,1775)
+Italy-Sicily
+     Alomya debellator (Fabricius,1775)
+Japan
+     Alomya japonica Uchida,1929
+Japan-main
+     Alomya japonica Uchida,1929
+Latvia
+     Alomya debellator (Fabricius,1775)
+Lithuania
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Luxembourg
+     Alomya debellator (Fabricius,1775)
+Mexico
+     Hintelmannia elisabethae Diller & Schönitzer,1997; Wahliodontus melzeri Schönitzer,1999
+Nepal
+     Dicaelodontus haesitator Diller,1994
+Netherlands
+     Alomya debellator (Fabricius,1775)
+Norway
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya pygmaea Heinrich,1949
+Norway-main
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya pygmaea Heinrich,1949
+Paraguay
+     Liaodontus maxfischeri Diller,1994
+Poland
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya pygmaea Heinrich,1949; Alomya semiflava Stephens,1835
+Romania
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Russia
+     Alomya debellator (Fabricius,1775)
+Russia-Sankt Petersburg
+     Alomya debellator (Fabricius,1775)
+Russia-Tambov Oblast
+     Alomya debellator (Fabricius,1775)
+Spain
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya pygmaea Heinrich,1949
+Spain-main
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya pygmaea Heinrich,1949
+Sweden
+     Alomya debellator (Fabricius,1775)
+Switzerland
+     Alomya debellator (Fabricius,1775); Alomya punctalata (Schellenberg,1802); Alomya semiflava Stephens,1835
+Turkey
+     Alomya debellator (Fabricius,1775)
+United Kingdom
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Venezuela
+     Wahliodontus wensaueri Schönitzer,1999

@@ -1,0 +1,2831 @@
+Statistics/Ichneumoninae/host
+Agonoxenidae-Spuleria flavicaput (Crataegus)
+     Nematomicrus tenellus Wesmael,1845
+Alucitidae-Alucita grammodactyla
+     Heterischnus truncator (Fabricius,1798)
+Arctiidae-Apantesis
+     Ichneumon lewisii Cresson,1864
+Arctiidae-Arctia
+     Cratichneumon unifasciatorius (Say,1825); Ichneumon lewisii Cresson,1864
+Arctiidae-Arctia angelicae
+     Triptognathus uniguttatus (Gravenhorst,1829)
+Arctiidae-Arctia caja
+     Amblyjoppa proteus (Christ,1791); Coelichneumon dubius (Tischbein,1876); Dirophanes callopus (Wesmael,1845); Ichneumon primatorius Forster,1771; Syspasis lineator (Fabricius,1781)
+Arctiidae-Arctia festiva
+     Thyrateles camelinus (Wesmael,1845)
+Arctiidae-Atolmis rubricollis
+     Coelichneumon sinister (Wesmael,1848); Cratichneumon rufifrons (Gravenhorst,1829); Cratichneumon sicarius (Gravenhorst,1829); Cratichneumon viator (Scopoli,1763); Diphyus palliatorius (Gravenhorst,1829); Eurylabus torvus Wesmael,1845
+Arctiidae-Callimorpha dominula
+     Amblyjoppa fuscipennis (Wesmael,1845); Ichneumon erythromerus Wesmael,1857; Ichneumon insidiosus Wesmael,1845; Ichneumon languidus Wesmael,1845; Protichneumon similatorius (Fabricius,1798)
+Arctiidae-Chelis simplonica
+     Ichneumon vafer Tischbein,1876
+Arctiidae-Crambidia casta
+     Ichneumon maius Cresson,1867
+Arctiidae-Eilema
+     Ichneumon minutorius Desvignes,1856
+Arctiidae-Eilema bicolor
+     Ichneumon lacrymans Provancher,1875; Ichneumon maius Cresson,1867; Syspasis tauma (Heinrich,1951)
+Arctiidae-Eilema depressum
+     Diphyus raptorius (Linnaeus,1758)
+Arctiidae-Eilema griseola
+     Cratichneumon rufifrons (Gravenhorst,1829)
+Arctiidae-Eilema punctifascia
+     Rhadinodonta bella Heinrich,1968
+Arctiidae-Estigmene acraea
+     Virgichneumon subcyaneus (Cresson,1864)
+Arctiidae-Halysidota caryae
+     Cratichneumon unifasciatorius (Say,1825)
+Arctiidae-Halysidota tessellaris
+     Cratichneumon unifasciatorius (Say,1825)
+Arctiidae-Holarctia cervina
+     Ichneumon occidentis Hilpert,1992
+Arctiidae-Hypercompe deflorata
+     Coelichneumon orpheus (Cresson,1864); Protopelmus atrocaeruleus (Cresson,1868)
+Arctiidae-Hypercompe muzina
+     Protopelmus atrocaeruleus (Cresson,1868)
+Arctiidae-Hypercompe scribonia
+     Coelichneumon orpheus (Cresson,1864); Protopelmus atrocaeruleus (Cresson,1868)
+Arctiidae-Hyphantria cunea
+     Barichneumon tosaensis (Uchida,1935); Coelichneumon navus (Say,1835); Cratichneumon culex (Müller,1776); Cratichneumon doliturus (Smith,1874); Cratichneumon luteiventris (Gravenhorst,1820); Cratichneumon viator (Scopoli,1763); Hepiopelmus variegatorius (Panzer,1800); Heterischnus truncator (Fabricius,1798); Ichneumon deliratorius Linnaeus,1758; Thyrateles procax (Cresson,1877); Virgichneumon dumeticola (Gravenhorst,1829); Virgichneumon subcyaneus (Cresson,1864); Vulgichneumon brevicinctor (Say,1825)
+Arctiidae-Hyphantria cunea (Corylus avellana)
+     Virgichneumon albilineatus (Gravenhorst,1820); Virgichneumon dumeticola (Gravenhorst,1829)
+Arctiidae-Lithosia quadra
+     Lymantrichneumon disparis (Poda,1761); Syspasis albiguttata (Gravenhorst,1820); Virgichneumon dumeticola (Gravenhorst,1829)
+Arctiidae-Lophocampa argentata
+     Cratichneumon unifasciatorius (Say,1825)
+Arctiidae-Parasemia plantaginis
+     Ichneumon formosus Gravenhorst,1829; Ichneumon insidiosus Wesmael,1845; Ichneumon vafer Tischbein,1876
+Arctiidae-Phragmatobia fuliginosa
+     Coelichneumon dubius (Tischbein,1876); Diphyus salicatorius (Gravenhorst,1820); Ichneumon erythromerus Wesmael,1857; Ichneumon formosus Gravenhorst,1829; Ichneumon haglundi Holmgren,1864; Ichneumon insidiosus Wesmael,1845; Probolus culpatorius (Linnaeus,1758); Rictichneumon pachymerus (Hartig,1838); Thyrateles haereticus (Wesmael,1854); Triptognathus uniguttatus (Gravenhorst,1829)
+Arctiidae-Platyprepia virginalis
+     Ichneumon Linnaeus,1758
+Arctiidae-Pyrrharctia isabella
+     Coelichneumon eximius (Stephens,1835); Cratichneumon signatipes (Cresson,1867); Gnamptopelta obsidianator (Brullé,1846); Ichneumon centrator Say,1825; Tmetogaster nubilipennis (Haldeman,1846)
+Arctiidae-Setina
+     Ichneumon berninae (Habermehl,1916)
+Arctiidae-Setina aurita
+     Ichneumon berninae (Habermehl,1916); Probolus culpatorius (Linnaeus,1758); Stenichneumon culpator (Schrank,1802)
+Arctiidae-Setina irrorella
+     Ichneumon berninae (Habermehl,1916)
+Arctiidae-Setina ramosa
+     Diphyus luctatorius (Linnaeus,1758); Probolus culpatorius (Linnaeus,1758)
+Arctiidae-Spilosoma
+     Virgichneumon albilineatus (Gravenhorst,1820)
+Arctiidae-Spilosoma lubricipedum
+     Hepiopelmus melanogaster (Gmelin,1790); Ichneumon sarcitorius Linnaeus,1758; Spilichneumon spilosomae (Mocsáry,1886); Triptognathus uniguttatus (Gravenhorst,1829); Virgichneumon monostagon (Gravenhorst,1820)
+Arctiidae-Spilosoma virginicum
+     Cratichneumon signatipes (Cresson,1867); Cratichneumon unifasciatorius (Say,1825); Virgichneumon subcyaneus (Cresson,1864)
+Arctiidae-Thumatha senex
+     Vulgichneumon suavis (Gravenhorst,1820)
+Arctiidae-Utetheisa jacobaeae
+     Cratichneumon albifrons (Stephens,1835); Virgichneumon maculicauda (Perkins,1953); Virgichneumon subcyaneus (Cresson,1864); Vulgichneumon saturatorius (Linnaeus,1758)
+Argidae-Arge rustica
+     Dirophanes regenerator (Fabricius,1804)
+Argyresthiidae-Argyresthia bergiella
+     Centeterus rubiginosus (Gmelin,1790)
+Argyresthiidae-Argyresthia bonnetella
+     Hemichneumon subdolus Wesmael,1857
+Argyresthiidae-Argyresthia conjugella
+     Cyclolabus axillatorius (Thunberg,1822)
+Argyresthiidae-Argyresthia goedartella
+     Tycherus suspicax (Wesmael,1845)
+Argyresthiidae-Argyresthia laricella
+     Phaeogenes laricellae Mason,1961
+Bombycidae-Theophila mandarina
+     Syspasis lineator (Fabricius,1781)
+Brachodidae-Procerata africana
+     Dentichasmias busseolae Heinrich,1968
+Cecidomyiidae-Rabdophaga rosaria
+     Aethecerus discolor Wesmael,1845
+Cerambycidae-Agapanthia cardui
+     Diphyus mercatorius (Fabricius,1793)
+Cerambycidae-Arhopalus rusticus
+     Chasmias motatorius (Fabricius,1775)
+Cerambycidae-Necydalis ulmi
+     Ichneumon molorchi Oculus,1881
+Cerambycidae-Pogonocherus fasciculatus
+     Ichneumon extricator Villers,1789
+Cerambycidae-Prionus coriarius
+     Protichneumon pisorius (Linnaeus,1758)
+Cerambycidae-Saperda populnea
+     Coelichneumon impressor (Zetterstedt,1838); Diadromus subtilicornis (Gravenhorst,1829); Tycherus suspicax (Wesmael,1845); Virgichneumon monostagon (Gravenhorst,1820)
+Cerambycidae-Semanotus ligneus
+     Barichneumon peregrinator (Linnaeus,1758)
+Choreutidae-Choreutis nemorana
+     Aethecerus rugifrons Holmgren,1890
+Choreutidae-Choreutis pariana
+     Aethecerus parianae Uchida,1924; Diadromus japonicus (Ashmead,1906); Oiorhinus pallipalpis Wesmael,1845
+Choreutidae-Choreutis pariana (Malus domestica)
+     Oiorhinus pallipalpis Wesmael,1845
+Choreutidae-Prochoreutis myllerana
+     Oiorhinus pallipalpis Wesmael,1845
+Choreutidae-Tebenna bjerkandrella
+     Aethecerus placidus Wesmael,1845; Oiorhinus pallipalpis Wesmael,1845
+Choreutidae-Tebenna bjerkandrella (Cirsium)
+     Tycherus vafer (Wesmael,1845)
+Choreutidae-Tebenna micalis
+     Oiorhinus pallipalpis Wesmael,1845
+Choreutidae-Tebenna micalis (Arctium lappa)
+     Tycherus vafer (Wesmael,1845)
+Choreutidae-Tebenna micalis (Pulicaria dysenterica)
+     Tycherus vafer (Wesmael,1845)
+Chrysomelidae-Melasoma cuprea
+     Herpestomus nasutus Wesmael,1845
+Chrysopidae-Ceraeochrysa
+     Lusius Tosquinet,1903
+Cimbicidae-Cimbex humeralis
+     Protichneumon fusorius (Linnaeus,1761)
+Cimbicidae-Trichiosoma betuleti
+     Amblyjoppa proteus (Christ,1791); Coelichneumon impressor (Zetterstedt,1838); Eutanyacra crispatoria (Linnaeus,1758)
+Coleophoridae-Coleophora
+     Dicaelotus longulator Aubert,1983
+Coleophoridae-Coleophora conspicuella
+     Dirophanes callopus (Wesmael,1845)
+Coleophoridae-Coleophora galbulipennella
+     Diaschisaspis campoplegoides Holmgren,1890
+Coleophoridae-Coleophora pennella
+     Hemichneumon subdolus Wesmael,1857
+Coleophoridae-Coleophora pruniella
+     Diphyus comes (Cresson,1864); Ichneumon annulatorius Fabricius,1775; Spilichneumon inconstans (Cresson,1864)
+Coleophoridae-Coleophora pruniella (Malus domestica)
+     Diphyus comes (Cresson,1864); Ichneumon annulatorius Fabricius,1775; Spilichneumon inconstans (Cresson,1864)
+Coleophoridae-Coleophora salinella
+     Dicaelotus pumilus (Gravenhorst,1829)
+Coleophoridae-Coleophora valesianella
+     Heterischnus nigrinus (Giraud,1872)
+Cosmopterigidae-Walshia amorphella
+     Cornuprocerus walshiae (Ashmead,1896)
+Cosmopterigidae-Walshia amorphella (Amorpha fruticosa)
+     Cornuprocerus walshiae (Ashmead,1896)
+Cossidae-Cossus
+     Ichneumon devinctor Say,1825
+Cossidae-Cossus cossus
+     Dicaelotus pusillator (Gravenhorst,1807)
+Cossidae-Prionoxystus robiniae
+     Ichneumon devinctor Say,1825
+Cossidae-Zeuzera pyrina
+     Ichneumon sarcitorius Linnaeus,1758
+Ctenuchidae-Cisseps fulvicollis
+     Vulgichneumon brevicinctor (Say,1825)
+Ctenuchidae-Ctenucha virginica
+     Ichneumon canadensis Cresson,1867
+Curculionidae-Cryptorhynchus lapathi
+     Baranisobas ridibundus (Gravenhorst,1829)
+Curculionidae-Curculio pistaciperda
+     Protichneumon pisorius (Linnaeus,1758)
+Curculionidae-Dendroctonus micans
+     Tycherus osculator (Thunberg,1822)
+Curculionidae-Ips cembrae
+     Centeterus ipsivorus Uchida,1956; Heterischnus ipse (Uchida,1956)
+Curculionidae-Lixus elegantulus
+     Barichneumon bilunulatus (Gravenhorst,1829)
+Curculionidae-Scolytus rugulosus
+     Baranisobas ridibundus (Gravenhorst,1829)
+Curculionidae-Scolytus rugulosus (Prunus domestica)
+     Ichneumon nanus Ratzeburg,1848
+Curculionidae-Scolytus scotylus
+     Ichneumon nanus Ratzeburg,1848; Tycherus osculator (Thunberg,1822)
+Curculionidae-Scolytus scotylus (Ulmus campestris)
+     Ichneumon nanus Ratzeburg,1848
+Cynipidae-Diplolepis rosae
+     Centeterus rubiginosus (Gmelin,1790)
+Depressariidae-Agonopterix heracliana
+     Barichneumon heracliana (Bridgman,1884); Barichneumon peregrinator (Linnaeus,1758); Cratichneumon coruscator (Linnaeus,1758); Vulgichneumon suavis (Gravenhorst,1820)
+Depressariidae-Agonopterix heracliana (Heracleum sphondylium)
+     Barichneumon peregrinator (Linnaeus,1758)
+Depressariidae-Agonopterix nervosa
+     Dicaelotus pumilus (Gravenhorst,1829); Linycus exhortator (Fabricius,1787); Phaeogenes melanogonos (Gmelin,1790); Tycherus stipator (Wesmael,1855)
+Depressariidae-Agonopterix umbellana
+     Crytea sanguinator (Rossi,1794)
+Depressariidae-Depressaria daucella
+     Dicaelotus resplendens Holmgren,1890
+Depressariidae-Depressaria daucella (Daucus carota)
+     Tycherus stipator (Wesmael,1855)
+Depressariidae-Depressaria daucella (Oenanthe)
+     Dicaelotus inflexus Thomson,1891
+Depressariidae-Depressaria daucella (Oenanthe crocata)
+     Tycherus stipator (Wesmael,1855)
+Depressariidae-Depressaria depressana
+     Aethecerus nitidus Wesmael,1845
+Depressariidae-Depressaria depressella
+     Aethecerus nitidus Wesmael,1845
+Depressariidae-Depressaria emeritella
+     Platylabus rufus Wesmael,1845
+Depressariidae-Depressaria pastinacella (Heracleum sphondylium)
+     Tycherus stipator (Wesmael,1855)
+Depressariidae-Depressaria ultimella
+     Dicaelotus pumilus (Gravenhorst,1829); Tycherus stipator (Wesmael,1855); Vulgichneumon suavis (Gravenhorst,1820)
+Depressariidae-Depressaria ultimella (Apium nodiflorum)
+     Dicaelotus pumilus (Gravenhorst,1829); Tycherus stipator (Wesmael,1855)
+Dilobidae-Diloba caeruleocephala
+     Coelichneumon comitator (Linnaeus,1758); Ichneumon sarcitorius Linnaeus,1758; Ichneumon vaginatorius Ratzeburg,1848
+Diprionidae-Diprion pini
+     Cratichneumon versator (Thunberg,1822); Cratichneumon viator (Scopoli,1763); Dirophanes invisor (Thunberg,1822)
+Diprionidae-Gilpinia polytoma
+     Cratichneumon sicarius (Gravenhorst,1829); Dirophanes callopus (Wesmael,1845); Ichneumon deliratorius Linnaeus,1758; Rhadinodonta flaviger (Wesmael,1845)
+Diprionidae-Neodiprion abietis
+     Colpognathus helvus (Cresson,1867); Rubicundiella perturbatrix Heinrich,1962
+Diprionidae-Neodiprion tsugae
+     Dirophanes hariolus (Cresson,1867); Phaeogenes arcticus Cushman,1920
+Drepanidae-Drepana curvatula
+     Platylabus tenuicornis (Gravenhorst,1829)
+Drepanidae-Drepana falcataria
+     Gareila tenebrosa (Wesmael,1845); Ichneumon melanobatus Gravenhorst,1829; Platylabus histrio Wesmael,1855; Platylabus tenuicornis (Gravenhorst,1829)
+Drepanidae-Watsonalla cultraria
+     Platylabus histrio Wesmael,1855
+Elachistidae-Elachista
+     Tycherus macilentus (Wesmael,1845)
+Elachistidae-Elachista humilis
+     Epitomus infuscatus (Gravenhorst,1829)
+Elachistidae-Elachista humilis (Deschampsia cespitosa)
+     Epitomus proximus Perkins,1953
+Elachistidae-Elachista poae
+     Dilleritomus filiformis (Strobl,1901)
+Endromidae-Endromis versicolora
+     Callajoppa cirrogaster (Schrank,1781)
+Ethmiidae-Ethmia bipunctella
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Eumenidae-Eumenes pomiformis
+     Cyclolabus axillatorius (Thunberg,1822)
+Gelechiidae-Anacampsis timidella
+     Aethecerus pallicoxa Thomson,1891
+Gelechiidae-Anarsia lineatella
+     Aethecerus discolor Wesmael,1845; Dirophanes regenerator (Fabricius,1804)
+Gelechiidae-Aroga websteri
+     Phaeogenes arogae Gittens & Henry,1966
+Gelechiidae-Athrips mouffetella (Lonicera)
+     Dirophanes regenerator (Fabricius,1804)
+Gelechiidae-Bryotropha politella (Rhytidiadelphus squarrosus)
+     Dicaelotus rufoniger Berthoumieu,1897
+Gelechiidae-Coleotechnites milleri
+     Aethecerus pinifolii Mason,1960
+Gelechiidae-Coleotechnites piceaella
+     Phaeogenes epinotiae Cushman,1935
+Gelechiidae-Coleotechnites starki
+     Aethecerus pinifolii Mason,1960
+Gelechiidae-Coleotechnites starki (Pinus contorta latifolia)
+     Aethecerus pinifolii Mason,1960
+Gelechiidae-Exoteleia dodecella
+     Aethecerus discolor Wesmael,1845; Dicaelotus parvulus (Gravenhorst,1829); Tycherus dodecellae Ranin,1983
+Gelechiidae-Gelechia sororealella (Typha)
+     Aethecerus dispar Wesmael,1845
+Gelechiidae-Gelechia turpella
+     Barichneumon sedulus (Gravenhorst,1820)
+Gelechiidae-Gnorimoschema gallaesolidaginis
+     Dicaelotus gelechiae (Ashmead,1890)
+Gelechiidae-Gnorimoschema gallaesolidaginis (Solidago)
+     Dicaelotus gelechiae (Ashmead,1890)
+Gelechiidae-Nothris verbascella (Verbascum densiflorum)
+     Tricholabus femoralis (Thomson,1894)
+Gelechiidae-Nothris verbascella (Verbascum sinuatum)
+     Tricholabus femoralis (Thomson,1894)
+Gelechiidae-Recurvaria leucatella
+     Ichneumon stilpnoides Ratzeburg,1852
+Gelechiidae-Sophronia humerella
+     Dicaelotus pumilus (Gravenhorst,1829)
+Gelechiidae-Teleiodes saltuum
+     Tycherus flavidens (Wesmael,1845); Tycherus modestus (Wesmael,1845)
+Geometridae-Abraxas grossulariata
+     Aoplus ochropis (Gmelin,1790); Coelichneumon bilineatus (Gmelin,1790); Coelichneumon comitator (Linnaeus,1758); Cratichneumon rufifrons (Gravenhorst,1829); Cratichneumon viator (Scopoli,1763); Ichneumon ligatorius Thunberg,1822; Ichneumon ochropus Gmelin,1790; Syspasis lineator (Fabricius,1781); Syspasis scutellator (Gravenhorst,1829); Virgichneumon albosignatus (Gravenhorst,1829)
+Geometridae-Abraxas pantaria
+     Cratichneumon culex (Müller,1776); Homotherus magus (Wesmael,1855)
+Geometridae-Abraxas pantaria (Fraxinus excelsior)
+     Cratichneumon culex (Müller,1776)
+Geometridae-Abraxas sylvata
+     Cratichneumon versator (Thunberg,1822); Cratichneumon viator (Scopoli,1763)
+Geometridae-Aethalura punctulata
+     Poecilostictus cothurnatus (Gravenhorst,1829)
+Geometridae-Agriopis aurantiaria
+     Cratichneumon culex (Müller,1776); Homotherus varipes (Gravenhorst,1829)
+Geometridae-Alsophila pometaria
+     Rictichneumon residuus (Say,1829)
+Geometridae-Angerona prunaria
+     Cratichneumon viator (Scopoli,1763)
+Geometridae-Anticlea badiata
+     Platylabus obator (Desvignes,1856); Platylabus odiosus Perkins,1953
+Geometridae-Anticlea derivata
+     Platylabus iridipennis (Gravenhorst,1829); Platylabus odiosus Perkins,1953
+Geometridae-Aplocera plagiata
+     Diphyus quadripunctorius (Müller,1776)
+Geometridae-Archiearis parthenias
+     Eupalamus lacteator (Gravenhorst,1829)
+Geometridae-Ascotis reciprocaria
+     Afromelanichneumon transvaalensis (Cameron,1911)
+Geometridae-Aspitates ochrearia
+     Platylabus neglectus (Fonscolombe,1847)
+Geometridae-Biston betularia
+     Cratichneumon culex (Müller,1776); Cratichneumon viator (Scopoli,1763); Ctenichneumon castigator (Fabricius,1793); Diphyus ater (Wesmael,1855); Diphyus gradatorius (Thunberg,1822); Ichneumon gracilentus Wesmael,1845; Syspasis lineator (Fabricius,1781)
+Geometridae-Biston robustum
+     Protichneumon platycerus (Kriechbaumer,1895)
+Geometridae-Biston strataria
+     Cratichneumon flavifrons (Schrank,1781); Ichneumon mixtus Gmelin,1790
+Geometridae-Biston suppressaria
+     Cratichneumon Thomson,1893
+Geometridae-Bupalus piniarius
+     Achaius oratorius (Fabricius,1793); Anisopygus pseudonymus (Wesmael,1845); Aoplus rubricosus (Holmgren,1864); Aoplus ruficeps (Gravenhorst,1829); Apaeleticus vibicariae (Kriechbaumer,1888); Barichneumon albicaudatus (Fonscolombe,1847); Barichneumon bilunulatus (Gravenhorst,1829); Barichneumon peregrinator (Linnaeus,1758); Barichneumon praeceptor (Thunberg,1822); Coelichneumon comitator (Linnaeus,1758); Coelichneumon desinatorius (Thunberg,1822); Cratichneumon culex (Müller,1776); Cratichneumon dissimilis (Gravenhorst,1829); Cratichneumon flavifrons (Schrank,1781); Cratichneumon jocularis (Wesmael,1848); Cratichneumon sicarius (Gravenhorst,1829); Cratichneumon versator (Thunberg,1822); Cratichneumon viator (Scopoli,1763); Crypteffigies albilarvatus (Gravenhorst,1820); Hepiopelmus variegatorius (Panzer,1800); Homotherus locutor (Thunberg,1822); Ichneumon formosus Gravenhorst,1829; Ichneumon mixtus Gmelin,1790; Obtusodonta equitatoria (Panzer,1786); Platylabus daemon Wesmael,1845; Platylabus histrio Wesmael,1855; Platylabus nigrocyaneus (Gravenhorst,1829); Platylabus orbitalis (Gravenhorst,1829); Platylabus pallidens Wesmael,1853; Platylabus vibratorius (Thunberg,1822); Poecilostictus cothurnatus (Gravenhorst,1829); Rictichneumon pachymerus (Hartig,1838); Virgichneumon perversus (Kriechbaumer,1893); Vulgichneumon trifarius (Berthoumieu,1892)
+Geometridae-Cabera
+     Pristicerops infractorius (Linnaeus,1761)
+Geometridae-Cabera erythremaria
+     Pristicerops bakeri (Davis,1898)
+Geometridae-Cabera exanthemata
+     Platylabus iridipennis (Gravenhorst,1829); Platylabus vibratorius (Thunberg,1822); Pristicerops larvator (Gravenhorst,1829); Virgichneumon albosignatus (Gravenhorst,1829)
+Geometridae-Cabera pusaria
+     Cratichneumon versator (Thunberg,1822); Platylabus orbitalis (Gravenhorst,1829); Platylabus rufus Wesmael,1845
+Geometridae-Cabera tritiniaria
+     Hypomecus quadriannulatus (Gravenhorst,1829)
+Geometridae-Campaea perlata
+     Platylabus metallicus Bradley,1903
+Geometridae-Camptogramma bilineatum
+     Linycus exhortator (Fabricius,1787); Platylabus heteromallus (Berthoumieu,1910)
+Geometridae-Caripeta divisata
+     Platylabus clarus (Cresson,1867); Platylabus divisatae Heinrich,1962
+Geometridae-Caripeta piniata
+     Coelichneumon eximius (Stephens,1835)
+Geometridae-Catarhoe cuculata
+     Asthenolabus latiscapus (Thomson,1894); Asthenolabus vitratorius (Gravenhorst,1829); Platylabus neglectus (Fonscolombe,1847)
+Geometridae-Catarhoe rubidata
+     Asthenolabus vitratorius (Gravenhorst,1829); Platylabus odiosus Perkins,1953
+Geometridae-Chiasmia aesitimaria
+     Heterischnus gallicator (Aubert,1960)
+Geometridae-Chiasmia clathrata
+     Barichneumon derogator (Wesmael,1845); Vulgichneumon suavis (Gravenhorst,1820)
+Geometridae-Chlorissa viridata
+     Cyclolabus albicinctus Heinrich,1962
+Geometridae-Chloroclysta
+     Platylabus dolorosus (Gravenhorst,1829)
+Geometridae-Chloroclysta siterata
+     Platylabus dolorosus (Gravenhorst,1829)
+Geometridae-Cidaria fulvata
+     Ichneumon pictus Gmelin,1790
+Geometridae-Cladara limitata nigroangulata
+     Cyclolabus gracilicornis (Provancher,1886)
+Geometridae-Cleora cinctaria
+     Poecilostictus cothurnatus (Gravenhorst,1829)
+Geometridae-Coryphista meadii
+     Cratichneumon signatipes (Cresson,1867); Melanichneumon leviculus (Cresson,1877); Platylabus polymelas Heinrich,1962
+Geometridae-Crocallis elinguaria
+     Ichneumon tuberculipes Wesmael,1848
+Geometridae-Crocota tinctaria
+     Ichneumon alpinator Aubert,1964
+Geometridae-Cyclophora albipunctata
+     Hypomecus quadriannulatus (Gravenhorst,1829); Platylabus pseudopumilio Riedel,2008
+Geometridae-Cyclophora punctaria
+     Hypomecus quadriannulatus (Gravenhorst,1829); Platylabus tricingulatus (Gravenhorst,1820)
+Geometridae-Dyscia fagaria
+     Platylabus neglectus (Fonscolombe,1847)
+Geometridae-Dysstroma brunneata
+     Platylabus monotonus Heinrich,1962
+Geometridae-Dysstroma truncata
+     Hypomecus quadriannulatus (Gravenhorst,1829)
+Geometridae-Ecliptopera silaceata
+     Linycus exhortator (Fabricius,1787); Platylabus dolorosus (Gravenhorst,1829)
+Geometridae-Ectropis crepuscularia
+     Barichneumon bilunulatus (Gravenhorst,1829); Cratichneumon culex (Müller,1776); Cratichneumon pteridis Townes,1944; Cratichneumon viator (Scopoli,1763); Homotherus locutor (Thunberg,1822); Homotherus porcelariae Heinrich,1961; Rictichneumon pachymerus (Hartig,1838)
+Geometridae-Electrophaes corylata
+     Cratichneumon rufifrons (Gravenhorst,1829); Linycus exhortator (Fabricius,1787); Platylabus dolorosus (Gravenhorst,1829)
+Geometridae-Elophos caelibaria
+     Ichneumon berninae (Habermehl,1916); Ichneumon obliteratus Wesmael,1855; Ichneumon occidentis Hilpert,1992
+Geometridae-Elophos spurcaria
+     Ichneumon cynthiae Kriechbaumer,1888
+Geometridae-Elophos zelleraria
+     Ichneumon occidentis Hilpert,1992
+Geometridae-Ematurga amitaria
+     Cratichneumon sublatus (Cresson,1864)
+Geometridae-Ematurga atomaria
+     Barichneumon praeceptor (Thunberg,1822); Cratichneumon viator (Scopoli,1763)
+Geometridae-Ennomos quercinaria
+     Coelichneumon desinatorius (Thunberg,1822); Coelichneumon sugillatorius (Linnaeus,1758)
+Geometridae-Ennomos subsignaria
+     Dirophanes mellinus (Provancher,1875)
+Geometridae-Entephria caesiata
+     Ichneumon stigmatorius Zetterstedt,1838
+Geometridae-Enypia griseata
+     Aoplus moilietti Heinrich,1962
+Geometridae-Enypia venata
+     Platylabus metallicus Bradley,1903
+Geometridae-Epirrhoe hastulata
+     Aoplus castaneus (Gravenhorst,1820)
+Geometridae-Epirrita autumnata
+     Platylabus foxleei Heinrich,1962; Platylabus monotonus Heinrich,1962
+Geometridae-Erannis defoliaria
+     Cratichneumon culex (Müller,1776); Diphyus quadripunctorius (Müller,1776); Homotherus varipes (Gravenhorst,1829); Ichneumon suspiciosus Wesmael,1845; Obtusodonta equitatoria (Panzer,1786); Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Erannis tiliaria
+     Cratichneumon ritus Heinrich,1961; Cratichneumon sublatus (Cresson,1864)
+Geometridae-Euchlaena
+     Aoplus torpidus (Wesmael,1857)
+Geometridae-Euchlaena marginaria
+     Platylabus berndi Heinrich,1962
+Geometridae-Euchlaena serrata
+     Platylabus serratae Heinrich,1962
+Geometridae-Euchoeca nebulata
+     Platylabus concinnus Thomson,1888
+Geometridae-Eufidonia notataria
+     Homotherus porcelariae Heinrich,1961
+Geometridae-Eulithis populata
+     Ichneumon stigmatorius Zetterstedt,1838
+Geometridae-Eulithis prunata
+     Hypomecus quadriannulatus (Gravenhorst,1829)
+Geometridae-Eulithis testata
+     Ichneumon extensorius Linnaeus,1758; Platylabus dolorosus (Gravenhorst,1829); Platylabus orbitalis (Gravenhorst,1829); Platylabus vibratorius (Thunberg,1822)
+Geometridae-Euphyia frustata
+     Platylabops haematomerus (Holmgren,1878)
+Geometridae-Eupithecia
+     Platylabus imitans Heinrich,1962; Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia absinthiata
+     Cyclolabus axillatorius (Thunberg,1822); Cyclolabus dubiosus Perkins,1953; Platylabus orbitalis (Gravenhorst,1829); Platylabus pseudopumilio Riedel,2008
+Geometridae-Eupithecia annulata
+     Cyclolabus dubiosus Perkins,1953; Platylabus imitans Heinrich,1962; Platylabus melanocoxa Heinrich,1962
+Geometridae-Eupithecia columbiata
+     Platylabops holerythrus Heinrich,1962
+Geometridae-Eupithecia digitaliata
+     Barichneumon praeceptor (Thunberg,1822); Deuterolabops eupitheciae (Brischke,1878)
+Geometridae-Eupithecia exiguata
+     Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia expallidata
+     Cyclolabus dubiosus Perkins,1953
+Geometridae-Eupithecia graefi
+     Platylabus columbiae Heinrich,1962
+Geometridae-Eupithecia harrisonata
+     Cyclolabus dubiosus Perkins,1953
+Geometridae-Eupithecia innotata
+     Diphyus quadripunctorius (Müller,1776); Platylabops cornicula (Wesmael,1855); Platylabus heteromallus (Berthoumieu,1910); Platylabus iridipennis (Gravenhorst,1829); Platylabus pumilio Holmgren,1871; Platylabus tricingulatus (Gravenhorst,1820)
+Geometridae-Eupithecia insigniata
+     Cyclolabus axillatorius (Thunberg,1822)
+Geometridae-Eupithecia intricata
+     Cratichneumon culex (Müller,1776); Cratichneumon flavifrons (Schrank,1781); Cratichneumon fugitivus (Gravenhorst,1829); Virgichneumon tergenus (Gravenhorst,1820)
+Geometridae-Eupithecia intricata arceuthata
+     Cyclolabus axillatorius (Thunberg,1822); Cyclolabus gibsonatae Heinrich,1962
+Geometridae-Eupithecia intricata taylorata
+     Cyclolabus gibsonatae Heinrich,1962; Platylabus ornatus (Provancher,1875)
+Geometridae-Eupithecia inturbata
+     Virgichneumon tergenus (Gravenhorst,1820)
+Geometridae-Eupithecia lariciata
+     Platylabops lariciatae (Kriechbaumer,1890); Platylabus imitans Heinrich,1962; Platylabus luteatae Heinrich,1962
+Geometridae-Eupithecia linariata
+     Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia massiliata
+     Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia millefoliata
+     Platylabus iridipennis (Gravenhorst,1829); Platylabus orbitalis (Gravenhorst,1829)
+Geometridae-Eupithecia minutana
+     Phaeogenes planifrons Wesmael,1845; Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia nanata
+     Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia olivacea
+     Cyclolabus dubiosus Perkins,1953
+Geometridae-Eupithecia ornata
+     Cyclolabus gracilicornis (Provancher,1886); Platylabops eupitheciarum Heinrich,1962
+Geometridae-Eupithecia oxycedrata
+     Cyclolabus axillatorius (Thunberg,1822); Deuterolabops eupitheciae (Brischke,1878); Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia pimpinellata
+     Cyclolabus axillatorius (Thunberg,1822); Diphyus quadripunctorius (Müller,1776); Platylabus iridipennis (Gravenhorst,1829); Tycherus socialis (Ratzeburg,1852)
+Geometridae-Eupithecia placidata
+     Platylabops eupitheciarum Heinrich,1962
+Geometridae-Eupithecia pulchellata
+     Deuterolabops eupitheciae (Brischke,1878); Platylabus tricingulatus (Gravenhorst,1820)
+Geometridae-Eupithecia pusillata
+     Cyclolabus axillatorius (Thunberg,1822)
+Geometridae-Eupithecia pygmaeata
+     Deuterolabops eupitheciae (Brischke,1878)
+Geometridae-Eupithecia pyreneata
+     Deuterolabops eupitheciae (Brischke,1878)
+Geometridae-Eupithecia ravocostaliata
+     Platylabus columbiae Heinrich,1962; Platylabus subrubricus Heinrich,1962
+Geometridae-Eupithecia sagittata
+     Platylabus transversus Bridgman,1889
+Geometridae-Eupithecia satyrata
+     Diphyus quadripunctorius (Müller,1776); Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia scopariata guinardaria
+     Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia simpliciata
+     Platylabus curtorius (Thunberg,1822)
+Geometridae-Eupithecia subnotata
+     Cyclolabus dubiosus Perkins,1953; Diphyus quadripunctorius (Müller,1776); Platylabus curtorius (Thunberg,1822)
+Geometridae-Eupithecia transcanadata
+     Dentilabus rufipes (Provancher,1875); Platylabops holerythrus Heinrich,1962
+Geometridae-Eupithecia tripunctaria
+     Deuterolabops eupitheciae (Brischke,1878); Platylabus iridipennis (Gravenhorst,1829); Platylabus pseudopumilio Riedel,2008; Platylabus pumilio Holmgren,1871
+Geometridae-Eupithecia trisignaria
+     Barichneumon chionomus (Wesmael,1845); Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Eupithecia unicolor
+     Aoplus monotonus Heinrich,1962; Platylabops eupitheciarum Heinrich,1962
+Geometridae-Eurranthis plummistaria
+     Syspasis lineator (Fabricius,1781)
+Geometridae-Eustroma reticulata
+     Platylabus mesoleucus (Heinrich,1936)
+Geometridae-Eutrapela clemataria
+     Platylabus clarus (Cresson,1867)
+Geometridae-Fagivorina arenaria
+     Coelichneumon comitator (Linnaeus,1758); Ctenichneumon castigator (Fabricius,1793)
+Geometridae-Geometra papilionaria
+     Coelichneumon bilineatus (Gmelin,1790); Cratichneumon papilionariae (Uchida,1924)
+Geometridae-Glacies coracina
+     Platymischos atriventris (Pic,1914)
+Geometridae-Gnophos obfuscata
+     Ichneumon minutorius Desvignes,1856
+Geometridae-Hemithea aestivaria
+     Aoplus naganonis (Uchida,1926); Syspasis rufina (Gravenhorst,1820)
+Geometridae-Horisme calligraphata
+     Platylabops mimus (Berthoumieu,1899)
+Geometridae-Horisme tersata
+     Platylabops apricus (Gravenhorst,1820); Platylabus orbitalis (Gravenhorst,1829)
+Geometridae-Hydrelia albifera
+     Cyclolabus lobatus Heinrich,1962
+Geometridae-Hydrelia flammeolaria
+     Platylabus concinnus Thomson,1888
+Geometridae-Hydriomena furcata
+     Dentilabus rufipes (Provancher,1875); Platylabus rufus Wesmael,1845; Syspasis lineator (Fabricius,1781)
+Geometridae-Hydriomena impluviata
+     Platylabus rufus Wesmael,1845
+Geometridae-Hydriomena renunciata
+     Dentilabus rufipes (Provancher,1875)
+Geometridae-Hydriomena renunciata columbiata
+     Platylabus pulcher Cushman,1922
+Geometridae-Hydriomena ruberata
+     Homotherus locutor (Thunberg,1822)
+Geometridae-Hylaea fasciaria
+     Cratichneumon viator (Scopoli,1763); Dirophanes callopus (Wesmael,1845); Dirophanes invisor (Thunberg,1822); Syspasis lineator (Fabricius,1781)
+Geometridae-Hypagyrtis piniata
+     Coelichneumon eximius (Stephens,1835); Syspasis tauma (Heinrich,1951)
+Geometridae-Hypomecis punctinalis
+     Cratichneumon viator (Scopoli,1763); Melanichneumon albipictus (Gravenhorst,1820); Pristiceros serrarius Gravenhorst,1829
+Geometridae-Hypomecis roboraria
+     Pristiceros serrarius Gravenhorst,1829
+Geometridae-Idaea ochrata
+     Apaeleticus bellicosus Wesmael,1845
+Geometridae-Iridopsis pergracilis (Taxodium distichum)
+     Coelichneumon navus (Say,1835)
+Geometridae-Itame wanaria
+     Stenobarichneumon basalis (Perkins,1960)
+Geometridae-Jodis lactearia
+     Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Lambdina fervidaria athasiaria
+     Aoplus velox (Cresson,1864); Virgichneumon zebratus (Cresson,1867)
+Geometridae-Lambdina fiscellaria
+     Aoplus velox (Cresson,1864); Ichneumon feralis Cresson,1867
+Geometridae-Lambdina fiscellaria (Abies balsamea)
+     Aoplus velox (Cresson,1864); Dirophanes gaspesianus (Provancher,1882)
+Geometridae-Lambdina fiscellaria lugubrosa
+     Aoplus cestus (Cresson,1877); Aoplus velox (Cresson,1864); Cratichneumon ashmeadi (Schulz,1906)
+Geometridae-Lambdina fiscellaria somniaria
+     Aoplus cestus (Cresson,1877)
+Geometridae-Lambdina pellucidaria
+     Cratichneumon parata (Say,1829); Cratichneumon subfilatus Heinrich,1961
+Geometridae-Larentia clavaria
+     Ichneumon deliratorius Linnaeus,1758
+Geometridae-Lobophora halterata
+     Platylabus fugator (Gravenhorst,1807)
+Geometridae-Lycia hirtaria
+     Barichneumon bilunulatus (Gravenhorst,1829); Ichneumon mixtus Gmelin,1790
+Geometridae-Lycia pomonaria
+     Linycus exhortator (Fabricius,1787)
+Geometridae-Macaria
+     Aoplus ruficeps (Gravenhorst,1829); Barichneumon macariae (Cameron,1905)
+Geometridae-Macaria anataria
+     Platylabus monotonus Heinrich,1962
+Geometridae-Macaria bicolorata
+     Platylabus ornatus (Provancher,1875)
+Geometridae-Macaria granitata
+     Platylabus ornatus (Provancher,1875)
+Geometridae-Macaria liturata
+     Aoplus ruficeps (Gravenhorst,1829); Barichneumon bilunulatus (Gravenhorst,1829); Barichneumon derogator (Wesmael,1845); Barichneumon lituratae (Hartig,1838); Barichneumon praeceptor (Thunberg,1822); Barichneumon sedulus (Gravenhorst,1820); Cratichneumon culex (Müller,1776); Cratichneumon flavifrons (Schrank,1781); Cratichneumon viator (Scopoli,1763); Diphyus amatorius (Müller,1776); Eutanyacra crispatoria (Linnaeus,1758); Homotherus locutor (Thunberg,1822); Ichneumon pictus Gmelin,1790; Platylabus pallidens Wesmael,1853; Platylabus vibratorius (Thunberg,1822); Stenaoplus pictus (Gravenhorst,1829)
+Geometridae-Macaria loricaria
+     Platylabus monotonus Heinrich,1962
+Geometridae-Macaria oweni
+     Platylabus ornatus (Provancher,1875)
+Geometridae-Macaria pustularia
+     Platylabus ornatus (Provancher,1875)
+Geometridae-Macaria quadrilinearia
+     Platylabus monotonus Heinrich,1962
+Geometridae-Macaria sexmaculata
+     Cratichneumon viator (Scopoli,1763); Homotherus porcelariae Heinrich,1961; Platylabus montanus Cresson,1877; Platylabus ornatus (Provancher,1875); Platylabus sexmaculatae Heinrich,1962
+Geometridae-Macaria signaria
+     Cratichneumon culex (Müller,1776); Cratichneumon viator (Scopoli,1763)
+Geometridae-Macaria signaria dispuncta
+     Platylabus ornatus (Provancher,1875)
+Geometridae-Macaria sulphurea
+     Ichneumon putus Cresson,1877; Vulgichneumon brevicinctor (Say,1825)
+Geometridae-Macaria truncataria
+     Cratichneumon viator (Scopoli,1763)
+Geometridae-Macaria unipunctaria perplexa
+     Platylabus ornatus (Provancher,1875)
+Geometridae-Macaria wauaria
+     Platylabus vibratorius (Thunberg,1822)
+Geometridae-Melanolophia canadaria
+     Ichneumon citrifrons Cresson,1867
+Geometridae-Melanolophia imitata
+     Cratichneumon pteridis Townes,1944
+Geometridae-Melanolophia imitata (Tsuga heterophylla)
+     Aoplus cestus (Cresson,1877)
+Geometridae-Menophra abruptaria
+     Coelichneumon desinatorius (Thunberg,1822)
+Geometridae-Mesoleuca albicillata
+     Cratichneumon rufifrons (Gravenhorst,1829); Platylabus opaculus Thomson,1888
+Geometridae-Mnesampela privata
+     Neolevansa hirsuta Gauld,1984
+Geometridae-Nacophora mexicanaria
+     Coelichneumon pulcherior Heinrich,1961
+Geometridae-Nacophora quernaria
+     Platylabus clarus (Cresson,1867)
+Geometridae-Naxa seriaria
+     Platyjoppa naxae Uchida,1932
+Geometridae-Nematocampa resistaria
+     Aoplus limbatae Heinrich,1962; Aoplus permutabilis Heinrich,1962
+Geometridae-Nepytia canosaria
+     Aoplus limbatae Heinrich,1962; Aoplus velox (Cresson,1864)
+Geometridae-Nepytia phantasmaria
+     Aoplus cestus (Cresson,1877)
+Geometridae-Nepytia umbrosaria nigrovenaria
+     Patrocloides montanus (Cresson,1864)
+Geometridae-Odontopera bidentata
+     Aglaojoppa centummaculata (Christ,1791); Coelichneumon cyaniventris (Wesmael,1859); Cratichneumon albifrons (Stephens,1835); Platylabus uranius (Dalman,1823)
+Geometridae-Odontopera bidentata (Ribes sanguineum)
+     Amblyteles armatorius (Forster,1771)
+Geometridae-Operophtera brumata
+     Barichneumon bilunulatus (Gravenhorst,1829); Cratichneumon culex (Müller,1776); Diphyus ater (Wesmael,1855); Diphyus quadripunctorius (Müller,1776); Exephanes ischioxanthus (Gravenhorst,1829); Exephanes occupator (Gravenhorst,1829); Homotherus varipes (Gravenhorst,1829); Ichneumon memorator Wesmael,1845; Ichneumon submarginatus Gravenhorst,1829; Platylabus daemon Wesmael,1845; Platylabus rufus Wesmael,1845
+Geometridae-Paleacrita vernata
+     Cratichneumon ritus Heinrich,1961; Cratichneumon sublatus (Cresson,1864); Rictichneumon residuus (Say,1829)
+Geometridae-Parectropis similaria
+     Acolobus sericeus Wesmael,1845; Cratichneumon sicarius (Gravenhorst,1829)
+Geometridae-Pareulype berberata
+     Hypomecus quadriannulatus (Gravenhorst,1829)
+Geometridae-Pasiphila palpata
+     Cyclolabus dubiosus Perkins,1953; Platylabops holerythrus Heinrich,1962; Platylabus imitans Heinrich,1962
+Geometridae-Pasiphila rectangulata
+     Homotherus locutor (Thunberg,1822)
+Geometridae-Pennithera firmata
+     Diphyus quadripunctorius (Müller,1776)
+Geometridae-Perconia strigillaria
+     Cyclolabus axillatorius (Thunberg,1822); Hoplismenus bispinatorius (Thunberg,1822); Platylabus neglectus (Fonscolombe,1847)
+Geometridae-Peribatodes secundaria
+     Cratichneumon aspratilis Townes, Momoi & Townes,1965; Cratichneumon luteiventris (Gravenhorst,1820)
+Geometridae-Perizoma bifaciata
+     Ectopius rubellus (Gmelin,1790)
+Geometridae-Perizoma didymata
+     Platylabus heteromallus (Berthoumieu,1910)
+Geometridae-Perizoma sagittata
+     Platylabus transversus Bridgman,1889
+Geometridae-Phalaena piniaria
+     Cratichneumon culex (Müller,1776); Cratichneumon dissimilis (Gravenhorst,1829); Homotherus locutor (Thunberg,1822)
+Geometridae-Phibalapteryx virgata
+     Platylabus curtorius (Thunberg,1822)
+Geometridae-Phigalia titea
+     Cratichneumon ritus Heinrich,1961
+Geometridae-Physetobasis annulata
+     Cyclolabus dubiosus Perkins,1953; Platylabus imitans Heinrich,1962; Platylabus melanocoxa Heinrich,1962
+Geometridae-Plagodis alcoolaria
+     Platylabus hyperetis Heinrich,1962
+Geometridae-Plagodis dolabraria
+     Coelichneumon desinatorius (Thunberg,1822)
+Geometridae-Plagodis pulveraria
+     Platylabus iridipennis (Gravenhorst,1829); Syspasis puerulus (Kriechbaumer,1890)
+Geometridae-Plagodis serinaria
+     Platylabus hyperetis Heinrich,1962
+Geometridae-Plemyria georgii
+     Platylabus permodestus Heinrich,1962
+Geometridae-Probole amicaria
+     Platylabus hyperetis Heinrich,1962; Pristicerops bakeri (Davis,1898)
+Geometridae-Prochoerodes forficaria
+     Coelichneumon eximius (Stephens,1835); Virgichneumon zebratus (Cresson,1867)
+Geometridae-Protitame virginalis
+     Pristiceros lascivus (Cresson,1867)
+Geometridae-Protoboarmia porcelaria
+     Cratichneumon promptus (Cresson,1877); Cratichneumon pteridis Townes,1944; Cratichneumon vescus (Provancher,1877); Cratichneumon viator (Scopoli,1763); Homotherus porcelariae Heinrich,1961; Melanichneumon flavicarina Heinrich,1962
+Geometridae-Pseudocoremia suavis
+     Aucklandella conspirata (Smith,1876); Aucklandella pyrastis (Cameron,1901)
+Geometridae-Pterapherapteryx sexalata
+     Platylabus orbitalis (Gravenhorst,1829); Platylabus vibratorius (Thunberg,1822)
+Geometridae-Rheumaptera hastata
+     Aoplus ruficeps (Gravenhorst,1829)
+Geometridae-Rheumaptera prunivorata
+     Cratichneumon sublatus (Cresson,1864)
+Geometridae-Rhodostrophia vibicaria
+     Apaeleticus vibicariae (Kriechbaumer,1888)
+Geometridae-Scopula floslactata
+     Aoplus defraudator (Wesmael,1845)
+Geometridae-Scopula virgulata
+     Cyclolabus axillatorius (Thunberg,1822); Pristicerops infractorius (Linnaeus,1761)
+Geometridae-Scotopteryx chenopodiata
+     Diphyus quadripunctorius (Müller,1776); Platylabus iridipennis (Gravenhorst,1829)
+Geometridae-Scotopteryx luridata plumbaria
+     Anisobas platystylus Thomson,1888; Chasmias motatorius (Fabricius,1775); Limerodes arctiventris (Schiødte,1839)
+Geometridae-Scotopteryx mucronata
+     Platylabops speciosus (Wesmael,1845)
+Geometridae-Scotopteryx mucronata umbrifera
+     Diphyus quadripunctorius (Müller,1776)
+Geometridae-Selenia lunularia
+     Aoplus ruficeps (Gravenhorst,1829)
+Geometridae-Selenia tetralunaria
+     Platylabus gigas Kriechbaumer,1886
+Geometridae-Siona lineata
+     Platylabus neglectus (Fonscolombe,1847)
+Geometridae-Spargania luctuata
+     Protichneumon similatorius (Fabricius,1798)
+Geometridae-Thalera fimbrialis
+     Syspasis rufina (Gravenhorst,1820)
+Geometridae-Thera juniperata
+     Ichneumon pictus Gmelin,1790; Platylabus dolorosus (Gravenhorst,1829); Platylabus orbitalis (Gravenhorst,1829); Platylabus vibratorius (Thunberg,1822); Stenaoplus pictus (Gravenhorst,1829); Stenobarichneumon agitator Heinrich,1962
+Geometridae-Thera obeliscata
+     Stenaoplus pictus (Gravenhorst,1829)
+Geometridae-Thera otisi
+     Ichneumon lacrymans Provancher,1875
+Geometridae-Thera variata
+     Ichneumon pictus Gmelin,1790; Platylabus baueri Riedel,2008; Stenaoplus pictus (Gravenhorst,1829)
+Geometridae-Xanthorhoe fluctuata
+     Linycus exhortator (Fabricius,1787); Platylabus orbitalis (Gravenhorst,1829); Platylabus vibratorius (Thunberg,1822)
+Geometridae-Xanthorhoe montanata
+     Linycus exhortator (Fabricius,1787)
+Geometridae-Xanthorhoe quadrifasciata
+     Asthenolabus vitratorius (Gravenhorst,1829)
+Glyphipterigidae-Caulobius sparganellus
+     Tycherus stipator (Wesmael,1855)
+Glyphipterigidae-Glyphipterix thrasonella (Juncus acutiflorus)
+     Centeterus rubiginosus (Gmelin,1790)
+Hepialidae-Dalaca quadricornis
+     Heterischnus truncator (Fabricius,1798)
+Hepialidae-Hepialus baimaensis
+     Hepialichneumon baimaensis Dong,1992
+Hepialidae-Hepialus deqinensis
+     Hepialichneumon deqinensis Dong,1992
+Hepialidae-Hepialus humuli
+     Ichneumon stramentarius Gravenhorst,1820
+Hepialidae-Hepialus meiliensis
+     Hepialichneumon meiliensis Dong,1992
+Hepialidae-Hepialus mustelinus
+     Ichneumon feralis Cresson,1867
+Hepialidae-Hepialus yulongensis
+     Hepialichneumon yulongensis Dong,1992
+Hepialidae-Korscheltellus gracilis
+     Ichneumon feralis Cresson,1867
+Hepialidae-Korscheltellus lupulinus
+     Ichneumon gracilentus Wesmael,1845; Ichneumon stramentarius Gravenhorst,1820; Ichneumon suspiciosus Wesmael,1845
+Hepialidae-Phymatopus hectus
+     Ichneumon gracilentus Wesmael,1845
+Hepialidae-Sthenopis auratus
+     Ichneumon devinctor Say,1825
+Hepialidae-Sthenopis thule
+     Ichneumon devinctor Say,1825
+Hepialidae-Triodia sylvina
+     Ichneumon terminatorius Gravenhorst,1820
+Hepialidae-Wiseana cervinata
+     Degithina decepta (Smith,1876); Ichneumon lotatorius Fabricius,1775
+Hepialidae-Wiseana umbraculata
+     Degithina decepta (Smith,1876)
+Herminiidae-Idia aemula
+     Ichneumon ultimus Cresson,1877
+Herminiidae-Lascoria ambigualis
+     Vulgichneumon brevicinctor (Say,1825)
+Hesperiidae-Borbo cinnara
+     Ischnojoppa luteator (Fabricius,1798)
+Hesperiidae-Daimio tethys
+     Ulesta agitata (Matsumura & Uchida,1926)
+Hesperiidae-Epargyreus clarus
+     Cratichneumon signatipes (Cresson,1867)
+Hesperiidae-Ephyriades brunnea
+     Trogomorpha trogiformis (Cresson,1864)
+Hesperiidae-Ochlodes venatus
+     Ulesta perspicua (Wesmael,1857)
+Hesperiidae-Parnara guttata
+     Coelichneumon ocellus (Tosquinet,1903); Ichneumon yumyum Kriechbaumer,1895; Ischnojoppa luteator (Fabricius,1798); Ulesta agitata (Matsumura & Uchida,1926); Vulgichneumon diminutus (Matsumura,1912)
+Hesperiidae-Pelopidas mathias
+     Hoplismenus obscurus Kriechbaumer,1895; Ischnojoppa luteator (Fabricius,1798); Lissosculpta alecto (Morley,1915)
+Hesperiidae-Pelopidas mathias oberthueri
+     Ischnojoppa luteator (Fabricius,1798)
+Hesperiidae-Polytremis pellucida
+     Hoplismenus obscurus Kriechbaumer,1895
+Hesperiidae-Thymelicus lineola
+     Syspasis scutellator (Gravenhorst,1829)
+Hesperiidae-Udaspes folus
+     Ischnojoppa luteator (Fabricius,1798)
+Ichneumonidae-Banchus hastator
+     Cratichneumon viator (Scopoli,1763)
+Ichneumonidae-Netelia deceptor
+     Ichneumon caliginosus Cresson,1864
+Ichneumonidae-Ophion luteus
+     Barichneumon bilunulatus (Gravenhorst,1829)
+Lasiocampidae-Dendrolimus albolineatus
+     Achaius oratorius (Fabricius,1793); Diphyus amatorius (Müller,1776); Diphyus luctatorius (Linnaeus,1758)
+Lasiocampidae-Dendrolimus jezoensis
+     Achaius oratorius (Fabricius,1793)
+Lasiocampidae-Dendrolimus pini
+     Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Coelichneumon sugillatorius (Linnaeus,1758); Cratichneumon luteiventris (Gravenhorst,1820); Ctenichneumon messorius (Gravenhorst,1820); Hepiopelmus variegatorius (Panzer,1800); Ichneumon terminatorius Gravenhorst,1820; Protichneumon fusorius (Linnaeus,1761); Stenaoplus pictus (Gravenhorst,1829); Thyrateles haereticus (Wesmael,1854)
+Lasiocampidae-Dendrolimus punctatus
+     Lissosculpta javanica (Cameron,1905); Vulgichneumon leucaniae (Uchida,1924)
+Lasiocampidae-Dendrolimus sibiricus
+     Diphyus amatorius (Müller,1776); Diphyus fossorius (Linnaeus,1758)
+Lasiocampidae-Dendrolimus spectabilis
+     Achaius oratorius (Fabricius,1793); Diphyus luctatorius (Linnaeus,1758)
+Lasiocampidae-Eriogaster lanestris
+     Cotiheresiarches dirus (Wesmael,1853); Cratichneumon viator (Scopoli,1763); Dirophanes callopus (Wesmael,1845); Heterischnus truncator (Fabricius,1798)
+Lasiocampidae-Euthrix potatoria
+     Coelichneumon validus (Berthoumieu,1894); Eutanyacra picta (Schrank,1776); Hepiopelmus melanogaster (Gmelin,1790); Ichneumon didymus Gravenhorst,1829; Limerodops subsericans (Gravenhorst,1820); Spilichneumon occisorius (Fabricius,1793); Stenichneumon culpator (Schrank,1802)
+Lasiocampidae-Gastropacha quercifolia
+     Limerodops subsericans (Gravenhorst,1820)
+Lasiocampidae-Lasiocampa quercus
+     Cotiheresiarches dirus (Wesmael,1853)
+Lasiocampidae-Lasiocampa trifolii
+     Coelichneumon biguttulatus (Kriechbaumer,1875)
+Lasiocampidae-Macrothylacia rubi
+     Amblyteles armatorius (Forster,1771); Limerodops subsericans (Gravenhorst,1820)
+Lasiocampidae-Malacosoma castrense
+     Coelichneumon anthrax (Dalla Torre,1901); Ichneumon terminatorius Gravenhorst,1820; Triptognathus fumigator (Gravenhorst,1820); Virgichneumon monostagon (Gravenhorst,1820)
+Lasiocampidae-Malacosoma disstria
+     Stenichneumon salvus (Cresson,1877)
+Lasiocampidae-Malacosoma neustria
+     Barichneumon peregrinator (Linnaeus,1758); Dirophanes invisor (Thunberg,1822); Thyrateles camelinus (Wesmael,1845)
+Lasiocampidae-Pachypasa otus
+     Ctenichneumon melanocastanus (Gravenhorst,1820); Ichneumon melanobatus Gravenhorst,1829
+Lasiocampidae-Poecilocampa populi
+     Triptognathus fumigator (Gravenhorst,1820)
+Lasiocampidae-Trichiura crataegi
+     Cotiheresiarches dirus (Wesmael,1853); Ctenichneumon nitens (Christ,1791); Stenichneumon culpator (Schrank,1802)
+Limacodidae-Apoda limacodes
+     Diphyus quadripunctorius (Müller,1776)
+Lycaenidae-Apelles melanops
+     Anisobas seyrigi Heinrich,1934
+Lycaenidae-Apelles melanops (Erophaca baetica)
+     Anisobas seyrigi Heinrich,1934
+Lycaenidae-Aricia agestis
+     Anisobas cingulatellus Horstmann,1997
+Lycaenidae-Artopoetes pryeri
+     Anisobas artopoetese Uchida,1956
+Lycaenidae-Callophrys rubi
+     Anisobas platystylus Thomson,1888; Virgichneumon callicerus (Gravenhorst,1820); Vulgichneumon deceptor (Scopoli,1763)
+Lycaenidae-Celastrina argiolus
+     Anisobas luzernensis (Bradley,1903); Barichneumon tanakai Kusigemati,1989; Listrodromus nycthemerus (Gravenhorst,1820)
+Lycaenidae-Cigaritis zohra
+     Virgichneumon tenuipes (Berthoumieu,1896)
+Lycaenidae-Cupido argiades
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido argiades hellotia
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido argiades seitzi
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido comyntas
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido lacturnus
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido lacturnus kawaii
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido minimus
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Cupido rhespis
+     Neotypus semirufus Kriechbaumer,1884
+Lycaenidae-Deudorix dinochares
+     Deuterotypus lycaenarum Heinrich,1967
+Lycaenidae-Deudorix diyllus
+     Adelotropis farquharsoni Waterston,1922
+Lycaenidae-Glaucopsyche alexis
+     Anisobas brombacheri Heinrich,1933; Ichneumon extensorius Linnaeus,1758
+Lycaenidae-Glaucopsyche lycormas
+     Anisobas diminutus (Uchida,1926)
+Lycaenidae-Incisalia niphon
+     Anisobas texensis (Ashmead,1890)
+Lycaenidae-Incisalia niphon clarki
+     Anisobas luzernensis (Bradley,1903)
+Lycaenidae-Iolana iolas
+     Anisobas cephalotes Kriechbaumer,1882
+Lycaenidae-Japonica saepestriata
+     Anisobas diminutus (Uchida,1926); Ichneumon plebejuse Uchida,1954
+Lycaenidae-Lampides boeticus
+     Anisobas artopoetese Uchida,1956; Neotypus intermedius Mocsáry,1883; Neotypus nobilitator (Gravenhorst,1807); Neotypus taiwanus Uchida,1929
+Lycaenidae-Lampides boeticus (Crotalaria)
+     Neotypus intermedius Mocsáry,1883
+Lycaenidae-Lampides boeticus (Erophaca baetica)
+     Anisobas seyrigi Heinrich,1934; Neotypus intermedius Mocsáry,1883
+Lycaenidae-Lepidochrysops variabilis
+     Neotypus cottrelli (Benoit,1962)
+Lycaenidae-Leptotes pirithous (Erophaca baetica)
+     Anisobas seyrigi Heinrich,1934
+Lycaenidae-Lycaeides melissa
+     Anisobas bicolor Cushman,1926; Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Lycaeides subsolana
+     Ichneumon shikotsuensis Uchida,1927
+Lycaenidae-Lycaeides yagina
+     Ichneumon shikotsuensis Uchida,1927
+Lycaenidae-Lycaena dispar
+     Anisobas hostilis (Gravenhorst,1820); Anisobas rebellis Wesmael,1845
+Lycaenidae-Lycaena dispar rutila
+     Anisobas hostilis (Gravenhorst,1820); Ichneumon sculpturatus Holmgren,1864
+Lycaenidae-Lycaena euphemus
+     Apaeleticus vibicariae (Kriechbaumer,1888)
+Lycaenidae-Lycaena phlaeas
+     Anisobas cingulatellus Horstmann,1997; Anisobas diminutus (Uchida,1926); Anisobas rebellis Wesmael,1845; Ichneumon gracilicornis Gravenhorst,1829; Ichneumon sculpturatus Holmgren,1864
+Lycaenidae-Lycaena phlaeas (Erophaca baetica)
+     Anisobas rebellis Wesmael,1845
+Lycaenidae-Lycaena phlaeas (Rumex pulcher)
+     Anisobas rebellis Wesmael,1845
+Lycaenidae-Lycaena phlaeas hypophlaeas
+     Ichneumon versabilis Cresson,1877
+Lycaenidae-Lycaena tityrus
+     Ichneumon sculpturatus Holmgren,1864
+Lycaenidae-Lycaena virgaureae
+     Anisobas hostilis (Gravenhorst,1820); Anisobas rebellis Wesmael,1845
+Lycaenidae-Lysandra coridon
+     Anisobas cingulatellus Horstmann,1997; Ichneumon exilicornis Wesmael,1857
+Lycaenidae-Maculinea alcon
+     Ichneumon eumerus Wesmael,1857
+Lycaenidae-Maculinea alcon (Myrmica aloba)
+     Ichneumon eumerus Wesmael,1857
+Lycaenidae-Maculinea arion
+     Neotypus coreensis Uchida,1930
+Lycaenidae-Maculinea arion (Myrmica schencki)
+     Neotypus coreensis Uchida,1930
+Lycaenidae-Maculinea nausithous
+     Ichneumon fulvicornis Gravenhorst,1829; Neotypus melanocephalus (Gmelin,1790)
+Lycaenidae-Maculinea nausithous (Sanguisorba officinalis)
+     Neotypus melanocephalus (Gmelin,1790)
+Lycaenidae-Maculinea rebeli
+     Ichneumon eumerus Wesmael,1857
+Lycaenidae-Maculinea teleius
+     Ichneumon eumerus Wesmael,1857; Ichneumon fulvicornis Gravenhorst,1829; Neotypus melanocephalus (Gmelin,1790)
+Lycaenidae-Maculinea teleius (Myrmica scabrinodis)
+     Neotypus melanocephalus (Gmelin,1790)
+Lycaenidae-Neozephyrus fujisana
+     Ichneumon favoniuse Uchida,1958; Ichneumon plebejuse Uchida,1954
+Lycaenidae-Neozephyrus orientalis
+     Ulesta agitata (Matsumura & Uchida,1926)
+Lycaenidae-Neozephyrus quercus
+     Anisobas hostilis (Gravenhorst,1820); Cratichneumon culex (Müller,1776)
+Lycaenidae-Neozephyrus smaragdina
+     Ichneumon plebejuse Uchida,1954
+Lycaenidae-Neozephyrus yuasai
+     Anisobas artopoetese Uchida,1956; Ichneumon favoniuse Uchida,1958
+Lycaenidae-Niphanda fusca
+     Neotypus coreensis Uchida,1930
+Lycaenidae-Plebejus argus
+     Anisobas cingulatellus Horstmann,1997; Ichneumon exilicornis Wesmael,1857; Ichneumon plebejuse Uchida,1954; Virgichneumon tergenus (Gravenhorst,1820)
+Lycaenidae-Plebejus optilete
+     Ichneumon sculpturatus Holmgren,1864
+Lycaenidae-Plebejus optilete (Vaccinium uliginosum)
+     Ichneumon fulvicornis Gravenhorst,1829
+Lycaenidae-Polyommatus admetus
+     Ichneumon exilicornis Wesmael,1857
+Lycaenidae-Polyommatus amandus
+     Ichneumon exilicornis Wesmael,1857
+Lycaenidae-Polyommatus bellargus
+     Virgichneumon callicerus (Gravenhorst,1820)
+Lycaenidae-Polyommatus escheri
+     Ichneumon polyommati Horstmann,2010
+Lycaenidae-Polyommatus fabressei subbaeticus
+     Ichneumon exilicornis Wesmael,1857
+Lycaenidae-Polyommatus hispanus
+     Anisobas cingulatellus Horstmann,1997; Virgichneumon tergenus (Gravenhorst,1820)
+Lycaenidae-Polyommatus icarus
+     Anisobas cingulatellus Horstmann,1997; Virgichneumon tergenus (Gravenhorst,1820)
+Lycaenidae-Polyommatus nephohiptamenos
+     Ichneumon exilicornis Wesmael,1857
+Lycaenidae-Polyommatus ripartii
+     Ichneumon exilicornis Wesmael,1857
+Lycaenidae-Pseudozizeeria maha
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Pseudozizeeria maha argia
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Satyrium calanus falacer
+     Anisobas texensis (Ashmead,1890)
+Lycaenidae-Satyrium esculi
+     Virgichneumon tergenus (Gravenhorst,1820)
+Lycaenidae-Satyrium ilicis
+     Ichneumon brevis Tischbein,1873
+Lycaenidae-Satyrium iyonis
+     Anisobas artopoetese Uchida,1956; Barichneumon parvulus Kusigemati,1989
+Lycaenidae-Satyrium pruni
+     Virgichneumon tergenus (Gravenhorst,1820)
+Lycaenidae-Satyrium spini
+     Ichneumon emancipatus Wesmael,1845; Platylabops virginalis (Wesmael,1845)
+Lycaenidae-Satyrium tetra
+     Anisobas bicolor Cushman,1926
+Lycaenidae-Satyrium w-album
+     Anisobas artopoetese Uchida,1956; Barichneumon strymonidiae Kusigemati,1989; Virgichneumon tergenus (Gravenhorst,1820)
+Lycaenidae-Satyrium w-album fentoni
+     Anisobas artopoetese Uchida,1956
+Lycaenidae-Thecla betulae
+     Ichneumon submarginatus Gravenhorst,1829
+Lycaenidae-Thecla fasciata
+     Ichneumon submarginatus Gravenhorst,1829
+Lycaenidae-Ussuriana stygiana
+     Anisobas artopoetese Uchida,1956
+Lycaenidae-Zizina otis
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Zizina otis emelina
+     Neotypus nobilitator (Gravenhorst,1807)
+Lycaenidae-Zizula hylax
+     Neotypus taiwanus Uchida,1929
+Lymantriidae-Argyrostagma niobe
+     Compsophorus fumosus (Morley,1915)
+Lymantriidae-Calliteara argentata
+     Goedartia alboguttata (Gravenhorst,1829)
+Lymantriidae-Calliteara fascelina
+     Diphyus fossorius (Linnaeus,1758); Goedartia alboguttata (Gravenhorst,1829); Ichneumon bellipes Wesmael,1845
+Lymantriidae-Calliteara pudibunda
+     Amblyteles contristans Rudow,1888; Barichneumon bilunulatus (Gravenhorst,1829); Barichneumon praeceptor (Thunberg,1822); Coelichneumon sugillatorius (Linnaeus,1758); Cratichneumon culex (Müller,1776); Cratichneumon flavifrons (Schrank,1781); Cratichneumon sicarius (Gravenhorst,1829); Goedartia alboguttata (Gravenhorst,1829); Ichneumon balteatus Wesmael,1845; Ichneumon computatorius Müller,1776; Ichneumon deliratorius Linnaeus,1758; Ichneumon mixtus Gmelin,1790; Stenichneumon militarius (Thunberg,1822); Syspasis albiguttata (Gravenhorst,1820); Triptognathus atripes (Gravenhorst,1820); Virgichneumon albosignatus (Gravenhorst,1829); Vulgichneumon bimaculatus (Schrank,1776)
+Lymantriidae-Dasychira axutha
+     Goedartia cyanea Heinrich,1931
+Lymantriidae-Dasychira baibarana
+     Goedartia pallidipes (Uchida,1926)
+Lymantriidae-Dasychira georgiana
+     Compsophorus fumosus (Morley,1915)
+Lymantriidae-Dasychira grisefacta
+     Orgichneumon calcatorius (Thunberg,1822)
+Lymantriidae-Dasychira plagiata
+     Orgichneumon calcatorius (Thunberg,1822)
+Lymantriidae-Euproctis chrysorrhoea
+     Coelichneumon consimilis (Wesmael,1845); Ctenichneumon messorius (Gravenhorst,1820); Eutanyacra pallidicornis (Gravenhorst,1829); Goedartia alboguttata (Gravenhorst,1829); Ichneumon computatorius Müller,1776; Ichneumon sarcitorius Linnaeus,1758; Ichneumon terminatorius Gravenhorst,1820; Lymantrichneumon disparis (Poda,1761); Syspasis albiguttata (Gravenhorst,1820); Syspasis scutellator (Gravenhorst,1829); Triptognathus fumigator (Gravenhorst,1820); Virgichneumon monostagon (Gravenhorst,1820)
+Lymantriidae-Euproctis similis
+     Coelichneumon gargawensis Uchida,1925; Goedartia alboguttata (Gravenhorst,1829); Syspasis albiguttata (Gravenhorst,1820)
+Lymantriidae-Gynaephora rossii
+     Ichneumon byrdiae Heinrich,1956; Ichneumon chernovi Heinrich,1978; Ichneumon lariae Curtis,1835
+Lymantriidae-Ivela auripes
+     Cobunus pallidiolus (Matsumura,1912)
+Lymantriidae-Leucoma salicis
+     Cratichneumon culex (Müller,1776); Cratichneumon viator (Scopoli,1763); Ctenichneumon melanocastanus (Gravenhorst,1820); Heterischnus truncator (Fabricius,1798); Ichneumon haglundi Holmgren,1864; Lymantrichneumon disparis (Poda,1761); Spilichneumon occisorius (Fabricius,1793)
+Lymantriidae-Lymantria dispar
+     Amblyteles armatorius (Forster,1771); Amblyteles varipes Rudow,1888; Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Chasmias paludator (Desvignes,1854); Coelichneumon cyaniventris (Wesmael,1859); Cotiheresiarches dirus (Wesmael,1853); Cratichneumon culex (Müller,1776); Diphyus amatorius (Müller,1776); Ichneumon pictus Gmelin,1790; Ichneumon sarcitorius Linnaeus,1758; Lymantrichneumon disparis (Poda,1761); Melanichneumon leucocheilus (Wesmael,1845); Paracoelichneumon rubens (Fonscolombe,1847); Spilichneumon occisorius (Fabricius,1793); Stenaoplus pictus (Gravenhorst,1829); Stenodontus marginellus (Gravenhorst,1829)
+Lymantriidae-Lymantria dispar (Quercus cerris)
+     Lymantrichneumon disparis (Poda,1761)
+Lymantriidae-Lymantria dispar (Quercus petraea)
+     Lymantrichneumon disparis (Poda,1761)
+Lymantriidae-Lymantria dissoluta
+     Lymantrichneumon disparis (Poda,1761)
+Lymantriidae-Lymantria monacha
+     Coelichneumon sugillatorius (Linnaeus,1758); Cotiheresiarches dirus (Wesmael,1853); Cratichneumon viator (Scopoli,1763); Diphyus amatorius (Müller,1776); Diphyus raptorius (Linnaeus,1758); Goedartia alboguttata (Gravenhorst,1829); Ichneumon insidiosus Wesmael,1845; Ichneumon melanoceras Ratzeburg,1844; Ichneumon primatorius Forster,1771; Lymantrichneumon disparis (Poda,1761); Spilothyrateles nuptatorius (Fabricius,1793)
+Lymantriidae-Orgyia antiqua
+     Coelichneumon gargawensis Uchida,1925; Cratichneumon unifasciatorius (Say,1825); Ichneumon computatorius Müller,1776; Orgichneumon calcatorius (Thunberg,1822); Stenichneumon militarius (Thunberg,1822)
+Lymantriidae-Orgyia leucostigma
+     Coelichneumon eximius (Stephens,1835); Cratichneumon unifasciatorius (Say,1825); Ichneumon laetus Brullé,1846; Orgichneumon calcatorius (Thunberg,1822)
+Lymantriidae-Orgyia pseudotsugata
+     Orgichneumon calcatorius (Thunberg,1822)
+Lymantriidae-Penthophera
+     Ichneumon melanoceras Ratzeburg,1844
+Lymantriidae-Penthophera morio
+     Thyrateles haereticus (Wesmael,1854)
+Lymantriidae-Teia antiquiodes
+     Eutanyacra picta (Schrank,1776)
+Lyonetiidae-Bedellia somnulentella (Convolvulus arvensis)
+     Dilleritomus apertor Aubert,1979
+Micropterigidae-Micropterix aureatella
+     Cratichneumon culex (Müller,1776)
+Noctuidae-Abagrotis placida
+     Coelichneumon eximius (Stephens,1835)
+Noctuidae-Abrostola asclepiadis
+     Ctenichneumon messorius (Gravenhorst,1820)
+Noctuidae-Abrostola triplasia
+     Probolus culpatorius (Linnaeus,1758); Triptognathus uniguttatus (Gravenhorst,1829)
+Noctuidae-Achatodes zeae
+     Chasmias scelestus (Cresson,1864); Coelichneumon eximiops Heinrich,1961; Coelichneumon eximius (Stephens,1835); Eutanyacra consignata (Cresson,1867); Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Achatodes zeae (Sambucus canadensis)
+     Coelichneumon eximius (Stephens,1835); Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Acronicta aceris
+     Coelichneumon anthrax (Dalla Torre,1901); Coelichneumon comitator (Linnaeus,1758); Coelichneumon cretatus (Gravenhorst,1820); Ctenichneumon edictorius (Linnaeus,1758); Exephanes occupator (Gravenhorst,1829); Syspasis lineator (Fabricius,1781)
+Noctuidae-Acronicta alni
+     Coelichneumon desinatorius (Thunberg,1822); Coelichneumon falsificus (Wesmael,1845); Ctenichneumon edictorius (Linnaeus,1758)
+Noctuidae-Acronicta americana
+     Coelichneumon orpheus (Cresson,1864)
+Noctuidae-Acronicta auricoma
+     Platylabus borealis Holmgren,1871
+Noctuidae-Acronicta cinerea
+     Coelichneumon desinatorius (Thunberg,1822); Ichneumon xanthorius Forster,1771
+Noctuidae-Acronicta cuspis
+     Coelichneumon leucocerus (Gravenhorst,1820)
+Noctuidae-Acronicta euphorbiae
+     Coelichneumon desinatorius (Thunberg,1822); Ichneumon xanthorius Forster,1771
+Noctuidae-Acronicta intermedia
+     Coelichneumon opulentus (Taschenberg,1871); Melanichneumon spectabilis (Holmgren,1864)
+Noctuidae-Acronicta leporina
+     Coelichneumon desinatorius (Thunberg,1822); Coelichneumon leucocerus (Gravenhorst,1820)
+Noctuidae-Acronicta megacephala
+     Coelichneumon falsificus (Wesmael,1845); Coelichneumon leucocerus (Gravenhorst,1820)
+Noctuidae-Acronicta oblinita
+     Cratichneumon unifasciatorius (Say,1825)
+Noctuidae-Acronicta psi
+     Aglaojoppa centummaculata (Christ,1791)
+Noctuidae-Actinotia polyodon
+     Diphyus amatorius (Müller,1776)
+Noctuidae-Agrotis
+     Thymebatis bicolor Brèthes,1909; Thymebatis neotropica (Schrottky,1910)
+Noctuidae-Agrotis clavis
+     Pristicerops infractorius (Linnaeus,1761)
+Noctuidae-Agrotis cuprea
+     Ichneumon hypolius Thomson,1888
+Noctuidae-Agrotis deprivata
+     Thymebatis Brèthes,1909
+Noctuidae-Agrotis exclamationis
+     Ctenichneumon panzeri (Wesmael,1845); Diphyus ochromelas (Gmelin,1790); Eutanyacra picta (Schrank,1776); Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Agrotis graslinii
+     Exephanes ischioxanthus (Gravenhorst,1829)
+Noctuidae-Agrotis ipsilon
+     Ctenichneumon panzeri (Wesmael,1845); Diphyus koebelei (Swezey,1909); Diphyus mercatorius (Fabricius,1793); Diphyus quadripunctorius (Müller,1776); Diphyus quinquecinctus (Kriechbaumer,1882); Eutanyacra picta (Schrank,1776); Ichneumon promissorius Erichson,1842; Triptognathus uniguttatus (Gravenhorst,1829)
+Noctuidae-Agrotis radians
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Agrotis segetum
+     Amblyjoppa fuscipennis (Wesmael,1845); Amblyteles armatorius (Forster,1771); Cratichneumon culex (Müller,1776); Ctenichneumon castigator (Fabricius,1793); Ctenichneumon divisorius (Gravenhorst,1820); Ctenichneumon inspector (Wesmael,1845); Ctenichneumon melanocastanus (Gravenhorst,1820); Ctenichneumon panzeri (Wesmael,1845); Diphyus fossorius (Linnaeus,1758); Diphyus mercatorius (Fabricius,1793); Diphyus ochromelas (Gmelin,1790); Diphyus pseudomercator Heinrich,1978; Eutanyacra picta (Schrank,1776); Ichneumon minutorius Desvignes,1856; Ichneumon proletarius Wesmael,1848; Ichneumon sarcitorius Linnaeus,1758; Obtusodonta equitatoria (Panzer,1786); Vulgichneumon bimaculatus (Schrank,1776)
+Noctuidae-Agrotis vestigialis
+     Ctenichneumon divisorius (Gravenhorst,1820); Ichneumon bucculentus Wesmael,1845
+Noctuidae-Aletia conigera
+     Ichneumon albiger Wesmael,1845; Ichneumon validicornis Holmgren,1864
+Noctuidae-Aletia ferrago
+     Diphyus fossorius (Linnaeus,1758); Ichneumon albiger Wesmael,1845; Ichneumon molitorius Linnaeus,1761
+Noctuidae-Aletia impura
+     Ichneumon albiger Wesmael,1845
+Noctuidae-Aletia pallens
+     Crytea sanguinator (Rossi,1794); Ichneumon stenogaster Boie,1841; Spilichneumon ammonius (Gravenhorst,1820)
+Noctuidae-Aletia vitellina
+     Diphyus raptorius (Linnaeus,1758)
+Noctuidae-Allophyes oxyacanthae
+     Ichneumon confusor Gravenhorst,1820; Protichneumon fusorius (Linnaeus,1761)
+Noctuidae-Alypia octomaculata
+     Coelichneumon jejunus (Cresson,1864)
+Noctuidae-Amphipyra tragopoginis
+     Eutanyacra glaucatoria (Fabricius,1793)
+Noctuidae-Anaplectoides prasina
+     Ichneumon albiger Wesmael,1845; Ichneumon computatorius Müller,1776; Ichneumon confusor Gravenhorst,1820; Ichneumon crassifemur Thomson,1886; Ichneumon extensorius Linnaeus,1758; Ichneumon haemorrhoicus Kriechbaumer,1887; Ichneumon haglundi Holmgren,1864; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761; Ichneumon stramentor Rasnitsyn,1981
+Noctuidae-Anaplectoides virens
+     Diphyus amatorius (Müller,1776)
+Noctuidae-Anarta myrtilli
+     Achaius oratorius (Fabricius,1793); Eutanyacra glaucatoria (Fabricius,1793); Platylabus iridipennis (Gravenhorst,1829)
+Noctuidae-Andropolia contacta
+     Eutanyacra saguenayensis (Provancher,1888)
+Noctuidae-Anticarsia gemmatalis
+     Carinodes havanensis (Cameron,1906); Ichneumon promissorius Erichson,1842
+Noctuidae-Apamea crenata
+     Achaius oratorius (Fabricius,1793); Ichneumon albiger Wesmael,1845; Ichneumon confusor Gravenhorst,1820; Ichneumon gracilicornis Gravenhorst,1829; Ichneumon grandicornis Thomson,1886; Ichneumon haemorrhoicus Kriechbaumer,1887; Ichneumon haglundi Holmgren,1864; Limerodops elongatus (Brischke,1865); Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Apamea devastator
+     Ichneumon ambulatorius Fabricius,1775; Spilichneumon inconstans (Cresson,1864)
+Noctuidae-Apamea illyria
+     Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Apamea lateritia
+     Ichneumon terminatorius Gravenhorst,1820
+Noctuidae-Apamea lithoxylaea
+     Ichneumon terminatorius Gravenhorst,1820
+Noctuidae-Apamea monoglypha
+     Ichneumon terminatorius Gravenhorst,1820; Obtusodonta equitatoria (Panzer,1786)
+Noctuidae-Apamea ophiogramma
+     Exephanes fulvescens Vollenhoven,1875
+Noctuidae-Apamea remissa
+     Cratichneumon culex (Müller,1776); Hypomecus quadriannulatus (Gravenhorst,1829); Limerodops elongatus (Brischke,1865); Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Apamea scolopacina
+     Eurylabus torvus Wesmael,1845
+Noctuidae-Apamea sordens
+     Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Apamea unanimis
+     Cratichneumon culex (Müller,1776); Limerodops elongatus (Brischke,1865); Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Apamea zeta
+     Ichneumon ligatorius Thunberg,1822
+Noctuidae-Archanara algae
+     Chasmias motatorius (Fabricius,1775); Chasmias paludator (Desvignes,1854); Coelichneumon impressor (Zetterstedt,1838); Ichneumon flavaginis Boie,1855; Ichneumon quaesitorius Linnaeus,1761; Spilichneumon ammonius (Gravenhorst,1820); Spilichneumon limnophilus (Thomson,1888); Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Archanara algae (Typha latifolia)
+     Chasmias paludator (Desvignes,1854); Exephanes occupator (Gravenhorst,1829); Spilichneumon limnophilus (Thomson,1888)
+Noctuidae-Archanara dissoluta
+     Limerodops unilineatus (Gravenhorst,1829)
+Noctuidae-Archanara geminipuncta
+     Centeterus confector (Gravenhorst,1829); Chasmias motatorius (Fabricius,1775); Chasmias paludator (Desvignes,1854); Exephanes occupator (Gravenhorst,1829); Ichneumon quaesitorius Linnaeus,1761; Limerodops unilineatus (Gravenhorst,1829); Syspasis lineator (Fabricius,1781); Virgichneumon monostagon (Gravenhorst,1820)
+Noctuidae-Archanara sparganii
+     Bureschias subcylindricus (Gravenhorst,1829); Chasmias paludator (Desvignes,1854); Ctenichneumon castigator (Fabricius,1793); Ctenichneumon divisorius (Gravenhorst,1820); Exephanes occupator (Gravenhorst,1829); Ichneumon cessator Müller,1776; Ichneumon confusor Gravenhorst,1820; Ichneumon gracilentus Wesmael,1845; Ichneumon lugens Gravenhorst,1829; Limerodops unilineatus (Gravenhorst,1829); Spilichneumon ammonius (Gravenhorst,1820); Spilichneumon johansoni (Holmgren,1871); Thyrateles camelinus (Wesmael,1845); Virgichneumon monostagon (Gravenhorst,1820); Vulgichneumon leucaniae (Uchida,1924)
+Noctuidae-Archanara sparganii (Typha latifolia)
+     Chasmias paludator (Desvignes,1854); Exephanes occupator (Gravenhorst,1829); Spilichneumon limnophilus (Thomson,1888)
+Noctuidae-Arenostola semicana
+     Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Athetis reclusa (Nicotiana tabacum)
+     Diphyus koebelei (Swezey,1909)
+Noctuidae-Atypha pulmonaris
+     Ichneumon gracilentus Wesmael,1845
+Noctuidae-Autographa bractea
+     Pseudoamblyteles homocerus (Wesmael,1854)
+Noctuidae-Autographa californica
+     Patrocloides montanus (Cresson,1864)
+Noctuidae-Autographa gamma
+     Amblyteles armatorius (Forster,1771); Coelichneumon comitator (Linnaeus,1758); Cratichneumon viator (Scopoli,1763); Eupalamus oscillator Wesmael,1845; Ichneumon balteatus Wesmael,1845; Ichneumon sexcinctus Gravenhorst,1829; Patrocloides sputator (Fabricius,1793); Protichneumon pisorius (Linnaeus,1758); Pseudoamblyteles homocerus (Wesmael,1854); Stenichneumon culpator (Schrank,1802); Stenichneumon militarius (Thunberg,1822); Thyrateles camelinus (Wesmael,1845); Triptognathus fumigator (Gravenhorst,1820); Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Autographa macrogamma
+     Aoplus castaneus (Gravenhorst,1820)
+Noctuidae-Autoplusia egena
+     Patrocloides montanus (Cresson,1864)
+Noctuidae-Axylia putris
+     Cratichneumon culex (Müller,1776)
+Noctuidae-Bellura
+     Chasmias scelestus (Cresson,1864)
+Noctuidae-Blepharita satura
+     Patrocloides sputator (Fabricius,1793)
+Noctuidae-Borbotana nivifascia
+     Coelichneumon comitator (Linnaeus,1758)
+Noctuidae-Brachionycha sphinx
+     Cratichneumon viator (Scopoli,1763)
+Noctuidae-Brachylomia populi
+     Diphyus populorum (Heinrich,1961)
+Noctuidae-Busseola fusca
+     Dentichasmias busseolae Heinrich,1968; Ichneumon rubriornatus Cameron,1904; Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Busseola fusca (Zea mays)
+     Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Calamia tridens
+     Ichneumon haemorrhoicus Kriechbaumer,1887
+Noctuidae-Callistege mi
+     Probolus culpatorius (Linnaeus,1758); Tricholabus strigatorius (Gravenhorst,1829)
+Noctuidae-Callopistria floridensis
+     Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Calophasia opalina
+     Ichneumon computatorius Müller,1776
+Noctuidae-Caradrina clavipalpis
+     Ctenichneumon nitens (Christ,1791)
+Noctuidae-Caradrina kadenii
+     Spilothyrateles punctus (Gravenhorst,1829)
+Noctuidae-Catocala
+     Tricholabus nortonii (Cresson,1867)
+Noctuidae-Catocala epione
+     Achaius oratorius (Fabricius,1793)
+Noctuidae-Catocala nupta
+     Eutanyacra glaucatoria (Fabricius,1793); Ichneumon primatorius Forster,1771
+Noctuidae-Catocala nymphaea
+     Coelichneumon biguttorius (Thunberg,1789); Coelichneumon lacrymator (Fonscolombe,1847); Coelichneumon singularis (Berthoumieu,1892); Syspasis rufina (Gravenhorst,1820)
+Noctuidae-Catocala nymphagoga
+     Coelichneumon lacrymator (Fonscolombe,1847); Coelichneumon singularis (Berthoumieu,1892); Syspasis rufina (Gravenhorst,1820)
+Noctuidae-Catocala puerpera
+     Paracoelichneumon rubens (Fonscolombe,1847)
+Noctuidae-Celaena haworthii
+     Spilichneumon celenae Perkins,1953
+Noctuidae-Celaena leucostigma
+     Exephanes tibialis Uchida,1926; Probolus sachalinensis Uchida,1926
+Noctuidae-Cerapteryx graminis
+     Coelichneumon impressor (Zetterstedt,1838); Coelichneumon sinister (Wesmael,1848); Diphyus salicatorius (Gravenhorst,1820); Ichneumon bellipes Wesmael,1845; Ichneumon bucculentus Wesmael,1845; Ichneumon ligatorius Thunberg,1822; Ichneumon molitorius Linnaeus,1761; Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Cerastis rubricosa
+     Ichneumon stramentarius Gravenhorst,1820
+Noctuidae-Chortodes elymi
+     Chasmias motatorius (Fabricius,1775); Exephanes apicalis Uchida,1926; Exephanes femoralis Brischke,1878; Exephanes ischioxanthus (Gravenhorst,1829); Exephanes occupator (Gravenhorst,1829); Limerodes arctiventris (Schiødte,1839)
+Noctuidae-Chortodes fluxa
+     Exephanes rhenanus Habermehl,1918
+Noctuidae-Chortodes pygmina
+     Chasmias motatorius (Fabricius,1775)
+Noctuidae-Chrysodeixis chalcites
+     Ctenochares bicolorus (Linnaeus,1767); Ctenochares rufithorax (Kriechbaumer,1894)
+Noctuidae-Chrysodeixis eriosoma
+     Ctenochares bicolorus (Linnaeus,1767)
+Noctuidae-Clytie illunaris
+     Syspasis rufina (Gravenhorst,1820)
+Noctuidae-Clytie sancta
+     Coelichneumon lacrymator (Fonscolombe,1847)
+Noctuidae-Colocasia coryli
+     Ichneumon lugens Gravenhorst,1829
+Noctuidae-Copitarsia incommoda
+     Thymebatis hichinsi Porter,1980
+Noctuidae-Cosmia diffinis
+     Aethecerus nitidus Wesmael,1845
+Noctuidae-Cosmia trapezina
+     Coelichneumon orbitator (Thunberg,1822); Coelichneumon ruficauda (Wesmael,1845)
+Noctuidae-Craniophora ligustri
+     Anisobas brombacheri Heinrich,1933; Cotiheresiarches dirus (Wesmael,1853)
+Noctuidae-Cryphia muralis
+     Coelichneumon bilineatus (Gmelin,1790); Coelichneumon consimilis (Wesmael,1845); Syspasis lineator (Fabricius,1781)
+Noctuidae-Cucullia absinthii
+     Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Cucullia absinthii (Artemisia absinthium)
+     Amblyteles armatorius (Forster,1771); Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Cucullia argentea
+     Amblyteles contristans Rudow,1888; Eutanyacra glaucatoria (Fabricius,1793)
+Noctuidae-Cucullia argentina
+     Eutanyacra glaucatoria (Fabricius,1793)
+Noctuidae-Cucullia artemisiae
+     Eutanyacra glaucatoria (Fabricius,1793)
+Noctuidae-Cucullia chamomillae
+     Ctenichneumon melanocastanus (Gravenhorst,1820); Ctenichneumon repentinus (Gravenhorst,1820)
+Noctuidae-Cucullia intermedia
+     Spilichneumon nubivagus (Cresson,1867)
+Noctuidae-Cucullia santonici
+     Ichneumon confusor Gravenhorst,1820
+Noctuidae-Dasypolia templi
+     Diphyus castanopyga (Stephens,1835)
+Noctuidae-Diachrysia chryson
+     Pyramidophorus flavoguttatus Tischbein,1882
+Noctuidae-Diarsia
+     Diphyus palliatorius (Gravenhorst,1829)
+Noctuidae-Diarsia brunnea
+     Achaius margineguttatus (Gravenhorst,1829); Achaius oratorius (Fabricius,1793); Amblyteles armatorius (Forster,1771); Diphyus ochromelas (Gmelin,1790); Diphyus trifasciatus (Gravenhorst,1829); Ichneumon confusor Gravenhorst,1820; Ichneumon crassifemur Thomson,1886; Ichneumon deliratorius Linnaeus,1758; Ichneumon extensorius Linnaeus,1758; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761; Ichneumon stramentor Rasnitsyn,1981; Virgichneumon albilineatus (Gravenhorst,1820)
+Noctuidae-Diarsia mendica
+     Achaius oratorius (Fabricius,1793); Coelichneumon funebrator Horstmann,2006; Ichneumon gracilentus Wesmael,1845
+Noctuidae-Diarsia rubi
+     Achaius oratorius (Fabricius,1793); Ichneumon confusor Gravenhorst,1820; Ichneumon extensorius Linnaeus,1758
+Noctuidae-Dichonia aprilina
+     Coelichneumon validus (Berthoumieu,1894); Cratichneumon coruscator (Linnaeus,1758)
+Noctuidae-Discestra trifolii
+     Eutanyacra suturalis (Say,1835)
+Noctuidae-Dysgonia algira
+     Pseudocillimus rubrithorax (Morley,1917)
+Noctuidae-Enargia abluta
+     Coelichneumon bilineatus (Gmelin,1790); Coelichneumon ruficauda (Wesmael,1845)
+Noctuidae-Enargia ypsillon
+     Coelichneumon orbitator (Thunberg,1822)
+Noctuidae-Enispa oblataria
+     Clitiga excavata Cameron,1905
+Noctuidae-Epilecta linogrisea
+     Diphyus amatorius (Müller,1776)
+Noctuidae-Eremobia ochroleuca
+     Eurylabus torvus Wesmael,1845
+Noctuidae-Euchalcia variabilis
+     Pseudoamblyteles homocerus (Wesmael,1854)
+Noctuidae-Eugraphe sigma
+     Ichneumon melanotis Holmgren,1864
+Noctuidae-Euplexia lucipara
+     Ichneumon deliratorius Linnaeus,1758
+Noctuidae-Eupsilia tristigmata
+     Eutanyacra vilissima Heinrich,1961
+Noctuidae-Eurois occulta
+     Diphyus gradatorius (Thunberg,1822); Diphyus luctatorius (Linnaeus,1758); Diphyus mauritanicus (Rudow,1888); Diphyus palliatorius (Gravenhorst,1829); Diphyus trifasciatus (Gravenhorst,1829); Protichneumon fusorius (Linnaeus,1761); Spilichneumon johansoni (Holmgren,1871)
+Noctuidae-Euxoa aquilina
+     Pristicerops infractorius (Linnaeus,1761)
+Noctuidae-Euxoa auxiliaris
+     Diphyus euxoae Heinrich,1969; Diphyus nuncius (Cresson,1877); Diphyus subfuscus (Cresson,1864); Ichneumon longulus Cresson,1864; Spilichneumon inconstans (Cresson,1864); Spilichneumon superbus (Provancher,1886)
+Noctuidae-Euxoa decora
+     Triptognathus atripes (Gravenhorst,1820); Triptognathus fumigator (Gravenhorst,1820)
+Noctuidae-Euxoa divergens
+     Limerodops belangeri (Cresson,1877)
+Noctuidae-Euxoa flavicollis
+     Eutanyacra suturalis (Say,1835); Spilichneumon superbus (Provancher,1886)
+Noctuidae-Euxoa lidia
+     Obtusodonta erythrocephalus (Meyer,1927)
+Noctuidae-Euxoa messoria
+     Diphyus euxoae Heinrich,1969; Eutanyacra suturalis (Say,1835); Spilichneumon superbus (Provancher,1886)
+Noctuidae-Euxoa nigricans
+     Coelichneumon leucocerus (Gravenhorst,1820); Cratichneumon coruscator (Linnaeus,1758); Diphyus ochromelas (Gmelin,1790)
+Noctuidae-Euxoa ochrogaster
+     Diphyus apiculatus (Walkley,1958); Diphyus euxoae Heinrich,1969; Diphyus subfuscus (Cresson,1864); Eutanyacra suturalis (Say,1835); Spilichneumon superbus (Provancher,1886)
+Noctuidae-Euxoa perexcellens
+     Diphyus nuncius (Cresson,1877); Diphyus subfuscus (Cresson,1864)
+Noctuidae-Euxoa scandens
+     Spilichneumon superbus (Provancher,1886)
+Noctuidae-Euxoa sibirica
+     Amblyteles armatorius (Forster,1771); Eutanyacra picta (Schrank,1776)
+Noctuidae-Euxoa triaena
+     Virgichneumon albilineatus (Gravenhorst,1820)
+Noctuidae-Euxoa tritici
+     Ctenichneumon panzeri (Wesmael,1845); Diphyus ochromelas (Gmelin,1790); Pristicerops infractorius (Linnaeus,1761); Probolus culpatorius (Linnaeus,1758)
+Noctuidae-Faronta albilinea
+     Cratichneumon brevipennis (Cresson,1864)
+Noctuidae-Faronta diffusa
+     Cratichneumon brevipennis (Cresson,1864); Ichneumon ambulatorius Fabricius,1775
+Noctuidae-Feltia jaculifera
+     Eutanyacra suturalis (Say,1835); Spilichneumon superbus (Provancher,1886)
+Noctuidae-Feltia subgothica
+     Eutanyacra suturalis (Say,1835)
+Noctuidae-Feralia jocosa
+     Patrocloides perluctuosus (Provancher,1877)
+Noctuidae-Fishia discors
+     Rubicundiella simplicior Heinrich,1962
+Noctuidae-Gortyna flavago
+     Bureschias subcylindricus (Gravenhorst,1829); Coelichneumon comitator (Linnaeus,1758); Coelichneumon impressor (Zetterstedt,1838); Coelichneumon validus (Berthoumieu,1894); Ctenichneumon castigator (Fabricius,1793); Diphyus raptorius (Linnaeus,1758); Ichneumon confusor Gravenhorst,1820; Spilichneumon ammonius (Gravenhorst,1820); Spilichneumon limnophilus (Thomson,1888); Spilichneumon occisorius (Fabricius,1793); Syspasis lineator (Fabricius,1781)
+Noctuidae-Gortyna xanthenes
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Gortyna xanthenes (Cynara scolymus)
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Graphania ustistriga
+     Degithina sollicitoria (Fabricius,1775)
+Noctuidae-Graphiphora augur
+     Diphyus carbo (Heinrich,1961); Diphyus quadripunctorius (Müller,1776); Ichneumon molitorius Linnaeus,1761
+Noctuidae-Hada proxima
+     Ichneumon freyi Kriechbaumer,1880
+Noctuidae-Hadena albimacula
+     Eurylabus tristis (Gravenhorst,1829)
+Noctuidae-Hadena andalusica
+     Coelichneumon litoralis Horstmann,2000
+Noctuidae-Hadena bicruris
+     Eurylabus tristis (Gravenhorst,1829)
+Noctuidae-Hadena bicruris (Silene latifolia)
+     Eurylabus tristis (Gravenhorst,1829)
+Noctuidae-Hadena caesia
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Hadena compta
+     Eutanyacra glaucatoria (Fabricius,1793)
+Noctuidae-Hadena irregularis
+     Ichneumon xanthorius Forster,1771
+Noctuidae-Hadena luteago
+     Coelichneumon comitator (Linnaeus,1758)
+Noctuidae-Hadena luteago (Spergularia rupicola)
+     Coelichneumon litoralis Horstmann,2000
+Noctuidae-Hadena perplexa
+     Ctenichneumon castigator (Fabricius,1793); Eurylabus tristis (Gravenhorst,1829); Ichneumon gracilicornis Gravenhorst,1829
+Noctuidae-Hadena rivularis
+     Coelichneumon comitator (Linnaeus,1758); Ctenichneumon melanocastanus (Gravenhorst,1820); Probolus culpatorius (Linnaeus,1758)
+Noctuidae-Hadena silenes
+     Ctenichneumon lethifer (Mocsáry,1878)
+Noctuidae-Hecatera bicolorata
+     Ctenichneumon divisorius (Gravenhorst,1820); Eutanyacra glaucatoria (Fabricius,1793)
+Noctuidae-Hecatera dysodea
+     Ctenichneumon nitens (Christ,1791); Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Helicoverpa armigera
+     Ctenichneumon panzeri (Wesmael,1845); Ichneumon promissorius Erichson,1842; Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Helicoverpa zea
+     Ctenichneumon panzeri (Wesmael,1845); Eutanyacra crispatoria (Linnaeus,1758); Ichneumon promissorius Erichson,1842; Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Heliothis ononis
+     Rubicundiella simplicior Heinrich,1962
+Noctuidae-Heliothis subflexa
+     Ichneumon promissorius Erichson,1842
+Noctuidae-Heliothis virescens
+     Ichneumon promissorius Erichson,1842
+Noctuidae-Heliothis viriplaca
+     Eutanyacra picta (Schrank,1776); Heterischnus truncator (Fabricius,1798); Tricholabus strigatorius (Gravenhorst,1829)
+Noctuidae-Hoplodrina ambigua
+     Spilothyrateles illuminatorius (Gravenhorst,1820)
+Noctuidae-Hoplodrina blanda
+     Ichneumon validicornis Holmgren,1864
+Noctuidae-Hydraecia immanis
+     Ichneumon ambulatorius Fabricius,1775; Ichneumon subdolus Cresson,1867
+Noctuidae-Hydraecia micacea
+     Exephanes occupator (Gravenhorst,1829); Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Hydraecia micacea (Humulus lupulus)
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Hypena humuli (Humulus lupulus)
+     Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Hypena rostralis
+     Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Hypena scabra
+     Rubicundiella annulicornis (Ashmead,1890); Rubicundiella perturbatrix Heinrich,1962; Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Lacanobia contigua
+     Cratichneumon culex (Müller,1776); Ctenichneumon nitens (Christ,1791)
+Noctuidae-Lacanobia oleracea
+     Ctenichneumon castigator (Fabricius,1793); Ctenichneumon inspector (Wesmael,1845); Ichneumon deliratorius Linnaeus,1758; Probolus culpatorius (Linnaeus,1758)
+Noctuidae-Lacanobia pisi
+     Amblyjoppa fuscipennis (Wesmael,1845); Coelichneumon leucocerus (Gravenhorst,1820); Cratichneumon culex (Müller,1776); Hybophorellus injucundus (Wesmael,1854); Ichneumon confusor Gravenhorst,1820; Probolus culpatorius (Linnaeus,1758); Protichneumon fusorius (Linnaeus,1761); Protichneumon pisorius (Linnaeus,1758); Triptognathus fumigator (Gravenhorst,1820)
+Noctuidae-Lacanobia suasa
+     Anisobas hostilis (Gravenhorst,1820); Eutanyacra picta (Schrank,1776); Ichneumon sarcitorius Linnaeus,1758; Spilothyrateles illuminatorius (Gravenhorst,1820)
+Noctuidae-Lacanobia thalassina
+     Coelichneumon sugillatorius (Linnaeus,1758)
+Noctuidae-Lacinipolia renigera
+     Netanyacra leucopus Heinrich,1968
+Noctuidae-Lamprosticta culta
+     Diphyus quadripunctorius (Müller,1776); Ichneumon terminatorius Gravenhorst,1820
+Noctuidae-Lamprotes c-aureum
+     Patrocloides ceaurei (Heinrich,1949)
+Noctuidae-Leucania comma
+     Diphyus raptorius (Linnaeus,1758)
+Noctuidae-Leucania insecuta
+     Vulgichneumon leucaniae (Uchida,1924)
+Noctuidae-Leucania latiuscula
+     Ichneumon weemsi Heinrich,1972; Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Leucania loreyi
+     Ichneumon rubriornatus Cameron,1904
+Noctuidae-Leucania obsoleta
+     Cratichneumon culex (Müller,1776); Eurylabus torvus Wesmael,1845
+Noctuidae-Lithophane hemina
+     Diphyus comes (Cresson,1864)
+Noctuidae-Lycophotia porphyrea
+     Diphyus luctatorius (Linnaeus,1758)
+Noctuidae-Lygephila craccae
+     Coelichneumon haemorrhoidalis (Gravenhorst,1820); Ctenichneumon dirus (Mocsáry,1886)
+Noctuidae-Lygephila lusoria
+     Coelichneumon ophiusae (Kriechbaumer,1890)
+Noctuidae-Lygephila procax
+     Ctenichneumon dirus (Mocsáry,1886)
+Noctuidae-Macronoctua onusta
+     Ichneumon ambulatorius Fabricius,1775; Ichneumon laetus Brullé,1846; Rubicundiella mucronata (Provancher,1875); Rubicundiella perturbatrix Heinrich,1962; Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Maliattha vialis
+     Ichneumon confusor Gravenhorst,1820
+Noctuidae-Mamestra brassicae
+     Amblyteles armatorius (Forster,1771); Coelichneumon nigerrimus (Stephens,1835); Ctenichneumon melanocastanus (Gravenhorst,1820); Diphyus ochromelas (Gmelin,1790); Diphyus palliatorius (Gravenhorst,1829); Diphyus quadripunctorius (Müller,1776); Eutanyacra picta (Schrank,1776); Ichneumon sarcitorius Linnaeus,1758; Vulgichneumon leucaniae (Uchida,1924); Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Mamestra brassicae (Brassica oleracea)
+     Amblyteles armatorius (Forster,1771); Ichneumon deliratorius Linnaeus,1758
+Noctuidae-Mamestra configurata
+     Ichneumon canadensis Cresson,1867; Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Melanchra persicariae
+     Amblyteles armatorius (Forster,1771); Coelichneumon comitator (Linnaeus,1758); Coelichneumon leucocerus (Gravenhorst,1820); Cratichneumon viator (Scopoli,1763); Diphyus ochromelas (Gmelin,1790); Protichneumon fusorius (Linnaeus,1761); Spilothyrateles illuminatorius (Gravenhorst,1820)
+Noctuidae-Melanchra picta
+     Eutanyacra improvisa (Cresson,1867)
+Noctuidae-Mesapamea secalis
+     Chasmias motatorius (Fabricius,1775); Eutanyacra crispatoria (Linnaeus,1758); Limerodops subsericans (Gravenhorst,1820)
+Noctuidae-Mesapamea stipata
+     Ectopimorpha luperinae Cushman,1931; Ichneumon ambulatorius Fabricius,1775
+Noctuidae-Mesoligia furuncula
+     Exephanes apicalis Uchida,1926
+Noctuidae-Mesoligia literosa
+     Limerodes arctiventris (Schiødte,1839)
+Noctuidae-Mniotype adustus
+     Barichneumon bilunulatus (Gravenhorst,1829); Barichneumon chionomus (Wesmael,1845); Ctenichneumon divisorius (Gravenhorst,1820); Ctenichneumon edictorius (Linnaeus,1758); Diphyus fossorius (Linnaeus,1758); Probolus culpatorius (Linnaeus,1758); Virgichneumon callicerus (Gravenhorst,1820)
+Noctuidae-Mocis latipes
+     Tricholabus lepidus (Brullé,1846)
+Noctuidae-Moma alpium
+     Coelichneumon dubius (Tischbein,1876)
+Noctuidae-Morrisonia latex
+     Eutanyacra improvisa (Cresson,1867)
+Noctuidae-Naenia typica
+     Amblyteles armatorius (Forster,1771); Diphyus luctatorius (Linnaeus,1758); Probolus culpatorius (Linnaeus,1758); Vulgichneumon saturatorius (Linnaeus,1758); Vulgichneumon suavis (Gravenhorst,1820)
+Noctuidae-Naranga aenescens
+     Oronotus alboannulatus (Uchida,1932)
+Noctuidae-Noctua comes
+     Diphyus quadripunctorius (Müller,1776); Ichneumon extensorius Linnaeus,1758; Ichneumon molitorius Linnaeus,1761; Thyrateles haereticus (Wesmael,1854)
+Noctuidae-Noctua comes (Lupinus)
+     Amblyteles armatorius (Forster,1771)
+Noctuidae-Noctua fimbriata
+     Amblyteles armatorius (Forster,1771); Coelichneumon comitator (Linnaeus,1758); Cotiheresiarches dirus (Wesmael,1853); Diphyus amatorius (Müller,1776); Ichneumon diversor Wesmael,1855; Ichneumon molitorius Linnaeus,1761; Ichneumon primatorius Forster,1771; Spilichneumon celsiae (Tischbein,1878); Vulgichneumon bimaculatus (Schrank,1776)
+Noctuidae-Noctua interjecta
+     Diphyus quadripunctorius (Müller,1776)
+Noctuidae-Noctua janthina
+     Ichneumon confusor Gravenhorst,1820; Ichneumon extensorius Linnaeus,1758
+Noctuidae-Noctua orbona
+     Amblyteles armatorius (Forster,1771); Diphyus quadripunctorius (Müller,1776); Ichneumon confusor Gravenhorst,1820
+Noctuidae-Noctua pronuba
+     Amblyteles armatorius (Forster,1771); Coelichneumon nigerrimus (Stephens,1835); Diphyus amatorius (Müller,1776); Diphyus luctatorius (Linnaeus,1758); Diphyus monitorius (Panzer,1801); Diphyus ochromelas (Gmelin,1790); Diphyus quadripunctorius (Müller,1776); Diphyus raptorius (Linnaeus,1758); Eutanyacra picta (Schrank,1776); Goedartia alboguttata (Gravenhorst,1829); Ichneumon confusor Gravenhorst,1820; Ichneumon gracilentus Wesmael,1845; Ichneumon stramentor Rasnitsyn,1981; Lymantrichneumon disparis (Poda,1761); Protichneumon pisorius (Linnaeus,1758); Syspasis lineator (Fabricius,1781)
+Noctuidae-Noctua pronuba (Nicotiana tabacum)
+     Amblyteles armatorius (Forster,1771)
+Noctuidae-Noctua serena
+     Ctenichneumon nitens (Christ,1791)
+Noctuidae-Nonagria typhae
+     Bureschias subcylindricus (Gravenhorst,1829); Chasmias motatorius (Fabricius,1775); Chasmias paludator (Desvignes,1854); Diphyus bicingulatus (Gravenhorst,1829); Exephanes occupator (Gravenhorst,1829); Ichneumon computatorius Müller,1776; Ichneumon extensorius Linnaeus,1758; Ichneumon quaesitorius Linnaeus,1761; Limerodops unilineatus (Gravenhorst,1829); Spilichneumon ammonius (Gravenhorst,1820); Spilichneumon johansoni (Holmgren,1871); Spilichneumon limnophilus (Thomson,1888); Spilichneumon nigrifrons (Holmgren,1878); Vulgichneumon saturatorius (Linnaeus,1758)
+Noctuidae-Nonagria typhae (Typha latifolia)
+     Chasmias paludator (Desvignes,1854); Exephanes occupator (Gravenhorst,1829); Spilichneumon limnophilus (Thomson,1888)
+Noctuidae-Nycteola revayana
+     Platylabus pseudopumilio Riedel,2008
+Noctuidae-Ochropleura fennica
+     Diphyus fennicae (Uchida,1936); Eutanyacra suturalis (Say,1835); Ichneumon creperus Cresson,1867; Spilichneumon superbus (Provancher,1886)
+Noctuidae-Ochropleura forcipula
+     Ichneumon melanotis Holmgren,1864
+Noctuidae-Oligia fractilinea
+     Ichneumon laetus Brullé,1846
+Noctuidae-Oligia strigilis
+     Ichneumon emancipatus Wesmael,1845; Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Oria musculosa
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Orthosia
+     Eutanyacra improvisa (Cresson,1867)
+Noctuidae-Orthosia cruda
+     Ctenichneumon melanocastanus (Gravenhorst,1820); Ichneumon confusor Gravenhorst,1820
+Noctuidae-Orthosia gothica
+     Coelichneumon nigerrimus (Stephens,1835); Cratichneumon fugitivus (Gravenhorst,1829); Ichneumon inquinatus Wesmael,1845; Ichneumon ligatorius Thunberg,1822
+Noctuidae-Orthosia incerta
+     Cratichneumon fugitivus (Gravenhorst,1829); Ctenichneumon castigator (Fabricius,1793); Ichneumon inquinatus Wesmael,1845; Ichneumon ligatorius Thunberg,1822; Ichneumon molitorius Linnaeus,1761; Ichneumon stramentor Rasnitsyn,1981
+Noctuidae-Orthosia miniosa
+     Cratichneumon coruscator (Linnaeus,1758); Cratichneumon viator (Scopoli,1763)
+Noctuidae-Orthosia munda
+     Ichneumon inquinatus Wesmael,1845
+Noctuidae-Orthosia opima
+     Cotiheresiarches dirus (Wesmael,1853)
+Noctuidae-Orthosia populeti
+     Cratichneumon culex (Müller,1776)
+Noctuidae-Orthosia revicta
+     Cratichneumon vescus (Provancher,1877); Ichneumon feralis Cresson,1867
+Noctuidae-Orthosia stabilis
+     Coelichneumon haemorrhoidalis (Gravenhorst,1820); Ctenichneumon castigator (Fabricius,1793); Ichneumon albiger Wesmael,1845; Ichneumon confusor Gravenhorst,1820; Ichneumon crassifemur Thomson,1886; Ichneumon extensorius Linnaeus,1758; Ichneumon haemorrhoicus Kriechbaumer,1887; Ichneumon inquinatus Wesmael,1845; Ichneumon ligatorius Thunberg,1822; Ichneumon stramentor Rasnitsyn,1981; Probolus culpatorius (Linnaeus,1758)
+Noctuidae-Panolis flammea
+     Anisopygus pseudonymus (Wesmael,1845); Aoplus ruficeps (Gravenhorst,1829); Baranisobas ridibundus (Gravenhorst,1829); Barichneumon bilunulatus (Gravenhorst,1829); Barichneumon derogator (Wesmael,1845); Barichneumon praeceptor (Thunberg,1822); Barichneumon sexalbatus (Gravenhorst,1820); Coelichneumon biannulatus (Gravenhorst,1820); Coelichneumon bilineatus (Gmelin,1790); Coelichneumon comitator (Linnaeus,1758); Coelichneumon desinatorius (Thunberg,1822); Coelichneumon leucocerus (Gravenhorst,1820); Coelichneumon probator Horstmann,2000; Cratichneumon albifrons (Stephens,1835); Cratichneumon coruscator (Linnaeus,1758); Cratichneumon culex (Müller,1776); Cratichneumon dissimilis (Gravenhorst,1829); Cratichneumon flavifrons (Schrank,1781); Cratichneumon jocularis (Wesmael,1848); Cratichneumon luteiventris (Gravenhorst,1820); Cratichneumon versator (Thunberg,1822); Cratichneumon viator (Scopoli,1763); Ctenichneumon melanocastanus (Gravenhorst,1820); Diphyus monitorius (Panzer,1801); Diphyus raptorius (Linnaeus,1758); Eurylabus tristis (Gravenhorst,1829); Eutanyacra picta (Schrank,1776); Exephanes femoralis Brischke,1878; Heterischnus truncator (Fabricius,1798); Ichneumon crassifemur Thomson,1886; Ichneumon ligatorius Thunberg,1822; Ichneumon molitorius Linnaeus,1761; Ichneumon nigrotergus Davis,1898; Ichneumon nitidulus Boie,1857; Ichneumon pallifrons Cuvier,1833; Ichneumon proletarius Wesmael,1848; Ichneumon sarcitorius Linnaeus,1758; Obtusodonta equitatoria (Panzer,1786); Platylabus nigrocyaneus (Gravenhorst,1829); Platylabus vibratorius (Thunberg,1822); Poecilostictus cothurnatus (Gravenhorst,1829); Rictichneumon pachymerus (Hartig,1838); Spilichneumon ammonius (Gravenhorst,1820); Syspasis haesitator (Wesmael,1845); Syspasis lineator (Fabricius,1781); Syspasis scutellator (Gravenhorst,1829); Virgichneumon digrammus (Gravenhorst,1820); Virgichneumon dumeticola (Gravenhorst,1829)
+Noctuidae-Panthea coenobita
+     Coelichneumon opulentus (Taschenberg,1871)
+Noctuidae-Papaipema cataphracta
+     Chasmias scelestus (Cresson,1864)
+Noctuidae-Papaipema circumlucens
+     Ichneumon ambulatorius Fabricius,1775
+Noctuidae-Papaipema duplicata
+     Ichneumon laetus Brullé,1846
+Noctuidae-Papaipema impecuniosa
+     Chasmias scelestus (Cresson,1864)
+Noctuidae-Papaipema nebris
+     Coelichneumon orpheus (Cresson,1864); Ichneumon ambulatorius Fabricius,1775; Ichneumon laetus Brullé,1846
+Noctuidae-Papestra biren
+     Coelichneumon sugillatorius (Linnaeus,1758)
+Noctuidae-Parapamea buffaloensis
+     Chasmias scelestus (Cresson,1864)
+Noctuidae-Peridroma saucia
+     Coelichneumon maurus (Cresson,1864); Ichneumon cupitus Cresson,1877; Macrojoppa Kriechbaumer,1898
+Noctuidae-Perigrapha i-cinctum
+     Diphyus monitorius (Panzer,1801); Diphyus palliatorius (Gravenhorst,1829)
+Noctuidae-Persectania aversa
+     Degithina sollicitoria (Fabricius,1775)
+Noctuidae-Persectania ewingii
+     Ichneumon promissorius Erichson,1842
+Noctuidae-Phlogophora meticulosa
+     Amblyteles armatorius (Forster,1771); Ichneumon haglundi Holmgren,1864
+Noctuidae-Phlogophora scita
+     Ichneumon computatorius Müller,1776
+Noctuidae-Photedes minima
+     Chasmias motatorius (Fabricius,1775); Exephanes ischioxanthus (Gravenhorst,1829); Limerodes arctiventris (Schiødte,1839)
+Noctuidae-Phragmatiphila nexa
+     Anisobas cingulatellus Horstmann,1997; Exephanes occupator (Gravenhorst,1829); Ichneumon confusor Gravenhorst,1820; Ichneumon emancipatus Wesmael,1845
+Noctuidae-Plusia festucae
+     Cratichneumon viator (Scopoli,1763); Patrocloides dubitatorius (Sulzer,1776); Platylabus nigrocyaneus (Gravenhorst,1829); Stenichneumon culpator (Schrank,1802)
+Noctuidae-Plusidia cheiranthi
+     Stenichneumon laetabilis (Tosquinet,1889)
+Noctuidae-Poeonoma serrata (Pennisetum purpureum)
+     Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Polia bombycina
+     Ichneumon extensorius Linnaeus,1758
+Noctuidae-Polia hepatica
+     Amblyjoppa proteus (Christ,1791); Coelichneumon sinister (Wesmael,1848); Cratichneumon sicarius (Gravenhorst,1829); Ctenichneumon divisorius (Gravenhorst,1820); Diphyus palliatorius (Gravenhorst,1829)
+Noctuidae-Polia nebulosa
+     Achaius oratorius (Fabricius,1793); Ichneumon diversor Wesmael,1855; Ichneumon nebulosae Hinz,1975
+Noctuidae-Polymixis polymita
+     Diphyus quadripunctorius (Müller,1776)
+Noctuidae-Polyphaenis prospicua
+     Ichneumon xanthorius Forster,1771
+Noctuidae-Polyphaenis sericata
+     Diphyus amatorius (Müller,1776); Ichneumon xanthorius Forster,1771
+Noctuidae-Pseudaletia convecta
+     Eutanyacra licitatoria (Erichson,1842); Ichneumon promissorius Erichson,1842
+Noctuidae-Pseudaletia separata
+     Achaius oratorius (Fabricius,1793); Coelichneumon ocellus (Tosquinet,1903); Ichneumon promissorius Erichson,1842; Lissosculpta albopicta Horstmann,2001; Vulgichneumon leucaniae (Uchida,1924); Vulgichneumon suigensis (Uchida,1927); Vulgichneumon taiwanensis (Uchida,1927)
+Noctuidae-Pseudaletia unipuncta
+     Cratichneumon brevipennis (Cresson,1864); Cratichneumon parata (Say,1829); Diphyus koebelei (Swezey,1909); Eutanyacra improvisa (Cresson,1867); Eutanyacra suturalis (Say,1835); Ichneumon ambulatorius Fabricius,1775; Ichneumon annulatorius Fabricius,1775; Ichneumon canadensis Cresson,1867; Ichneumon clasma (Carlson,1979); Ichneumon deliratorius Linnaeus,1758; Ichneumon laetus Brullé,1846; Ichneumon purpuripennis Cresson,1877; Phaeogenes hebrus (Cresson,1867); Spilichneumon superbus (Provancher,1886); Vulgichneumon brevicinctor (Say,1825); Vulgichneumon leucaniae (Uchida,1924); Vulgichneumon lissolaba Townes, Momoi & Townes,1965; Vulgichneumon taiwanensis (Uchida,1927)
+Noctuidae-Pseudoplusia includens
+     Patroclus Cresson,1874
+Noctuidae-Pyrrhia treitschkii
+     Ctenichneumon tauricus (Kriechbaumer,1888)
+Noctuidae-Pyrrhia umbra
+     Achaius oratorius (Fabricius,1793); Ctenichneumon divisorius (Gravenhorst,1820)
+Noctuidae-Pyrrhia victorina
+     Ctenichneumon tauricus (Kriechbaumer,1888)
+Noctuidae-Sciomesa biluma
+     Ichneumon unicinctus Brullé,1846
+Noctuidae-Scoliopteryx libatrix
+     Coelichneumon leucocerus (Gravenhorst,1820); Coelichneumon pervagus (Cresson,1877)
+Noctuidae-Sesamia
+     Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Sesamia calamistis
+     Ichneumon rubriornatus Cameron,1904; Ichneumon unicinctus Brullé,1846; Ischnojoppa geniculata (Tosquinet,1896); Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Sesamia calamistis (Zea mays)
+     Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Sesamia incerta
+     Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Sesamia inferens
+     Vulgichneumon leucaniae (Uchida,1924); Vulgichneumon taiwanensis (Uchida,1927)
+Noctuidae-Sesamia jansei
+     Procerochasmias nigromaculatus (Cameron,1906)
+Noctuidae-Sesamia nonagrioides
+     Ichneumon sarcitorius Linnaeus,1758
+Noctuidae-Shargacucullia blattariae
+     Coelichneumon leucocerus (Gravenhorst,1820)
+Noctuidae-Shargacucullia lychnitis
+     Cratichneumon luteiventris (Gravenhorst,1820)
+Noctuidae-Shargacucullia verbasci
+     Diphyus palliatorius (Gravenhorst,1829); Eutanyacra glaucatoria (Fabricius,1793); Hybophorellus aulicus (Gravenhorst,1829)
+Noctuidae-Sideridis lampra
+     Ichneumon quadrialbatus Gravenhorst,1820
+Noctuidae-Simyra albovenosa
+     Coelichneumon desinatorius (Thunberg,1822); Hepiopelmus melanogaster (Gmelin,1790)
+Noctuidae-Simyra nervosa
+     Dicaelotus pumilus (Gravenhorst,1829)
+Noctuidae-Spaelotis clandestina
+     Thyrateles lugubrator (Gravenhorst,1807)
+Noctuidae-Spodoptera depravata
+     Diadromus japonicus (Ashmead,1906)
+Noctuidae-Spodoptera exempta
+     Ichneumon promissorius Erichson,1842
+Noctuidae-Spodoptera exigua
+     Ctenichneumon panzeri (Wesmael,1845); Ichneumon promissorius Erichson,1842; Rubicundiella perturbatrix Heinrich,1962
+Noctuidae-Spodoptera frugiperda
+     Ichneumon ambulatorius Fabricius,1775; Ichneumon promissorius Erichson,1842; Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Spodoptera litura
+     Ctenochares bicolorus (Linnaeus,1767)
+Noctuidae-Spodoptera praefica
+     Ichneumon difficilis Cresson,1877
+Noctuidae-Spodoptera praefica (Medicago sativa)
+     Ichneumon difficilis Cresson,1877
+Noctuidae-Standfussiana lucernea
+     Diphyus palliatorius (Gravenhorst,1829); Ichneumon terminatorius Gravenhorst,1820
+Noctuidae-Staurophora celsia
+     Coelichneumon impressor (Zetterstedt,1838); Spilichneumon ammonius (Gravenhorst,1820); Spilichneumon celsiae (Tischbein,1878)
+Noctuidae-Syngrapha alias
+     Patrocloides montanus (Cresson,1864); Patrocloides perluctuosus (Provancher,1877); Stenichneumon militarius (Thunberg,1822)
+Noctuidae-Syngrapha celsa
+     Patrocloides montanus (Cresson,1864)
+Noctuidae-Syngrapha devergens
+     Stenichneumon alpicola (Kriechbaumer,1872)
+Noctuidae-Syngrapha diasema
+     Patrocloides diasemae (Tischbein,1877)
+Noctuidae-Syngrapha epigaea
+     Patrocloides perluctuosus (Provancher,1877)
+Noctuidae-Syngrapha hochenwarthi
+     Ichneumon vafer Tischbein,1876; Stenichneumon alpicola (Kriechbaumer,1872)
+Noctuidae-Syngrapha interrogationis
+     Stenichneumon militarius (Thunberg,1822)
+Noctuidae-Syngrapha rectangula
+     Patrocloides montanus (Cresson,1864); Patrocloides perluctuosus (Provancher,1877)
+Noctuidae-Syngrapha selecta
+     Patrocloides montanus (Cresson,1864); Patrocloides perluctuosus (Provancher,1877)
+Noctuidae-Trachea atriplicis
+     Diphyus castanopyga (Stephens,1835)
+Noctuidae-Trichoplusia ni
+     Ichneumon promissorius Erichson,1842; Patrocloides montanus (Cresson,1864); Stenichneumon culpator (Schrank,1802); Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Trichoplusia ni (Brassica oleracea capitata)
+     Stenichneumon culpator (Schrank,1802); Vulgichneumon brevicinctor (Say,1825)
+Noctuidae-Ufeus plicatus
+     Coelichneumon rubroaeneus Heinrich,1961
+Noctuidae-Xanthia citrago
+     Diphyus castanopyga (Stephens,1835)
+Noctuidae-Xanthia fulvago
+     Diphyus castanopyga (Stephens,1835)
+Noctuidae-Xanthia icteritia
+     Diphyus castanopyga (Stephens,1835)
+Noctuidae-Xanthia togata
+     Ctenichneumon castigator (Fabricius,1793); Diphyus palliatorius (Gravenhorst,1829); Diphyus raptorius (Linnaeus,1758); Spilichneumon ammonius (Gravenhorst,1820)
+Noctuidae-Xestia alpicola
+     Ichneumon megapodius Heinrich,1949
+Noctuidae-Xestia ashworthii
+     Amblyteles armatorius (Forster,1771); Diadromus subtilicornis (Gravenhorst,1829); Diphyus palliatorius (Gravenhorst,1829)
+Noctuidae-Xestia baja
+     Coelichneumon biannulatus (Gravenhorst,1820); Ichneumon albiger Wesmael,1845; Ichneumon alius Tischbein,1879; Ichneumon computatorius Müller,1776; Ichneumon confusor Gravenhorst,1820; Ichneumon extensorius Linnaeus,1758; Ichneumon haemorrhoicus Kriechbaumer,1887; Ichneumon ligatorius Thunberg,1822; Ichneumon luteipes Wesmael,1855; Ichneumon megapodius Heinrich,1949; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761; Ichneumon stramentor Rasnitsyn,1981; Ichneumon xanthorius Forster,1771
+Noctuidae-Xestia c-nigrum
+     Amblyteles armatorius (Forster,1771); Ctenichneumon panzeri (Wesmael,1845); Diphyus akaashii (Uchida,1955); Diphyus comes (Cresson,1864); Diphyus palliatorius (Gravenhorst,1829); Eutanyacra succincta (Brullé,1846); Ichneumon albiger Wesmael,1845; Ichneumon alius Tischbein,1879; Ichneumon computatorius Müller,1776; Ichneumon confusor Gravenhorst,1820; Ichneumon crassifemur Thomson,1886; Ichneumon extensorius Linnaeus,1758; Ichneumon grandicornis Thomson,1886; Ichneumon haemorrhoicus Kriechbaumer,1887; Ichneumon laetus Brullé,1846; Ichneumon ligatorius Thunberg,1822; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761; Ichneumon purpuripennis Cresson,1877; Ichneumon stramentor Rasnitsyn,1981; Ichneumon yumyum Kriechbaumer,1895; Ichneumon zelotypus Cresson,1867; Pristicerops infractorius (Linnaeus,1761); Syspasis lineator (Fabricius,1781); Vulgichneumon leucaniae (Uchida,1924)
+Noctuidae-Xestia collina
+     Diphyus quadripunctorius (Müller,1776); Diphyus trifasciatus (Gravenhorst,1829); Heterischnus filiformis (Gravenhorst,1829); Ichneumon analis Gravenhorst,1829
+Noctuidae-Xestia ditrapezium
+     Coelichneumon biannulatus (Gravenhorst,1820); Ichneumon alius Tischbein,1879; Ichneumon computatorius Müller,1776; Ichneumon crassifemur Thomson,1886; Ichneumon extensorius Linnaeus,1758; Ichneumon grandicornis Thomson,1886; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761; Ichneumon stramentor Rasnitsyn,1981; Ichneumon xanthorius Forster,1771
+Noctuidae-Xestia elimata
+     Eutanyacra vilissima Heinrich,1961
+Noctuidae-Xestia perquiritata
+     Eutanyacra improvisa (Cresson,1867)
+Noctuidae-Xestia rhomboidea
+     Ichneumon alius Tischbein,1879; Ichneumon computatorius Müller,1776; Ichneumon confusor Gravenhorst,1820; Ichneumon crassifemur Thomson,1886; Ichneumon extensorius Linnaeus,1758; Ichneumon megapodius Heinrich,1949; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761
+Noctuidae-Xestia speciosa
+     Ichneumon hinzi Heinrich,1972
+Noctuidae-Xestia triangulum
+     Ichneumon albiger Wesmael,1845; Ichneumon alius Tischbein,1879; Ichneumon computatorius Müller,1776; Ichneumon confusor Gravenhorst,1820; Ichneumon crassifemur Thomson,1886; Ichneumon extensorius Linnaeus,1758; Ichneumon grandicornis Thomson,1886; Ichneumon haglundi Holmgren,1864; Ichneumon megapodius Heinrich,1949; Ichneumon melanotis Holmgren,1864; Ichneumon molitorius Linnaeus,1761; Ichneumon stramentor Rasnitsyn,1981; Ichneumon xanthorius Forster,1771
+Noctuidae-Xestia xanthographa
+     Amblyteles armatorius (Forster,1771)
+Nolidae-Bena prasinana
+     Anisopygus pseudonymus (Wesmael,1845); Ichneumon mixtus Gmelin,1790
+Notodontidae-Cerura bifida
+     Baranisobas ridibundus (Gravenhorst,1829); Coelichneumon falsificus (Wesmael,1845); Ctenichneumon melanocastanus (Gravenhorst,1820)
+Notodontidae-Cerura vinula
+     Cotiheresiarches dirus (Wesmael,1853); Diphyus luctatorius (Linnaeus,1758); Eurylabus larvatus (Christ,1791); Ichneumon balteatus Wesmael,1845; Ichneumon deliratorius Linnaeus,1758; Ichneumon insidiosus Wesmael,1845; Spilothyrateles punctus (Gravenhorst,1829)
+Notodontidae-Clostera albosigma
+     Anisopygus americanus Heinrich,1961; Thyrateles mormonus (Cresson,1877)
+Notodontidae-Clostera anastomosis
+     Coelichneumon cyaniventris (Wesmael,1859)
+Notodontidae-Clostera apicalis
+     Anisopygus americanus Heinrich,1961; Anisopygus pseudonymus (Wesmael,1845)
+Notodontidae-Clostera curtula
+     Amblyteles aterrimus Brischke,1862; Anisopygus pseudonymus (Wesmael,1845)
+Notodontidae-Clostera pigra
+     Anisopygus pseudonymus (Wesmael,1845); Ichneumon emancipatus Wesmael,1845
+Notodontidae-Datana ministra
+     Coelichneumon eximius (Stephens,1835)
+Notodontidae-Drymonia dodonaea
+     Coelichneumon bilineatus (Gmelin,1790)
+Notodontidae-Drymonia ruficornis
+     Coelichneumon biguttorius (Thunberg,1789); Coelichneumon consimilis (Wesmael,1845); Coelichneumon oltenensis Constantineanu, Pirvescu & Mihalache,1979; Coelichneumon orbitator (Thunberg,1822); Cratichneumon culex (Müller,1776); Ctenichneumon melanocastanus (Gravenhorst,1820); Eupalamus lacteator (Gravenhorst,1829)
+Notodontidae-Eligmodonta ziczac
+     Ichneumon mixtus Gmelin,1790; Platylabops cornicula (Wesmael,1855); Thyrateles camelinus (Wesmael,1845)
+Notodontidae-Euchila palpina
+     Protichneumon fusorius (Linnaeus,1761); Protichneumon pisorius (Linnaeus,1758)
+Notodontidae-Furcula bicuspis
+     Coelichneumon bohemani (Holmgren,1864); Coelichneumon sugillatorius (Linnaeus,1758); Diphyus luctatorius (Linnaeus,1758); Ichneumon confusor Gravenhorst,1820; Ichneumon extensorius Linnaeus,1758
+Notodontidae-Furcula furcula
+     Coelichneumon sugillatorius (Linnaeus,1758)
+Notodontidae-Gluphisia crenata
+     Cratichneumon culex (Müller,1776)
+Notodontidae-Harpyia hermelina
+     Coelichneumon bohemani (Holmgren,1864); Eurylabus larvatus (Christ,1791)
+Notodontidae-Harpyia milhauseri
+     Ichneumon insidiosus Wesmael,1845; Ichneumon sarcitorius Linnaeus,1758; Ichneumon stramentarius Gravenhorst,1820; Spilothyrateles illuminatorius (Gravenhorst,1820)
+Notodontidae-Heterocampa biundata
+     Cratichneumon sublatus (Cresson,1864)
+Notodontidae-Heterocampa guttivitta
+     Cratichneumon parata (Say,1829); Cratichneumon pteridis Townes,1944; Cratichneumon sublatus (Cresson,1864); Cratichneumon variegatus (Provancher,1875); Cratichneumon w-album (Cresson,1864); Ichneumon heterocampae (Cushman,1933); Vulgichneumon brevicinctor (Say,1825)
+Notodontidae-Leucodonta bicoloria
+     Cratichneumon luteiventris (Gravenhorst,1820)
+Notodontidae-Lochmaeus manteo
+     Cratichneumon parata (Say,1829)
+Notodontidae-Notodonta dromedaria
+     Coelichneumon rudis (Fonscolombe,1847); Cratichneumon culex (Müller,1776); Ctenichneumon melanocastanus (Gravenhorst,1820)
+Notodontidae-Phalera bucephala
+     Cratichneumon luteiventris (Gravenhorst,1820); Ctenichneumon nitens (Christ,1791); Goedartia alboguttata (Gravenhorst,1829); Ichneumon mixtus Gmelin,1790; Syspasis lineator (Fabricius,1781)
+Notodontidae-Ptilodon capucina
+     Amblyteles armatorius (Forster,1771); Cratichneumon culex (Müller,1776); Platylabus tenuicornis (Gravenhorst,1829); Thyrateles camelinus (Wesmael,1845)
+Notodontidae-Spatalia argentina
+     Ichneumon lugens Gravenhorst,1829
+Notodontidae-Stauropus fagi
+     Cratichneumon culex (Müller,1776); Eurylabus larvatus (Christ,1791); Rhadinodonta rufidens (Wesmael,1845)
+Notodontidae-Symmerista albifrons
+     Cratichneumon sublatus (Cresson,1864)
+Notodontidae-Symmerista canicosta
+     Cratichneumon proximus (Cresson,1864)
+Notodontidae-Symmerista leucitys
+     Aoplus velox (Cresson,1864)
+Nymphalidae-Aglais milberti
+     Thyrateles camelinops Heinrich,1961; Thyrateles lugubrator (Gravenhorst,1807); Thyrateles mormonus (Cresson,1877)
+Nymphalidae-Aglais urticae
+     Ctenichneumon castigator (Fabricius,1793); Diphyus fossorius (Linnaeus,1758); Diphyus luctatorius (Linnaeus,1758); Diphyus palliatorius (Gravenhorst,1829); Hoplismenus pica Wesmael,1855; Hoplismenus terrificus Wesmael,1848; Ichneumon affector Tischbein,1879; Ichneumon brenthise Uchida,1957; Ichneumon cessator Müller,1776; Ichneumon didymus Gravenhorst,1829; Ichneumon formosus Gravenhorst,1829; Ichneumon freyi Kriechbaumer,1880; Ichneumon gracilentus Wesmael,1845; Ichneumon gracilicornis Gravenhorst,1829; Ichneumon insidiosus Wesmael,1845; Ichneumon longicrus Uchida,1926; Ichneumon melanosomus Wesmael,1855; Ichneumon stramentarius Gravenhorst,1820; Ichneumon vorax Geoffroy,1785; Probolus culpatorius (Linnaeus,1758); Pseudoamblyteles homocerus (Wesmael,1854); Pseudoamblyteles urticae (Uchida,1926); Thyrateles camelinus (Wesmael,1845); Thyrateles haereticus (Wesmael,1854); Ulesta perspicua (Wesmael,1857); Vulgichneumon saturatorius (Linnaeus,1758)
+Nymphalidae-Aglais urticae connexa
+     Hoplismenus terrificus Wesmael,1848
+Nymphalidae-Anemeca ehrenbergii
+     Hemihoplis propitius (Cresson,1872)
+Nymphalidae-Apatura ilia
+     Psilomastax pyramidalis Tischbein,1868
+Nymphalidae-Apatura iris
+     Ichneumon vorax Geoffroy,1785; Psilomastax pyramidalis Tischbein,1868; Trogus lapidator (Fabricius,1787)
+Nymphalidae-Aphantopus hyperantus
+     Ichneumon affector Tischbein,1879
+Nymphalidae-Araschnia levana
+     Thyrateles camelinus (Wesmael,1845)
+Nymphalidae-Argynnis adippe
+     Hoplismenus terrificus Wesmael,1848; Zanthojoppa speciosa (Uchida,1926)
+Nymphalidae-Argynnis aglaja
+     Ichneumon gracilicornis Gravenhorst,1829; Ichneumon melanosomus Wesmael,1855
+Nymphalidae-Argynnis amathusia
+     Ichneumon gracilicornis Gravenhorst,1829
+Nymphalidae-Argynnis paphia
+     Ctenichneumon castigator (Fabricius,1793); Hoplismenus pica Wesmael,1855; Pseudoamblyteles homocerus (Wesmael,1854); Pseudoplatylabus violentus (Gravenhorst,1829)
+Nymphalidae-Argynnis paphia paphioides
+     Hoplismenus pica Wesmael,1855
+Nymphalidae-Argynnis sagana
+     Hoplismenus pica Wesmael,1855
+Nymphalidae-Argyronome laodice
+     Hoplismenus pica Wesmael,1855
+Nymphalidae-Basilarchia archippus
+     Ichneumon caliginosus Cresson,1864
+Nymphalidae-Boloria eunomia
+     Ichneumon gracilicornis Gravenhorst,1829; Ichneumon quinquealbatus Kriechbaumer,1890
+Nymphalidae-Boloria euphrosyne
+     Hoplismenus tyrolensis (Clément,1927)
+Nymphalidae-Boloria pales
+     Ichneumon berninae (Habermehl,1916); Ichneumon macilentus (Tischbein,1881); Ichneumon obliteratus Wesmael,1855; Ichneumon occidentis Hilpert,1992; Ichneumon silaceus Gravenhorst,1829
+Nymphalidae-Boloria selene
+     Ichneumon silaceus Gravenhorst,1829
+Nymphalidae-Brenthis ino
+     Ichneumon brenthise Uchida,1957; Ichneumon gracilicornis Gravenhorst,1829
+Nymphalidae-Brintesia circe
+     Ichneumon caloscelis Wesmael,1845; Ichneumon circes Boie,1855; Ichneumon extensorius Linnaeus,1758
+Nymphalidae-Chlosyne harrisii
+     Hemihoplis propitius (Cresson,1872)
+Nymphalidae-Coenonympha oedippus
+     Ichneumon gracilicornis Gravenhorst,1829
+Nymphalidae-Coenonympha pamphilus
+     Cyclolabus axillatorius (Thunberg,1822); Hoplismenus bispinatorius (Thunberg,1822)
+Nymphalidae-Coenonympha tullia
+     Cyclolabus axillatorius (Thunberg,1822)
+Nymphalidae-Damora sagana
+     Hoplismenus pica Wesmael,1855
+Nymphalidae-Danaus chrysippus
+     Aoplus defraudator (Wesmael,1845)
+Nymphalidae-Euphydryas anicia
+     Ichneumon Linnaeus,1758
+Nymphalidae-Euphydryas cynthia
+     Ichneumon cynthiae Kriechbaumer,1888; Ichneumon macilentus (Tischbein,1881); Ichneumon obliteratus Wesmael,1855; Ichneumon occidentis Hilpert,1992
+Nymphalidae-Euphydryas maturna
+     Diphyus luctatorius (Linnaeus,1758); Ichneumon formosus Gravenhorst,1829; Ichneumon submarginatus Gravenhorst,1829; Probolus culpatorius (Linnaeus,1758); Stenichneumon culpator (Schrank,1802)
+Nymphalidae-Euphydryas phaeton
+     Ichneumon versabilis Cresson,1877
+Nymphalidae-Eurodryas aurinia
+     Ichneumon emancipatus Wesmael,1845; Ichneumon gracilicornis Gravenhorst,1829; Ichneumon stenocerus Thomson,1887
+Nymphalidae-Fabriciana niobe
+     Hoplismenus terrificus Wesmael,1848; Pseudoamblyteles homocerus (Wesmael,1854)
+Nymphalidae-Hestina assimilis
+     Psilomastax pyramidalis Tischbein,1868
+Nymphalidae-Hestina japonica
+     Ichneumon australis (Uchida,1926); Psilomastax pyramidalis Tischbein,1868; Trogus lapidator (Fabricius,1787)
+Nymphalidae-Hestina japonica australis
+     Ichneumon australis (Uchida,1926)
+Nymphalidae-Hestina subviridis
+     Hoplismenus infulatus Kusigemati,1988
+Nymphalidae-Hipparchia fagi
+     Obtusodonta equitatoria (Panzer,1786)
+Nymphalidae-Hipparchia semele
+     Ichneumon caloscelis Wesmael,1845
+Nymphalidae-Inachis io
+     Ctenichneumon edictorius (Linnaeus,1758); Ctenichneumon inspector (Wesmael,1845); Ichneumon cessator Müller,1776; Thyrateles camelinus (Wesmael,1845); Thyrateles haereticus (Wesmael,1854); Trogus lapidator (Fabricius,1787)
+Nymphalidae-Issoria lathonia
+     Ichneumon gracilicornis Gravenhorst,1829
+Nymphalidae-Junonia coenia
+     Hemihoplis teres (Swift,1946)
+Nymphalidae-Lasiommata maera
+     Cyclolabus axillatorius (Thunberg,1822); Hoplismenus bidentatus (Gmelin,1790); Hoplismenus bispinatorius (Thunberg,1822); Hoplismenus cornix Kriechbaumer,1890; Rhysaspis rugosus Tischbein,1874; Zanthojoppa lutea (Gravenhorst,1829)
+Nymphalidae-Limenitis camilla
+     Ichneumon albiornatus Tischbein,1879; Patrocloides dubitatorius (Sulzer,1776)
+Nymphalidae-Limenitis populi
+     Achaius margineguttatus (Gravenhorst,1829); Ichneumon albiornatus Tischbein,1879; Ichneumon extensorius Linnaeus,1758; Melanichneumon albipictus (Gravenhorst,1820); Patrocloides dubitatorius (Sulzer,1776); Virgichneumon callicerus (Gravenhorst,1820)
+Nymphalidae-Maniola jurtina
+     Diphyus raptorius (Linnaeus,1758); Ichneumon affector Tischbein,1879; Ichneumon caloscelis Wesmael,1845; Ichneumon extensorius Linnaeus,1758; Ichneumon gracilicornis Gravenhorst,1829; Ichneumon insidiosus Wesmael,1845; Ichneumon novemalbatus Kriechbaumer,1875; Ichneumon phaeostigmus Wesmael,1857; Ichneumon pseudocaloscelis Heinrich,1949; Spilichneumon anurus (Thomson,1888)
+Nymphalidae-Melanargia galathea
+     Ichneumon affector Tischbein,1879; Ichneumon novemalbatus Kriechbaumer,1875; Ichneumon phaeostigmus Wesmael,1857
+Nymphalidae-Melanargia lachesis
+     Ichneumon novemalbatus Kriechbaumer,1875
+Nymphalidae-Melitaea briromartis
+     Ichneumon cinxiae Kriechbaumer,1890
+Nymphalidae-Melitaea cinxia
+     Ichneumon balteatus Wesmael,1845; Ichneumon cinxiae Kriechbaumer,1890; Ichneumon emancipatus Wesmael,1845; Ichneumon gracilicornis Gravenhorst,1829; Ichneumon pulvinatus Kriechbaumer,1874
+Nymphalidae-Melitaea cynthia
+     Ichneumon cynthiae Kriechbaumer,1888; Ichneumon emancipatus Wesmael,1845; Ichneumon occidentis Hilpert,1992
+Nymphalidae-Melitaea diamina
+     Ichneumon gracilicornis Gravenhorst,1829
+Nymphalidae-Melitaea didyma
+     Ichneumon gracilicornis Gravenhorst,1829
+Nymphalidae-Mellicta ambigua
+     Ichneumon brenthise Uchida,1957
+Nymphalidae-Mellicta athalia
+     Ichneumon cinxiae Kriechbaumer,1890; Ichneumon gracilicornis Gravenhorst,1829; Stenichneumon culpator (Schrank,1802)
+Nymphalidae-Mycalesis gotama
+     Eccoptosage miniata (Uchida,1925)
+Nymphalidae-Neope goschkevitschii
+     Cratichneumon japonicus (Ashmead,1906); Cratichneumon luteiventris (Gravenhorst,1820); Ichneumon deliratorius Linnaeus,1758; Togea albofasciata Uchida,1926
+Nymphalidae-Nymphalis antiopa
+     Ctenichneumon edictorius (Linnaeus,1758); Ctenichneumon inspector (Wesmael,1845); Ctenichneumon melanocastanus (Gravenhorst,1820); Diphyus fossorius (Linnaeus,1758); Hoplismenus morulus (Say,1829); Hoplismenus terrificus Wesmael,1848; Ichneumon cessator Müller,1776; Limonethe maurator (Brullé,1846); Thyrateles camelinus (Wesmael,1845); Thyrateles procax (Cresson,1877); Zanthojoppa lutea (Gravenhorst,1829)
+Nymphalidae-Nymphalis polychloros
+     Diphyus luctatorius (Linnaeus,1758); Hoplismenus terrificus Wesmael,1848; Ichneumon cessator Müller,1776; Ichneumon extensorius Linnaeus,1758; Ichneumon insidiosus Wesmael,1845; Ichneumon vorax Geoffroy,1785; Thyrateles camelinus (Wesmael,1845); Virgichneumon monostagon (Gravenhorst,1820)
+Nymphalidae-Nymphalis vaualbum
+     Ctenichneumon funereus (Geoffroy,1785); Hoplismenus terrificus Wesmael,1848; Ichneumon caliginosus Cresson,1864
+Nymphalidae-Nymphalis xanthomelas
+     Hoplismenus morulus (Say,1829); Pseudoamblyteles urticae (Uchida,1926)
+Nymphalidae-Oeneis melissa
+     Thyrateles instabilis (Cresson,1867)
+Nymphalidae-Oeneis melissa semidea
+     Thyrateles instabilis (Cresson,1867)
+Nymphalidae-Phyciodes tharos
+     Hemihoplis propitius (Cresson,1872); Thyrateles instabilis (Cresson,1867)
+Nymphalidae-Polygonia
+     Thyrateles camelinops Heinrich,1961; Thyrateles mormonus (Cresson,1877)
+Nymphalidae-Polygonia c-album
+     Goedartia alboguttata (Gravenhorst,1829); Hoplismenus terrificus Wesmael,1848; Thyrateles camelinus (Wesmael,1845)
+Nymphalidae-Polygonia comma
+     Hoplismenus morulus (Say,1829); Thyrateles lugubrator (Gravenhorst,1807)
+Nymphalidae-Polygonia faunus
+     Ichneumon versabilis Cresson,1877
+Nymphalidae-Polygonia gracilis
+     Ichneumon caliginosus Cresson,1864
+Nymphalidae-Polygonia interrogationis
+     Hoplismenus morulus (Say,1829); Ichneumon caliginosus Cresson,1864
+Nymphalidae-Polygonia satyrus
+     Ichneumon caliginosus Cresson,1864
+Nymphalidae-Pyronia tithonus
+     Ichneumon caloscelis Wesmael,1845
+Nymphalidae-Satyrus
+     Thyrateles instabilis (Cresson,1867)
+Nymphalidae-Vanessa atalanta
+     Amblyteles armatorius (Forster,1771); Ctenichneumon castigator (Fabricius,1793); Diphyus palliatorius (Gravenhorst,1829); Hepiopelmus melanogaster (Gmelin,1790); Hoplismenus morulus (Say,1829); Hoplismenus pica Wesmael,1855; Ichneumon caliginosus Cresson,1864; Ichneumon melanobatus Gravenhorst,1829; Thyrateles caliginops Heinrich,1961; Thyrateles camelinus (Wesmael,1845)
+Nymphalidae-Vanessa callirhoe
+     Thyrateles haereticus (Wesmael,1854)
+Nymphalidae-Vanessa cardui
+     Ctenichneumon castigator (Fabricius,1793); Hoplismenus morulus (Say,1829); Hoplismenus pica Wesmael,1855; Ichneumon cessator Müller,1776; Ichneumon lacrymans Provancher,1875; Limonethe maurator (Brullé,1846); Thyrateles camelinus (Wesmael,1845); Thyrateles haereticus (Wesmael,1854); Thyrateles lugubrator (Gravenhorst,1807); Trogus vulpinus Gravenhorst,1829
+Nymphalidae-Vanessa indica
+     Ichneumon molitorius Linnaeus,1761
+Nymphalidae-Vanessa virginiensis
+     Thyrateles lugubrator (Gravenhorst,1807); Thyrateles procax (Cresson,1877)
+Nymphalidae-Vanessa xanthomelas
+     Thyrateles camelinus (Wesmael,1845)
+Oecophoridae-Borkhausenia subochreella
+     Misetus oculatus Wesmael,1845
+Oecophoridae-Epicallima formosella
+     Tycherus infimus (Wesmael,1845)
+Oecophoridae-Esperia sulphurella (Quercus)
+     Dicaelotus pictus (Schmiedeknecht,1903)
+Oecophoridae-Izatha attactella
+     Aucklandella ursula (Cameron,1898)
+Pamphiliidae-Neurotoma flaviventris
+     Ichneumon mixtus Gmelin,1790
+Pamphiliidae-Pamphilius betulae
+     Callajoppa exaltatoria (Panzer,1804)
+Papilionidae-Battus polydamas
+     Macrojoppa rufa (Brullé,1846)
+Papilionidae-Eurytides agesilaus
+     Trogus picadoae Wahl,2006
+Papilionidae-Eurytides epidaus
+     Trogus picadoae Wahl,2006
+Papilionidae-Eurytides marcellus
+     Trogus pennator (Fabricius,1793); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Eurytides marcellus (Asimina)
+     Trogus pennator (Fabricius,1793)
+Papilionidae-Eurytides philolaus
+     Trogus picadoae Wahl,2006
+Papilionidae-Graphium sarpedon
+     Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Graphium sarpedon nipponus
+     Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Papilio
+     Trogus flavipennis Cresson,1864
+Papilionidae-Papilio alexanor
+     Trogus lapidator (Fabricius,1787)
+Papilionidae-Papilio anchisiades capys
+     Pedinopelte gravenstii (Guérin-Ménéville,1826)
+Papilionidae-Papilio asterie
+     Gnamptopelta obsidianator (Brullé,1846); Trogus pennator (Fabricius,1793); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio bianor
+     Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Papilio bianor dehaani
+     Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Papilio bianor maackii
+     Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Papilio brevicauda
+     Trogus lapidator (Fabricius,1787); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio demoleus
+     Holcojoppa coelopyga (Morley,1915)
+Papilionidae-Papilio demolion
+     Holcojoppa pyrina Townes, Townes & Gupta,1961
+Papilionidae-Papilio eurymedon
+     Trogus edwardsii Cresson,1877; Trogus fulvipes Cresson,1868; Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio glaucus
+     Gnamptopelta obsidianator (Brullé,1846); Tmetogaster nubilipennis (Haldeman,1846); Trogus fulvipes Cresson,1868; Trogus pennator (Fabricius,1793); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio helenus
+     Holcojoppa coelopyga (Morley,1915)
+Papilionidae-Papilio helenus fortunius
+     Holcojoppa formosana (Matsumura,1912)
+Papilionidae-Papilio hospiton
+     Trogus lapidator (Fabricius,1787)
+Papilionidae-Papilio machaon
+     Callajoppa cirrogaster (Schrank,1781); Ctenichneumon repentinus (Gravenhorst,1820); Holcojoppa mactator (Tosquinet,1889); Trogus fulvipes Cresson,1868; Trogus lapidator (Fabricius,1787)
+Papilionidae-Papilio marcellus
+     Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio memnon
+     Holcojoppa bicolor (Radoszkowski,1887)
+Papilionidae-Papilio multicaudatus
+     Trogus flavipennis Cresson,1864
+Papilionidae-Papilio palamedes
+     Trogus pennator (Fabricius,1793)
+Papilionidae-Papilio polyctor thrasymedes
+     Holcojoppa formosana (Matsumura,1912)
+Papilionidae-Papilio polymnestor
+     Holcojoppa coelopyga (Morley,1915)
+Papilionidae-Papilio polytes
+     Holcojoppa coelopyga (Morley,1915)
+Papilionidae-Papilio polytes pasikrates
+     Holcojoppa formosana (Matsumura,1912)
+Papilionidae-Papilio polyxenes
+     Trogus pennator (Fabricius,1793); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio prorsa
+     Thyrateles camelinus (Wesmael,1845)
+Papilionidae-Papilio protenor
+     Holcojoppa bicolor (Radoszkowski,1887); Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Papilio protenor demetrius
+     Holcojoppa mactator (Tosquinet,1889)
+Papilionidae-Papilio rutulus
+     Trogus edwardsii Cresson,1877; Trogus fulvipes Cresson,1868; Trogus pennator (Fabricius,1793); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio scamander
+     Trogus pompeji (Kriechbaumer,1898)
+Papilionidae-Papilio thoas
+     Pedinopelte gravenstii (Guérin-Ménéville,1826)
+Papilionidae-Papilio thoas brasiliensis
+     Pedinopelte gravenstii (Guérin-Ménéville,1826)
+Papilionidae-Papilio troilus
+     Trogus fulvipes Cresson,1868; Trogus pennator (Fabricius,1793); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Papilio xuthus
+     Holcojoppa formosana (Matsumura,1912); Holcojoppa mactator (Tosquinet,1889); Ichneumon yumyum Kriechbaumer,1895; Quandrus pepsoides (Smith,1852)
+Papilionidae-Papilio zelicaon
+     Trogus edwardsii Cresson,1877; Trogus fulvipes Cresson,1868; Trogus lapidator (Fabricius,1787); Trogus vulpinus Gravenhorst,1829
+Papilionidae-Parides eurimedes
+     Apaeleticus vibicariae (Kriechbaumer,1888)
+Papilionidae-Parides photinus
+     Daggoo philoctetes Wahl & Sime,2002
+Papilionidae-Parnassius apollo
+     Diphyus raptorius (Linnaeus,1758)
+Papilionidae-Parnassius mnemosyne
+     Amblyteles flavopictus Rudow,1888
+Papilionidae-Troides pompeius
+     Trogus pompeji (Kriechbaumer,1898)
+Papilionidae-Zerynthia polyxena
+     Cotiheresiarches dirus (Wesmael,1853); Ctenichneumon melanocastanus (Gravenhorst,1820); Gnamptopelta obsidianator (Brullé,1846); Platymischos bassicus Tischbein,1868; Triptognathus collaris (Rudow,1888)
+Pieridae-Aporia
+     Triptognathus atripes (Gravenhorst,1820)
+Pieridae-Aporia crataegi
+     Cotiheresiarches dirus (Wesmael,1853); Diphyus septemguttatus (Gravenhorst,1829); Eupalamus oscillator Wesmael,1845; Ichneumon computatorius Müller,1776; Ichneumon gratus Wesmael,1855; Ichneumon luteipes Wesmael,1855; Stenichneumon culpator (Schrank,1802); Thyrateles camelinus (Wesmael,1845)
+Pieridae-Colias croceus
+     Ichneumon quadrialbatus Gravenhorst,1820
+Pieridae-Colias eurytheme
+     Thyrateles instabilis (Cresson,1867)
+Pieridae-Colias philodice
+     Thyrateles instabilis (Cresson,1867)
+Pieridae-Eurema auriflua
+     Syspasis albiguttata (Gravenhorst,1820)
+Pieridae-Gonepteryx rhamni
+     Achaius oratorius (Fabricius,1793)
+Pieridae-Pieris brassicae
+     Cratichneumon viator (Scopoli,1763)
+Pieridae-Pieris callidice
+     Ichneumon luteipes Wesmael,1855
+Pieridae-Pieris rapae
+     Diphyus raptorius (Linnaeus,1758); Trogus vulpinus Gravenhorst,1829
+Plutellidae-Acrolepia alliella
+     Diadromus subtilicornis (Gravenhorst,1829)
+Plutellidae-Acrolepiopsis assectella
+     Diadromus collaris (Gravenhorst,1829); Diadromus pulchellus Wesmael,1845; Diadromus varicolor Wesmael,1845
+Plutellidae-Acrolepiopsis assectella (Allium)
+     Diadromus subtilicornis (Gravenhorst,1829)
+Plutellidae-Eidophasia messingiella (Cardaria draba)
+     Diadromus subtilicornis (Gravenhorst,1829)
+Plutellidae-Plutella porrectella
+     Diadromus subtilicornis (Gravenhorst,1829)
+Plutellidae-Plutella xylostella
+     Baeosemus mitigosus (Gravenhorst,1829); Diadromus collaris (Gravenhorst,1829); Diadromus subtilicornis (Gravenhorst,1829); Diadromus ustulatus Holmgren,1890; Diadromus varicolor Wesmael,1845; Dicaelotus parvulus (Gravenhorst,1829); Herpestomus arridens (Gravenhorst,1829); Herpestomus brunnicornis (Gravenhorst,1829); Herpestomus nasutus Wesmael,1845; Heterischnus anomalus (Wesmael,1857); Oronotus vincibilis (Cresson,1867); Phaeogenes plutellae Kurdjumov,1912; Tycherus ischiomelinus (Gravenhorst,1829)
+Plutellidae-Plutella xylostella (Brassica)
+     Diadromus collaris (Gravenhorst,1829)
+Plutellidae-Plutella xylostella (Brassica napus)
+     Diadromus collaris (Gravenhorst,1829)
+Plutellidae-Plutella xylostella (Brassica oleracea)
+     Diadromus collaris (Gravenhorst,1829)
+Plutellidae-Plutella xylostella (Brassica oleracea capitata)
+     Diadromus collaris (Gravenhorst,1829)
+Plutellidae-Rhigognostis senilella (Hesperis)
+     Diadromus subtilicornis (Gravenhorst,1829)
+Psychidae-Bacotia claustrella
+     Trachyarus fuscipes (Thomson,1891)
+Psychidae-Bruandia comitella
+     Trachyarus brevipennis Roman,1918
+Psychidae-Bruandia raiblensis
+     Trachyarus brevipennis Roman,1918; Trachyarus fuscipes (Thomson,1891)
+Psychidae-Dahlica
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Dahlica charlottae
+     Trachyarus anceps (Berthoumieu,1906); Trachyarus brevipennis Roman,1918; Trachyarus decipiens Gokhman,2007; Trachyarus fuscipes (Thomson,1891); Trachyarus solyanikovi Gokhman,2007
+Psychidae-Dahlica fennicella
+     Trachyarus fuscipes (Thomson,1891)
+Psychidae-Dahlica goppensteinensis
+     Trachyarus decipiens Gokhman,2007; Trachyarus fuscipes (Thomson,1891)
+Psychidae-Dahlica inconspicuella
+     Trachyarus corvinus Thomson,1891
+Psychidae-Dahlica klimeschi
+     Trachyarus anceps (Berthoumieu,1906); Trachyarus decipiens Gokhman,2007; Trachyarus edilleri Gokhman,2007
+Psychidae-Dahlica lichenella
+     Trachyarus corvinus Thomson,1891; Trachyarus solyanikovi Gokhman,2007
+Psychidae-Dahlica nickerlii
+     Trachyarus decipiens Gokhman,2007; Trachyarus edilleri Gokhman,2007; Trachyarus fuscipes (Thomson,1891); Trachyarus solyanikovi Gokhman,2007
+Psychidae-Dahlica reliqua
+     Trachyarus edilleri Gokhman,2007
+Psychidae-Dahlica siederi
+     Trachyarus brevipennis Roman,1918; Trachyarus edilleri Gokhman,2007; Trachyarus punctigaster Gokhman,2007; Trachyarus subtilipiceus Gokhman,2007
+Psychidae-Dahlica styriaca
+     Trachyarus decipiens Gokhman,2007; Trachyarus edilleri Gokhman,2007; Trachyarus fuscipes (Thomson,1891)
+Psychidae-Dahlica triquetrella
+     Trachyarus anceps (Berthoumieu,1906); Trachyarus brachypterator Diller,1988; Trachyarus corvinus Thomson,1891; Trachyarus decipiens Gokhman,2007; Trachyarus edilleri Gokhman,2007; Trachyarus fuscipes (Thomson,1891); Trachyarus solyanikovi Gokhman,2007
+Psychidae-Eosolenobia
+     Trachyarus bacillatus Gokhman,2007
+Psychidae-Eosolenobia manni
+     Trachyarus fuscipes (Thomson,1891)
+Psychidae-Epichnopterix plumella
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Luffia ferchaultella
+     Trachyarus corvinus Thomson,1891
+Psychidae-Luffia lapidella
+     Trachyarus corvinus Thomson,1891
+Psychidae-Megalophanes stetinensis
+     Platylabus orbitalis (Gravenhorst,1829)
+Psychidae-Megalophanes viciella
+     Hemichneumon subdolus Wesmael,1857; Platylabus orbitalis (Gravenhorst,1829); Tycherus flavidens (Wesmael,1845); Tycherus rubripictus (Wesmael,1857); Tycherus socialis (Ratzeburg,1852)
+Psychidae-Narycia duplicella
+     Trachyarus corvinus Thomson,1891
+Psychidae-Postsolenobia juliella
+     Trachyarus decipiens Gokhman,2007; Trachyarus edilleri Gokhman,2007; Trachyarus punctigaster Gokhman,2007
+Psychidae-Psyche casta
+     Tycherus socialis (Ratzeburg,1852)
+Psychidae-Rebelia thomanni
+     Tycherus maxi Diller,2009
+Psychidae-Siederia alpicolella
+     Trachyarus fuscipes (Thomson,1891)
+Psychidae-Siederia listerella
+     Trachyarus anceps (Berthoumieu,1906); Trachyarus borealis Zwakhals,2009; Trachyarus brevipennis Roman,1918; Trachyarus edilleri Gokhman,2007; Trachyarus fuscipes (Thomson,1891); Trachyarus solyanikovi Gokhman,2007
+Psychidae-Siederia meierella
+     Trachyarus decipiens Gokhman,2007; Trachyarus prominulus Diller,1989
+Psychidae-Siederia pineti
+     Hemichneumon subdolus Wesmael,1857; Trachyarus brachypterator Diller,1988; Trachyarus corvinus Thomson,1891; Trachyarus fuscipes (Thomson,1891)
+Psychidae-Siederia rupicolella
+     Trachyarus fuscipes (Thomson,1891); Trachyarus solyanikovi Gokhman,2007
+Psychidae-Sterrhopterix
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Sterrhopterix standfussi
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Taleporia clandestinella
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Taleporia politella
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Taleporia pseudobombycella
+     Hemichneumon subdolus Wesmael,1857
+Psychidae-Taleporia thumeri
+     Trachyarus corvinus Thomson,1891
+Psychidae-Taleporia tubulosa
+     Hemichneumon subdolus Wesmael,1857; Trachyarus brachypterator Diller,1988; Trachyarus fuscipes (Thomson,1891)
+Pterophoridae-Amblyptilia pica crataea
+     Heterischnus huardi (Provancher,1875)
+Pterophoridae-Cnaemidophorus rhododactylus
+     Heterischnus truncator (Fabricius,1798)
+Pterophoridae-Emmelina monodactyla
+     Heterischnus nigricollis (Wesmael,1845); Heterischnus pictipes (Kriechbaumer,1894); Heterischnus pulex (Müller,1776); Heterischnus truncator (Fabricius,1798); Oronotus vincibilis (Cresson,1867)
+Pterophoridae-Geina periscelidactyla
+     Dirophanes mellinus (Provancher,1875)
+Pterophoridae-Marasmarcha lunaedactyla
+     Heterischnus truncator (Fabricius,1798)
+Pterophoridae-Merrifieldia spilodactyla
+     Heterischnus nigricollis (Wesmael,1845)
+Pterophoridae-Platyptilia carduidactyla
+     Colpognathus helvus (Cresson,1867); Phaeogenes cynarae Bragg,1971
+Pterophoridae-Porrittia galactodactyla
+     Heterischnus nigricollis (Wesmael,1845)
+Pterophoridae-Pterophorus pentadactyla
+     Heterischnus nigricollis (Wesmael,1845); Heterischnus truncator (Fabricius,1798)
+Pterophoridae-Stenoptilia pelidnodactyla (Saxifraga stellaris)
+     Heterischnus filiformis (Gravenhorst,1829)
+Pterophoridae-Stenoptilia pneumonanthes
+     Dirophanes mysticus (Wesmael,1855)
+Pyralidae-Acrobasis betulella
+     Phaeogenes phycidis Ashmead,1898
+Pyralidae-Acrobasis comptoniella
+     Phaeogenes phycidis Ashmead,1898
+Pyralidae-Acrobasis rubrifasciella
+     Cratichneumon annulatipes (Provancher,1886); Cratichneumon scitulus (Cresson,1864); Phaeogenes phycidis Ashmead,1898
+Pyralidae-Aglossa pinguinalis
+     Ctenichneumon nitens (Christ,1791)
+Pyralidae-Aphomia sociella
+     Barichneumon derogator (Wesmael,1845)
+Pyralidae-Apomyelois bistriatella subcognata
+     Herpestomus arridens (Gravenhorst,1829)
+Pyralidae-Apomyelois ceratoniae
+     Herpestomus arridens (Gravenhorst,1829)
+Pyralidae-Chilo
+     Dentichasmias busseolae Heinrich,1968
+Pyralidae-Chilo auricilius
+     Auberteterus alternecoloratus (Cushman,1929)
+Pyralidae-Chilo auricilius (Oryza sativa)
+     Auberteterus alternecoloratus (Cushman,1929)
+Pyralidae-Chilo infuscatellus
+     Auberteterus alternecoloratus (Cushman,1929)
+Pyralidae-Chilo orichalcociliellus
+     Dentichasmias busseolae Heinrich,1968
+Pyralidae-Chilo orichalcociliellus (Zea mays)
+     Dentichasmias busseolae Heinrich,1968
+Pyralidae-Chilo partellus
+     Dentichasmias busseolae Heinrich,1968; Procerochasmias nigromaculatus (Cameron,1906)
+Pyralidae-Chilo partellus (Sorghum bicolor)
+     Dentichasmias busseolae Heinrich,1968
+Pyralidae-Chilo partellus (Zea mays)
+     Dentichasmias busseolae Heinrich,1968
+Pyralidae-Chilo suppressalis
+     Auberteterus alternecoloratus (Cushman,1929); Vulgichneumon taiwanensis (Uchida,1927)
+Pyralidae-Chilo suppressalis (Oryza sativa)
+     Auberteterus alternecoloratus (Cushman,1929)
+Pyralidae-Chilo zonellus
+     Auberteterus alternecoloratus (Cushman,1929)
+Pyralidae-Cnaphalocrocis medinalis
+     Vulgichneumon diminutus (Matsumura,1912)
+Pyralidae-Coniesta ignefusalis
+     Dentichasmias busseolae Heinrich,1968
+Pyralidae-Conogethes punctiferalis
+     Ichneumon yumyum Kriechbaumer,1895
+Pyralidae-Cryptoblabes gnidiella
+     Herpestomus arridens (Gravenhorst,1829)
+Pyralidae-Dioryctria abietella
+     Ichneumon strobilorum Ratzeburg,1848
+Pyralidae-Dioryctria abietivorella
+     Ichneumon dioryctiae Heinrich,1961
+Pyralidae-Dioryctria auranticella
+     Coelichneumon brunneri (Rohwer,1913)
+Pyralidae-Dioryctria auranticella (Pinus ponderosa)
+     Coelichneumon brunneri (Rohwer,1913)
+Pyralidae-Dioryctria disclusa
+     Coelichneumon brunneri (Rohwer,1913)
+Pyralidae-Dioryctria disclusa (Pinus banksiana)
+     Coelichneumon brunneri (Rohwer,1913)
+Pyralidae-Dioryctria reniculelloides
+     Aoplus confirmatus (Cresson,1877); Ichneumon dioryctiae Heinrich,1961
+Pyralidae-Dioryctria resinosella
+     Ichneumon dioryctiae Heinrich,1961
+Pyralidae-Dioryctria zimmermani
+     Coelichneumon brunneri (Rohwer,1913)
+Pyralidae-Eldana saccharina
+     Procerochasmias nigromaculatus (Cameron,1906)
+Pyralidae-Ephestia terebrellum
+     Baeosemus dentifer Gokhman,1994
+Pyralidae-Epischnia banksiella
+     Coelichneumon brunneri (Rohwer,1913)
+Pyralidae-Hellula rogatalis
+     Rubicundiella annulicornis (Ashmead,1890)
+Pyralidae-Herpetogramma
+     Rubicundiella annulicornis (Ashmead,1890)
+Pyralidae-Herpetogramma pertextale
+     Phaeogenes hebrus (Cresson,1867)
+Pyralidae-Herpetogramma theseusale
+     Phaeogenes hebrus (Cresson,1867); Vulgichneumon brevicinctor (Say,1825)
+Pyralidae-Loxostege sticticalis
+     Eutanyacra picta (Schrank,1776); Rubicundiella perturbatrix Heinrich,1962
+Pyralidae-Omiodes indicata
+     Vulgichneumon diminutus (Matsumura,1912)
+Pyralidae-Ostrinia furnacalis
+     Phaeogenes eguchii Uchida,1935
+Pyralidae-Ostrinia nubilalis
+     Colpognathus celerator (Gravenhorst,1807); Phaeogenes eguchii Uchida,1935; Phaeogenes nigridens Wesmael,1845; Phaeogenes planifrons Wesmael,1845; Rubicundiella perturbatrix Heinrich,1962; Vulgichneumon brevicinctor (Say,1825)
+Pyralidae-Ostrinia nubilalis (Zea mays)
+     Eristicus clericus (Gravenhorst,1829)
+Pyralidae-Ostrinia obumbratalis
+     Ichneumon laetus Brullé,1846
+Pyralidae-Pediasia trisecta
+     Colpognathus helvus (Cresson,1867)
+Pyralidae-Phlyctaenia coronata
+     Barichneumon peregrinator (Linnaeus,1758)
+Pyralidae-Pyralis farinalis
+     Barichneumon anator (Fabricius,1793)
+Pyralidae-Scirpophaga incertulas
+     Ischnojoppa luteator (Fabricius,1798)
+Pyralidae-Scirpophaga incertulas (Oryza sativa)
+     Ischnojoppa luteator (Fabricius,1798)
+Pyralidae-Scirpophaga nivella
+     Ischnojoppa luteator (Fabricius,1798)
+Pyralidae-Scoparia ambigualis
+     Stenodontus marginellus (Gravenhorst,1829)
+Pyralidae-Sitochroa verticalis
+     Ctenichneumon castigator (Fabricius,1793)
+Pyralidae-Tirathaba
+     Barichneumon muciallae (Wilkinson,1930)
+Pyralidae-Tirathaba mundella
+     Barichneumon muciallae (Wilkinson,1930)
+Pyralidae-Tirathaba rufivena
+     Barichneumon muciallae (Wilkinson,1930)
+Pyralidae-Udea murinalis
+     Ichneumon memorator Wesmael,1845
+Pyralidae-Udea rubigalis
+     Rubicundiella annulicornis (Ashmead,1890)
+Saturniidae-Aglia tau
+     Ichneumon haemorrhoicus Kriechbaumer,1887; Syspasis lineator (Fabricius,1781)
+Saturniidae-Anisota senatoria
+     Cratichneumon anisotae Heinrich,1961; Cratichneumon w-album (Cresson,1864)
+Saturniidae-Antheraea polyphemus
+     Triptognathus fumipennis (Rudow,1888)
+Saturniidae-Coloradia pandora
+     Cratichneumon unifasciatorius (Say,1825)
+Saturniidae-Dryocampa rubicunda
+     Cratichneumon anisotae Heinrich,1961; Cratichneumon variegatus (Provancher,1875); Cratichneumon w-album (Cresson,1864); Protichneumon grandis (Brullé,1846)
+Saturniidae-Eacles imperialis
+     Conocalama quebecensis (Provancher,1874)
+Saturniidae-Graellsia isabellae
+     Coelichneumon orbitator (Thunberg,1822)
+Saturniidae-Hemileuca
+     Cratichneumon unifasciatorius (Say,1825)
+Saturniidae-Hemileuca maia
+     Cratichneumon insulae Heinrich,1961
+Saturniidae-Perisomena caecigena
+     Coelichneumon erythromerus (Rudow,1888)
+Saturniidae-Saturnia pavonia
+     Achaius oratorius (Fabricius,1793); Amblyteles armatorius (Forster,1771); Catadelphus arrogator (Fabricius,1781); Ichneumon formosus Gravenhorst,1829
+Saturniidae-Saturnia pyri
+     Ichneumon primatorius Forster,1771; Protichneumon fusorius (Linnaeus,1761); Triptognathus fumigator (Gravenhorst,1820)
+Saturniidae-Saturnia spini
+     Diphyus palliatorius (Gravenhorst,1829)
+Sesiidae-Bembecia albanensis
+     Centeterus major Wesmael,1845
+Sesiidae-Chamaesphecia mysiniformis
+     Centeterus major Wesmael,1845
+Sesiidae-Chamaesphecia tenthrediniformis
+     Centeterus major Wesmael,1845
+Sesiidae-Paranthrene robiniae
+     Ichneumon saucius Cresson,1864
+Sesiidae-Paranthrene simulans
+     Ichneumon saucius Cresson,1864
+Sesiidae-Paranthrene tabaniformis
+     Ichneumon lugens Gravenhorst,1829; Ichneumon saucius Cresson,1864; Stenichneumon militarius (Thunberg,1822); Tycherus sesiae (Mocsáry,1886)
+Sesiidae-Pennisetia hylaeiformis
+     Centeterus major Wesmael,1845; Colpognathus celerator (Gravenhorst,1807)
+Sesiidae-Pennisetia marginata
+     Ichneumon chasmodops Heinrich,1961
+Sesiidae-Podosesia aureocincta
+     Tycherus ater (Cresson,1877)
+Sesiidae-Podosesia syringae
+     Cratichneumon unifasciatorius (Say,1825); Ichneumon devinctor Say,1825; Ichneumon saucius Cresson,1864; Ichneumon versabilis Cresson,1877; Tycherus ater (Cresson,1877)
+Sesiidae-Pyropteron muscaeformis (Armeria)
+     Centeterus rubiginosus (Gmelin,1790)
+Sesiidae-Sesia apiformis
+     Ichneumon lugens Gravenhorst,1829
+Sesiidae-Sesia melanocephala
+     Ichneumon lugens Gravenhorst,1829
+Sesiidae-Synanthedon bibionipennis
+     Rubicundiella simplicior Heinrich,1962
+Sesiidae-Synanthedon culiciformis
+     Tycherus cephalotes (Wesmael,1845)
+Sesiidae-Synanthedon culiciformis (Betula)
+     Tycherus cephalotes (Wesmael,1845)
+Sesiidae-Synanthedon exitiosa
+     Tycherus ater (Cresson,1877)
+Sesiidae-Synanthedon formicaeformis
+     Ichneumon eumerus Wesmael,1857
+Sesiidae-Synanthedon pyri
+     Tycherus ater (Cresson,1877)
+Sesiidae-Synanthedon scitula
+     Tycherus ater (Cresson,1877)
+Sesiidae-Synanthedon scoliaeformis
+     Tycherus cephalotes (Wesmael,1845)
+Sesiidae-Synanthedon spheciformis
+     Chasmias motatorius (Fabricius,1775); Ichneumon lugens Gravenhorst,1829
+Sesiidae-Synanthedon tipuliformis
+     Tycherus ater (Cresson,1877); Tycherus cephalotes (Wesmael,1845)
+Sesiidae-Synanthedon vespiformis
+     Tycherus sesiae (Mocsáry,1886)
+Simaethidae-Anthophila atrilineata
+     Protichneumon platycerus (Kriechbaumer,1895)
+Simaethidae-Anthophila fabriciana
+     Oiorhinus pallipalpis Wesmael,1845
+Simaethidae-Anthophila pariana
+     Aethecerus dispar Wesmael,1845; Aethecerus rugifrons Holmgren,1890
+Sphingidae-Acherontia atropos
+     Amblyjoppa fuscipennis (Wesmael,1845); Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Diphyus palliatorius (Gravenhorst,1829); Ichneumon cerinthius Gravenhorst,1820; Lymantrichneumon disparis (Poda,1761)
+Sphingidae-Acherontia lachesis
+     Amblyjoppa cognatoria (Smith,1874); Quandrus pepsoides (Smith,1852)
+Sphingidae-Acherontia styx
+     Quandrus pepsoides (Smith,1852)
+Sphingidae-Agrius convolvuli
+     Amblyjoppa cognatoria (Smith,1874); Amblyjoppa fuscipennis (Wesmael,1845); Callajoppa exaltatoria (Panzer,1804); Protichneumon fusorius (Linnaeus,1761); Quandrus pepsoides (Smith,1852)
+Sphingidae-Ambulyx sericipennis
+     Facydes purpureomaculatus Cameron,1901; Neofacydes sinensis (Heinrich,1960)
+Sphingidae-Ampelophaga
+     Tmetogaster nubilipennis (Haldeman,1846)
+Sphingidae-Ampelophaga rubiginosa
+     Amblyjoppa fumipennis (Cameron,1904)
+Sphingidae-Amphion floridensis (Vitis aestivalis)
+     Gnamptopelta obsidianator (Brullé,1846)
+Sphingidae-Cautethia spuria
+     Xanthosomnium froesei Wahl & Sime,2002
+Sphingidae-Choerocampa porcellus
+     Amblyjoppa fuscipennis (Wesmael,1845); Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Probolus culpatorius (Linnaeus,1758); Protichneumon fusorius (Linnaeus,1761); Protichneumon pisorius (Linnaeus,1758); Triptognathus unifasciatus (Spinola,1843)
+Sphingidae-Dahira rubiginosa
+     Amblyjoppa fumipennis (Cameron,1904)
+Sphingidae-Darapsa myron
+     Saranaca elegans (Cresson,1868); Tmetogaster nubilipennis (Haldeman,1846)
+Sphingidae-Deilephila elpenor
+     Amblyjoppa fuscipennis (Wesmael,1845); Amblyjoppa proteus (Christ,1791); Callajoppa exaltatoria (Panzer,1804); Catadelphus arrogator (Fabricius,1781); Coelichneumon sinister (Wesmael,1848); Cratichneumon sicarius (Gravenhorst,1829); Goedartia alboguttata (Gravenhorst,1829); Ichneumon primatorius Forster,1771; Lymantrichneumon disparis (Poda,1761); Neotypus nobilitator (Gravenhorst,1807); Protichneumon fusorius (Linnaeus,1761); Protichneumon similatorius (Fabricius,1798); Pyramidophorus flavoguttatus Tischbein,1882; Thyrateles camelinus (Wesmael,1845)
+Sphingidae-Deilephila elpenor lewisii
+     Amblyjoppa cognatoria (Smith,1874); Amblyjoppa fumipennis (Cameron,1904)
+Sphingidae-Dolba hyloeus
+     Conocalama brullei (Cresson,1877)
+Sphingidae-Erinnyis ello
+     Dothenia hansoni Wahl & Sime,2002
+Sphingidae-Hemaris fuciformis
+     Amblyjoppa fuscipennis (Wesmael,1845); Protichneumon fusorius (Linnaeus,1761)
+Sphingidae-Hippotion busiris
+     Amblyjoppa sinensis (Heinrich,1931)
+Sphingidae-Hippotion mydon
+     Amblyjoppa sinensis (Heinrich,1931)
+Sphingidae-Hyles euphorbiae
+     Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Coelichneumon orbitator (Thunberg,1822); Diphyus palliatorius (Gravenhorst,1829); Ichneumon primatorius Forster,1771
+Sphingidae-Hyles gallii
+     Callajoppa cirrogaster (Schrank,1781); Catadelphus arrogator (Fabricius,1781)
+Sphingidae-Hyles lineata
+     Callajoppa cirrogaster (Schrank,1781)
+Sphingidae-Hyles vespertilio
+     Coelichneumon biguttorius (Thunberg,1789); Goedartia alboguttata (Gravenhorst,1829)
+Sphingidae-Kayeia maackii
+     Amblyjoppa cognatoria (Smith,1874); Amblyjoppa proteus (Christ,1791)
+Sphingidae-Laothoe amurensis
+     Ichneumon inquinatus Wesmael,1845
+Sphingidae-Laothoe populi
+     Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Coelichneumon sinister (Wesmael,1848); Diphyus monitorius (Panzer,1801); Diphyus palliatorius (Gravenhorst,1829); Ichneumon deliratorius Linnaeus,1758; Protichneumon pisorius (Linnaeus,1758); Triptognathus fumigator (Gravenhorst,1820)
+Sphingidae-Macroglossum passalus
+     Amblyjoppa fumipennis (Cameron,1904)
+Sphingidae-Macroglossum stellatarum
+     Amblyjoppa fuscipennis (Wesmael,1845); Callajoppa cirrogaster (Schrank,1781); Ichneumon deliratorius Linnaeus,1758; Protichneumon fusorius (Linnaeus,1761)
+Sphingidae-Manduca dilucida
+     Mokajoppa respinozai (Ward & Gauld,1987)
+Sphingidae-Manduca occulta (Cestrum glanduliferum)
+     Dothenia hansoni Wahl & Sime,2002
+Sphingidae-Manduca sexta
+     Conocalama brullei (Cresson,1877)
+Sphingidae-Marumba jankowskii
+     Protichneumon platycerus (Kriechbaumer,1895)
+Sphingidae-Marumba sperchius
+     Amblyjoppa cognatoria (Smith,1874)
+Sphingidae-Meganoton rufescens
+     Quandrus pepsoides (Smith,1852)
+Sphingidae-Mimas tiliae
+     Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Cratichneumon luteiventris (Gravenhorst,1820); Ichneumon ligatorius Thunberg,1822; Lymantrichneumon disparis (Poda,1761); Protichneumon pisorius (Linnaeus,1758)
+Sphingidae-Paonias astylus
+     Conocalama brullei (Cresson,1877)
+Sphingidae-Paonias myops
+     Conocalama brullei (Cresson,1877); Conocalama canadensis (Provancher,1877); Conocalama copei (Cresson,1868)
+Sphingidae-Proserpinus juanita
+     Catadelphus atrox (Cresson,1868)
+Sphingidae-Proserpinus proserpina
+     Catadelphus arrogator (Fabricius,1781)
+Sphingidae-Psilogramma increta
+     Quandrus pepsoides (Smith,1852)
+Sphingidae-Psilogramma menephron
+     Quandrus pepsoides (Smith,1852)
+Sphingidae-Rhagastis mongoliana
+     Amblyjoppa cognatoria (Smith,1874); Amblyjoppa forticornis (Cameron,1903)
+Sphingidae-Rhagastis olivacea
+     Amblyjoppa fumipennis (Cameron,1904)
+Sphingidae-Sichia quercus
+     Protichneumon fusorius (Linnaeus,1761)
+Sphingidae-Smerinthus cerisyi
+     Conocalama occidentalis (Cresson,1868)
+Sphingidae-Smerinthus cristophori
+     Callajoppa exaltatoria (Panzer,1804)
+Sphingidae-Smerinthus ocellatus
+     Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Catadelphus arrogator (Fabricius,1781); Coelichneumon sinister (Wesmael,1848); Cratichneumon sicarius (Gravenhorst,1829); Diphyus palliatorius (Gravenhorst,1829); Eurylabus larvatus (Christ,1791); Eutanyacra glaucatoria (Fabricius,1793); Lymantrichneumon disparis (Poda,1761); Protichneumon pisorius (Linnaeus,1758); Pyramidophorus flavoguttatus Tischbein,1882
+Sphingidae-Smerinthus planus
+     Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804)
+Sphingidae-Sphecodina abbotti
+     Tmetogaster nubilipennis (Haldeman,1846)
+Sphingidae-Sphinx
+     Eurylabus larvatus (Christ,1791)
+Sphingidae-Sphinx kalmiae
+     Saranaca apicalis (Cresson,1877)
+Sphingidae-Sphinx ligustri
+     Amblyjoppa fuscipennis (Wesmael,1845); Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Coelichneumon sinister (Wesmael,1848); Cratichneumon sicarius (Gravenhorst,1829); Diphyus luctatorius (Linnaeus,1758); Goedartia alboguttata (Gravenhorst,1829); Lymantrichneumon disparis (Poda,1761); Protichneumon pisorius (Linnaeus,1758); Protichneumon similatorius (Fabricius,1798)
+Sphingidae-Sphinx ligustri (Ligustrum vulgare)
+     Callajoppa exaltatoria (Panzer,1804)
+Sphingidae-Sphinx pinastri
+     Amblyjoppa fuscipennis (Wesmael,1845); Amblyjoppa proteus (Christ,1791); Callajoppa cirrogaster (Schrank,1781); Callajoppa exaltatoria (Panzer,1804); Coelichneumon funebrator Horstmann,2006; Coelichneumon sinister (Wesmael,1848); Cratichneumon luteiventris (Gravenhorst,1820); Cratichneumon sicarius (Gravenhorst,1829); Diphyus palliatorius (Gravenhorst,1829); Ichneumon deliratorius Linnaeus,1758; Ichneumon emancipatus Wesmael,1845; Ichneumon primatorius Forster,1771; Protichneumon fusorius (Linnaeus,1761); Protichneumon pisorius (Linnaeus,1758); Thyrateles haereticus (Wesmael,1854); Triptognathus fumigator (Gravenhorst,1820)
+Sphingidae-Temnora sangaica
+     Amblyjoppa cognatoria (Smith,1874)
+Sphingidae-Theretra japonica
+     Amblyjoppa proteus (Christ,1791)
+Sphingidae-Theretra oldenlandiae
+     Amblyjoppa cognatoria (Smith,1874); Amblyjoppa proteus (Christ,1791)
+Sphingidae-Theretra pallicosta
+     Amblyjoppa sinensis (Heinrich,1931)
+Sphingidae-Xylophanes amadis
+     Charmedia chavarriai Wahl & Sime,2002
+Sphingidae-Xylophanes ceratomioides (Hamelia patens)
+     Charmedia chavarriai Wahl & Sime,2002
+Sphingidae-Xylophanes chiron (Psychotria horizontalis)
+     Charmedia chavarriai Wahl & Sime,2002
+Sphingidae-Xylophanes crotonis (Coussarea carliana)
+     Charmedia chavarriai Wahl & Sime,2002
+Sphingidae-Xylophanes crotonis (Psychotria panamensis)
+     Charmedia chavarriai Wahl & Sime,2002
+Sphingidae-Xylophanes hannemanni (Psychotria horizontalis)
+     Charmedia chavarriai Wahl & Sime,2002
+Sphingidae-Xylophanes juanita (Psychotria pubescens)
+     Charmedia chavarriai Wahl & Sime,2002
+Symmocidae-Glyphidocera juniperella
+     Rubicundiella annulicornis (Ashmead,1890)
+Syrphidae-Episyrphus balteatus
+     Cratichneumon flavifrons (Schrank,1781)
+Tenthredinidae-Ametastegia perla
+     Ichneumon bituberculatus Bouché,1834
+Tenthredinidae-Dineura rufa
+     Neotypus nobilitator (Gravenhorst,1807)
+Tenthredinidae-Hoplocampoides xylostei
+     Ichneumon albipes Geoffroy,1785
+Tenthredinidae-Macrophya ribis
+     Virgichneumon albosignatus (Gravenhorst,1829)
+Tenthredinidae-Nematus ventralis
+     Virgichneumon subcyaneus (Cresson,1864)
+Tenthredinidae-Pristiphora erichsonii
+     Coelichneumon desinatorius (Thunberg,1822); Cratichneumon culex (Müller,1776)
+Tenthredinidae-Rhogogaster viridis
+     Dirophanes regenerator (Fabricius,1804)
+Tenthredinidae-Tenthredo salicis
+     Callajoppa cirrogaster (Schrank,1781)
+Thaumetopoeidae-Thaumetopoea pityocampa
+     Coelichneumon rudis (Fonscolombe,1847); Ichneumon coniger Tischbein,1876; Virgichneumon monostagon (Gravenhorst,1820)
+Thaumetopoeidae-Thaumetopoea pityocampa (Pinus nigra)
+     Coelichneumon rudis (Fonscolombe,1847); Ichneumon coniger Tischbein,1876
+Thaumetopoeidae-Thaumetopoea processionea
+     Achaius oratorius (Fabricius,1793); Neischnus germari (Ratzeburg,1849); Pseudoamblyteles homocerus (Wesmael,1854)
+Thaumetopoeidae-Traumatocampa pinivora
+     Eutanyacra glaucatoria (Fabricius,1793)
+Theridiidae-Latrodectus mactans
+     Amblyteles karakurti Rossikov,1904
+Thyatiridae-Habrosyne pyritoides
+     Gareila patruelis (Holmgren,1864)
+Thyatiridae-Ochropacha duplaris
+     Cratichneumon versator (Thunberg,1822); Gareila tenebrosa (Wesmael,1845)
+Thyatiridae-Tethea ocularis octogesimea
+     Syspasis lineator (Fabricius,1781)
+Thyatiridae-Tethea or
+     Cratichneumon culex (Müller,1776)
+Thyatiridae-Thyatira batis
+     Goedartia alboguttata (Gravenhorst,1829)
+Tineidae-Nemapogon ruricolella (Coriolus versicolor)
+     Dicaelotus punctiventris (Thomson,1891)
+Tineidae-Nemaxera betulinella (Stereum rugosum)
+     Tycherus coriaceus (Perkins,1953)
+Tineidae-Triaxomera parasitella (Bjerkandera adusta)
+     Crypteffigies lanius (Gravenhorst,1829)
+Tortricidae-Acleris
+     Phaeogenes arcticus Cushman,1920
+Tortricidae-Acleris ferrugana (Quercus)
+     Dirophanes regenerator (Fabricius,1804)
+Tortricidae-Acleris gloveranus
+     Dirophanes hariolus (Cresson,1867); Phaeogenes arcticus Cushman,1920
+Tortricidae-Acleris variana
+     Dirophanes gaspesianus (Provancher,1882); Dirophanes hariolus (Cresson,1867); Patrocloides perluctuosus (Provancher,1877); Phaeogenes arcticus Cushman,1920
+Tortricidae-Adoxophyes orana
+     Phaeogenes planifrons Wesmael,1845
+Tortricidae-Ancylis comptana
+     Cornuprocerus walshiae (Ashmead,1896)
+Tortricidae-Aphelia viburnana
+     Dirophanes fulvitarsis (Wesmael,1845)
+Tortricidae-Apotomis lacteifacies
+     Phaeogenes haeussleri Uchida,1935
+Tortricidae-Archips argyrospila
+     Phaeogenes cacoeciae Viereck,1924
+Tortricidae-Archips crataegana
+     Syspasis lineator (Fabricius,1781)
+Tortricidae-Archips oporana
+     Homotherus varipes (Gravenhorst,1829)
+Tortricidae-Archips rosana
+     Phaeogenes gilvilabris Allen,1968; Phaeogenes semivulpinus (Gravenhorst,1829)
+Tortricidae-Archips semiferanus
+     Dirophanes mellinus (Provancher,1875); Phaeogenes gilvilabris Allen,1968
+Tortricidae-Archips xylosteana
+     Phaeogenes eurydoxae Uchida,1956; Phaeogenes semivulpinus (Gravenhorst,1829)
+Tortricidae-Argyrotaenia dorsolana
+     Dirophanes hariolus (Cresson,1867)
+Tortricidae-Cacoecimorpha pronubana
+     Phaeogenes nigridens Wesmael,1845
+Tortricidae-Celypha siderana
+     Dirophanes fulvitarsis (Wesmael,1845)
+Tortricidae-Choristoneura conflictana
+     Dirophanes hariolus (Cresson,1867); Phaeogenes cacoeciae Viereck,1924
+Tortricidae-Choristoneura conflictana (Populus tremuloides)
+     Phaeogenes cacoeciae Viereck,1924
+Tortricidae-Choristoneura diversana (Abies sachalinensis)
+     Dirophanes yezoensis (Uchida,1926)
+Tortricidae-Choristoneura fumiferana
+     Dirophanes hariolus (Cresson,1867); Ichneumon audax Cresson,1877; Ichneumon gestuosus Cresson,1877; Orgichneumon calcatorius (Thunberg,1822); Patrocloides montanus (Cresson,1864); Patrocloides perluctuosus (Provancher,1877); Syspasis tauma (Heinrich,1951)
+Tortricidae-Choristoneura hebenstreitella
+     Phaeogenes spiniger (Gravenhorst,1829)
+Tortricidae-Choristoneura lambertiana ponderosana
+     Dirophanes hariolus (Cresson,1867)
+Tortricidae-Choristoneura murinana
+     Coelichneumon leucocerus (Gravenhorst,1820); Diadromus troglodytes (Gravenhorst,1829); Dirophanes invisor (Thunberg,1822); Dirophanes maculicornis (Stephens,1835); Dirophanes regenerator (Fabricius,1804); Herpestomus brunnicornis (Gravenhorst,1829); Homotherus varipes (Gravenhorst,1829); Ichneumon deliratorius Linnaeus,1758; Ichneumon pictus Gmelin,1790; Tycherus flavidens (Wesmael,1845)
+Tortricidae-Choristoneura murinana (Abies alba)
+     Dirophanes maculicornis (Stephens,1835); Ichneumon pictus Gmelin,1790
+Tortricidae-Choristoneura murinana (Abies cilicica)
+     Dirophanes maculicornis (Stephens,1835)
+Tortricidae-Choristoneura occidentalis
+     Dirophanes hariolus (Cresson,1867); Dirophanes maculicornis (Stephens,1835)
+Tortricidae-Choristoneura occidentalis (Pseudotsuga menziesii)
+     Dirophanes hariolus (Cresson,1867)
+Tortricidae-Choristoneura pinus
+     Dirophanes hariolus (Cresson,1867)
+Tortricidae-Choristoneura pinus (Pinus banksiana)
+     Dirophanes hariolus (Cresson,1867)
+Tortricidae-Croesia bergmanniana (Rosa)
+     Dirophanes callopus (Wesmael,1845); Dirophanes regenerator (Fabricius,1804)
+Tortricidae-Croesia semipurpurana
+     Dirophanes hariolus (Cresson,1867); Dirophanes mellinus (Provancher,1875)
+Tortricidae-Cydia caryana
+     Cornuprocerus walshiae (Ashmead,1896)
+Tortricidae-Cydia cosmophorana
+     Tycherus fuscibucca (Berthoumieu,1901)
+Tortricidae-Cydia funebrana
+     Herpestomus nasutus Wesmael,1845; Tycherus elongatus (Thomson,1891)
+Tortricidae-Cydia interscindana
+     Tycherus acutus (Gravenhorst,1829)
+Tortricidae-Cydia pactolana
+     Dirophanes regenerator (Fabricius,1804); Ichneumon abieticola Ratzeburg,1852; Stenodontus marginellus (Gravenhorst,1829); Tycherus fuscibucca (Berthoumieu,1901)
+Tortricidae-Cydia pomonella
+     Centeterus rubiginosus (Gmelin,1790); Herpestomus nasutus Wesmael,1845; Herpestomus pupivorus Gokhman,1995
+Tortricidae-Cydia strobilella
+     Tycherus fuscibucca (Berthoumieu,1901)
+Tortricidae-Cydia strobilella (Picea abies)
+     Tycherus fuscibucca (Berthoumieu,1901); Tycherus osculator (Thunberg,1822)
+Tortricidae-Dichelia histrionana
+     Phaeogenes semivulpinus (Gravenhorst,1829)
+Tortricidae-Dichrorampha petiverella
+     Ichneumon abieticola Ratzeburg,1852
+Tortricidae-Eana penziana
+     Baeosemus mitigosus (Gravenhorst,1829)
+Tortricidae-Enarmonia formosana (Prunus avium)
+     Tycherus vagus (Berthoumieu,1899)
+Tortricidae-Endothenia hebesana
+     Diadromus helvolus (Cresson,1867)
+Tortricidae-Endothenia nigricostana (Stachys sylvatica)
+     Tycherus elongatus (Thomson,1891)
+Tortricidae-Epiblema cirsiana
+     Tycherus fuscicornis (Wesmael,1845)
+Tortricidae-Epiblema cirsiana (Cirsium palustre)
+     Tycherus eques (Wesmael,1845)
+Tortricidae-Epiblema scudderiana
+     Centeterus euryptychiae (Ashmead,1890); Centeterus linearis (Provancher,1886)
+Tortricidae-Epiblema strenuana
+     Cornuprocerus walshiae (Ashmead,1896)
+Tortricidae-Epinotia cruciana (Salix repens)
+     Aethecerus subuliferus (Holmgren,1890)
+Tortricidae-Epinotia nanana
+     Phaeogenes epinotiae Cushman,1935; Phaeogenes planifrons Wesmael,1845; Tycherus suspicax (Wesmael,1845)
+Tortricidae-Epinotia nigricana
+     Tycherus flavidens (Wesmael,1845)
+Tortricidae-Epinotia solandriana
+     Homotherus magus (Wesmael,1855)
+Tortricidae-Eucosma cana
+     Phaeogenes nigridens Wesmael,1845
+Tortricidae-Eucosma recissoriana
+     Coelichneumon brunneri (Rohwer,1913)
+Tortricidae-Eupoecilia ambiguella
+     Dicaelotus erythrogaster (Holmgren,1890); Dicaelotus pusillator (Gravenhorst,1807)
+Tortricidae-Eurydoxa advena
+     Phaeogenes eurydoxae Uchida,1956; Phaeogenes spiniger (Gravenhorst,1829)
+Tortricidae-Exapate duratella
+     Stenaoplus pictus (Gravenhorst,1829)
+Tortricidae-Grapholita molesta
+     Cornuprocerus walshiae (Ashmead,1896); Diadromus japonicus (Ashmead,1906); Phaeogenes haeussleri Uchida,1935
+Tortricidae-Grapholita molesta (Prunus persica)
+     Cornuprocerus walshiae (Ashmead,1896)
+Tortricidae-Lobesia botrana
+     Diadromus collaris (Gravenhorst,1829); Dicaelotus cameroni Bridgman,1881; Dicaelotus erythrogaster (Holmgren,1890); Dicaelotus erythrostoma Wesmael,1845; Dicaelotus inflexus Thomson,1891; Dicaelotus parvulus (Gravenhorst,1829); Dicaelotus pusillator (Gravenhorst,1807); Dicaelotus pusillus Holmgren,1890; Dicaelotus resplendens Holmgren,1890; Dicaelotus rufilimbatus (Gravenhorst,1820); Herpestomus nasutus Wesmael,1845; Phaeogenes semivulpinus (Gravenhorst,1829)
+Tortricidae-Lobesia botrana (Vitis vinifera)
+     Dicaelotus inflexus Thomson,1891
+Tortricidae-Lobesia littoralis (Armeria maritima)
+     Dicaelotus inflexus Thomson,1891
+Tortricidae-Metendothenia atropunctana
+     Diphyus quadripunctorius (Müller,1776)
+Tortricidae-Notocelia tetragonana
+     Trachyarus corvinus Thomson,1891
+Tortricidae-Olethreutes hercyniana
+     Tycherus fuscicornis (Wesmael,1845)
+Tortricidae-Olethreutes punctana
+     Phaeogenes hebrus (Cresson,1867)
+Tortricidae-Olethreutes rivulana
+     Barichneumon albicaudatus (Fonscolombe,1847)
+Tortricidae-Pammene amygdalana
+     Stenodontus marginellus (Gravenhorst,1829)
+Tortricidae-Pammene splendidulana
+     Stenodontus marginellus (Gravenhorst,1829)
+Tortricidae-Pandemis cerasana
+     Phaeogenes heterogonus Holmgren,1890; Phaeogenes spiniger (Gravenhorst,1829)
+Tortricidae-Pandemis corylana
+     Phaeogenes spiniger (Gravenhorst,1829)
+Tortricidae-Pandemis heparana
+     Phaeogenes nigridens Wesmael,1845
+Tortricidae-Pristerognatha penthinana
+     Aethecerus dispar Wesmael,1845; Tycherus impiger (Wesmael,1845)
+Tortricidae-Ptycholomoides aeriferanus
+     Dirophanes maculicornis (Stephens,1835); Dirophanes yezoensis (Uchida,1926)
+Tortricidae-Rhyacionia buoliana
+     Cratichneumon fugitivus (Gravenhorst,1829); Dirophanes coryphaeus (Wesmael,1845); Dirophanes mysticus (Wesmael,1855); Ichneumon validicornis Holmgren,1864; Tycherus flavidens (Wesmael,1845); Tycherus modestus (Wesmael,1845); Tycherus vagus (Berthoumieu,1899)
+Tortricidae-Rhyacionia frustrana (Pinus taeda)
+     Cornuprocerus walshiae (Ashmead,1896)
+Tortricidae-Rhyacionia pinicolana
+     Cratichneumon culex (Müller,1776); Cratichneumon fugitivus (Gravenhorst,1829)
+Tortricidae-Rhyacionia resinella
+     Cratichneumon culex (Müller,1776); Diphyus quadripunctorius (Müller,1776); Ichneumon resinanae Ratzeburg,1852
+Tortricidae-Rhyacionia resinella (Pinus sylvestris)
+     Tycherus fuscibucca (Berthoumieu,1901)
+Tortricidae-Sparganothis pettitana
+     Phaeogenes gilvilabris Allen,1968
+Tortricidae-Sparganothis pilleriana
+     Barichneumon bilunulatus (Gravenhorst,1829); Dirophanes mysticus (Wesmael,1855); Phaeogenes melanogonos (Gmelin,1790); Phaeogenes planifrons Wesmael,1845; Phaeogenes semivulpinus (Gravenhorst,1829)
+Tortricidae-Sparganothis sulfureana
+     Diadromus helvolus (Cresson,1867)
+Tortricidae-Spilonota lariciana
+     Dirophanes maculicornis (Stephens,1835); Tycherus teres (Berthoumieu,1906)
+Tortricidae-Stictea mygindiana
+     Tycherus modestus (Wesmael,1845)
+Tortricidae-Stictea mygindiana (Arctostaphylos uva-ursi)
+     Dirophanes mysticus (Wesmael,1855)
+Tortricidae-Tortrix dipsacana
+     Ichneumon dipsacanae Schrank,1802
+Tortricidae-Tortrix viridana
+     Diadromus candidatus (Gravenhorst,1829); Diadromus troglodytes (Gravenhorst,1829); Diphyus quadripunctorius (Müller,1776); Dirophanes invisor (Thunberg,1822); Dirophanes maculicornis (Stephens,1835); Phaeogenes semivulpinus (Gravenhorst,1829); Phaeogenes spiniger (Gravenhorst,1829); Tycherus cephalotes (Wesmael,1845); Tycherus elongatus (Thomson,1891); Tycherus osculator (Thunberg,1822)
+Tortricidae-Tortrix viridana (Quercus trojana)
+     Dirophanes invisor (Thunberg,1822)
+Tortricidae-Zeiraphera canadensis
+     Tycherus osculator (Thunberg,1822)
+Tortricidae-Zeiraphera griseana
+     Cratichneumon culex (Müller,1776); Crypteffigies albilarvatus (Gravenhorst,1820); Dirophanes maculicornis (Stephens,1835); Phaeogenes Wesmael,1845; Tycherus flavidens (Wesmael,1845); Tycherus ischiomelinus (Gravenhorst,1829); Tycherus modestus (Wesmael,1845); Tycherus osculator (Thunberg,1822)
+Tortricidae-Zeiraphera isertana
+     Tycherus osculator (Thunberg,1822)
+Tortricidae-Zeiraphera lariciana
+     Phaeogenes Wesmael,1845
+Tortricidae-Zeiraphera ratzeburgiana
+     Homotherus varipes (Gravenhorst,1829)
+Tortricidae-Zeiraphera rufimitrana
+     Tycherus eques (Wesmael,1845); Tycherus ischiomelinus (Gravenhorst,1829); Tycherus osculator (Thunberg,1822)
+Trogossitidae-Zimioma grossum
+     Eupalamus oscillator Wesmael,1845
+Yponomeutidae-Cedestis (Pinus)
+     Eriplatys ardeicollis (Wesmael,1845)
+Yponomeutidae-Kessleria egregiella
+     Diphyus quadripunctorius (Müller,1776)
+Yponomeutidae-Kessleria saxifragae
+     Herpestomus minimus (Berthoumieu,1901)
+Yponomeutidae-Ocnerostoma piniariellum
+     Eriplatys ardeicollis (Wesmael,1845); Herpestomus wesmaeli Perkins,1953
+Yponomeutidae-Paraswammerdamia lutarea
+     Herpestomus nasutus Wesmael,1845
+Yponomeutidae-Swammerdamia caesiella
+     Herpestomus nasutus Wesmael,1845
+Yponomeutidae-Swammerdamia pyrella
+     Herpestomus brunnicornis (Gravenhorst,1829); Herpestomus nasutus Wesmael,1845
+Yponomeutidae-Swammerdamia pyrella (Malus domestica)
+     Herpestomus minimus (Berthoumieu,1901); Tycherus impiger (Wesmael,1845)
+Yponomeutidae-Yponomeuta cagnagella
+     Dirophanes fulvitarsis (Wesmael,1845); Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta euonymella
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta evonymella
+     Cratichneumon culex (Müller,1776); Dirophanes invisor (Thunberg,1822); Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta malinella
+     Cyclolabus nigricollis (Wesmael,1845); Dicaelotus kriechenbaumeri (Holmgren,1890); Dirophanes fulvitarsis (Wesmael,1845); Herpestomus brunnicornis (Gravenhorst,1829); Phaeogenes nigridens Wesmael,1845
+Yponomeutidae-Yponomeuta malinella (Malus baccata)
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta padella
+     Barichneumon quadriguttatus (Gravenhorst,1829); Cyclolabus nigricollis (Wesmael,1845); Dicaelotus kriechenbaumeri (Holmgren,1890); Diphyus quadripunctorius (Müller,1776); Dirophanes callopus (Wesmael,1845); Dirophanes fulvitarsis (Wesmael,1845); Dirophanes invisor (Thunberg,1822); Hemichneumon subdolus Wesmael,1857; Herpestomus brunnicornis (Gravenhorst,1829); Phaeogenes spiniger (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta padella (Crataegus oxyacantha)
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta padella (Malus domestica)
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta plumbella
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta rorrella
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta variabilis
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Yponomeutidae-Yponomeuta vigintipunctata
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Ypsolophidae-Ypsolopha
+     Diadromus intermedius Wesmael,1845; Diadromus varicolor Wesmael,1845
+Ypsolophidae-Ypsolopha dentella
+     Colpognathus celerator (Gravenhorst,1807)
+Ypsolophidae-Ypsolopha falcella
+     Diadromus troglodytes (Gravenhorst,1829)
+Ypsolophidae-Ypsolopha persicella
+     Diadromus arrisor Wesmael,1845
+Ypsolophidae-Ypsolopha sylvella
+     Diadromus albinotatus (Gravenhorst,1829)
+Ypsolophidae-Ypsolopha vittella
+     Diadromus heteroneurus Holmgren,1890
+Ypsolophidae-Ypsolopha vittella (Ulmus glabra)
+     Diadromus heteroneurus Holmgren,1890
+Zygaenidae-Hadrionella
+     Bureschias subcylindricus (Gravenhorst,1829)
+Zygaenidae-Zygaena filipendulae
+     Platylabus orbitalis (Gravenhorst,1829)
+Zygaenidae-Zygaena lonicerae
+     Ichneumon submarginatus Gravenhorst,1829

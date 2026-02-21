@@ -1,0 +1,117 @@
+Statistics/Acaenitinae/host
+Cerambycidae-Acalolepta luxuriosus
+     Coleocentrus excitator (Poda,1761); Coleocentrus incertus (Ashmead,1906)
+Cerambycidae-Anoplodera mutabilis
+     Coleocentrus rufus Provancher,1876
+Cerambycidae-Anoplodera nigrella
+     Spilopteron vicinum (Cresson,1869)
+Cerambycidae-Asemum striatum
+     Procinetus decimator (Gravenhorst,1829)
+Cerambycidae-Bellamira scalaris
+     Spilopteron formosum (Cresson,1868)
+Cerambycidae-Callidium aeneum
+     Acaenitus dubitator (Panzer,1800); Coleocentrus caligatus Gravenhorst,1829
+Cerambycidae-Callidium violaceum
+     Acaenitus dubitator (Panzer,1800); Coleocentrus caligatus Gravenhorst,1829
+Cerambycidae-Ergates faber
+     Coleocentrus excitator (Poda,1761)
+Cerambycidae-Leptura rubra
+     Coleocentrus excitator (Poda,1761)
+Cerambycidae-Mesosa hirsuta
+     Jezarotes tamanukii Uchida,1928
+Cerambycidae-Monochamus
+     Spilopteron apicale (Matsumura,1912)
+Cerambycidae-Monochamus grandis
+     Coleocentrus excitator (Poda,1761); Coleocentrus incertus (Ashmead,1906)
+Cerambycidae-Monochamus luxuriosus
+     Coleocentrus excitator (Poda,1761)
+Cerambycidae-Monochamus sutor
+     Coleocentrus excitator (Poda,1761)
+Cerambycidae-Oberea erythrocephala
+     Procinetus decimator (Gravenhorst,1829)
+Cerambycidae-Oberea linearis
+     Phaenolobus terebrator (Scopoli,1763)
+Cerambycidae-Oberea oculata
+     Phaenolobus terebrator (Scopoli,1763)
+Cerambycidae-Oberea pupillata
+     Phaenolobus fraudator Bauer,1961
+Cerambycidae-Oberea pupillata (Lonicera)
+     Phaenolobus fraudator Bauer,1961
+Cerambycidae-Phymatodes testaceus
+     Coleocentrus caligatus Gravenhorst,1829
+Cerambycidae-Phytoecia cephalotes
+     Phaenolobus fulvicornis (Gravenhorst,1829)
+Cerambycidae-Phytoecia coerulescens
+     Phaenolobus fulvicornis (Gravenhorst,1829)
+Cerambycidae-Phytoecia cylindrica
+     Phaenolobus saltans (Gravenhorst,1829)
+Cerambycidae-Plagionotus
+     Arotes albicinctus Gravenhorst,1829
+Cerambycidae-Plagionotus arcuatus
+     Arotes albicinctus Gravenhorst,1829
+Cerambycidae-Pyrrhona laeticolor
+     Spilopteron pyrrhonae Kusigemati,1981
+Cerambycidae-Strangalepta vittata
+     Arotes melleus (Say,1835); Spilopteron vicinum (Cresson,1869)
+Cerambycidae-Strangalia bicolor
+     Spilopteron occiputale (Cresson,1869)
+Cerambycidae-Tetropium castaneum
+     Coleocentrus caligatus Gravenhorst,1829
+Cerambycidae-Xylotrechus colonus
+     Arotes decorus (Say,1835)
+Curculionidae-Alcides (Abelmoschus esculentus)
+     Phorotrophus alcides (Wilkinson,1930)
+Curculionidae-Alcides brevirostris (Dolichos)
+     Phorotrophus alcides (Wilkinson,1930)
+Curculionidae-Alcides brevirostris simus
+     Phorotrophus alcides (Wilkinson,1930)
+Curculionidae-Alcides erythropterus
+     Phorotrophus alcides (Wilkinson,1930)
+Curculionidae-Alcides erythropterus (Dolichos)
+     Phorotrophus alcides (Wilkinson,1930)
+Curculionidae-Balanogastris kolae
+     Phorotrophus mameti Benoit,1952
+Curculionidae-Balanogastris kolae (Cola cordifolia)
+     Phorotrophus mameti Benoit,1952
+Curculionidae-Cleonis piger
+     Acaenitus dubitator (Panzer,1800)
+Curculionidae-Dendroctonus valens
+     Yezoceryx montanus Chiu,1971
+Curculionidae-Paremydica kolae
+     Phorotrophus mameti Benoit,1952
+Curculionidae-Paremydica kolae (Cola cordifolia)
+     Phorotrophus mameti Benoit,1952
+Lucanidae-Lucanus cervus
+     Coleocentrus excitator (Poda,1761)
+Melandryidae-Melandrya striata
+     Arotes amoenus Cresson,1868
+Mordellidae-Yakuhananomia bidentata
+     Arotes decorus (Say,1835)
+Noctuidae-Gortyna flavago
+     Procinetus decimator (Gravenhorst,1829)
+Sesiidae-Chamaesphecia schizoceriformis
+     Phaenolobus saltans (Gravenhorst,1829)
+Sesiidae-Chamaesphecia schizoceriformis (Euphorbia boissieriana)
+     Phaenolobus saltans (Gravenhorst,1829)
+Sesiidae-Sesia spheciformis
+     Phaenolobus terebrator (Scopoli,1763)
+Sesiidae-Synanthedon formicaeformis
+     Acaenitus dubitator (Panzer,1800); Phaenolobus terebrator (Scopoli,1763)
+Sesiidae-Synanthedon spheciformis
+     Coleocentrus excitator (Poda,1761); Phaenolobus terebrator (Scopoli,1763)
+Siricidae-Eriotremex formosanus
+     Spilopteron fuscomaculatum Wang,1988
+Siricidae-Eriotremex formosanus (Castanopsis fabri)
+     Siphimedia nigriscuta Sheng & Sun,2010
+Siricidae-Sirex nitobei
+     Coleocentrus caligatus Gravenhorst,1829
+Siricidae-Urocerus gigas
+     Coleocentrus caligatus Gravenhorst,1829; Coleocentrus excitator (Poda,1761)
+Siricidae-Urocerus phantoma
+     Coleocentrus excitator (Poda,1761)
+Tineidae-Nemapogon cloacella
+     Coleocentrus excitator (Poda,1761)
+Tortricidae-Archips rosana
+     Coleocentrus excitator (Poda,1761)
+Tortricidae-Epinotia tedella
+     Coleocentrus excitator (Poda,1761)

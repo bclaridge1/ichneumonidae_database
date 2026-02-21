@@ -1,0 +1,15 @@
+Statistics/Collyriinae/host
+Cephidae-Cephus cinctus
+     Collyria catoptron Wahl,2007; Collyria coxator (Villers,1789)
+Cephidae-Cephus pygmeus
+     Collyria coxator (Villers,1789)
+Cephidae-Hartigia fumipennis
+     Collyria catoptron Wahl,2007
+Cephidae-Hartigia fumipennis (Triticum aestivum)
+     Collyria catoptron Wahl,2007
+Cephidae-Janus integer
+     Collyria coxator (Villers,1789)
+Cephidae-Trachelus tabidus
+     Collyria Schiødte,1839; Collyria coxator (Villers,1789); Collyria iberica Schmiedeknecht,1908
+Pyralidae-Ephestia elutella
+     Collyria coxator (Villers,1789)

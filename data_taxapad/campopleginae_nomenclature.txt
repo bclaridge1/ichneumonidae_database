@@ -1,0 +1,3224 @@
+CAMPOPLEGINAE Förster,1869
+
+Aiura Onody & Penteado-Dias,2006
+  miri Onody & Penteado-Dias,2006
+  turu Onody & Penteado-Dias,2006
+
+Alcima Förster,1869
+  dbari Khalaim,2007
+  orbitale (Gravenhorst,1829) (Campoplex)
+      alboscutellare (Thomson,1887) (Casinaria)
+      carinatum (Kriechbaumer,1898) (Casinaria)
+  pictor Aubert,1971
+
+Aspidon Gupta,1989
+  niger Gupta,1989
+
+Bathyplectes Förster,1869
+    Canidia Holmgren,1860  [homonym]
+    Rhexineura Förster,1869
+    Canidiella Ashmead,1900
+    Biolysia Schmiedeknecht,1907
+    Bathypiesta Aubert,1979
+  algericus (Smits van Burgst,1913) (Biolysia)
+      algericus (Habermehl,1922) (Nepiera)  [homonym]
+  anurus (Thomson,1887) (Canidia)
+    anurus contractus (Thomson,1887) (Canidia)
+    anurus graecator Aubert,1970
+  aspergus Dbar,1985
+  balearicus (Kriechbaumer,1894) (Canidia)  [? status]
+  balteatus (Thomson,1887) (Canidia)
+      trisculptus (Habermehl,1926) (Canidia)
+  brevitor Aubert,1974
+  bryanti (Viereck,1925) (Campoplex)
+  carinatus Horstmann,1974
+  cingulatus (Brischke,1880) (Canidia)
+      sessiliator Aubert,1974  [not available]
+      sessiliator Aubert,1975
+  clypearis (Horstmann,1974) (Biolysia)
+  crassicornis Horstmann,1977
+  crassifemoralis Uchida,1942
+  curculionis (Thomson,1887) (Canidia)
+      carthaginiensis (Smits van Burgst,1913) (Canidia)
+  exiguus (Gravenhorst,1829) (Campoplex)
+      subcinctus (Gravenhorst,1829) (Campoplex)
+      etemankiakorum (Viereck,1917) (Campoplex)
+      phytonomi (Viereck,1925) (Campoplex)
+  glacialis Jussila,2006
+  immolator (Gravenhorst,1829) (Campoplex)
+      marginellus (Thomson,1887) (Nepiesta)
+  incisus Horstmann,1974
+  infernalis (Gravenhorst,1820) (Ichneumon)
+      infernalis (Gravenhorst,1829) (Mesoleptus)  [homonym]
+      tristis (Gravenhorst,1829) (Campoplex)
+      trochantellus (Thomson,1887) (Canidia)
+  longigena Horstmann,1980
+  nigridens (Horstmann,1980) (Biolysia)
+  quinqueangularis (Ratzeburg,1852) (Campoplex)
+  rostratus (Thomson,1887) (Canidia)
+    rostratus russicator Aubert,1974
+  rufigaster Horstmann,1977
+  rufipes Horstmann,1974
+  rufiventrator Aubert,1979
+  sessilis (Provancher,1875) (Limneria)
+  stenostigma (Thomson,1887) (Canidia)
+  tesquicola (Dbar,1983) (Bathypiesta)
+  tibiator (Gravenhorst,1820) (Ichneumon)
+      corvinus (Thomson,1887) (Canidia)
+  xanthostigma (Szépligeti,1901) (Microcryptus)
+
+Benjaminia Viereck,1912
+    Zachrestoides Viereck,1925
+  aridens Kasparyan,1976
+  carlsoni Wahl,1989
+  euphydryadis (Viereck,1925) (Zachrestoides)
+  franklini Wahl,1989
+  fumigator Aubert,1971
+  fuscipennis (Provancher,1888) (Charops)
+  horstmanni Wahl,1989
+  kasparyani Wahl,1989
+  maurus Wahl,1989
+  paeminosa Wahl,1989
+  pellogonia Wahl,1989
+  phaeothrix Wahl,1989
+  polonica Sawoniewicz,1973
+  shawi Wahl,1989
+  whitei Wahl,1989
+
+Breviterebra Kusigemati,1982
+  laticlypeata Kusigemati,1982
+
+Callidora Förster,1869
+    Pantropa Förster,1869
+    Neocallidora Ozols,1966
+  albovincta (Holmgren,1860) (Limneria)
+      annellata Thomson,1887
+      fumata Aubert,1959
+  analis (Gravenhorst,1829) (Campoplex)
+  atrognatha Tigner,1969
+  rasnitsyni Kasparyan,2011
+  surata Tigner,1969
+  tegularis Tigner,1969
+
+Campoctonus Viereck,1912
+    Campoctonoides Viereck,1925
+  australis Walley,1977
+  belfragei (Ashmead,1890) (Limneria)
+  bicolor Walley,1977
+  carinatus (Provancher,1879) (Campoplex)
+      beaulnei (Viereck,1925) (Campoctonoides)
+  corruptus (Cresson,1872) (Limneria)
+  coxalis Walley,1977
+  currani (Viereck,1925) (Campoctonoides)
+  flavidus Walley,1977
+  harringtoni (Viereck,1925) (Campoctonoides)
+  politus Walley,1977
+  townesi Walley,1977
+
+Campoletis Förster,1869
+    Anilastus Förster,1869
+    Ecphora Förster,1869  [homonym]
+    Anilasta Thomson,1887
+    Ecphoropsis Ashmead,1900
+  agilis (Holmgren,1860) (Sagaritis)
+  annulata (Gravenhorst,1829) (Campoplex)
+      maculipes (Tschek,1871) (Sagaritis)
+      trochanterata (Kriechbaumer,1894) (Sagaritis)
+      nigripes (Seyrig,1928) (Sagaritis)  [homonym]
+  apicata (Viereck,1925) (Sagaritis)
+  aprilis (Viereck,1917) (Sagaritis)
+      bigelowi (Viereck,1925) (Sagaritis)
+      citrina (Viereck,1925) (Sagaritis)
+  argentifrons (Cresson,1864) (Mesoleptus)
+      dubitata (Cresson,1864) (Mesoleptus)  [homonym]
+      vicina (Cresson,1864) (Mesoleptus)
+      consimilis (Ashmead,1890) (Limneria)
+      provancheri (Dalla Torre,1901) (Limnerium)
+      conspicuosa (Viereck,1925) (Sagaritis)
+      englishi (Viereck,1925) (Sagaritis)
+      evansi (Viereck,1925) (Sagaritis)
+      heliaeformis (Viereck,1925) (Sesioplex)
+      inconspicuosa (Viereck,1925) (Sagaritis)
+      interrupta (Viereck,1925) (Sagaritis)
+      strigosa (Viereck,1925) (Sagaritis)
+  atkinsoni (Viereck,1925) (Sagaritis)
+      teulonensis (Viereck,1925) (Sagaritis)
+  atypica (Viereck,1925) (Sagaritis)
+      canadensis (Cushman,1930) (Sesioplex)
+  australis (Viereck,1903) (Limnerium)
+  banksi (Viereck,1921) (Campoplex)
+  californica (Holmgren,1868) (Sagaritis)
+  chlorideae Uchida,1957
+  cinctula (Holmgren,1868) (Limneria)
+      africana (Cameron,1905) (Limneria)
+  clavata (Provancher,1875) (Limneria)
+      conjunctiformis (Viereck,1917) (Sagaritis)
+      basalis (Viereck,1925) (Sagaritis)  [homonym]
+      beaulieui (Viereck,1925) (Sagaritis)
+      garretti (Viereck,1925) (Sagaritis)
+      hexagonalis (Viereck,1925) (Sagaritis)
+      lata (Viereck,1925) (Sagaritis)
+      xanthotaenia (Viereck,1925) (Sagaritis)
+      rufitrochanteralis (Walley,1927) (Sagaritis)
+  clitellaria (Walley,1927) (Sagaritis)
+  cognata (Tschek,1871) (Sagaritis)
+  compacta (Provancher,1885) (Limneria)
+      downsi (Viereck,1925) (Sagaritis)
+  congesta (Holmgren,1860) (Sagaritis)
+  conjuncta (Cresson,1864) (Mesoleptus)
+  crassicornis (Tschek,1871) (Sagaritis)
+      brachycera (Thomson,1887) (Sagaritis)
+  cubicator Aubert,1974
+  curvicauda (López Cristóbal,1947) (Ameloctonus)
+  dilatator (Thunberg,1822) (Ichneumon)
+      mediator (Zetterstedt,1838) (Porizon)
+      nigrata (Constantineanu,1932) (Sagaritis)  [infra-subspecies]
+  distincta (Provancher,1882) (Limneria)
+      apicalis (Viereck,1925) (Sagaritis)
+  diversa (Viereck,1925) (Sagaritis)
+  dorsalis (Kriechbaumer,1894) (Sagaritis)  [? status]
+  ensator (Gravenhorst,1829) (Campoplex)
+      extricata (Tschek,1871) (Sagaritis)
+      holmgreni (Tschek,1871) (Sagaritis)
+      macroura (Thomson,1887) (Sagaritis)
+    ensator basalis (Roman,1915) (Sagaritis)
+  exarmator Aubert,1974
+  excavata (Smits van Burgst,1914) (Sagaritis)
+  fasciata (Bridgman,1887) (Sagaritis)
+  femoralis (Gravenhorst,1829) (Campoplex)
+      laticollis (Holmgren,1860) (Sagaritis)
+  flavicincta (Ashmead,1890) (Limneria)
+      nocturna (Viereck,1905) (Amorphota)
+      perdistincta (Viereck,1905) (Limnerium)
+      prodeniae (Viereck,1911) (Limnerium)
+      modesta (Viereck,1925) (Sagaritis)
+      trochanteralis (Viereck,1925) (Sagaritis)
+      twinni (Viereck,1925) (Sagaritis)
+  fuscipes (Holmgren,1856) (Campoplex)
+      semirufa (Szépligeti,1916) (Omorgus)
+  gastrolinae Kusigemati,1972
+  gorhami (Viereck,1925) (Sagaritis)
+  grioti (Blanchard,1946) (Sagaritis)
+  heliae (Ashmead,1896) (Limneria)
+  hongkongensis Kusigemati,1990
+  hoppingi (Viereck,1925) (Sagaritis)
+  horstmanni Jussila,1996
+  imperfecta (Kokujev,1915) (Omorgus)
+  imperfecta (Viereck,1925) (Sagaritis)  [homonym]
+  incisa (Bridgman,1883) (Sagaritis)
+  incompleta (Viereck,1925) (Sagaritis)
+  intermedia (Viereck,1925) (Sagaritis)
+      taylori (Viereck,1925) (Sagaritis)
+      trackas (Viereck,1925) (Sagaritis)
+  julia (Viereck,1925) (Sagaritis)
+  kingi (Viereck,1925) (Sagaritis)
+  kumatai Kusigemati,1987
+  latrator (Gravenhorst,1829) (Campoplex)
+      assimilis (Gravenhorst,1829) (Campoplex)
+      mitis (Holmgren,1860) (Sagaritis)
+      latratrix (Schulz,1906) (Sagaritis)
+      bicingulata (Szépligeti,1916) (Omorgus)
+  linearis (Viereck,1925) (Sagaritis)
+  lipomerus (Viereck,1925) (Sagaritis)
+      rufiscapus (Viereck,1925) (Sagaritis)
+  longicalcar (Kokujev,1915) (Canidia)
+  longiceps (Roman,1926) (Ecphoropsis)
+  luminosator Aubert,1974
+  madeirae Horstmann & Graham,1989
+  maia (Viereck,1925) (Sagaritis)
+  media (Viereck,1925) (Sagaritis)
+  melanocera (Viereck,1925) (Sagaritis)
+  melanomera (Viereck,1925) (Sagaritis)
+  morosa (Cameron,1897) (Limneria)
+  mucronella (Thomson,1887) (Sagaritis)
+  nigricoxa (Viereck,1925) (Sagaritis)
+  nigripes (Cresson,1864) (Mesoleptus)
+      hostilis (Cresson,1864) (Mesoleptus)
+  nigriscaposa (Viereck,1925) (Sagaritis)
+  obstructor (Smith,1878) (Tryphon)
+  oxylus (Cresson,1864) (Mesoleptus)
+      occidentalis (Ashmead,1890) (Limneria)
+      nephelodis (Ashmead,1896) (Limneria)
+      lawrencei (Viereck,1906) (Limnerium)
+      ruficoxalis (Viereck,1916) (Sagaritis)
+      nigrisignata (Viereck,1925) (Sagaritis)
+      stramineiscapus (Viereck,1925) (Sagaritis)
+  pacifica (Walley,1927) (Sagaritis)
+  parasignata (Walley,1927) (Sagaritis)
+  patsuiketorum (Viereck,1917) (Sagaritis)
+      cingulata (Viereck,1925) (Sagaritis)
+      lipopus (Viereck,1925) (Sagaritis)
+      melanosoma (Viereck,1925) (Sagaritis)
+      unicolor (Viereck,1925) (Sagaritis)
+  pedunculata (Enderlein,1914) (Zachresta)
+      strigipes (Morley,1916) (Phobocampa)
+      laphygmae (Wilkinson,1927) (Anilastus)
+      solitaria (Seyrig,1935) (Nepiera)
+  periscelis (Kriechbaumer,1894) (Sagaritis)  [? status]
+  plena (Provancher,1875) (Limneria)
+      chrystali (Viereck,1925) (Sagaritis)
+  postica (Bridgman & Fitch,1885) (Sagaritis)
+      postica (Bridgman,1886) (Sagaritis)  [homonym]
+  punctata (Bridgman,1886) (Sagaritis)
+  pyralidis Walley,1970
+  rapax (Gravenhorst,1829) (Campoplex)
+      erythropus (Thomson,1887) (Sagaritis)
+      curticaudis (Szépligeti,1916) (Omorgus)
+  raptor (Zetterstedt,1838) (Porizon)
+      raptrix (Schulz,1906) (Sagaritis)
+      dubiosa (Szépligeti,1916) (Omorgus)
+      rufator Aubert,1960
+  rectangulator Aubert,1977
+  rodnensis (Kiss,1924) (Meloboris)
+  rostrata Jussila,1996
+  rufosignata (Viereck,1925) (Sagaritis)
+  rugosipropodeum (Uchida,1942) (Tranosema)
+  septentrionalis (Viereck,1925) (Sagaritis)
+      aequalis (Viereck,1925) (Sagaritis)
+      laevis (Viereck,1925) (Sagaritis)
+      ruficrus (Viereck,1925) (Sagaritis)
+      approximalis (Walley,1927) (Sagaritis)
+      vierecki (Walley,1927) (Sagaritis)
+  signata (Viereck,1925) (Sagaritis)
+  sonorensis (Cameron,1886) (Limneria)
+      websteri (Viereck,1910) (Limnerium)
+  sordicincta (Morley,1916) (Omorga)
+  striatipes (Ashmead,1901) (Limneria)
+  taeniolata (Viereck,1903) (Limnerium)
+  takizawai Kusigemati,1972
+  tasmaniensis (Cameron,1911) (Limnerium)
+  thomsoni (Roman,1915) (Sagaritis)
+  tibetana (Kokujev,1915) (Omorgus)
+  tibialis (Viereck,1925) (Sagaritis)
+  tibiator (Cresson,1864) (Mesoleptus)
+      taeniata (Viereck,1905) (Ischnoscopus)
+  trichoptili (Bauer,1936) (Sagaritis)
+  varians (Thomson,1887) (Sagaritis)
+      completa (Szépligeti,1916) (Omorgus)
+  viennensis (Gravenhorst,1829) (Campoplex)
+      annulator (Zetterstedt,1838) (Porizon)
+      vexans (Holmgren,1860) (Limneria)
+      maculipes (Strobl,1904) (Anilasta)
+      subdentata (Hellén,1949) (Sagaritopsis)
+  vimmeri (Gregor,1938) (Sagaritis)
+  yakutatensis (Ashmead,1902) (Ischnoscopus)
+      yakutatensis (Ashmead,1902) (Limnerium)
+  zonata (Gravenhorst,1829) (Campoplex)
+
+Campoplex Gravenhorst,1829
+    Dioratica Förster,1869
+    Omorgus Förster,1869
+    Omorga Thomson,1887
+    Zatranosema Viereck,1912  [? status]
+    Pseuderipternoides Viereck,1917
+  abbreviatus (Brischke,1880) (Limneria)
+  adustus Gravenhorst,1829  [? status]
+  albator Aubert,1974
+  albitarsus Rudow,1883  [? status]
+  alsophilae (Uchida,1936) (Omorgus)
+  alticolellae Horstmann,1980
+  anatolus Gupta & Maheshwary,1977
+  angularis Viereck,1925
+  angustator (Zetterstedt,1838) (Tryphon)
+  angustioranae (Bauer,1937) (Omorgus)
+  anomolus Gravenhorst,1829
+  antennator Holmgren,1856  [? status]
+  aphae (Uchida,1930) (Limnerium)
+  apicalis Brullé,1846  [? status]
+  arcticus Curtis,1835  [? status]
+  areolator Holmgren,1856  [? status]
+  argenteus (Provancher,1874) (Limneria)
+      ontario Viereck,1925
+  arvensis Gravenhorst,1829  [? status]
+  ater Brullé,1846  [? status]
+  atridens Townes,1945
+      erythromera Viereck,1925  [homonym]
+  banditibius Gupta & Maheshwary,1977
+  bazariae Sheng,2014
+  bicolor (Szépligeti,1911) (Tranosema)  [? status]
+  bilobus (Thomson,1887) (Omorga)
+  borealis (Zetterstedt,1838) (Porizon)
+  brachyurus Viereck,1925
+      minutus (Ashmead,1902) (Zaporus)  [nomen nudum]
+      minutus (Cushman,1922) (Nythobia)  [homonym]
+  brevicornis (Szépligeti,1916) (Omorgus)
+      flavocinctus (Seyrig,1928) (Sagaritis)
+  bulgaricus Horstmann,2008
+  burmensis Gupta & Maheshwary,1977
+  caccabates Gupta & Maheshwary,1977
+  cajae Boie,1855  [? status]
+  calamae Cameron,1912
+  caloptiliae Horstmann,2013
+  campoplegiformis (Horstmann,1973) (Venturia)
+  canariensis Horstmann,1980
+  capitator Aubert,1960
+  cavus Viereck,1925
+  chiuae Gupta & Maheshwary,1977
+  cingulatus (Brischke,1880) (Limneria)
+  cognatus Spinola,1851  [? status]
+  collinus (Morley,1913) (Sinophorus)
+  conocola (Rohwer,1917) (Pyracmon)
+  continuus (Thomson,1887) (Omorga)
+  convexus Tischbein,1853  [? status]
+  coracinus (Thomson,1887) (Omorga)
+      submarginatus (Bridgman,1889) (Limneria)
+  costulatus (Morley,1916) (Callidora)
+  coxalis Spinola,1851  [? status]
+  crassatus (Viereck,1925) (Neonortonia)
+      deceptivus Viereck,1925
+      moderatus Viereck,1925
+  crassus Horstmann,1980
+  cursitans (Holmgren,1860) (Limneria)
+    cursitans exareolatus (Habermehl,1922) (Omorga)  [homonym]
+  cylindricus Ratzeburg,1844  [? status]
+  daritis Schrottky,1911  [? status]
+  deficiens Gravenhorst,1829
+      algericus (Habermehl,1922) (Omorga)
+  difformis (Gmelin,1790) (Ichneumon)
+      lineolatus Ratzeburg,1844
+      mutabilis (Holmgren,1860) (Limneria)
+    difformis obscuripes (Greese,1927) (Omorgus)
+  dimidiatus (Cresson,1864) (Mesoleptus)
+  discrepans (Pfankuch,1914) (Nemeritis)
+      longiventris (Hedwig,1932) (Omorga)
+  disjunctus Townes,1964
+  dorsalis (Ashmead,1900) (Thersilochus)
+  dubitator Horstmann,1985
+      gracilis (Ulbricht,1910) (Omorgus)  [homonym]
+  ecoxalis Walkley,1958
+      coxalis (Ashmead,1900) (Phaedroctonus)  [nomen nudum]
+      coxalis (Cushman,1922) (Cymodusa)  [homonym]
+  egregius (Kokujev,1915) (Angitia)
+  elegantulus Gupta & Maheshwary,1977
+  elongator Aubert,1960
+  epinotiae Viereck,1912
+  erythrogaster (Hellén,1949) (Omorga)
+  erythromerus Viereck,1925
+  erythrurus Spinola,1851  [? status]
+  eudoniae Horstmann & Yu,1999
+      rufipes (Bridgman,1883) (Nemeritis)  [homonym]
+      ruficoxa (Thomson,1887) (Omorga)  [homonym]
+  euops Ratzeburg,1848  [? status]
+  excavatus (Brischke,1880) (Limneria)  [homonym] [? status]
+  fanensis (Cecconi,1924) (Omorgus)
+  fascialvus Gupta & Maheshwary,1977
+  faunus Gravenhorst,1829
+      xanthocarpus (Szépligeti,1916) (Omorgus)
+  ferinus (Holmgren,1860) (Limneria)
+  formosanae Horstmann,2012
+  forticosta (Thomson,1887) (Omorga)
+  frustranae Cushman,1927
+  fusciplica (Thomson,1887) (Omorga)
+  fusicornis (Thomson,1887) (Omorga)
+  fusiformis (Provancher,1874) (Limneria)
+      ferruginosus (Viereck,1906) (Amorphota)
+      grossulariflorae Viereck,1917
+      maquinnai Viereck,1917
+      pentagoetorum Viereck,1917
+      deceptus (Viereck,1925) (Pseuderipternoides)
+      hullensis Viereck,1925
+      neglectus (Viereck,1925) (Pseuderipternoides)
+      pulchellus (Viereck,1925) (Pseuderipternoides)
+      scaposus (Viereck,1925) (Neonortonia)  [homonym]
+      signatus Viereck,1925
+  gallicator Aubert,1960
+      brevicauda Horstmann,1977
+  gastroides Gravenhorst,1829
+  granditor Aubert,1972
+  graphoritae (Uchida,1942) (Phaedroctonus)
+  hadrocerus (Thomson,1887) (Omorga)
+      fasciatus (Bridgman,1889) (Limneria)
+  haywardi Blanchard,1946
+  helveticus Horstmann,1985
+  hercynicus Horstmann,1985
+  hexagonalis (Viereck,1925) (Pseuderipternoides)
+  hinziator Aubert,1980
+  homonae (Sonan,1930) (Limnerium)
+  horstmanniator Aubert,1977
+  hudsoni (Cameron,1901) (Limneria)
+  hullensis (Viereck,1925) (Neonortonia)
+  incidens Ratzeburg,1844  [? status]
+  indicus Gupta & Maheshwary,1977  [homonym]
+  infumatus (Provancher,1874) (Limneria)
+  intermedius Ratzeburg,1848  [? status]
+  interruptus Horstmann,1993
+  investigator (Habermehl,1923) (Omorga)
+  jaeckhi (Bauer,1936) (Dioctes)
+  kalatopensis Gupta & Maheshwary,1977
+  kamathi Gupta & Maheshwary,1977
+  kamijoi Momoi,1977
+  laetus Ratzeburg,1852  [? status]
+  lancifer Ratzeburg,1852  [? status]
+  laricanae Horstmann,1985
+  laricis Horstmann,1993
+  latus Ratzeburg,1848  [? status]
+  leucoraphis Spinola,1851  [? status]
+  liogaster (Thomson,1887) (Omorga)
+  litoreus (Thomson,1887) (Omorga)
+  longicaudis Ratzeburg,1852  [? status]
+  lugens Ratzeburg,1852  [homonym] [? status]
+  lugubrinus (Holmgren,1860) (Limneria)
+      pusillus (Szépligeti,1916) (Angitia)
+  lusitanicus Horstmann,1993
+  lyratus (Thomson,1887) (Omorga)
+  macer (Cresson,1865) (Mesoleptus)
+  maculifemur (Strobl,1901) (Limneria)
+      anthracostoma (Strobl,1904) (Angitia)
+  major (Szépligeti,1916) (Omorgus)
+  malaisei Gupta & Maheshwary,1977
+  manaliensis Gupta & Maheshwary,1977
+  mandibularis Horstmann,1985
+  marginellus Spinola,1851  [? status]
+  maximalus Gupta & Maheshwary,1977
+  melampus (Thomson,1887) (Omorga)
+  melanostictus Gravenhorst,1829
+  melanostoma (Strobl,1904) (Limneria)
+      anterior Aubert,1960
+  mellipes (Provancher,1883) (Limneria)
+      rufipes (Provancher,1874) (Limneria)  [homonym]
+      decoratus Viereck,1925
+      laevis Viereck,1925
+      melanomerus Viereck,1925
+      piceae (Cushman,1935) (Phaedroctonus)
+  molestus Gravenhorst,1829
+  montanus Gupta & Maheshwary,1977  [homonym]
+  multicinctus Gravenhorst,1829
+      nigriscapus (Constantineanu,1936) (Omorgus)  [infra-subspecies]
+      excentricus (Bauer,1937) (Omorgus)
+  nigricanae Horstmann,1980
+  nigricinctus (Ashmead,1890) (Limneria)
+  nigricoxa (Provancher,1882) (Limneria)
+  nigrifemur (Szépligeti,1916) (Omorgus)
+  nigritarsus Gravenhorst,1829
+  nigrus Gupta & Maheshwary,1977
+  nolae (Ashmead,1890) (Limneria)
+      aylmerensis Viereck,1925
+      fuscitarsatus Viereck,1925
+  notabilis Momoi,1970  [homonym]
+  novakii (Strobl,1904) (Angitia)
+  occipitor Aubert,1966
+  ocellanae Horstmann,1993
+  oriens Gupta & Maheshwary,1977
+  ovatus (Brischke,1880) (Limneria)
+  parallelus Viereck,1925
+      algonquinorum Viereck,1925
+      grimsbyensis Viereck,1925
+  parvulus Statz,1938  [homonym] [fossil]
+  parvus Horstmann & Yu,1999
+      minor Horstmann,1985  [homonym]
+  pectoralis Holmgren,1856  [? status]
+  philippinus Gupta & Maheshwary,1977
+  phthorimaeae (Cushman,1915) (Omorgus)
+  polychrosidis Viereck,1912
+  pomorum Ratzeburg,1852  [? status]
+  porrectus (Cresson,1864) (Mesoleptus)
+      subtenuis (Cresson,1864) (Mesoleptus)
+      ruficoxa (Provancher,1875) (Limneria)
+      melanerythrogaster (Viereck,1905) (Olesicampa)
+  posticus Walker,1871
+  praeoccupator Aubert,1974
+      longiventris (Hellén,1949) (Omorga)  [homonym]
+  procerus (Brischke,1880) (Limneria)
+  psammae (Morley,1915) (Omorga)
+  pseudocollinus Gupta & Maheshwary,1977
+  psilopterus Gravenhorst,1829  [? status]
+  puengeleri (Schmiedeknecht,1909) (Phobocampe)
+  pumilio Gravenhorst,1829  [? status]
+  pumilus Statz,1938  [fossil]
+  puncticollis (Hellén,1949) (Omorga)
+  punctipleuris Horstmann,1980
+      alhpictus (Pfankuch,1924) (Omorga)  [infra-subspecies]
+      albipictus Horstmann,1986  [nomen nudum]
+  punctulatus (Szépligeti,1916) (Omorgus)
+  pusillus Gupta & Maheshwary,1977  [homonym]
+  pusillus Ratzeburg,1852  [? status]
+  pygmaeus Gupta & Maheshwary,1977  [homonym]
+  pyraustae Smith,1931
+  quadrimaculatus Ratzeburg,1852  [? status]
+  ramidulus (Brischke,1880) (Limneria)
+  raschkiellae Horstmann,1980
+  rector Aubert,1972
+  restrictor Aubert,1960
+  rossicus Horstmann & Yu,1999
+      unicinctus (Szépligeti,1901) (Omorga)  [homonym]
+  rothii (Holmgren,1860) (Limneria)
+  rufigastor Gupta & Maheshwary,1977
+  rufinus Rudow,1883  [? status]
+  rufipes Gravenhorst,1829
+      angulatus (Thomson,1887) (Omorga)
+      temporalis (Szépligeti,1916) (Omorgus)
+  rufocingulatus Horstmann & Yu,1999
+      rufocinctus Horstmann,1985  [homonym]
+  satanator Aubert,1966
+  sauteri (Uchida,1932) (Limnerium)
+  scaposus (Thomson,1887) (Omorga)
+  semidivisus Ratzeburg,1844  [? status]
+  septentrionalis Gupta & Maheshwary,1977
+    septentrionalis mixtus Gupta & Maheshwary,1977
+    septentrionalis tikari Gupta & Maheshwary,1977
+  serratellae Horstmann,2012
+  shikotsensis (Uchida,1956) (Omorgus)
+  solitarius (Brischke,1880) (Limneria)
+  spinolae Dalla Torre,1901  [? status]
+      unicinctus Spinola,1851  [homonym]
+  spretus (Woldstedt,1877) (Limneria)
+  spurius Gravenhorst,1829
+  sticticus Gupta & Maheshwary,1977
+  striatus Horstmann,1985
+  sugiharai (Uchida,1932) (Omorgus)
+    sugiharai australis Momoi,1970
+    sugiharai okinawensis Momoi,1970
+  sulcatus Horstmann,1985
+  tarsalis Walker,1871
+  tarsatus (Brischke,1880) (Limneria)  [? status]
+  techer Rousse & Villemant,2012
+  tecumseh Viereck,1925
+  tessellatus Ratzeburg,1852  [? status]
+  tibialis (Szépligeti,1916) (Nemeritis)
+      dioszeghyi (Kiss,1929) (Omorgus)
+      corsicator Aubert,1960
+  tineavorus (Rohwer,1917) (Angitia)
+  tortricidis (Cushman,1915) (Omorgus)
+  tosensis (Uchida,1932) (Omorgus)
+  townesi Gupta & Maheshwary,1977
+  triannulatus (Cameron,1908) (Eriborus)
+  tridentator Aubert,1972
+  tumidulus Gravenhorst,1829
+      nigrifemur (Seyrig,1928) (Omorgus)  [homonym]
+      unicingulatus (Constantineanu,1945) (Omorgus)  [infra-subspecies] [homonym]
+      rufinator Aubert,1969  [not available]
+      rufinator Aubert,1971
+  tussilaginis Horstmann,2013
+  ultimus Viereck,1925
+  unicingulatus (Schmiedeknecht,1909) (Omorgus)
+  uniformis Viereck,1925
+  valens (Cresson,1865) (Mesoleptus)
+      compactus (Davis,1898) (Casinaria)
+  variabilis (Bridgman,1886) (Limneria)
+  volubilis (Holmgren,1860) (Limneria)
+
+Casinaria Holmgren,1859
+    Amorphota Förster,1869
+    Anempheres Förster,1869
+    Campotrephus Förster,1869
+    Horogenes Förster,1869
+    Nothanomalon Szépligeti,1905
+    Trophocampa Schmiedeknecht,1907
+    Fiebrigia Viereck,1912
+    Neonortonia Viereck,1912
+    Zastenomorpha Viereck,1921
+    Zastenogastra Viereck,1925
+    Nothanomaloides Uchida,1928  [homonym]
+    Deltops Seyrig,1935
+    Longicharops Uchida,1940
+    Neonortoniella Blanchard,1947
+    Casinariodes Aubert,1960
+  affinis Tschek,1871
+  affinisima Carlson,1979
+      affinis Walley,1947  [homonym]
+  ajanta Maheshwary & Gupta,1977
+  albibasalis Uchida,1928
+  albipalpis (Gravenhorst,1829) (Campoplex)
+    albipalpis aegyptiator Aubert & Shaumar,1978
+  albotibialis Kasparyan,1976
+  alpina Thomson,1887
+  amarilla Jerman & Gauld,1988
+  ambigua (Townes,1945) (Charops)
+      texana (Ashmead,1890) (Nematopodius)  [homonym]
+  arjuna Maheshwary & Gupta,1977
+  ashimae Maheshwary & Gupta,1977
+  atrata Morley,1913
+  bangkhenensis Kusigemati,1990
+  bonaerensis (Schrottky,1902) (Campoplex)
+      cyclostigma (Enderlein,1921) (Sinophorus)
+      luederwaldti (Enderlein,1921) (Sinophorus)
+      peruana (Enderlein,1921) (Sinophorus)
+      oeceticola de Santis,1956
+  brasiliensis Brèthes,1927
+  buddha Maheshwary & Gupta,1977
+  canadensis Walley,1947
+  cavigena Walley,1947
+  coloradensis Walley,1947
+  compacta Maheshwary & Gupta,1977  [homonym]
+  corrupta Walley,1947
+  crassiventris (Cameron,1906) (Campoplex)
+  cultellator Aubert,1959
+  cylindrator Momoi,1970
+  daitojimensis (Sonan,1940) (Limnerium)
+      shirowana Uchida,1956
+  dubia Tschek,1871
+  ektypha Maheshwary & Gupta,1977
+  elegantula Maheshwary & Gupta,1977
+  eremica Jerman & Gauld,1988
+  eupitheciae Viereck,1912
+      impetita (Viereck,1925) (Campoplex)
+  excavator Aubert,1963
+  flavicoxator Aubert,1960
+  forcipata Walley,1947
+  formosana Momoi,1970
+      insularis Uchida,1932  [homonym]
+      insulae Townes,1973
+    formosana bharata Maheshwary & Gupta,1977
+  genuina (Norton,1863) (Campoplex)
+      major (Cresson,1864) (Mesoleptus)
+      nigra (Provancher,1879) (Campoplex)  [homonym]
+      provancheri (Dalla Torre,1901) (Exetastes)
+      rufipes (Hancock,1911) (Anempheres)
+  geometrae Walley,1947
+    geometrae occidentalis Walley,1947
+  graciliventris (Viereck,1926) (Zastenogastra)
+  grandis Walley,1947
+      texana (Ashmead,1890) (Campoplex)  [homonym]
+  granula Maheshwary & Gupta,1977
+  granulicoxis (Seyrig,1935) (Deltops)
+  hesperiophaga Jerman & Gauld,1988
+  indubia (Morley,1913) (Trophocampa)
+  infesta (Cresson,1872) (Limneria)
+      divisa (Cresson,1874) (Campoplex)
+      erythrogaster (Ashmead,1890) (Limneria)
+      sessilis (Ashmead,1890) (Limneria)  [homonym]
+      ashmeadii (Dalla Torre,1901) (Limnerium)
+      autumnalis (Viereck,1906) (Angitia)
+      diaphaniae (Viereck,1911) (Anempheres)
+  insularis (Cresson,1865) (Campoplex)
+  ischnogaster Thomson,1887
+      mediorufa Constantineanu,1940  [infra-subspecies]
+  japonica Kusigemati,1980
+  kriechbaumeri (Costa,1884) (Campoplex)
+  lamina (Viereck,1921) (Zastenomorpha)
+  legalis (Cresson,1874) (Campoplex)
+  lenticulata Maheshwary & Gupta,1977
+  leo Maheshwary & Gupta,1977
+    leo rufipedalis Maheshwary & Gupta,1977
+  limenitidis (Howard,1889) (Limneria)
+      orgyiae (Howard,1897) (Amorphota)
+      ceanothi Viereck,1917
+      graciliforma (Viereck,1925) (Neonortonia)
+  longiterebrae Maheshwary & Gupta,1977
+  macerata (Cresson,1874) (Campoplex)
+  magdalia Maheshwary & Gupta,1977
+  malaisei Maheshwary & Gupta,1977
+  matsuyamensis (Uchida,1928) (Nothanomaloides)
+  melanolophiae Walley,1959
+  mellaclypea Maheshwary & Gupta,1977
+  meridionalis (Turner,1919) (Nothanomalon)
+  meridionator Aubert,1960
+  mesozosta (Gravenhorst,1829) (Campoplex)
+      fallax (Holmgren,1856) (Campoplex)  [homonym]
+      compressa Szépligeti,1916
+      deubeli Kiss,1924
+    mesozosta pyreneator Aubert,1960
+  micra Jerman & Gauld,1988
+  minima (Morley,1913) (Campoplex)
+  moesta (Gravenhorst,1829) (Campoplex)
+      maesta Dalla Torre,1901  [homonym]
+  monticola Thomson,1887
+    monticola corsicator (Aubert,1961) (Casinariodes)
+  morionella Holmgren,1860
+  mythologica Jerman & Gauld,1988
+  natashae Maheshwary & Gupta,1977
+  nigripes (Gravenhorst,1829) (Campoplex)
+      scutellaris Tschek,1871
+      cingulata Strobl,1904
+      anastomosis Uchida,1930
+  novoguineensis (Szépligeti,1905) (Nothanomalon)
+  pallipes Brischke,1880
+      pallidipes Dalla Torre,1901
+  parvicarinata (Cameron,1906) (Limnerium)
+  parvula Kriechbaumer,1894  [? status]
+  pavlova Jerman & Gauld,1988
+  pedunculata (Szépligeti,1908) (Campoplex)
+      colacae Sonan,1939
+    pedunculata burmensis Maheshwary & Gupta,1977
+    pedunculata nepalensis Maheshwary & Gupta,1977
+  petiolaris (Gravenhorst,1829) (Mesoleptus)
+      claviventris Holmgren,1860
+      pinguis Walley,1947
+  philippina Maheshwary & Gupta,1977
+  plusiae (Blanchard,1947) (Neonortonia)
+  punctura Maheshwary & Gupta,1977
+  scabra Thomson,1887
+      sobrina Pfankuch,1923
+  scabriformis Viereck,1912
+  semiothisae Walley,1941
+  siccata Jerman & Gauld,1988
+  simillima Maheshwary & Gupta,1977
+  sordidata Maheshwary & Gupta,1977
+  stygia Tschek,1871
+  subglabra Thomson,1887
+  tenuiceps Walley,1947
+  tenuiventris (Gravenhorst,1829) (Campoplex)
+      conica (Ratzeburg,1844) (Campoplex)
+      latifrons Holmgren,1860
+      protensa Thomson,1887
+  teshionis (Uchida,1928) (Trophocampa)
+  tikari Maheshwary & Gupta,1977
+  tolstoyi Maheshwary & Gupta,1977
+  trochanterator Aubert,1960
+  vadosa Walley,1947
+  varians Tschek,1871
+  varuni Maheshwary & Gupta,1977
+  virgata Jerman & Gauld,1988
+  vitilevensis Kusigemati,1985
+  woowonga Jerman & Gauld,1988
+
+Charmops Gupta,1989
+  granulosus Gupta,1989
+
+Charops Holmgren,1859
+    Zacharops Viereck,1912
+    Gongropelma Enderlein,1921
+  aditya Gupta & Maheshwary,1971
+  annulipes Ashmead,1890
+  armatus Seyrig,1935
+  ater (Szépligeti,1910) (Agrypon)  [homonym]
+  ater Szépligeti,1908
+  bicolor (Szépligeti,1906) (Agrypon)
+      formosanus (Enderlein,1921) (Gongropelma)
+      narangae (Cushman,1922) (Zacharops)
+  brachypterus (Cameron,1897) (Anomalon)
+      longiventris Ashmead,1905
+  breviceps Kriechbaumer,1884
+  brevipennis (Cameron,1906) (Trichomma)
+      cariniscutus (Cameron,1906) (Trichomma)
+  cantator (DeGeer,1778) (Ichneumon)
+      decipiens (Gravenhorst,1829) (Campoplex)
+      tenuitarsus (Gravenhorst,1829) (Anomalon)
+      nigropetiolatus Strobl,1904
+      nigrifacies (Kiss,1924) (Anomalon)
+  cariniceps Cameron,1906
+  charukeshi Sathe, Inamdar & Dawale,2003  [not available]
+  diversipes Roman,1910
+  flavipes (Brullé,1846) (Cremastus)
+  fuliginosus Szépligeti,1908
+  ganges Cushman,1927
+  hersei Gupta & Maheshwary,1971
+  luctuosus (Cresson,1865) (Cremastus)  [? status]
+  luteipes Walker,1874  [? status]
+  maroccanus Horstmann,2008
+  nigritus Gupta & Maheshwary,1971
+  obscurior Roman,1910
+  obtusus Morley,1913
+    obtusus malayanus Cameron,1909
+        costatus (Szépligeti,1910) (Agrypon)
+  patmangiri Sathe, Inamdar & Dawale,2003  [not available]
+  plautus Gupta & Maheshwary,1971
+  pulchripes Girault,1925
+  spinitarsis Cameron,1905
+      tegularis Szépligeti,1908
+  striatus (Uchida,1932) (Zacharops)
+  sumatrensis (Tosquinet,1903) (Anomalon)
+  taiwanus Uchida,1932
+
+Chromoplex Horstmann,1987
+  picticollis (Thomson,1887) (Anilasta)
+      aegyptiacus (Schmiedeknecht,1909) (Sinophorus)
+      egregius (Schmiedeknecht,1909) (Sinophorus)
+
+Clypeoplex Horstmann,1987
+  cerophagus (Gravenhorst,1829) (Campoplex)
+      picticrus (Thomson,1887) (Omorga)
+
+Cryptophion Viereck,1913
+  espinozai Gauld & Janzen,1994
+  guillermoi Gauld & Janzen,1994
+  inaequalipes (Cresson,1874) (Campoplex)
+  manueli Gauld & Janzen,1994
+  moragai Gauld & Janzen,1994
+  strandi Viereck,1913
+  tickelli Gauld & Janzen,1994
+
+Cymodusa (Cymodusa) Holmgren,1859
+    Sagaritis Holmgren,1859  [homonym]
+    Thersitia Schmiedeknecht,1907
+    Sagaritopsis Hincks,1944
+  abasica Dbar,1984
+  aenigma Dbar,1985
+  ambigua Dbar,1984
+  ancilla (Seyrig,1927) (Pseudocymodusa)
+  antennator Holmgren,1860
+      flavipes Brischke,1880
+      antennatrix Schulz,1906
+  atra Dbar,1984
+  australis (Smits van Burgst,1913) (Casinaria)
+  borealis Sanborne,1990
+  clypearis Dbar,1984
+  columbiensis Sanborne,1986
+  convergator (Aubert,1972) (Campoplex)
+  cruentata (Gravenhorst,1829) (Campoplex)
+      marginella (Zetterstedt,1838) (Porizon)
+      longicalcar Thomson,1887
+    cruentata frisiaca Habermehl,1922
+    cruentata holmgreni Habermehl,1922
+  declinator (Gravenhorst,1829) (Campoplex)
+      fasciata (Bridgman & Fitch,1885) (Thymaris)
+      fasciata (Bridgman,1886) (Thymaris)  [homonym]
+      declinatrix (Schulz,1906) (Sagaritis)
+  distincta (Cresson,1864) (Mesoleptus)
+      subrubida (Cresson,1864) (Mesoleptus)
+      biconjuncta (Viereck,1906) (Idechthis)
+      vigilis (Viereck,1906) (Limnerium)
+      amasecontora (Viereck,1917) (Campoplex)
+      plesia Viereck,1925
+      provancheri Viereck,1925
+  dravida Gupta & Gupta,1974
+  exilis Holmgren,1860
+      petulans Holmgren,1860
+      convergens (Thomson,1887) (Nemeritis)
+      unicingulata Constantineanu & Petcu,1960  [infra-subspecies]
+  geolimi Choi & Lee,2013
+  jaceki Sawoniewicz,1978
+  josephi Gupta & Gupta,1974
+    josephi malaisei Gupta & Gupta,1974
+  kasparyani Dbar,1984
+  koreana Choi & Lee,2013
+  leucocera Holmgren,1859
+      pulchricornis Szépligeti,1901
+      egregia (Schmiedeknecht,1907) (Thersitia)
+  longiterebra Dbar,1985
+  melanocera Viereck,1925
+      gracilicornis Viereck,1925
+  montana Sanborne,1986
+  nicolei Sanborne,1986
+  nigra Sedivy,1965
+  nigripes (Viereck,1925) (Neonortonia)
+      laevissima (Viereck,1925) (Neonortonia)
+  oculator Dbar,1985
+  orientalis Uchida,1956
+  partis (Viereck,1925) (Campoplex)
+    partis ocularis Sanborne,1986
+  parva Dbar,1985
+  petiolaris Dbar,1984
+  propodeata Kolarov & Yurtcan,2008
+  ruficincta Sanborne,1986
+  rufiventris Dbar,1985
+  santoshae Gupta & Gupta,1974
+  shiva Gupta & Gupta,1974
+  taprobanica (Cameron,1905) (Limnerium)
+  tibialis Dbar,1985
+  yeungnamensis Choi & Lee,2013
+  yildirimi Kolarov & Coruh,2008
+
+Cymodusa (Diverdusa) Dbar,1985
+  combinator (Aubert,1974) (Campoplex)
+      curvalis Dbar,1985
+
+Cymodusopsis Viereck,1912
+  albiscapa Sanborne,1986
+  aristoteliae Viereck,1912
+  asperata Sanborne,1986
+  brevicauda Sanborne,1986
+  latifacies Sanborne,1986
+  macdunnoughi Sanborne,1986
+  melanosoma Sanborne,1986
+  nigricincta Sanborne,1986
+    nigricincta novomexicana Sanborne,1990
+  townesorum Sanborne,1990
+  variabilis Sanborne,1986
+
+Diadegma Förster,1869
+    Angitia Holmgren,1859  [homonym]
+    Nythobia Förster,1869
+    Pectinella Morley,1915  [homonym]
+    Areolina Enderlein,1921
+    Nothanomaloides Viereck,1925
+    Neoangitia Horstmann,1969
+    Auma Dbar,1984
+  acronyctae (Ashmead,1896) (Limneria)
+      rosanae (Viereck,1924) (Campoplex)
+      alterum (Viereck,1925) (Campoplex)
+  aculeatum (Bridgman,1889) (Limneria)
+      atrum (Kokujev,1915) (Angitia)
+      politor (Aubert,1960) (Horogenes)
+  acutum (Viereck,1925) (Campoplex)
+      vancouverense (Viereck,1925) (Campoplex)
+      platyptiliae (Cushman,1939) (Angitia)
+  adelungi (Kokujev,1915) (Angitia)
+      flaviscapus (Kokujev,1915) (Anilastus)
+  aegyptiacum Horstmann,1993
+  aestivale (Viereck,1921) (Angitia)
+  agens Townes,1964
+  agile (Brischke,1880) (Limneria)
+  akoense (Shiraki,1917) (Eripternus)
+  albertae (Walley,1929) (Angitia)
+  albicalcar (Morley,1913) (Dioctes)
+  albicinctum Walley,1967
+  albipes Horstmann,1981
+  albotibiale Horstmann,1973
+  alpicola (Smits van Burgst,1914) (Angitia)
+  alpinator Aubert,1970
+  amphipoeae Kusigemati,1993
+  angitiaeforma Horstmann,1969
+  angulator (Aubert,1963) (Horogenes)
+  annulicrus (Thomson,1887) (Angitia)
+  antennaellae (Walley,1932) (Campoplex)
+  anurum (Thomson,1887) (Angitia)
+  areolare (Holmgren,1860) (Limneria)
+  areolator Aubert,1974
+  argentellae Horstmann,2004
+  argyloplocevora (Uchida,1932) (Angitia)
+  armillatum (Gravenhorst,1829) (Campoplex)
+      tibiale (Gravenhorst,1829) (Campoplex)
+      pseudocombinatum (Szépligeti,1916) (Angitia)
+    armillatum aegyptiator Shaumar,1966
+    armillatum rufum (Aubert,1960) (Horogenes)
+    armillatum turcicum (Fahringer,1944) (Angitia)
+  auranticolor Aubert,1979
+      auranticolor Aubert & Shaumar,1978  [not available]
+  auricellae Horstmann,2008
+  aztecum (Cameron,1904) (Limnerium)
+  balticum Horstmann,1969
+  basale Horstmann,1980
+  berberatae Horstmann,2013
+  blackburni (Cameron,1883) (Limneria)
+      hawaiiense (Cameron,1886) (Limneria)
+  boreale Horstmann,1980
+  brevipetiolatum Horstmann,1969
+  brevivalve (Thomson,1887) (Angitia)
+      valachicum (Constantineanu,1936) (Angitia)  [infra-subspecies]
+  buckelli (Viereck,1925) (Campoctonoides)
+  californicum Walley,1967
+  callisto Horstmann,1993
+  capense (Cameron,1906) (Limnerium)
+  carolina Walley,1967
+  chrysostictos (Gmelin,1790) (Ichneumon)
+      kiehtani (Viereck,1917) (Campoplex)
+      woonandi (Viereck,1917) (Campoplex)
+      galleriae (Cushman,1920) (Angitia)
+      bakeri (Viereck,1925) (Campoplex)
+      costatum (Viereck,1925) (Campoplex)
+      curtum (Viereck,1925) (Campoplex)
+      petiolatum (Viereck,1925) (Campoplex)
+      triangulare (Viereck,1925) (Campoplex)
+      incipiens (Walley,1929) (Angitia)
+      quinquerufum (Constantineanu,1950) (Angitia)  [infra-subspecies]
+      corsicator (Aubert,1961) (Horogenes)
+      orientator Aubert,1965
+    chrysostictos nigrum (Aubert,1960) (Horogenes)
+  cinnabaritor Aubert,1970
+  claripenne (Thomson,1887) (Angitia)
+  clavicorne (Brischke,1880) (Limneria)
+  coleophorarum (Ratzeburg,1852) (Campoplex)
+  colutellae Horstmann,2008
+  combinatum (Holmgren,1860) (Limneria)
+      angustum (Kokujev,1915) (Angitia)
+      femoratum (Kokujev,1915) (Angitia)
+  compressum (Cresson,1864) (Mesoleptus)
+      ferrugineipes (Ashmead,1890) (Limneria)
+      paenerivale (Viereck,1906) (Idechthis)
+      oedemisiformis (Viereck,1917) (Campoplex)
+      ruficoxale (Viereck,1925) (Campoplex)
+  comptoniellae (Viereck,1925) (Campoplex)
+      digitatum (Cushman,1926) (Campoplex)
+  compunctellae Horstmann,2013
+  consumtor (Gravenhorst,1829) (Campoplex)
+      varians (Brischke,1880) (Limneria)
+      alpestrator Aubert,1971
+  contractum (Brischke,1880) (Limneria)
+  crassicorne (Gravenhorst,1829) (Campoplex)
+      carnifex (Gravenhorst,1829) (Campoplex)
+      brevicorne (Holmgren,1860) (Limneria)
+      normannicum (Rudow,1883) (Limneria)
+    crassicorne africator Aubert,1970
+  crassiseta (Thomson,1887) (Angitia)
+  crassulum Walley,1967
+  crassum (Bridgman,1889) (Limneria)
+  crataegi Horstmann,1980
+  curvicaudis (Szépligeti,1916) (Anilastus)
+  cylindricum (Brischke,1880) (Limneria)
+  defectivum (Kokujev,1915) (Angitia)
+  densepilosellum (Cameron,1911) (Amorphota)
+  dinianator Aubert,1966
+  discoocellellae (Viereck,1911) (Limnerium)
+  dispar (Gmelin,1790) (Ichneumon)  [? status]
+  dominans (Walker,1860) (Porizon)
+      dominans (Tennent,1859) (Porizon)  [nomen nudum]
+  duplicatum Horstmann,1980
+  elegans Dbar,1984
+  elishae (Bridgman,1884) (Limneria)
+  elongatum (Thomson,1887) (Angitia)
+  epinotiae Momoi,1973
+  ericinellae Horstmann,2013
+  erraticum (Brischke,1880) (Limneria)
+  erucator (Zetterstedt,1838) (Porizon)
+      fumipennis (Holmgren,1856) (Campoplex)
+  erythropoda Kusigemati,1987
+  erythropus (Hellén,1949) (Angitia)
+  exareolator Aubert,1964
+  fabricianae Horstmann & Shaw,1984
+  falciferum Walley,1967
+  fenestrale (Holmgren,1860) (Limneria)
+      microareolatum (Constantineanu & Petcu,1960) (Angitia)  [infra-subspecies]
+      nigriscapus (Constantineanu & Petcu,1960) (Angitia)  [infra-subspecies]
+      varuna Gupta,1974
+      niponicum Kusigemati,1993
+  filicorne Horstmann,1980
+  filiformator Aubert,1971
+  flavoclypeatum Horstmann & Graham,1989
+  flavotibiale Horstmann,1973
+  flexum Horstmann,1973
+  fugitivum (Haliday,1836) (Campoplex)
+  fulvipalpe (Cameron,1906) (Limnerium)
+  fumatum (Hedwig,1962) (Angitia)
+  fungicola Horstmann,2008
+  gallicator (Aubert,1960) (Horogenes)
+  gibbulum (Brischke,1880) (Limneria)
+  glabriculum (Holmgren,1859) (Angitia)
+      frigidum Walley,1967
+  gracile (Gravenhorst,1829) (Campoplex)
+  gracillimum (Smits van Burgst,1914) (Angitia)
+  grisescens (Gravenhorst,1829) (Mesoleptus)
+      rufiventris (Gravenhorst,1829) (Campoplex)
+      hydropota (Holmgren,1860) (Limneria)
+  groenlandicum (Roman,1916) (Anilasta)
+  hiraii Kusigemati,1993
+  hispanicum Horstmann,1973
+  hokkaidense Momoi, Kusigemati & Nakanishi,1968
+  holopygum (Thomson,1887) (Angitia)
+  hospitum (Holmgren,1868) (Limneria)
+  hygrobium (Thomson,1887) (Meloboris)
+      ischnocerum (Thomson,1887) (Meloboris)
+      pechlaneri (Hedwig,1957) (Angitia)  [infra-subspecies]
+    hygrobium coxale (Roman,1916) (Meloboris)
+  imbecillum (Enderlein,1921) (Areolina)
+  incompletum Horstmann,1973
+  insectator (Schrank,1781) (Ichneumon)
+      insectatrix (Schulz,1906) (Angitia)
+  insulare (Cresson,1865) (Mesoleptus)
+      polynesiale (Cameron,1883) (Limneria)
+      hellulae (Viereck,1912) (Campoplex)
+      plutellae (Viereck,1912) (Angitia)
+      pygmaeum (Viereck,1925) (Campoplex)
+      congregator (Walley,1926) (Sagaritis)
+  integrator Aubert,1970
+  ishiyamanum (Uchida,1928) (Limnerium)
+  johanseni (Viereck,1925) (Campoctonoides)
+  koizumii Momoi,1973
+  kozlovi (Kokujev,1915) (Meloboris)
+  kyffhusanae Horstmann,1973
+  kyushuense Momoi, Kusigemati & Nakanishi,1968
+  lactibiator Aubert,1964
+  laricinellum (Strobl,1904) (Angitia)
+  laterale (Gravenhorst,1829) (Campoplex)
+  laticeps (Viereck,1925) (Campoplex)
+  latungulum (Thomson,1887) (Angitia)
+      deletum (Morley,1915) (Pectinella)
+  ledicola Horstmann,1969
+  leontiniae (Brèthes,1923) (Limnerium)
+  lithocolletis Horstmann,1969
+  litorale (Holmgren,1856) (Campoplex)
+  longicauda (Cameron,1904) (Limnerium)
+  longicaudatum Horstmann,1969
+      germanicum Horstmann,1973
+  lugubre (Spinola,1851) (Paniscus)
+  lyonetiae (Viereck,1925) (Campoplex)
+  maculatum (Gravenhorst,1829) (Campoplex)
+      polyzona (Thomson,1887) (Angitia)
+      anale (Pfankuch,1914) (Angitia)
+  majale (Gravenhorst,1829) (Campoplex)
+  majus (Szépligeti,1916) (Angitia)
+  mandschukuonum (Uchida,1942) (Angitia)
+      nordorientale (Chao,1983) (Angitia)
+  maurum (Gravenhorst,1829) (Campoplex)  [? status]
+  mediterraneum (Constantineanu,1930) (Angitia)
+  melanium (Thomson,1887) (Angitia)
+  meliloti Horstmann,1973
+  meridionator Aubert,1971
+  micrurum (Thomson,1887) (Angitia)
+  minutum (Viereck,1925) (Campoplex)  [homonym]
+  mollipla (Holmgren,1868) (Limneria)
+      iratum (Cameron,1905) (Limnerium)
+      stellenboschense (Cameron,1905) (Limnerium)
+      longiceps (Cameron,1906) (Limnerium)
+  monospilum (Thomson,1887) (Angitia)
+  moraguesi (Kriechbaumer,1894) (Sagaritis)
+  muelleri (Butler,1874) (Mesoleptus)
+      zealandicum (Cameron,1898) (Limneria)
+  nanus (Gravenhorst,1829) (Campoplex)
+  naryciae Horstmann,2008
+  neocerophagum Horstmann,1969
+  neomajale Horstmann,1969
+  nepalense Kusigemati,1987
+  nervosae Horstmann,1969
+  nigridens Horstmann,2008
+  nigrifemur (Seyrig,1927) (Angitia)
+  nigriscapus Horstmann,1980
+      rufiventris (Hellén,1949) (Angitia)  [homonym]
+  nigrostigmaticum Horstmann,1969
+  nigrum (Statz,1936) (Angitia)  [fossil]
+  novaezealandiae Azidah, Fitton & Quicke,2000
+  obliteratellum (Viereck,1925) (Campoplex)
+  obscurum (Cresson,1864) (Mesoleptus)
+      convergens (Viereck,1925) (Campoplex)
+      vinalis (Viereck,1925) (Campoplex)
+  occultum (Brischke,1880) (Limneria)
+  openangorum (Viereck,1917) (Campoplex)
+  operculellae Horstmann,1993
+  oranginator Aubert,1964
+  paenesessile (Viereck,1925) (Campoplex)
+  paludis Horstmann,1969
+  parviforme (Viereck,1917) (Campoplex)
+  parvum (Provancher,1874) (Limneria)
+  patruele (Holmgren,1868) (Limneria)
+  pattoni (Ashmead,1890) (Limneria)
+      eurycreonte (Ashmead,1890) (Limneria)
+      mississippiense (Ashmead,1894) (Limneria)
+      paenexareolatum (Viereck,1905) (Amorphota)
+      confluens (Viereck,1906) (Amorphota)
+      simplicicorne (Viereck,1916) (Cymodusa)
+  pendulum Walley,1967
+  pilosum Horstmann,1980
+  pini Momoi,1973
+  polonicum Horstmann,1980
+  psilocorsis Walley,1967
+  pulchripes (Kokujev,1915) (Angitia)
+      turcator Aubert,1971
+  pulicalvariae Walley,1967
+  pulicator Aubert,1974
+  pusio (Holmgren,1860) (Meloboris)
+      annulipes (Bridgman,1889) (Limneria)
+  pyreneator (Aubert,1960) (Horogenes)
+  rapi (Cameron,1912) (Bosmina)
+  rectificator Aubert,1970
+  retusa Kusigemati,1987
+  rufatum (Bridgman,1884) (Limneria)
+      nigrotrochanteratum (Constantineanu & Petcu,1960) (Angitia)  [infra-subspecies]
+  ruficeps (Holmgren,1860) (Limneria)
+      gracile (Ratzeburg,1848) (Campoplex)  [homonym]
+      rimator (Thomson,1887) (Angitia)
+      rimatrix (Schulz,1906) (Angitia)
+  rufigaster Horstmann,1973
+  salicis Horstmann,1973
+  sanguinicoxa (Brauns,1895) (Angitia)
+  satanicolor Aubert,1971
+  scotiae (Bridgman,1889) (Limneria)
+  semiclausum (Hellén,1949) (Angitia)
+      eucerophagum Horstmann,1969
+      xylostellae Kusigemati,1988
+  simile (Brèthes,1913) (Hyposoter)
+  simile (Pfankuch,1914) (Angitia)  [homonym]
+  simplificator Aubert,1964
+  solum (Viereck,1925) (Campoplex)
+  sordipes (Thomson,1887) (Angitia)
+  speculare (Thomson,1887) (Angitia)
+  spurcum (Holmgren,1868) (Limneria)
+  stagnale (Holmgren,1856) (Campoplex)
+  stenosomum (Viereck,1925) (Nothanomaloides)
+  stigmatellae Horstmann,1980
+  suecicum Horstmann,1973
+  tamariscator (Aubert,1960) (Horogenes)
+  tenuipes (Thomson,1887) (Angitia)
+  trachas (Viereck,1925) (Campoplex)
+  transversale (Szépligeti,1916) (Angitia)
+  trichopterorum Horstmann,2004
+  trichoptilus (Cameron,1909) (Hymenobosmina)
+      debile (Morley,1913) (Dioctes)
+  tripunctatum (Bridgman,1886) (Limneria)
+  trochanteratum (Thomson,1887) (Angitia)
+  truncatum (Viereck,1925) (Campoplex)  [homonym]
+  truncatum (Thomson,1887) (Angitia)
+      subbuccatum (Thomson,1887) (Angitia)
+  undulator Aubert,1970
+  ungavae Walley,1967
+  valesiator Aubert,1970
+  variegatum (Szépligeti,1916) (Angitia)
+  velox (Holmgren,1860) (Limneria)
+  villosulum (Hedwig,1962) (Angitia)
+  zaydamense (Kokujev,1915) (Meloboris)
+
+Dolophron Förster,1869
+  nemorati Horstmann,1978
+  pedella (Holmgren,1860) (Limneria)
+      albicoxis (Schmiedeknecht,1909) (Synetaeris)
+
+Dusona Cameron,1901
+    Delopia Cameron,1903
+    Anisitsia Viereck,1912  [homonym]
+    Campoplegidea Viereck,1912
+    Pseudocasinaria Viereck,1912
+    Thymarimorpha Viereck,1913
+    Viereckiana Strand,1914
+    Zachrestinus Enderlein,1921
+    Idiosomidea Viereck,1925
+    Neodelopia Benoit,1957
+    Kartika Gupta & Gupta,1976
+  abdominator Hinz,1985
+  admontina (Speiser,1908) (Campoplex)
+      rufiventris (Strobl,1904) (Campoplex)  [homonym]
+  aemula (Förster,1868) (Campoplex)
+      discrepans (Förster,1868) (Campoplex)
+      dissepta (Förster,1868) (Campoplex)
+      parvula (Förster,1868) (Campoplex)  [homonym]
+      filicornis (Holmgren,1872) (Campoplex)
+  aequorea Gupta & Gupta,1977
+  affinis (Brischke,1880) (Campoplex)
+  affinitor Hinz,1979
+  ahlaensis Gupta & Gupta,1977
+  albobasalis Horstmann,2009
+  alius (Norton,1863) (Campoplex)
+  alpigena Hinz,1972
+  alpina (Strobl,1904) (Campoplex)
+      lateralis (Kriechbaumer,1883) (Campoplex)  [homonym]
+  alpinator Hinz & Horstmann,2004
+  alticola (Gravenhorst,1829) (Campoplex)
+      floricola (Gravenhorst,1829) (Campoplex)
+      rufipes (Holmgren,1872) (Campoplex)  [homonym]
+      infelix (Dalla Torre,1901) (Campoplex)
+      latiseta Hinz,1961
+  alveolata Gupta & Gupta,1977
+  amurator Hinz,1985
+  anceps (Holmgren,1860) (Campoplex)
+      auriculata (Förster,1868) (Campoplex)
+      disparilis (Förster,1868) (Campoplex)
+      costulata (Bridgman & Fitch,1885) (Campoplex)
+      costulata (Bridgman,1886) (Campoplex)  [homonym]
+      libauensis (Strand,1918) (Campoplex)
+  andalusica Horstmann,2009
+  angustata (Thomson,1887) (Campoplex)
+  angustifrons (Förster,1868) (Campoplex)
+      obreptans (Förster,1868) (Campoplex)
+      zonella (Förster,1868) (Campoplex)
+      cornellus (Teunissen,1947) (Campoplex)
+  annexa (Förster,1868) (Campoplex)
+      facialis (Holmgren,1872) (Campoplex)  [homonym]
+      americana (Ashmead,1890) (Casinaria)
+      mariae (Dalla Torre,1901) (Campoplex)
+      erythromera (Viereck,1926) (Campoplegidea)
+      neoluteipes (Uchida,1942) (Campoplex)
+      oyamadai Hinz,1994
+  anomala (Seyrig,1935) (Viereckiana)
+  aquilonaria Gupta & Gupta,1977
+  argentea (Norton,1863) (Campoplex)
+      citriscapus (Viereck,1925) (Campoplegidea)
+  argentopilosa (Enderlein,1921) (Zachresta)
+  artonae (Narendran,2000) (Campoplex)
+  aspera (Gupta & Gupta,1976) (Kartika)
+  assita (Norton,1863) (Campoplex)
+      citripes (Viereck,1926) (Campoplegidea)
+      curvata (Viereck,1926) (Campoplegidea)
+  associata (Walley,1940) (Campoplegidea)
+  atriceps (Cresson,1865) (Campoplex)
+  atricolor (Szépligeti,1908) (Campoplex)
+  atrotibialis Horstmann,2006
+      nigrotibialis Horstmann,2004  [homonym]
+  augasma (Gupta & Gupta,1976) (Kartika)
+  auriculator Aubert,1964
+  aurifer (Cresson,1874) (Campoplex)
+  aurita (Kriechbaumer,1883) (Campoplex)
+  australis (Walley,1940) (Campoplegidea)
+  aversa (Förster,1868) (Campoplex)
+      dubiosa (Förster,1868) (Campoplex)
+      tschekii (Holmgren,1872) (Campoplex)
+      crassipes (Thomson,1887) (Campoplex)
+  baueri Hinz,1973
+  bellator Hinz & Horstmann,2004
+  bellipes (Holmgren,1872) (Campoplex)
+      vernalis Hinz,1957
+  bellula (Dalla Torre,1901) (Campoplex)
+      bella (Cresson,1872) (Campoplex)  [homonym]
+      photomorpha (Viereck,1905) (Campoplex)
+      secunda (Viereck,1925) (Idiosomidea)
+      nitida (Walley,1940) (Campoplegidea)
+  belokobyli Hinz & Horstmann,2004
+  bharata Gupta & Gupta,1977
+  bicolor (Brischke,1880) (Campoplex)
+  bicoloripes (Ashmead,1906) (Campoplex)
+      foersteri (Roman,1942) (Campoplex)
+      foersteri (Teunissen,1947) (Campoplex)  [not available] [homonym]
+  blanda (Förster,1868) (Campoplex)
+      remota (Förster,1868) (Campoplex)
+      forsselli (Holmgren,1872) (Campoplex)
+      punctiventris (Woldstedt,1877) (Casinaria)
+  brachiator (Say,1835) (Ophion)
+      xanthogaster (Brullé,1846) (Campoplex)
+  breviceps Horstmann,2009
+  brevicornis (Brischke,1880) (Campoplex)
+  brevisocrea Gupta & Gupta,1977
+  brischkei (Dalla Torre,1901) (Campoplex)
+      lateralis (Brischke,1892) (Campoplex)  [homonym]
+  brullei (Dalla Torre,1901) (Campoplex)
+      xanthostoma (Brullé,1846) (Campoplex)  [homonym]
+  bucculenta (Holmgren,1860) (Campoplex)
+      melampus (Förster,1868) (Campoplex)
+  bucculentoides Hinz & Horstmann,2004
+  buddha (Cameron,1897) (Campoplex)
+      speciosa (Cameron,1897) (Campoplex)
+      indicata (Morley,1913) (Campoplex)
+  burmensis Gupta & Gupta,1977
+  calceata (Brauns,1895) (Campoplex)
+  cameronii (Dalla Torre,1901) (Campoplex)
+      carinifrons (Cameron,1899) (Campoplex)  [homonym]
+      orasa (Cameron,1903) (Campoplex)
+      infumata (Morley,1913) (Campoplex)
+  canadensis (Walley,1940) (Campoplegidea)
+  canariensis (Hinz,1990) (Delopia)
+  capitator Hinz,1985
+  carinata Gupta & Gupta,1977
+  carinator Hinz,1979
+  carinifrons (Holmgren,1860) (Campoplex)
+      minax (Förster,1868) (Campoplex)
+      geometrae (Rudow,1883) (Campoplex)
+  cariniscutis (Cameron,1903) (Delopia)
+  carlsoni Gupta & Gupta,1977
+  carpathica (Szépligeti,1916) (Casinaria)
+      adriaansei (Teunissen,1947) (Campoplex)
+  carpinellae (Schrank,1802) (Ichneumon)  [? status]
+      tibialis (Brischke,1880) (Campoplex)  [homonym]
+  castanipes (Thomson,1887) (Campoplex)
+  caudator Hinz,1985
+  celator Hinz,1985
+  ceylonica (Cameron,1897) (Limneria)
+    ceylonica borealis Gupta & Gupta,1977
+    ceylonica meridionalis Gupta & Gupta,1977
+  chabarowski Hinz & Horstmann,2004
+  chechziri Hinz & Horstmann,2004
+  chikaldaensis Gupta & Gupta,1977
+  chinensis Horstmann,2004
+  circumcinctus (Förster,1868) (Campoplex)
+      subcinctus (Förster,1868) (Campoplex)  [homonym]
+      lateralis (Ulbricht,1916) (Campoplex)  [infra-subspecies] [homonym]
+      nigrifemur (Sonan,1929) (Delopia)
+      melanocerus (Uchida,1932) (Campoplegidea)
+  circumspectans (Förster,1868) (Campoplex)
+      vagula (Förster,1868) (Campoplex)
+      subsulcata (Holmgren,1872) (Campoplex)
+  citeria Gupta & Gupta,1977
+  collaris Hinz & Horstmann,2004
+  confluens (Walley,1940) (Campoplegidea)
+  conformis (Walley,1940) (Campoplegidea)
+  confusa (Förster,1868) (Campoplex)
+      lacunosa (Kriechbaumer,1883) (Campoplex)
+      consimilis (Schmiedeknecht,1908) (Campoplex)
+  confusator Hinz & Horstmann,2004
+  consobrina (Holmgren,1872) (Campoplex)
+  constantineanui Hinz,1977
+  contumator Hinz,1979
+  coriacea Horstmann,2004
+  crassicornis (Provancher,1886) (Limneria)
+      crassata (Viereck,1925) (Campoplegidea)
+      flavicoxa (Viereck,1926) (Campoplegidea)
+      mimetica (Viereck,1926) (Campoplegidea)
+      sessilis (Viereck,1926) (Campoplegidea)
+  crassiventris Horstmann,2004
+  cressonii (Dalla Torre,1901) (Campoplex)
+      calcarata (Cresson,1874) (Campoplex)  [homonym]
+  cultrator (Gravenhorst,1829) (Campoplex)
+      nigriventris (Ulbricht,1916) (Campoplex)  [infra-subspecies]
+      phalerae (Uchida,1929) (Campoplex)
+  cytaeis (Cameron,1903) (Campoplex)
+  deceptor (Walley,1940) (Campoplegidea)
+  definis Gupta & Gupta,1977
+  deodarae (Cushman,1927) (Campoplegidea)
+  destructor Wahl,1991
+  detritor Hinz & Horstmann,2004
+  dictor Hinz,1979
+  dimidiata (Brullé,1846) (Campoplex)
+  dimidiata (Gupta & Gupta,1976) (Kartika)
+  dineshi Gupta & Gupta,1977
+  disclusa (Förster,1868) (Campoplex)
+  diversa (Norton,1863) (Campoplex)
+  diversella (Walley,1940) (Campoplegidea)
+  diversicolor (Viereck,1925) (Campoplegidea)
+  doonensis Gupta & Gupta,1977
+  dositheae (Audouin,1834) (Ophion)
+  douraguia Rousse & Villemant,2012
+  downesi (Viereck,1925) (Campoplegidea)
+      planatella (Viereck,1925) (Campoplegidea)
+      vadosa (Viereck,1925) (Campoplegidea)
+  dubitor Hinz,1977
+  egregia (Viereck,1916) (Viereckiana)
+  einbecki Hinz,1977
+  ektypha Gupta & Gupta,1977
+  elegans (Szépligeti,1908) (Campoplex)
+  ellopiae (Walley,1929) (Campoplegidea)
+  elongata (Gupta & Gupta,1976) (Kartika)
+  epomiata Gupta & Gupta,1977
+  erythra (Uchida,1932) (Campoplegidea)
+      miniata Gupta & Gupta,1977
+  erythrogaster (Förster,1868) (Campoplex)
+      indefessa (Förster,1868) (Campoplex)
+  erythrospila (Cameron,1906) (Campoplex)
+  experta (Cresson,1872) (Campoplex)
+  exsculpta (Brischke,1880) (Campoplex)
+  extranea (Turner,1919) (Campoplex)
+  falcator (Fabricius,1775) (Ichneumon)
+  fatigator (Förster,1868) (Campoplex)
+  femoralis Gupta & Gupta,1977
+  ferruginea Walkley,1963
+  fervida (Tosquinet,1903) (Campoplex)
+  filator Hinz,1985
+  flagellator (Fabricius,1793) (Ichneumon)
+      debilis (Förster,1868) (Campoplex)
+      heterocera (Förster,1868) (Campoplex)
+  flavescens (Walley,1940) (Campoplegidea)
+  flavipennis (Cresson,1874) (Campoplex)
+      terminalis (Cresson,1874) (Campoplex)
+  flavitarsis Horstmann,2004
+  flavopicta Horstmann,2004
+  flinti Gupta & Gupta,1977
+  fossata (Viereck,1926) (Campoctonus)
+  fractocristata (Enderlein,1921) (Zachrestinus)
+  fuliginosa (Szépligeti,1908) (Campoplex)
+  fulvicornis (Cameron,1906) (Campoplex)
+  fundator (Hinz,1990) (Delopia)
+  fuscitarsis (Viereck,1926) (Campoplegidea)
+  ganeshi Gupta & Gupta,1977
+  garhwalensis (Gupta & Gupta,1976) (Kartika)
+  gastator Hinz,1985
+  gastroides Horstmann,2004
+  geminata Gupta & Gupta,1977
+  genalis (Thomson,1887) (Campoplex)
+      discrepans (Habermehl,1922) (Campoplex)  [homonym]
+      lautareti (Hinz,1990) (Delopia)
+  genator Hinz,1979
+  gephyra Gupta & Gupta,1977
+  gibbosa (Gupta & Gupta,1976) (Kartika)
+  glabra Gupta & Gupta,1977
+  glauca (Norton,1863) (Campoplex)
+      dissita (Norton,1863) (Campoplex)
+      rossi (Viereck,1925) (Campoplegidea)
+    glauca caliginosa (Walley,1940) (Campoplegidea)
+        latisulcor Hinz,1994
+  gnara (Cresson,1874) (Campoplex)
+      platygastra (Viereck,1913) (Thymarimorpha)
+  gracilis (Walley,1940) (Campoplegidea)
+  gracillima (Dalla Torre,1901) (Campoplex)
+      gracilis (Brischke,1888) (Campoplex)  [homonym]
+  grahami (Walley,1940) (Campoplegidea)
+  graptor Hinz,1985
+  guatemalensis (Cameron,1886) (Campoplex)
+  habermehli (Kriechbaumer,1898) (Campoplex)
+  hastulatae Horstmann,2009
+  heptahamuli (Gupta & Gupta,1976) (Kartika)
+  himachalensis Gupta & Gupta,1977
+  himalayensis (Cameron,1899) (Campoplex)
+  hispanica Horstmann,2009
+  holmgrenii (Dalla Torre,1901) (Campoplex)
+      unicincta (Holmgren,1872) (Campoplex)  [homonym]
+  horrida (Hancock,1926) (Campoplex)
+  humilis (Förster,1868) (Campoplex)
+      eurynotus (Holmgren,1872) (Campoplex)
+  impressifrons Hinz,1979
+  inclivata Gupta & Gupta,1977
+  incompleta (Bridgman,1889) (Campoplex)
+  inconspicua Horstmann,2004
+  indistinctor Hinz,1979
+  inermis (Förster,1868) (Campoplex)
+  infesta (Förster,1868) (Campoplex)
+      terrifica (Förster,1868) (Campoplex)
+      moldavica (Constantineanu,1932) (Campoplex)  [infra-subspecies]
+  infundibulum Horstmann,2004
+  insignita (Förster,1868) (Campoplex)
+      bistrigosa (Holmgren,1872) (Campoplex)
+  insolita (Walley,1940) (Campoplegidea)
+  intelligator Aubert,1966
+  interstitialis (Walley,1940) (Campoplegidea)
+  irregularis Horstmann,2009
+  iwatae Hinz,1994
+  japonica (Cameron,1906) (Campoplex)
+      interima Gupta & Gupta,1977
+  johnsoni (Walley,1940) (Campoplegidea)
+  juvenilis (Förster,1868) (Campoplex)
+      victor (Thunberg,1822) (Ichneumon)  [homonym]
+      monozona (Förster,1868) (Campoplex)
+      rufifemur (Ulbricht,1926) (Campoplex)  [infra-subspecies]
+      rufifemur Ozols,1959
+  juventas (Morley,1916) (Campoplex)
+  juxta (Gupta & Gupta,1976) (Kartika)
+  kalatopensis Gupta & Gupta,1977
+  kamathi Gupta & Gupta,1977
+  kamrupa (Gupta & Gupta,1976) (Kartika)
+  karkil (Cheesman,1936) (Campoplex)
+  kasparyani Hinz,1985
+  kerrichi (Gupta & Gupta,1976) (Kartika)
+  koreana Choi & Lee,2014
+  korta (Cheesman,1953) (Campoplex)
+  lacivia (Cresson,1874) (Campoplex)
+  lajae Gupta & Gupta,1977
+  lamellator Aubert,1960
+  lamellifer Hinz,1994
+  laminata (Walley,1940) (Campoplegidea)
+  laticincta (Cresson,1865) (Campoplex)
+      nigripes (Provancher,1874) (Campoplex)  [homonym]
+      brooksi (Viereck,1925) (Campoplegidea)
+  lecta (Cresson,1874) (Campoplex)
+      melliventris (Cresson,1874) (Campoplex)
+  lenticulata Gupta & Gupta,1977
+  leptogaster (Holmgren,1860) (Campoplex)
+      macrostylus (Förster,1868) (Campoplex)
+      silvicola (Habermehl,1922) (Campoplex)
+  levibasis Horstmann,2004
+  liberator Hinz,1985
+  libertatis (Teunissen,1947) (Campoplex)
+  limnobia (Thomson,1887) (Campoplex)
+  linearis Horstmann,2004
+  lineola (Schrottky,1902) (Campoplex)
+  lividariae Hinz,1963
+  lobata (Walley,1940) (Campoplegidea)
+  longiabdominalis (Uchida,1932) (Casinaria)
+  longicauda (Uchida,1928) (Campoplex)
+  longifemorata (Gupta & Gupta,1976) (Kartika)
+  longigena Horstmann,2004
+  longigenata Gupta & Gupta,1977
+  longiseta Hinz,1961
+  longistilus Horstmann,2004
+  longiterebra (Gupta & Gupta,1976) (Kartika)
+  luctuosa (Provancher,1875) (Campoplex)
+      nigerrima (Viereck,1912) (Anisitsia)
+  luteipes (Thomson,1887) (Campoplex)
+  macrofovea Iwata,1960
+  mactatoides Hinz,1994
+  mactator (Förster,1868) (Campoplex)
+      similatoria (Holmgren,1872) (Campoplex)
+  magnifica (Walley,1940) (Campoplegidea)
+  major (Cresson,1879) (Campoplex)
+      totalis (Viereck,1926) (Campoplegidea)
+  malaisei Gupta & Gupta,1977
+  marmorata (Szépligeti,1908) (Campoplex)
+  maruyamae Hinz,1994
+  maruyamator Hinz,1979
+  matsumurae (Uchida,1928) (Campoplex)
+      japonica (Matsumura,1912) (Mesochorus)  [homonym]
+  mediator (Gupta & Gupta,1976) (Kartika)
+  melanator Hinz,1985
+      melanator Hinz,1994  [homonym]
+  memorator Hinz,1994
+  mercator (Fabricius,1793) (Ichneumon)
+      compressa (Christ,1791) (Ichneumon)  [homonym]
+      venditor (Thunberg,1822) (Ichneumon)
+      oxyacanthae (Boie,1855) (Campoplex)
+      mesoxantha (Förster,1868) (Campoplex)
+  meridionator Aubert,1960
+      kyushui Hinz,1994
+  meritor Hinz & Horstmann,2004
+  mexicana (Cameron,1886) (Campoplex)
+  micrator Hinz,1979
+  mikroschemos (Gupta & Gupta,1976) (Kartika)
+  minor (Provancher,1879) (Campoplex)
+      stenocara (Thomson,1887) (Campoplex)
+      decorata (Viereck,1926) (Pseudocasinaria)
+      pacifica (Viereck,1926) (Amorphota)
+      maritima (Walley,1940) (Campoplegidea)
+      mitis (Walley,1940) (Campoplegidea)
+  minuta (Holmgren,1856) (Campoplex)
+  minutor Horstmann,2004
+  miranda (Szépligeti,1908) (Campoplex)
+  mixta (Pollich,1781) (Ichneumon)  [? status]
+  momoii Hinz & Horstmann,2004
+  montana (Roman,1929) (Campoplex)
+      carinifer (Teunissen,1947) (Campoplex)
+  montrealensis (Viereck,1926) (Campoplegidea)
+  murarii (Gupta,1987) (Delopia)
+      montana Gupta & Gupta,1977  [homonym]
+  myrtilla (Desvignes,1856) (Campoplex)
+      tenthredinum (Tschek,1871) (Campoplex)
+      nobilitata (Holmgren,1872) (Campoplex)
+  nagatomii (Kusigemati,1990) (Delopia)
+  nanus Horstmann,2004
+  nebulosa Horstmann,2004
+  negata (Turner,1919) (Campoplex)
+  nervellator Horstmann,2004
+  nidulator (Fabricius,1804) (Ophion)
+      nitidulator (Holmgren,1856) (Campoplex)
+      circumscripta (Förster,1868) (Campoplex)
+      martialis (Förster,1868) (Campoplex)
+      vindex (Förster,1868) (Campoplex)
+      bifida (Thomson,1887) (Campoplex)
+      obscura (Kiss,1926) (Campoplex)
+  nigriapiculata (Gupta & Gupta,1976) (Kartika)
+  nigridens Horstmann,2004
+  nigridorsum Horstmann,2004
+  nigrina Horstmann,2004
+  nigritegula Gupta & Gupta,1977
+  nigritibialis (Viereck,1926) (Campoplegidea)
+  nigritibialis (Gupta & Gupta,1976) (Kartika)  [homonym]
+  nitidipleuris Horstmann,2004
+  norikurae Hinz & Horstmann,2004
+  notabilis (Förster,1868) (Campoplex)
+  novitia (Morley,1913) (Campoplex)
+      indica (Morley,1913) (Campoplex)
+  nubilator Hinz,1994
+  nursei (Cameron,1907) (Campoplex)
+  obesa (Davis,1898) (Zachresta)
+  obliterata (Holmgren,1872) (Campoplex)
+      limiventris (Kriechbaumer,1883) (Campoplex)
+  obscurator Horstmann,2004
+  obscuripes Horstmann,2004
+  obtutor Hinz,1994
+  occidentalis (Davis,1898) (Campoplex)
+  occipita Gupta & Gupta,1977
+  ocellata (Walley,1940) (Campoplegidea)
+  okadai (Uchida,1942) (Campoplex)
+  opaca (Thomson,1887) (Campoplex)
+  opacoides Hinz,1985
+  opima (Cresson,1874) (Campoplex)
+  orientalis Gupta & Gupta,1977
+  pahalgamensis Gupta & Gupta,1977
+  pallescens (Walley,1940) (Campoplegidea)
+  papator Hinz & Horstmann,2004
+  parallela Gupta & Gupta,1977
+  parva Horstmann,2004
+  parvicavata Horstmann,2004
+  pauliani (Benoit,1957) (Neodelopia)
+  pectinata Gupta & Gupta,1977
+  pectoralis (Walley,1940) (Campoplegidea)
+  peculiaris (Kusigemati,1987) (Delopia)
+  peptor Hinz & Horstmann,2004
+  perditator Hinz,1994
+  perditor (Förster,1868) (Campoplex)
+      transversostriata (Schmiedeknecht,1908) (Campoplex)
+  peregrina (Wollaston,1858) (Exetastes)
+  petiolaris (Brischke,1880) (Campoplex)
+  petiolatoides Hinz & Horstmann,2004
+  petiolator (Fabricius,1804) (Ophion)
+      lapponica (Holmgren,1860) (Campoplex)
+      callizona (Förster,1868) (Campoplex)
+      punctata (Bridgman & Fitch,1885) (Campoplex)
+      punctata (Bridgman,1886) (Campoplex)  [homonym]
+      greeni (Cameron,1905) (Campoplex)
+      nigra (Kiss,1924) (Campoplex)  [homonym]
+      sachalinensis (Uchida,1928) (Campoplex)
+    petiolator kukakensis (Ashmead,1902) (Zachresta)
+        caudata (Walley,1940) (Campoplegidea)
+  petitor Hinz & Horstmann,2004
+  pictator Hinz & Horstmann,2004
+  pilosa (Walley,1940) (Campoplegidea)
+  pineticola (Holmgren,1872) (Campoplex)
+      litigiosa (Habermehl,1922) (Campoplex)
+      sibirica Hinz,1985
+  planata (Viereck,1925) (Campoplegidea)
+  plauta Gupta & Gupta,1977
+  polita (Förster,1868) (Campoplex)
+      flavipalpis (Förster,1868) (Campoplex)
+      mediana (Förster,1868) (Campoplex)
+      spoliator (Förster,1868) (Campoplex)
+      trisculpta (Holmgren,1872) (Campoplex)
+      femorator (Bridgman & Fitch,1885) (Campoplex)
+      femorator (Bridgman,1886) (Campoplex)  [homonym]
+      latungula (Thomson,1887) (Campoplex)
+      splendens (Thomson,1887) (Campoplex)
+  pristiphorae Li, Sheng & Wang,2013
+  prolata Gupta & Gupta,1977
+  prominula (Förster,1868) (Campoplex)
+      contumax (Förster,1868) (Campoplex)
+      foveolata (Förster,1868) (Campoplex)
+  propodeator Hinz,1994
+  prytanes (Cameron,1903) (Campoplex)
+  pseudobucculenta Hinz & Horstmann,2004
+  pugillator (Linnaeus,1758) (Ichneumon)
+      compressa (Sulzer,1776) (Ichneumon)
+      occisor (Schrank,1776) (Ichneumon)
+      pugil (Müller,1776) (Ichneumon)
+      subfalcata (Gmelin,1790) (Ichneumon)
+      compressa (Schrank,1802) (Ichneumon)  [homonym]
+      canaliculata (Förster,1868) (Campoplex)  [homonym]
+      amictor Hinz,1979
+      scutellatoides Hinz,1985
+    pugillator validicornis (Holmgren,1856) (Campoplex)
+  pulchella (Walley,1940) (Campoplegidea)
+  pulchripes (Holmgren,1872) (Campoplex)
+      praecox (Teunissen,1947) (Campoplex)
+  pulmentariae Hinz,1963
+  pygmaea Gupta & Gupta,1977
+  quadrata Gupta & Gupta,1977
+  quebecensis (Walley,1940) (Campoplegidea)
+  radiator Hinz & Horstmann,2004
+  recta (Thomson,1887) (Campoplex)
+  rectator Hinz & Horstmann,2004
+  rectoides Hinz & Horstmann,2004
+  relecta (Davis,1898) (Campoplex)
+      egregiata (Viereck,1925) (Campoplegidea)
+  reticulata (Morley,1913) (Campoplex)
+  robusta (Walley,1940) (Campoplegidea)
+  rossica Hinz,1979
+  rotunda (Walley,1940) (Campoplegidea)
+  rubator Hinz,1985
+  rubidatae Horstmann,2009
+  rufator Hinz,1994
+  rufescens (Walley,1940) (Campoplegidea)
+  rufigaster (Walley,1940) (Campoplegidea)
+  rufipostpetiola Gupta & Gupta,1977
+  rufiventrator Horstmann,2004
+  rufiventris (Tosquinet,1903) (Pyracmon)
+  rufoapicalis Horstmann,2004
+  rufonigra (Brischke,1880) (Campoplex)
+  rufoscapus (Cameron,1906) (Campoplex)
+  rufovariata Horstmann,2004
+  rugifer (Förster,1868) (Campoplex)
+      subaequalis (Förster,1868) (Campoplex)
+      puncta (Kriechbaumer,1883) (Campoplex)
+  rugifrons Horstmann,2004
+  rugosa Horstmann,2004
+  rugulosa (Förster,1868) (Campoplex)
+  sachalini Hinz,1985
+      sachalini Hinz,1994  [homonym]
+  sagittatae Horstmann,2009
+  sarojinae (Gupta & Gupta,1976) (Kartika)
+  sasayamae Hinz & Horstmann,2004
+  sauteri (Uchida,1932) (Campoplegidea)
+  scalaria (Provancher,1886) (Campoplex)
+  scalprata Horstmann,2004
+  schikotani Hinz,1994
+  scolator Hinz,1985
+  scriptor Hinz & Horstmann,2004
+  scutellator Hinz,1979
+  seamansi (Viereck,1925) (Campoplegidea)
+      edmontonensis (Viereck,1925) (Campoplegidea)
+      bicoloripes (Viereck,1926) (Amorphota)  [homonym]
+  semiflava (Costa,1883) (Campoplex)
+      flaviscapus (Thomson,1887) (Campoplex)
+  semirufa (Provancher,1882) (Campoplex)
+      okanaganensis (Viereck,1925) (Campoplegidea)
+  setator Hinz,1985
+  signata (Viereck,1925) (Campoplegidea)
+  signator (Brauns,1895) (Campoplex)
+      jozana (Uchida,1928) (Campoplex)
+      subrubrus (Uchida,1928) (Campoplex)
+      ohshimensis (Uchida,1930) (Campoplex)
+      kaigensis (Uchida,1942) (Campoplex)
+  similator Hinz,1994
+  similis Gupta & Gupta,1977
+  simillima Gupta & Gupta,1977
+  simlaensis (Cameron,1905) (Campoplex)
+  simulans (Walley,1940) (Campoplegidea)
+    simulans arizonensis (Walley,1940) (Campoplegidea)
+  simulator (Gupta & Gupta,1976) (Kartika)
+  sobolicida (Förster,1868) (Campoplex)
+      ulcerata (Holmgren,1872) (Campoplex)
+  sparsa Gupta & Gupta,1977
+  specularis Horstmann,2004
+  spinator Hinz & Horstmann,2004
+  spinipes (Thomson,1887) (Campoplex)
+  spinulosa (Brischke,1880) (Campoplex)
+  spiracularis Hinz & Horstmann,2004
+  splenditor Hinz,1985
+  stenogaster (Förster,1868) (Campoplex)
+      monticola (Habermehl,1922) (Campoplex)
+  stragifex (Förster,1868) (Campoplex)
+      adjuncta (Förster,1868) (Campoplex)
+      areolata (Brauns,1895) (Campoplex)
+      daisetsuzana (Uchida,1928) (Campoplex)
+  stramineipes Cameron,1900
+  stricklandi (Viereck,1925) (Campoplegidea)
+  stygia (Förster,1868) (Campoplex)
+  subimpressa (Förster,1868) (Campoplex)
+      transitoria (Kiss,1924) (Campoplex)
+  subnigra (Tosquinet,1903) (Campoplex)
+  subtilis (Viereck,1926) (Campoplegidea)
+  sumatrana Townes, Townes & Gupta,1961
+      rufiventris (Tosquinet,1903) (Campoplex)  [homonym]
+  sumichrasti (Cameron,1904) (Campoplex)
+  sumptuosa (Cameron,1897) (Campoplex)
+      fuscipalpis (Cameron,1899) (Campoplex)
+  surrata (Schrank,1781) (Ichneumon)  [? status]
+  temnator Hinz & Horstmann,2004
+  templator Hinz & Horstmann,2004
+  temporalis Horstmann,2004
+  tenerifae Hinz,1977
+  tenuis (Förster,1868) (Campoplex)
+      agnata (Förster,1868) (Campoplex)
+      anxia (Förster,1868) (Campoplex)
+      peraffinis (Förster,1868) (Campoplex)
+      proxima (Förster,1868) (Campoplex)
+  tepaneca (Cresson,1874) (Campoplex)
+  terebrator (Förster,1868) (Campoplex)
+      postpetiolata (Aubert,1959) (Campoplegidea)
+  ternata Hinz & Horstmann,2004
+  texana (Ashmead,1890) (Casinaria)
+  thomsoni Hinz,1963
+  tibiator (Cresson,1865) (Campoplex)
+  tibiatoria Horstmann,2004
+  tikari Gupta & Gupta,1977
+  tincochacae (Viereck,1913) (Anisitsia)
+  townesi Gupta & Gupta,1977
+  townsendi (Walley,1940) (Campoplegidea)
+  transvaalensis (Cameron,1911) (Campoplex)
+  tricolorator Aubert,1970
+  tritor Hinz & Horstmann,2004
+  tumida (Walley,1940) (Campoplegidea)
+  turcator Horstmann,2009
+  turmalis (Walley,1940) (Campoplegidea)
+  tyranna (Cameron,1899) (Campoplex)
+  tyrolensis Horstmann,2009
+  ucrainator Hinz,1985
+  ucrainica Hinz,1972
+  valelaminata Gupta & Gupta,1977
+  vara (Walley,1940) (Campoplegidea)
+  variabilis (Franklin,1915) (Campoplex)
+  variator (Hinz,1990) (Delopia)
+  varicoxa (Viereck,1926) (Campoplegidea)
+      paenealia (Viereck,1926) (Pseudocasinaria)
+      reticulata (Viereck,1926) (Campoplegidea)
+  varipes Horstmann,2004
+  venitor Hinz & Horstmann,2004
+  ventrator Hinz & Horstmann,2004
+  veraepacis (Cameron,1886) (Campoplex)
+  vibecifera (Viereck,1925) (Campoplegidea)
+  vicina (Provancher,1874) (Campoplex)
+  vidua (Gravenhorst,1829) (Campoplex)
+      sericea (Brischke,1880) (Campoplex)  [homonym]
+  viduator Hinz & Horstmann,2004
+  vigilator (Förster,1868) (Campoplex)
+  villosa (Norton,1863) (Campoplex)
+  virgulata Gupta & Gupta,1977
+  vitriala Gupta & Gupta,1977
+  vitticollis (Norton,1863) (Campoplex)
+  viveki Gupta & Gupta,1977
+  watertoni (Cameron,1911) (Campoplex)
+  wilsoni (Parrott,1957) (Campoplegidea)
+  woodi (Viereck,1926) (Campoplegidea)
+      erythrosoma (Viereck,1926) (Campoplegidea)
+  wyomingensis (Viereck,1906) (Campoplex)
+      walleyi (Viereck,1925) (Campoplegidea)
+  xenocampta (Förster,1868) (Campoplex)
+      polyxantha (Strobl,1904) (Campoplex)
+      baltica (Habermehl,1926) (Campoplex)
+  yamanakai Hinz,1985
+      yamanakai Hinz,1994  [homonym]
+  yezoensis (Uchida,1928) (Campoplex)
+  yezoensoides Hinz & Horstmann,2004
+  zonata (Morley,1913) (Campoplex)  [homonym]
+
+Echthronomas Förster,1869
+  carlsoni Gupta,1980
+  facialis (Thomson,1887) (Anilasta)
+  granulosa Gupta,1980
+  heinrichi Gupta,1980
+  nanjingensis Sheng & Ge,1994
+  nigrifemur Dbar,1985
+  ochreofrons Cushman,1924
+    ochreofrons lexiphaga Walley,1944
+  ochrostoma (Holmgren,1860) (Casinaria)
+      bipunctata Constantineanu,1932  [infra-subspecies]
+      flavifacies Constantineanu,1932  [infra-subspecies]
+      nigriscapus Constantineanu,1932  [infra-subspecies]
+      nigroclypeata Constantineanu,1932  [infra-subspecies]
+  philippinensis Gupta,1980
+  phormionis (Gupta & Gupta,1971) (Xanthocampoplex)
+  quadrinotata (Thomson,1887) (Anilasta)
+    quadrinotata meridionator Aubert,1960
+  tricincta (Gravenhorst,1829) (Campoplex)
+
+Enytus Cameron,1905
+    Dioctes Förster,1869  [homonym]
+    Inareolata Ellinger & Sachtleben,1928
+  albipes (Provancher,1888) (Porizon)
+      ocellatus (Viereck,1925) (Campoplex)
+  alticola (Cushman,1922) (Dioctes)
+      alticola (Ashmead,1906) (Zaporus)  [nomen nudum]
+  apostatus (Gravenhorst,1829) (Campoplex)
+      exareolatus (Ratzeburg,1852) (Campoplex)
+      reticulatus (Bridgman,1884) (Limneria)
+  appositor (Aubert,1970) (Diadegma)
+  arabicus (Horstmann,1981) (Diadegma)
+  crataegellae (Thomson,1887) (Angitia)
+  ericeti (Horstmann,1980) (Diadegma)
+  eureka (Ashmead,1890) (Limneria)
+      maculipes Cameron,1903
+      rosaceanae (Viereck,1925) (Campoplex)
+  homonymator (Aubert,1960) (Horogenes)
+      variegatus (Roman,1938) (Angitia)  [homonym]
+  huet Rousse & Villemant,2012
+  madeirae (Horstmann,1980) (Diadegma)
+  montanus (Ashmead,1890) (Ischnoceros)
+      conodor (Viereck,1925) (Campoplex)
+      laticeps (Roman,1938) (Angitia)  [homonym]
+      patens (Townes,1945) (Horogenes)
+  neoapostata (Horstmann,1969) (Diadegma)
+  nitidiventris (Horstmann,1980) (Diadegma)
+  obliteratus (Cresson,1864) (Mesoleptus)
+      elegans (Weed,1887) (Limneria)
+      salicicola (Ashmead,1890) (Limneria)
+      slingerlandanus (Ashmead,1904) (Thymaris)
+      dolichourus (Viereck,1925) (Campoplex)
+  oculus (Viereck,1925) (Campoplex)
+  parvicanda (Thomson,1887) (Angitia)
+  rufoapicalis Horstmann,2004
+  styriacus (Horstmann,1980) (Diadegma)
+
+Eriborus Förster,1869
+    Zaporus Förster,1869
+    Bosmina Cameron,1899  [homonym]
+    Hymenobosmina Dalla Torre,1901
+    Neobosmina Cameron,1906
+  achalicus Dbar & Saparmamedova,1988
+  acutulus Momoi,1970
+  agraensis (Cameron,1897) (Limneria)
+  anomalus (Tosquinet,1903) (Angitia)
+  applicitus Sheng & Sun,2006
+  argenteopilosus (Cameron,1907) (Zaporus)
+  arisanus (Sonan,1936) (Angitia)
+  australis (Kusigemati,1981) (Microcharops)
+  braccatus (Gmelin,1790) (Ichneumon)
+      jocator (Fabricius,1793) (Ichneumon)
+      nigriventris (Habermehl,1922) (Anilasta)
+  buddha (Cameron,1899) (Limneria)
+  cadjee Rousse & Villemant,2012
+  canus (Tosquinet,1903) (Nemeritis)
+  cryptoides (Vachal,1907) (Cremastus)
+  dorsalis (Gravenhorst,1829) (Campoplex)
+      microcephalus (Gravenhorst,1829) (Ischnoceros)
+  eariasi (Sonan,1939) (Hymenobosmina)
+  epiphyas Paull & Austin,2006
+  erythrogaster (Ashmead,1896) (Charops)
+  eutectonae Kusigemati,1988
+  exareolatus (Morley,1916) (Omorga)
+  furvus Sheng & Xu,1997
+  gardneri (Cushman,1927) (Dioctes)
+  hirosei Momoi, Kusigemati & Nakanishi,1968
+  iavilai (Cheesman,1936) (Hymenobosmina)
+  loculosus (Vachal,1907) (Cremastus)
+  mandibularis (Cameron,1903) (Bosmina)
+  molestae (Uchida,1933) (Dioctes)
+  niger Momoi,1970  [homonym]
+  niger (Szépligeti,1908) (Limnerium)
+  nigriabdominalis (Uchida,1932) (Dioctes)
+  obscuripes Horstmann,1987
+  obscurus Horstmann,1987
+  pallipes (Brullé,1846) (Campoplex)
+      pallidipes (Dalla Torre,1901) (Campoplex)
+  perfidus (Gravenhorst,1829) (Campoplex)
+      aberrans (Gravenhorst,1829) (Campoplex)
+      obscuriventris Kiss,1926
+  pilosellus (Cameron,1906) (Neobosmina)
+  platyptiliae (Rao & Kurian,1950) (Dioctes)  [? status]
+  pleuroptyae Kusigemati & Tanaka,1992
+  pomonellae (Cameron,1906) (Hymenobosmina)
+  regulator (Seyrig,1935) (Dioctes)
+  ricini (Rao & Kurian,1950) (Dioctes)
+  rubriventris (Tosquinet,1903) (Meloboris)
+  rufopictus Horstmann,1987
+  ryukyuensis Momoi,1970
+  samuelsoni Momoi,1970
+  shenyangensis Sheng & Xu,1997
+  similis Momoi,1970
+  sinicus (Holmgren,1868) (Limneria)
+      lineatus (Ishida,1915) (Anomalon)
+      flavopedes (Shiraki,1917) (Trathala)
+      chilonis (Cushman,1929) (Dioctes)
+  spinipes (Cameron,1899) (Bosmina)
+  stipitatus Sheng & Xu,1997
+  terebrans (Gravenhorst,1829) (Campoplex)
+      giganteus (Szépligeti,1916) (Angitia)
+      pyraustae (Okamoto,1921) (Eugnomus)
+      punctorius (Roman,1923) (Angitia)
+      akiyamai (Uchida,1942) (Inareolata)  [nomen nudum]
+  terebrator Aubert,1960
+  tibialis (Tosquinet,1903) (Meloboris)  [? status]
+  trochanteratus (Morley,1913) (Dioctes)
+  tutuilensis (Fullaway,1940) (Campoplex)
+  variegatus (Szépligeti,1910) (Anilastus)
+  vulgaris (Morley,1913) (Dioctes)
+
+Eucaphila Gauld,1984
+  vulgaris Gauld,1984
+
+Genotropis Townes,1970
+  clara Townes,1970
+  maculipedalis Sheng & Sun,2013
+
+Gonotypus Förster,1869
+    Gonotypa Thomson,1887
+  melanostoma (Thomson,1887) (Gonotypa)
+
+Hyposoter Förster,1869
+    Ameloctonus Förster,1869
+    Ischnoscopus Förster,1869
+    Rhythmonotus Förster,1869
+    Ebiicha Seyrig,1935
+    Neozachresta Havrylenko & Winterhalter,1949  [not available]
+    Neoarthula Rao,1953
+  affinis (Cresson,1864) (Mesoleptus)  [homonym]
+  albicans (Brischke,1880) (Limneria)
+  albipes (Hedwig,1957) (Anilasta)
+      wilkei (Hedwig,1961) (Nepiera)
+  albonotatus (Bridgman,1889) (Limneria)
+  alienus (Brischke,1880) (Limneria)
+  anglicanus (Habermehl,1923) (Anilasta)
+  annulipes (Cresson,1864) (Mesoleptus)
+      interjectus Gahan,1914
+      confusus (Viereck,1925) (Campoplex)  [homonym]
+      mitralis (Viereck,1925) (Campoplex)
+      truncatellus (Viereck,1925) (Campoplex)
+  asper (Viereck,1925) (Campoplex)
+  balearicus (Kriechbaumer,1894) (Sagaritis)
+  barrettii (Bridgman,1881) (Limneria)
+      teucrii (Bridgman,1889) (Limneria)
+  bellus (Cresson,1865) (Campoplex)  [? status]
+  berberatae (Habermehl,1922) (Anilasta)
+  bombycivorus (Cameron,1911) (Limnerium)
+  boops (Thomson,1887) (Anilasta)
+  brischkei (Bridgman,1882) (Limneria)
+  caedator (Gravenhorst,1829) (Campoplex)
+      henscheli (Smits van Burgst,1910) (Anilastus)
+      persimilis (Szépligeti,1916) (Anilastus)
+      parvulus (Kiss,1926) (Anilastus)
+    caedator corsicator Aubert,1960
+    caedator obscurus Aubert,1960
+  calcaneus (Strobl,1904) (Anilasta)
+  carbonarius (Ratzeburg,1844) (Campoplex)
+      melanarius (Holmgren,1860) (Campoplex)
+      pectinatus (Thomson,1887) (Anilasta)
+      deichmanni (Nielsen,1907) (Limneria)
+    carbonarius insulator Aubert,1960
+  caudator Horstmann,2008
+  chinensis (Kokujev,1915) (Anilastus)
+  christenseni (Blanchard,1946) (Ameloctonus)
+  clausus (Brischke,1880) (Limneria)
+  corpulentus (Roman,1938) (Anilasta)
+  coxator (Thomson,1887) (Anilasta)
+  croccatus (Seyrig,1935) (Ebiicha)
+  cryptocentrus (Gravenhorst,1829) (Campoplex)  [? status]
+  culminator Aubert,1974
+  degrysei (Viereck,1925) (Campoplex)
+  denieri Blanchard,1946  [? status]
+  didymator (Thunberg,1822) (Ichneumon)
+      rotundator (Thunberg,1822) (Ichneumon)
+      ruficinctus (Gravenhorst,1829) (Campoplex)
+      schmiedeknechti (Smits van Burgst,1913) (Anilastus)
+      nigratus (Kiss,1926) (Trophocampa)
+    didymator obscurus Aubert,1960  [homonym]
+  dimidiatus (Ashmead,1894) (Zachresta)
+  discedens (Schmiedeknecht,1909) (Anilastus)
+  disippi (Viereck,1925) (Campoplex)
+  dolosus (Gravenhorst,1829) (Campoplex)
+      rufimanus (Gravenhorst,1829) (Campoplex)
+      oculatus (Tschek,1871) (Limneria)
+      robustus (Smits van Burgst,1912) (Anilastus)
+  dumeticola (Holmgren,1860) (Limneria)
+  ebeninus (Gravenhorst,1829) (Campoplex)
+      vulgaris (Tschek,1871) (Limneria)
+      carbonarius (Brischke,1880) (Limneria)  [homonym]
+      melanostigma (Ulbricht,1910) (Anilastus)  [infra-subspecies]
+      brevicaudis (Szépligeti,1916) (Limnerium)
+      rapae (Meyer,1926) (Angitia)
+      pierisae (Rao,1953) (Neoarthula)
+  ebenitor Aubert,1972
+  erythrinus (Viereck,1925) (Campoplex)
+  exiguae (Viereck,1912) (Campoplex)
+      eurythemeae (Viereck,1925) (Campoplex)
+  fitchii (Bridgman,1881) (Limneria)
+  formosanus (Uchida,1932) (Anilastus)
+  forticarinatus (Cameron,1906) (Limnerium)
+  frigidus (Lundbeck,1897) (Limneria)
+  fugitivus (Say,1835) (Banchus)
+      guignardi (Provancher,1886) (Limneria)
+      oedemasiae (Ashmead,1890) (Limneria)
+      pacificus Cushman,1919
+  fuscitarsus (Viereck,1925) (Campoplex)
+  galvestonensis (Viereck,1906) (Amorphota)
+  grahami (Viereck,1925) (Campoplex)
+  himalayensis (Cameron,1906) (Limnerium)
+      erythropus (Cameron,1906) (Limnerium)  [homonym]
+      renovatus (Morley,1913) (Limnerium)
+  horticola (Gravenhorst,1829) (Campoplex)
+  inareolator Aubert,1971
+  indicus (Cameron,1899) (Limneria)
+  inquinatus (Holmgren,1860) (Limneria)
+      fulvicoxis (Constantineanu,1942) (Anilastus)  [infra-subspecies]
+  jachontovi (Meyer,1927) (Anilastus)  [? status]
+  juanianus (Roman,1920) (Holocremna)
+  kontzeii (Kiss,1924) (Omorgus)
+  leucomerus (Thomson,1887) (Anilasta)
+      tricinctus (Holmgren,1858) (Limneria)  [not available]
+  longulus (Thomson,1887) (Anilasta)
+  luctus (Davis,1898) (Canidia)
+      intermedius (Viereck,1925) (Zachrestoides)
+  lymantriae Cushman,1927
+  maculatus (Hedwig,1938) (Anilasta)
+  masoni Torgersen,1985
+  meridionalis (Smits van Burgst,1914) (Anilastus)
+  nefastus (Cresson,1874) (Campoplex)
+  neglectus (Holmgren,1860) (Limneria)
+      varicoxa (Thomson,1887) (Anilasta)
+      variicoxus (Dalla Torre,1901) (Anilastus)
+  niger (Brullé,1846) (Campoplex)
+  nigrior Aubert,1993
+  nigritarsis (Kriechbaumer,1894) (Limneria)
+  nigritus (Holmgren,1860) (Limneria)
+  nigrolineatus (Viereck,1912) (Hypothereutes)
+  nigromaculatus (Strobl,1904) (Anilasta)
+      nasutus (Hedwig,1932) (Holocremna)
+  noctuae (Ashmead,1890) (Limneria)
+      diversicolor Viereck,1912
+      triops (Walley,1929) (Angitia)
+  notatus (Gravenhorst,1829) (Campoplex)
+  obliquus (Seyrig,1935) (Nepiera)
+  obscurellus (Holmgren,1860) (Limneria)
+  occidentali (Viereck,1925) (Campoplex)
+  orbator (Gravenhorst,1829) (Campoplex)
+      rufus (Bridgman,1882) (Limneria)
+  pallidirostris (Schmiedeknecht,1909) (Anilastus)
+  pallipes (Smits van Burgst,1912) (Anilastus)
+  parorgyiae (Viereck,1910) (Limnerium)
+  placidus (Desvignes,1856) (Campoplex)
+  planatus (Viereck,1925) (Campoplex)
+  plesius (Viereck,1925) (Campoplex)
+  popofensis (Ashmead,1902) (Ameloctonus)
+      ruficruris (Viereck,1925) (Campoplex)
+  postcaedator Aubert,1964
+  posticae (Sonan,1929) (Hymenobosmina)
+  praecaedator Aubert,1963
+  prinzi (Meyer,1926) (Anilastus)
+  prolixus (Holmgren,1860) (Limneria)
+  raoi Gupta,1987
+      indicus (Rao,1953) (Mesochorella)  [homonym]
+  rapacitor Aubert,1971
+  reunionis (Benoit,1957) (Campoplex)
+  rhodocerae (Rondani,1877) (Tryphon)
+  rivalis (Cresson,1872) (Limneria)
+      pilosulus (Provancher,1886) (Limneria)
+      ephestriae (Ashmead,1896) (Limneria)
+      perrivalis (Viereck,1905) (Amorphota)
+      clarus (Viereck,1925) (Campoplex)
+      cuneae (Viereck,1925) (Campoplex)
+  romani Ozols,1959
+  rubiginosus Cushman,1924
+  rubraniger (López Cristóbal,1947) (Ameloctonus)
+  ruficrus (Thomson,1887) (Anilasta)
+      calianensis (Constantineanu,1938) (Anilastus)  [infra-subspecies]
+  rufiventris (Pérez,1895) (Limneria)
+      brunneiventris (Hedwig,1939) (Anilasta)
+  rufovariatus (Schmiedeknecht,1909) (Anilastus)
+    rufovariatus meridionellator Aubert,1965
+  sanguinator Aubert,1960
+  seniculus (Gravenhorst,1829) (Campoplex)
+      melaleucus (Schmiedeknecht,1909) (Anilastus)
+      rufigaster (Constantineanu,1938) (Anilastus)  [infra-subspecies]
+  sicarius (Gravenhorst,1829) (Campoplex)
+      dubitatus (Holmgren,1860) (Limneria)
+  simlaensis (Cameron,1905) (Limneria)
+  singularis (Schmiedeknecht,1909) (Rhythmonotus)
+  synchlorae (Ashmead,1898) (Ischnoscopus)
+      rufus (Ashmead,1896) (Limneria)  [homonym]
+      sarntheinii (Dalla Torre,1901) (Limnerium)
+  taihorinensis (Uchida,1932) (Anilastus)
+  takagii (Matsumura,1926) (Casinaria)
+  tenuicosta (Thomson,1887) (Anilasta)
+  thuringiacus (Schmiedeknecht,1909) (Anilastus)
+  tianshuiensis Sheng,2004
+  tibialis (Hedwig,1938) (Anilasta)
+  tricolor (Ratzeburg,1844) (Campoplex)
+      henaultii (Desvignes,1856) (Campoplex)
+  tricoloripes (Viereck,1911) (Anilastus)
+  validus (Pfankuch,1921) (Anilastus)
+  ventralis (Walker,1874) (Sagaritis)
+  vierecki Townes, Momoi & Townes,1965
+      japonicus (Viereck,1912) (Campoplex)  [homonym]
+  virginalis (Gravenhorst,1829) (Campoplex)
+  vividus (Holmgren,1860) (Limneria)
+      albicrus (Thomson,1887) (Anilasta)
+      nigricoxis (Constantineanu & Petcu,1960) (Anilastus)  [infra-subspecies]
+  volens (Cameron,1899) (Limneria)
+  xanthocerus (Viereck,1921) (Ameloctonus)
+
+Jomine Graf & Kumagai,1998
+  tagoauna Graf & Kumagai,1998
+  una Graf & Kumagai,1998
+
+Lathroplex Förster,1869
+  anthreni Vikberg,1999
+  clypearis Thomson,1887
+
+Lathrostizus Förster,1869
+    Lathrostiza Thomson,1887
+  alpicola Horstmann,2004
+  alpinus Horstmann,1971
+  brevicornis Horstmann,2004
+  clypeatus (Brischke,1880) (Limneria)
+      sternocerus (Thomson,1887) (Lathrostiza)
+  curvicauda (Holmgren,1860) (Limneria)
+  euurae (Ashmead,1890) (Limneria)
+  flexicauda (Holmgren,1860) (Limneria)
+  forticanda (Thomson,1887) (Lathrostiza)
+  lapponicus Horstmann,2004
+  lugens (Gravenhorst,1829) (Campoplex)
+      vestigialis (Ratzeburg,1852) (Campoplex)
+  macrostoma (Thomson,1887) (Angitia)
+      sprengeli (Habermehl,1935) (Angitia)
+  mandibularis Horstmann,2004
+  modestus (Brues,1919) (Dioctes)
+  monilicornis (Thomson,1887) (Angitia)
+  punctipes (Thomson,1887) (Angitia)
+      rufifemur (Constantineanu,1936) (Angitia)  [infra-subspecies]
+  shenyangensis Xu & Sheng,1994
+
+Lemophagus Townes,1965
+    Holocremnodes Aubert,1986
+  amurensis Kasparyan & Dbar,1985
+  crioceritor Aubert,1986
+  curtus Townes,1965
+  diversae Kusigemati,1972
+  errabundus (Gravenhorst,1829) (Campoplex)
+  foersteri (Tschek,1871) (Limneria)
+  japonicus (Sonan,1930) (Anilasta)
+  pulcher (Szépligeti,1916) (Anilastus)
+
+Leptocampoplex Horstmann,1970
+  cremastoides (Holmgren,1860) (Nemeritis)
+
+Leptoperilissus Schmiedeknecht,1912
+  areolaris (Hedwig,1957) (Holocremna)
+      ocellator (Aubert,1966) (Nepiesta)
+  baeticus (Seyrig,1928) (Nepiera)
+      hispanicus Horstmann,1987
+  denudator (Aubert,1971) (Nepiesta)
+  ibericus Horstmann,1987
+  maroccanus Horstmann,1993
+  microps Horstmann,1993
+  nitidus Horstmann,1981
+  obeliscator (Shaumar,1966) (Nepiesta)
+  oculator Aubert,1974
+  oraniensis Schmiedeknecht,1913
+      oblitor Aubert,1974
+  orator Aubert & Shaumar,1978
+  persicus Horstmann,1993
+
+Macrulus Horstmann,1978
+  areolaris Horstmann,1978
+
+Macrus Gravenhorst,1829
+  filiventris Gravenhorst,1829
+      paniscus (Gravenhorst,1829) (Campoplex)
+      angitiaeformis (Szépligeti,1916) (Nemeritis)
+  parvulus (Gravenhorst,1829) (Campoplex)
+      fusicornis (Roman,1923) (Lathroplex)
+    parvulus solenobiae (Ashmead,1890) (Limneria)
+  solyanikovi Kasparyan,1985
+
+Melalophacharops Uchida,1928
+    Dichelobosmina Uchida,1932
+  balajensis Kusigemati,1987
+  everese (Uchida,1957) (Horogenes)
+  papilionis (Ashmead,1905) (Charops)
+      arctornisae (Sonan,1930) (Charops)
+      tuberculatus (Uchida,1932) (Dichelobosmina)
+  tamanukii Uchida,1928
+
+Melanoplex Horstmann,1987
+  bucculentus (Holmgren,1860) (Limneria)
+
+Meloboris Holmgren,1859
+    Asinamora Förster,1869
+    Nepiera Förster,1869
+    Pseudocymodusa Habermehl,1922
+    Anoixis Townes,1970
+  alopha (Townes,1970) (Anoixis)
+  alternans (Gravenhorst,1829) (Campoplex)
+      elachistae (Brischke,1880) (Cymodusa)
+      ruficornis (Bridgman,1884) (Limneria)  [homonym]
+  basilaris (Provancher,1875) (Limneria)
+  benevola (Gahan,1914) (Nepiera)
+  cingulata Horstmann,2004
+  collector (Thunberg,1822) (Ichneumon)
+      concinna (Holmgren,1860) (Limneria)
+      pictipes (Kokujev,1915) (Omorgus)
+      signata (Szépligeti,1916) (Omorgus)
+      foersteri (Kiss,1924) (Idechthis)
+      albicincta (Seyrig,1927) (Angitia)
+  curticauda (Viereck,1925) (Campoplex)
+  dimicatellae Horstmann,2004
+  fuscifemora (Graf,1917) (Nepiera)
+      fuscifemora (Gahan,1917) (Nepiera)  [homonym]
+  gracilis Holmgren,1859
+      monticolana (Bridgman,1881) (Limneria)
+  helminda (Holmgren,1868) (Limneria)
+  insularis Horstmann,1980
+  islandica Hinz,1969
+  leucaniae Kusigemati,1972
+  longicauda Horstmann,1980
+  marginata (Provancher,1874) (Campoplex)
+      brevicauda (Provancher,1886) (Limneria)
+      intima (Viereck,1925) (Campoplex)
+  moldavica (Constantineanu & Mustata,1972) (Nepiera)
+  neglecta (Habermehl,1923) (Pseudocymodusa)
+  oblonga (Viereck,1925) (Campoplex)
+  orientalis Momoi, Kusigemati & Nakanishi,1968
+  proxima (Perkins,1942) (Nepiera)
+  sidnica (Holmgren,1868) (Limneria)
+  temporalis (Szépligeti,1916) (Canidia)
+  unica (Viereck,1926) (Angitia)
+  xylostellae Kusigemati,1993
+
+Menaka Gupta & Gupta,1971
+  borealis Kasparyan,1985
+  brunnea Gupta & Gupta,1971
+  nigrita Gupta & Gupta,1971
+
+Microcharops Roman,1910
+    Charopsimorpha Viereck,1912
+    Paracharops Blanchard,1942
+  albistylus (Szépligeti,1906) (Charops)
+  alvarengai Gupta,1987
+  anticarsiae Gupta,1987
+  bimaculatus (Ashmead,1895) (Charops)
+      unicinctus (Ashmead,1900) (Charops)
+      annulatus (Blanchard,1942) (Paracharops)
+  brasiliensis (Szépligeti,1906) (Charops)
+  flavicoxa Gupta,1987
+  flavipetiolatus Gupta,1987
+  fulvoalaris Gupta,1987
+  fulvohirtus (Cameron,1887) (Anomalon)
+      pilosus (Szépligeti,1906) (Charops)
+  granulosus Gupta,1987
+  hipposiderus Gupta,1987
+  latiannulatus (Cameron,1911) (Charops)
+  lissopleurum Gupta,1987
+  longiterebra Gupta,1987
+  niger Gupta,1987
+  nigricoxa Gupta,1987
+  peronatus (Cameron,1911) (Charops)
+      brasiliensis (Costa Lima,1935) (Angitia)  [homonym]
+  plaumanni Gupta,1987
+  rufigaster Gupta,1987
+  rufoantennatus Gupta,1987
+  similis (Szépligeti,1906) (Charops)
+  taiticus (Holmgren,1868) (Limneria)
+  tibialis (Cresson,1872) (Charops)
+      insolens (Cresson,1874) (Limneria)
+      apaturae (Ashmead,1896) (Charops)
+  townesi Gupta,1987
+  ussuriensis Kasparyan,1985
+
+Nemeritis Holmgren,1860
+    Pseudonemeritis Szépligeti,1916
+  admirabilis Bauer,1985
+  aequalis Horstmann,1973
+  arianensis Smits van Burgst,1913
+  brevicauda Horstmann,1975
+  breviventris Horstmann,1975
+  canaliculata Horstmann,1975
+  caudata (Szépligeti,1916) (Limnerium)
+  caudatula Thomson,1887
+      rhaphidiae Kriechbaumer,1892
+      raphidiae Dalla Torre,1901
+      monticola Habermehl,1922
+  cingulata Horstmann,1980
+  colossea Horstmann,1993
+  detersa Dbar,1984
+  divida Dbar,1985
+  elegans (Szépligeti,1901) (Cymodusa)
+      bafai (Gregor,1940) (Idechthis)
+  fallax (Gravenhorst,1829) (Campoplex)
+      crassiceps Habermehl,1922
+  flexicauda (Seyrig,1928) (Phaedroctonus)
+  graeca Horstmann,1975
+  lativentris Thomson,1887
+  lissonotoides Schmiedeknecht,1909
+  macrocentra (Gravenhorst,1829) (Campoplex)
+      sordida (Gravenhorst,1829) (Campoplex)
+      varipes (Gravenhorst,1829) (Campoplex)
+      antennalis (Szépligeti,1916) (Angitia)
+      caudata (Szépligeti,1916) (Omorgus)  [homonym]
+      transsylvanica (Szépligeti,1916) (Canidia)
+      caudata (Gregor,1940) (Idechthis)  [homonym]
+  macrura (Viereck,1925) (Campoplex)
+  major (Szépligeti,1916) (Pseudonemeritis)
+  minor (Szépligeti,1916) (Pseudonemeritis)
+  nactor (Aubert,1986) (Pyracmon)
+  obscuripes Horstmann,1975
+  obstructor (Aubert,1979) (Leptoperilissus)
+  pruni Horstmann,2008
+  pygmaea Horstmann,1993
+  quercicola Horstmann,1980
+  scaposa Horstmann,1975
+  sibinator Dbar,1985
+  siciliensis Horstmann,1994
+  silvicola Horstmann,1973
+  similis Horstmann,1975
+  specularis Horstmann,1975
+    specularis anatolica Horstmann,1980
+    specularis indica Horstmann,1993
+    specularis ruficoxalis Horstmann,2004
+  stenura Thomson,1887
+  tuitor Aubert,1986
+  tunetana Horstmann,1980
+
+Neolophron Gauld,1984
+  canberrai Gauld,1984
+
+Nepiesta Förster,1869
+    Eripternus Förster,1869
+  atrator (Aubert,1977) (Eripternus)
+  hungarica Szépligeti,1916
+      longula (Kiss,1924) (Zaporus)
+  jugicola Strobl,1904
+  mandibularis (Holmgren,1860) (Limneria)
+      umbrata (Brischke,1880) (Canidia)
+      nigra Szépligeti,1901
+  rasnitsyni Kasparyan,2011
+  robusta Schmiedeknecht,1909
+  rufocincta Strobl,1904
+      rufocincta Hedwig,1939  [infra-subspecies] [homonym]
+      longiventris Hedwig,1962
+  subclavata Thomson,1887
+  tarsalis (Szépligeti,1911) (Eripternus)
+      setosa (Szépligeti,1911) (Eripternus)
+      rossica (Meyer,1926) (Eripternus)
+  tibialis Horstmann,1977
+  tricingulata Horstmann,1973
+
+Olesicampe Förster,1869
+    Limneria Holmgren,1859  [homonym]
+    Holocremnus Förster,1869
+    Omoborus Förster,1869
+    Holocremna Thomson,1887
+    Olesicampa Thomson,1887
+    Limnerium Ashmead,1900
+    Zaplatystoma Viereck,1925
+  abnormis (Brischke,1880) (Limneria)  [? status]
+  affinis (Parfitt,1882) (Limneria)  [? status]
+  alaskensis (Ashmead,1902) (Olesicampa)
+  albispina (Cameron,1886) (Limneria)  [? status]
+  alboplica (Thomson,1887) (Olesicampa)
+      simplex (Thomson,1887) (Olesicampa)
+  alpestris (Cameron,1886) (Limneria)  [? status]
+  alpina (Strobl,1904) (Meloboris)
+  annulata (Provancher,1879) (Pyracmon)
+  annulitarsis (Thomson,1887) (Holocremna)
+  argentata (Gravenhorst,1829) (Campoplex)
+  atypica (Viereck,1925) (Pyracmonoides)
+  auctor (Gravenhorst,1829) (Campoplex)
+      limbata (Gravenhorst,1829) (Campoplex)
+      auctrix (Schulz,1906) (Olesicampa)
+  banffensis (Viereck,1925) (Campoplex)
+      pauxilla (Viereck,1925) (Campoplex)
+  barbata (Provancher,1886) (Mesoleptus)
+      metacomet (Viereck,1917) (Campoplex)
+  basalis (Thomson,1887) (Olesicampa)
+  beginii (Ashmead,1896) (Prionopoda)
+  bimaculata (Gravenhorst,1829) (Campoplex)
+  binotata (Thomson,1887) (Olesicampa)
+  brachyura (Ashmead,1890) (Limneria)
+  breviseta (Brischke,1880) (Limneria)  [? status]
+  buccata (Thomson,1887) (Holocremna)
+  californica (Cresson,1879) (Limneria)
+  canaliculata (Gravenhorst,1829) (Campoplex)
+  cavigena (Thomson,1887) (Olesicampa)
+  clandestina (Holmgren,1860) (Limneria)
+  clypearis (Brischke,1880) (Limneria)  [? status]
+  cognata (Brischke,1880) (Limneria)  [? status]
+  confinis (Holmgren,1858) (Limneria)
+      bergmanni (Thomson,1887) (Holocremna)
+  conformis (Ratzeburg,1848) (Campoplex)  [? status]
+  conglomerata Hedwig,1956
+  consobrina (Holmgren,1860) (Limneria)
+  consueta (Brues,1910) (Limnerium)  [fossil]
+  crassitarsis (Thomson,1887) (Olesicampa)
+  curtigena (Thomson,1887) (Holocremna)
+      nigrescens (Constantineanu,1940) (Holocremnus)  [infra-subspecies]
+  cushmani (Viereck,1926) (Campoplex)
+      diversa (Viereck,1925) (Campoplex)  [homonym]
+  decora (Viereck,1925) (Zaplatystoma)
+  delicata (Viereck,1925) (Campoplex)
+  dentata (Provancher,1874) (Macrus)
+  deposita (Brues,1910) (Limnerium)  [fossil]
+  depressa (Brischke,1880) (Limneria)  [? status]
+  egregia (Viereck,1925) (Zaplatystoma)
+  elongata (Brischke,1880) (Limneria)  [? status]
+  errans (Holmgren,1860) (Limneria)
+  erythropyga (Holmgren,1860) (Limneria)
+  extrema (Holmgren,1872) (Limneria)
+  femorella (Thomson,1887) (Olesicampa)
+  flaveolata (de Stefani,1894) (Limneria)  [? status]
+  flaviclypeus (Viereck,1921) (Holocremnus)
+      sericea (Provancher,1875) (Limneria)  [homonym]
+  flavicornis (Thomson,1887) (Olesicampa)
+  flavifacies Kasparyan,1976
+  flaviricta (Cresson,1864) (Mesoleptus)
+      cinerea (Viereck,1925) (Zaplatystoma)
+  forticostata (Schmiedeknecht,1909) (Anilastus)
+  fossata (Viereck,1925) (Pyracmon)
+  fulcrans (Thomson,1887) (Olesicampa)
+  fulviventris (Gmelin,1790) (Ichneumon)
+    fulviventris audax (Holmgren,1860) (Limneria)
+  gallicator (Aubert,1964) (Holocremnus)
+  genalis Horstmann & Yu,1999
+      ruficornis (Pfankuch,1921) (Holocremnus)  [homonym]
+  geniculata (Uchida,1932) (Holocremnus)
+  geniculatae Quednau & Lim,1983
+  geniculella (Thomson,1887) (Olesicampa)
+  genuicincta (Hedwig,1932) (Holocremna)
+  gibba (Brischke,1880) (Limneria)  [? status]
+  gracilipes (Thomson,1887) (Olesicampa)
+  heterogaster (Thomson,1887) (Holocremna)
+  illepida (Cresson,1872) (Limneria)  [? status]
+  incompleta (Brischke,1880) (Limneria)  [? status]
+    incompleta pumila (Brischke,1880) (Limneria)  [? status]
+    incompleta transiens (Brischke,1880) (Limneria)  [homonym] [? status]
+  insidiator (Gravenhorst,1829) (Campoplex)
+  johnsoni (Viereck,1925) (Zaplatystoma)
+  kincaidi (Davis,1898) (Omoborus)
+  lata (Viereck,1925) (Zaplatystoma)
+      simplex (Viereck,1925) (Zaplatystoma)  [homonym]
+  laticeps (Brischke,1880) (Limneria)  [? status]
+  longicornis (Brischke,1880) (Limneria)  [? status]
+  longipes (Müller,1776) (Ichneumon)
+      canescens (Gmelin,1790) (Ichneumon)
+  lophyri (Riley,1877) (Limneria)
+  lucida Szépligeti,1916
+  macellator (Thunberg,1822) (Ichneumon)
+      retecta (Hartig,1838) (Campoplex)
+      cothurnata (Holmgren,1860) (Limneria)
+      frutetorum (Thomson,1887) (Holocremna)
+  melanogaster (Thomson,1887) (Holocremna)
+      benefactor Hinz,1969
+  mimetica (Viereck,1925) (Zaplatystoma)
+  montezuma (Cameron,1886) (Limneria)  [? status]
+  monticola (Hedwig,1938) (Holocremna)
+  nematicida (Viereck,1925) (Campoplex)
+  nematorum (Tschek,1871) (Limneria)
+  nigricoxa (Thomson,1887) (Olesicampa)
+  nigridorsis (Viereck,1925) (Campoplex)
+  nigrifemur (Szépligeti,1901) (Anilasta)
+  nigroplica (Thomson,1887) (Olesicampa)
+  obscura (Roman,1923) (Holocremna)
+  obscuripes (Viereck,1903) (Limnerium)
+  ocellata (Viereck,1925) (Zaplatystoma)
+  pagana (Holmgren,1860) (Limneria)
+  pallidipes (Roman,1926) (Holocremna)
+  paludicola (Holmgren,1860) (Limneria)
+      sagittaria (Müller,1776) (Ichneumon)  [? status]
+    paludicola semirufa (Habermehl,1922) (Meloboris)
+  patellana (Thomson,1887) (Olesicampa)
+  patula (Viereck,1925) (Pyracmon)
+  peraffinis (Ashmead,1890) (Limneria)
+  peregrina (Brischke,1880) (Limneria)  [? status]
+  petiolata (Viereck,1925) (Zaplatystoma)
+  pikonemae Walley,1942
+  plena (Brues,1910) (Limnerium)  [fossil]
+  praecox (Holmgren,1860) (Limneria)
+  praeoccupator (Aubert,1974) (Holocremnus)
+      alpina (Roman,1909) (Holocremna)  [homonym]
+  proterva (Brischke,1880) (Limneria)
+      luteipes (Thomson,1887) (Olesicampa)
+      subcallosa (Thomson,1887) (Olesicampa)
+  prussica (Brischke,1880) (Limneria)
+  pteronideae (Rohwer,1915) (Homalomma)
+  pubescens (Ratzeburg,1844) (Campoplex)
+      hyalinata (Holmgren,1860) (Limneria)
+  punctitarsis (Thomson,1887) (Olesicampa)
+  radiella (Thomson,1885) (Olesicampa)
+      nigricornis (Strobl,1904) (Olesicampa)
+    radiella meridionator Aubert,1977
+  ratzeburgi (Tschek,1871) (Limneria)
+  retusa (Thomson,1887) (Olesicampa)
+  ruficornis (Provancher,1875) (Limneria)
+  rugulosa (Brischke,1880) (Limneria)  [? status]
+  sericea (Holmgren,1856) (Campoplex)
+  signata (Brischke,1880) (Limneria)
+  sinuata (Thomson,1887) (Holocremna)
+  sordidella (Holmgren,1860) (Limneria)
+  spireae (Thomson,1887) (Holocremna)
+  sternella (Thomson,1887) (Olesicampa)
+  stigmatica (Brischke,1880) (Limneria)  [? status]
+  tarsator (Thomson,1887) (Holocremna)
+  tecta (Brues,1910) (Limnerium)  [fossil]
+  terebrator Hinz,1975
+  teutonum (Dalla Torre,1901) (Limnerium)  [? status]
+      valida (Brischke,1880) (Limneria)  [homonym]
+  thapsicola Seyrig,1927
+  thoracica (Brischke,1880) (Limneria)  [? status]
+  tianschanica (Kokujev,1915) (Anilastus)
+  transiens (Ratzeburg,1848) (Campoplex)
+      incrassator (Holmgren,1856) (Campoplex)
+  typica (Viereck,1925) (Zaplatystoma)
+  umbrata (Brischke,1880) (Limneria)  [? status]
+  vetula (Holmgren,1860) (Limneria)
+  vetusta (Brues,1910) (Limnerium)  [fossil]
+  vexata (Holmgren,1860) (Limneria)
+  virginiensis (Viereck,1921) (Holocremnus)
+  vitripennis (Holmgren,1860) (Limneria)
+
+Pegaoplex Dbar,1984
+  notabilis Dbar,1984
+
+Philositus Townes,1970
+  enchophorus Townes,1970
+
+Phobocampe Förster,1869
+    Hypothereutes Förster,1869
+    Phobocampa Thomson,1887
+  aestiva Sedivy,2004
+  alticollis (Thomson,1887) (Phobocampa)
+  bicingulata (Gravenhorst,1829) (Campoplex)
+    bicingulata nipponensis Momoi,1968
+    bicingulata vernalis (Viereck,1917) (Campoplex)
+        speciosa (Viereck,1925) (Campoplex)  [homonym]
+        stena (Viereck,1925) (Campoplex)
+  brumatae Horstmann,2009
+  clisiocampae (Weed,1903) (Ameloctonus)
+      certa (Viereck,1925) (Campoplex)
+      congeneris (Viereck,1925) (Campoplex)
+  confusa (Thomson,1887) (Phobocampa)
+  coniferella (Roman,1914) (Phobocampa)
+      facialis (Szépligeti,1916) (Holocremnus)
+  crassiuscula (Gravenhorst,1829) (Campoplex)
+      ruficoxis Constantineanu,1942  [infra-subspecies]
+  croceipes (Marshall,1876) (Limneria)
+      albitarsis Szépligeti,1916
+  elyi (Viereck,1912) (Hypothereutes)
+  flavicincta (Thomson,1887) (Phobocampa)
+  flavipes (Provancher,1874) (Limneria)
+      accepta (Viereck,1925) (Campoplex)
+  geometrae (Ashmead,1898) (Hypothereutes)
+      angusta (Viereck,1925) (Campoplex)
+      concisa (Viereck,1925) (Campoplex)
+  horstmanni Sedivy,2004
+  kochai Kusigemati,1988
+  largo (Viereck,1925) (Campoplex)
+  luctuosa Schmiedeknecht,1909
+  lymantriae Gupta,1983
+  meridionator Aubert,1964
+  mexicana (Cameron,1904) (Limnerium)
+  nigra Sedivy,2004
+  pallida (Cushman,1922) (Callidora)
+  pallipes (Provancher,1875) (Limneria)
+      pallidipes (Dalla Torre,1901) (Limnerium)
+      arcana (Viereck,1925) (Campoplex)
+  phalerodontae Kusigemati,1993
+  posticae (Sonan,1929) (Holocremnus)
+  pulchella (Thomson,1887) (Phobocampa)
+  pullata Ulbricht,1910
+  punctata Sedivy,2004
+  quercus Horstmann,2008
+  takeuchii Kusigemati,1988
+  tempestiva (Holmgren,1860) (Limneria)
+  unicincta (Gravenhorst,1829) (Campoplex)
+      disparis (Viereck,1911) (Hyposoter)
+  variabilis Sedivy,2004
+  yasumatsui Uchida,1954
+
+Picacharops Gauld,1984
+  brevithorax Gauld,1984
+
+Porizon Fallén,1813
+    Phaedroctonus Förster,1869
+  albistriae (Horstmann,1987) (Phaedroctonus)
+  argyresthiae (Rohwer,1917) (Phaedroctonus)
+  arthroleucus Costa,1886  [? status]
+  cleui (Cleu,1933) (Dioctes)
+      cleui (Seyrig,1957) (Dioctes)  [homonym]
+  cupressi (Ashmead,1890) (Limneria)
+      minutus (Ashmead,1902) (Phaedroctonus)
+      epinotiae (Cushman,1935) (Phaedroctonus)  [homonym]
+      nanana (Townes,1945) (Campoplex)
+  exsectus Brues,1910  [fossil]
+  fleutiauxi Vachal,1908
+  humuli (Horstmann,1987) (Phaedroctonus)
+  laevigator Schiødte,1839  [? status]
+  laspeyresiae (Rohwer,1917) (Meloboris)
+  milleri (Rohwer,1917) (Angitia)
+  moderator (Linnaeus,1758) (Ichneumon)
+      strobinellae (Christ,1791) (Cynipsichneumon)
+      flaviventris (Ratzeburg,1844) (Campoplex)
+      punctulatus (Ratzeburg,1848) (Cremastus)
+      ensifer (Brischke,1880) (Limneria)
+      temporalis (Cushman,1935) (Phaedroctonus)
+  transfuga (Gravenhorst,1829) (Campoplex)
+      syringellae (Hedwig,1944) (Phaedroctonus)
+
+Prochas Walkley,1959
+  brasiliensis Onody & Penteado-Dias,2015
+  shimborii Onody & Penteado-Dias,2015
+  theclae Walkley,1959
+
+Pyracmon Holmgren,1859
+  ctenicerae Barron & Walley,1983
+  fumipennis (Zetterstedt,1838) (Porizon)
+  hyalinus (Provancher,1874) (Limneria)
+  nigrifemur Barron & Walley,1983
+  sepiellus (Holmgren,1860) (Limneria)
+  truncicola Thomson,1887
+      lateralis Thomson,1887
+
+Rhachioplex Bischoff,1932
+  aulacodis Bischoff,1932
+  javanicus Ferrière,1932
+
+Rhimphoctona (Rhimphoctona) Förster,1869
+  grandis (Fonscolombe,1852) (Phytodietus)
+      fulvipes (Holmgren,1860) (Pyracmon)
+      rufipes Tschek,1871
+
+Rhimphoctona (Xylophylax) Kriechbaumer,1878
+    Helcostizidea Rohwer,1913
+    Parapyracmon Clément,1924
+    Pyracmonoides Viereck,1925
+    Euraspidion Sanborne,1986
+  alaskensis (Ashmead,1902) (Cubocephalus)
+      lipoparium (Viereck,1925) (Pyracmonoides)
+  albicoxa (Sanborne,1986) (Xylophylax)
+  aldrichi (Davis,1898) (Pyracmon)
+      atrocoxalis (Ashmead,1902) (Cubocephalus)
+      xanthognatha (Rohwer,1913) (Helcostizidea)
+  bimaculata (Sanborne,1986) (Xylophylax)
+  breelandi (Sanborne,1986) (Xylophylax)
+  brevicauda (Sanborne,1986) (Xylophylax)
+  carinata Sheng & Sun,2013
+  genalis (Sanborne,1986) (Xylophylax)
+  idahoensis (Davis,1898) (Pyracmon)  [? status]
+  immaculata Luo & Sheng,2010
+  longicauda Horstmann,1980
+  lucida (Clément,1924) (Pyracmon)
+  macdunnoughi (Viereck,1925) (Pyracmon)
+      alternata (Viereck,1925) (Campoplex)
+  macrocephala (Provancher,1874) (Limneria)
+      nigricornis (Ashmead,1902) (Cubocephalus)
+      succinea (Viereck,1925) (Pyracmonoides)
+      trochanterica (Viereck,1925) (Pyracmonoides)
+  maculifemoralis Luo & Sheng,2010
+  maiator Aubert,1986
+  megacephalus (Gravenhorst,1829) (Campoplex)
+      corvina (Gravenhorst,1829) (Phytodietus)
+      austriaca (Tschek,1871) (Pyracmon)
+      megalocephalus (Schulz,1906) (Campoplex)
+      rufipes (Lange,1911) (Pyracmon)  [homonym]
+      hungarica (Kiss,1926) (Pyracmon)
+  melanura (Holmgren,1860) (Pyracmon)
+      signata (Habermehl,1922) (Pyracmon)
+      rufotrochanterata (Constantineanu,1941) (Pyracmon)  [infra-subspecies]
+  montana (Sanborne,1986) (Xylophylax)
+  nigrifemur (Sanborne,1986) (Xylophylax)
+  obscuripes (Holmgren,1860) (Pyracmon)
+      alpina (Strobl,1904) (Pyracmon)
+  pectoralis (Kriechbaumer,1890) (Pyracmon)
+  ruficincta (Sanborne,1986) (Xylophylax)
+  rufocoxalis (Clément,1924) (Pyracmon)
+  separata (Viereck,1925) (Pyracmonoides)
+  teredo (Hartig,1847) (Mesoleptus)
+      xoridoideus (Strobl,1904) (Pyracmon)
+      monachiensis (Clément,1924) (Pyracmon)
+  vancouverensis (Harrington,1894) (Pyracmon)
+    vancouverensis maculosa (Sanborne,1986) (Xylophylax)
+    vancouverensis tibialis (Sanborne,1986) (Xylophylax)
+  xoridiformis (Holmgren,1860) (Pyracmon)
+      nigerrima (Kiss,1924) (Eclytus)
+
+Scenocharops Uchida,1932
+  exareoletus He,1980
+  flavipetiolus (Sonan,1929) (Charops)
+      longipetiolaris Uchida,1932
+    flavipetiolus philippinensis Gupta & Maheshwary,1971
+  koreanus Uchida & Momoi,1960
+  montanus Gupta & Maheshwary,1971
+  namkumensis Gupta & Maheshwary,1971
+  parasae He,1980
+  punctatus Gupta & Maheshwary,1971
+  sinui Sudheer & Narendran,2005
+  townesi Gupta & Maheshwary,1971
+
+Scirtetes Hartig,1838
+    Spudastica Förster,1869
+  canadensis (Walley,1944) (Spudastica)
+  robustus (Woldstedt,1877) (Limneria)
+      kriechbaumeri (Bridgman,1882) (Limneria)
+      petiolaris (Thomson,1887) (Spudastica)
+
+Sesioplex Viereck,1912
+  brunipalpus Sanborne,1983
+  californicus Sanborne,1981
+  cribus Sanborne,1983
+  depressus (Viereck,1912) (Campoplex)
+      relativus Viereck,1925
+  punctulatus Horstmann,1978
+
+Sinophorus Förster,1869
+    Eulimneria Schmiedeknecht,1907
+    Campoletidea Viereck,1912
+  albidus (Gmelin,1790) (Ichneumon)
+      hungaricus (Szépligeti,1916) (Omorgus)
+  albipalpus Sanborne,1984
+  albotibialis Sanborne,1986
+  alienatus (Gravenhorst,1829) (Campoplex)  [? status]
+  alpinus Sanborne,1984
+  amphipoeae Kusigemati,1993
+  amplificatus Sanborne,1986
+  anisodontis Sanborne,1984
+  apiculatus Sanborne,1984
+  apocynae Sanborne,1984
+  armillatus Sanborne,1984
+  bazariae Sheng,2015
+  betulellae Sanborne,1984
+  bilimbus Sanborne,1984
+  borealis Sanborne,1984
+  brevistylis Sanborne,1984
+  bridgmanii (Dalla Torre,1901) (Limnerium)
+      distinctus (Bridgman,1887) (Limneria)  [homonym]
+      renominatus (Morley,1915) (Limnerium)
+  brochus Sanborne,1984
+    brochus brevipilis Sanborne,1984
+  brunnifemur Sanborne,1984
+  canadensis (Viereck,1925) (Campoplex)
+  caradrinae (Viereck,1912) (Campoplex)
+  centunculus Sanborne,1986
+  columbiensis Sanborne,1984
+  confusus Horstmann,1992
+  constrictus Sanborne,1984
+  costalis (Thomson,1887) (Limneria)
+  cotidianus Sanborne,1984
+  crassifemur (Thomson,1887) (Limneria)
+  curvatus Sanborne,1984
+  desertus Kasparyan,1976
+  dilatus Sanborne,1984
+  erectus Sanborne,1984
+  eruficinctus (Walkley,1958) (Campoplex)
+      ruficinctus (Viereck,1925) (Pyracmon)  [homonym]
+  exartemae (Uchida,1928) (Limnerium)
+  falcatus Sanborne,1984
+  furus (Cresson,1872) (Limneria)
+      melanocoxa (Ashmead,1890) (Limneria)
+  fuscicarpus (Thomson,1887) (Limneria)
+      nigrotibialis (Kiss,1926) (Eulimneria)
+  geniculatus (Gravenhorst,1829) (Campoplex)
+      nigritellus (Thomson,1887) (Limneria)
+      argentator (Aubert,1960) (Campoplex)
+  graeciensis Sanborne,1984
+  halli Sanborne,1984
+  heliothidis Sanborne,1984
+  hydriae Sanborne,1984
+  idahoensis Sanborne,1984
+  impunctatus Sheng & Sun,2014
+  inclivus Sanborne,1984
+  indistinctus Sanborne,1984
+  infimus Sanborne,1984
+  inflatus Sanborne,1984
+  japonicus Sanborne,1984
+  juniperinus (Holmgren,1856) (Campoplex)
+      ornatus (Gregor,1941) (Omorgus)
+    juniperinus alpinator Aubert,1974
+  kasparyani Sanborne,1984
+  katoensis Sanborne,1986
+  lanceolatus Sanborne,1984
+  latifossus Sanborne,1984
+  leptofemur Sanborne,1984
+  longifacies Sanborne,1984
+  masoni Sanborne,1984
+  megalodontis Sanborne,1984
+  minutus Sanborne,1984
+  moroccoensis Sanborne,1984
+  neofurus Sanborne,1984
+  neoprocerus Sanborne,1984
+  nigricoxa Sanborne,1984
+  nigridens Sanborne,1984
+  nigrus Sheng,2015
+  nitidus (Brischke,1880) (Limneria)
+      tegularis (Thomson,1887) (Limneria)
+      quettaensis (Cameron,1906) (Limnerium)
+      albicinctus (Viereck,1925) (Pyracmon)
+  obtusus Sanborne,1984
+  orientis Sanborne,1984
+    orientis euronotis Sanborne,1984
+    orientis occidentalis Sanborne,1984
+  pallidus Sanborne,1984
+  pectinatus Sanborne,1984
+  peteri Sanborne,1984
+  petiolatus Sanborne,1984
+  planus Sanborne,1984
+  platycephalus Sanborne,1984
+  pleuralis (Thomson,1887) (Limneria)
+  popofensis (Ashmead,1902) (Zachresta)
+  poropleuron Sanborne,1984
+  porosus Sanborne,1984
+  prismatis Sanborne,1984
+  procerus Sanborne,1984
+  psycheae Sonan,1939
+  punctatus Sanborne,1984
+  punctifrons Sanborne,1984
+  relativus (Viereck,1905) (Amorphota)
+  rhyacioniae Sanborne,1984
+  robustus Sanborne,1984
+  rotundus Sanborne,1984
+  ruficoxa Sanborne,1984
+  rufitergum Sanborne,1984
+  rufoniger Constantineanu & Voicu,1977
+  rugosus Sanborne,1984
+  sabulus Sanborne,1984
+  sapporoensis Sanborne,1984
+  sarissophorus Sanborne,1984
+  splendidus Sanborne,1984
+  sticticalae Sanborne,1984
+  striatus Sanborne,1984
+  sulcatellus (Viereck,1925) (Campoplex)
+  tahoensis Sanborne,1984
+  teratis (Weed,1887) (Limneria)
+      montanus (Cresson,1865) (Mesoleptus)  [homonym]
+      augustus (Viereck,1906) (Amorphota)
+  tibialis Sanborne,1984
+  townesorum Sanborne,1984
+  triangularis Sanborne,1984
+  tricoloripes (Schmiedeknecht,1909) (Omorgus)
+      grandis (Gregor,1940) (Omorgus)  [infra-subspecies]
+  tumidus Sanborne,1984
+  turionum (Ratzeburg,1844) (Campoplex)
+      spectabilis (Rudow,1883) (Limneria)
+      planiscapus (Thomson,1887) (Limneria)
+      rufifemur (Thomson,1887) (Limneria)
+      alkae (Ellinger & Sachtleben,1928) (Limnerium)
+  validus (Cresson,1864) (Mesoleptus)
+      excavatus (Provancher,1875) (Limneria)
+      canarsiae (Ashmead,1898) (Limneria)
+      juxtus (Viereck,1925) (Campoplex)
+      militaris (Viereck,1925) (Campoplex)
+  variabilis Sanborne,1984
+  varianae Sanborne,1984
+  ventosus Sanborne,1984
+  vericulus Sanborne,1984
+  villosus Sanborne,1984
+  woodorum Sanborne,1984
+  wushensis Sanborne,1990
+  xanthocoxa Sanborne,1984
+  xanthostomus (Gravenhorst,1829) (Campoplex)
+      pineticola (Thomson,1887) (Limneria)
+      deserticola (Tosquinet,1896) (Campoplex)
+  zeirapherae Sheng,2015
+
+Sliochia Gauld,1976
+  bala Gauld,1976
+
+Synetaeris Förster,1869
+  brevicauda (Horstmann,1987) (Pyracmon)
+  heteropus Thomson,1887
+
+Tranosema Förster,1869
+  atramentarium (Schmiedeknecht,1909) (Omorgus)
+  carbonellum (Thomson,1887) (Synetaeris)
+      aterrimum (Strobl,1904) (Pyracmon)
+      rossicum (Szépligeti,1916) (Canidia)
+  exoletum (Thomson,1887) (Omorga)
+      geniculatum (Ulbricht,1910) (Omorgus)  [infra-subspecies]
+  hyperboreum (Thomson,1887) (Limneria)
+  intermedium (Szépligeti,1916) (Gonotypus)
+      majus (Szépligeti,1916) (Gonotypus)
+      minus (Szépligeti,1916) (Gonotypus)
+  latiusculum Thomson,1887
+      nishiguchii (Momoi,1973) (Dolophron)
+  mendicae Horstmann,1987
+  nigricans Momoi,1968
+  nigridens (Thomson,1887) (Omorga)
+      striolatum (Thomson,1887) (Omorga)
+      alpinator Aubert,1966
+  rostrale (Brischke,1880) (Limneria)
+      arenicola Thomson,1887
+      thuringiacum (Schmiedeknecht,1907) (Sinophorus)
+      cacoeciae (Viereck,1924) (Campoplex)
+    rostrale albula Momoi,1968
+    rostrale scaponigrum (Ozols,1959) (Sinophorus)
+  tenuifemur (Walley,1963) (Synetaeris)
+  variabile Horstmann,2008
+
+Tranosemella Horstmann,1978
+  citrofrontalis (Hedwig,1939) (Anilasta)
+  completa (Horstmann,1973) (Diadegma)
+  coxalis (Brischke,1880) (Limneria)
+      annulipes (Ashmead,1902) (Hypothereutes)  [homonym]
+      taeniopus (Viereck,1925) (Campoplex)
+  praerogator (Linnaeus,1758) (Ichneumon)
+      mandibulator (Thunberg,1822) (Ichneumon)
+      interrupta (Holmgren,1858) (Limneria)
+      lacticrus (Thomson,1887) (Angitia)
+      pterophorae (Ashmead,1890) (Limneria)
+      erythrostoma (Cameron,1914) (Delomerista)  [nomen nudum]
+      basizona (Viereck,1924) (Campoplex)
+
+Urvashia Gupta & Gupta,1971
+  dentipara Gupta & Gupta,1971
+
+Venturia Schrottky,1902
+    Idechthis Förster,1869  [homonym]
+    Devorgilla Cameron,1907
+    Balcarcia Brèthes,1922
+    Notamorphota Blanchard,1946
+    Exidechthis Walkley,1958
+    Slenda Gauld,1984
+  ahlensis Maheshwary,1977
+  altia (Morley,1913) (Campoplex)
+  amplareolata Wahl,1987
+  anareolata Wahl,1987
+  anatolica Horstmann,1987
+  anchisteus Wahl,1987
+  arenicola Horstmann,1973
+  argentina Schrottky,1902
+  aritai Momoi,1970
+  assamensis Maheshwary,1977
+  atricolor (Györfi,1946) (Idechthis)
+      punctulator (Aubert,1964) (Devorgilla)
+  australis Wahl,1987
+  bergi (Brèthes,1922) (Balcarcia)
+      brethesi (Blanchard,1941) (Balcarcia)
+  bicarinata Wahl,1984
+  bolibasalis (Morley,1926) (Rhimphoctona)
+  brachypropodealis Wahl,1987
+  canescens (Gravenhorst,1829) (Campoplex)
+      ductilis (Say,1835) (Cryptus)
+      frumentaria (Rondani,1874) (Campoplex)  [nomen nudum]
+      frumentaria (Rondani,1877) (Campoplex)
+      gracilens (Tosquinet,1896) (Nemeritis)
+      insularis (Ashmead,1901) (Lathrostizus)
+      oahuensis (Ashmead,1901) (Idechthis)
+      garrula (Cameron,1905) (Limnerium)
+      orientalis (Schmiedeknecht,1909) (Omorgus)
+      ephestia (Cameron,1912) (Amorphota)
+      ephestiae (Cameron,1912) (Amorphota)
+      australica (Girault,1925) (Mesochorus)
+      christianae (Cheesman,1928) (Limnerium)
+      pyraustae (Uchida,1930) (Angitia)
+      compressa (Hedwig,1962) (Angitia)
+  capulata Wahl,1987
+  catarinensis Wahl,1984
+  catoptron Wahl,1984
+  chnaura Wahl,1987
+  citriscapus Wahl,1984
+  compacta Wahl,1987
+  compressa Wahl,1984  [homonym]
+  crassicaput (Morley,1926) (Campoplex)
+  daschi Wahl,1987
+  depressa Wahl,1984
+  desertorum Horstmann,2008
+  dilatata (Cameron,1907) (Devorgilla)
+  dioryctriae Kusigemati,1988
+  dreisbachi Wahl,1987
+  durangensis Wahl,1987
+  eremna Wahl,1987
+  erythrogaster Wahl,1987
+  erythropus (Ashmead,1890) (Limneria)
+  exareolata Momoi,1970
+  femorata (Szépligeti,1910) (Nemeritis)  [? status]
+  finlaysonae Wahl,1987
+  floridensis Wahl,1987
+  fuscifemorata Wahl,1987
+  gaesata Wahl,1987
+  gelechiae (Ashmead,1890) (Limneria)
+  genalis Wahl,1984
+  girishi Sudheer & Narendran,2006
+  hadra Wahl,1987
+  hakonensis (Ashmead,1906) (Campoplex)
+  hexados Maheshwary,1977
+  hibiscellae Wahl,1987
+  himachala Maheshwary,1977
+  inclyta (Morley,1923) (Cymodusa)
+  inquinata (Morley,1913) (Campoplex)
+      binghami (Morley,1913) (Campoplex)
+      pluto (Morley,1913) (Rhimphoctona)
+  intrudens (Smith,1878) (Scolobates)
+  jordanae Fitton,1994
+  keralensis Sudheer & Narendran,2006
+  lankana Maheshwary,1977
+  latrunculus Wahl,1987
+  leptogaster (Cameron,1904) (Limnerium)
+      centralis (Cameron,1904) (Limnerium)
+  licina Wahl,1987
+  linearis Momoi,1970
+  longicauda Wahl,1984
+  longicuspis Wahl,1987
+  longipropodeum (Uchida,1942) (Nemeritis)
+  longiterebrae (Rao,1953) (Sinophorus)
+  macilenta (Cresson,1874) (Campoplex)
+      nitida Wahl,1984
+  magrettii (Kriechbaumer,1884) (Casinaria)
+  malaisei Maheshwary,1977
+  marjoriella Wahl,1987
+  masoni Wahl,1987
+  mayi Wahl,1987
+  maynei (Cameron,1912) (Campoplex)
+      ejecta (Seyrig,1935) (Nemeritis)
+  meridionalis (Ashmead,1894) (Campoplex)
+  micheneri Wahl,1987
+  micraulax Wahl,1987
+  minuta Maheshwary,1977
+  mongolica (Kokujev,1915) (Omorgus)
+  montana Maheshwary,1977
+  mulleola Wahl,1987
+  musae Wahl,1984
+  neoinclyta Sudheer & Narendran,2006
+  nickelseni Wahl,1987
+  nigra (Townes,1958) (Idechthis)
+  nigricoxalis (Cushman,1915) (Idechthis)
+  nigriscapus (Viereck,1921) (Idechthis)
+      mimica (Viereck,1926) (Idechthis)
+  nigritegula Maheshwary,1977
+  oblongata Maheshwary,1977
+  ochreiventris (Enderlein,1914) (Zachresta)
+  ocypeta (Gauld,1984) (Slenda)
+  oditesi (Sonan,1939) (Hymenobosmina)
+      gelachiae (Sonan,1939) (Dioctes)
+  ovivenans Zwart,1973
+  pallipennis Horstmann,2008
+  palmaris (Wilkinson,1928) (Nemeritis)
+  pastranai (Blanchard,1946) (Idechthis)
+  patula (Viereck,1912) (Idechthis)
+  pedalis (Cresson,1865) (Campoplex)  [? status]
+  peringueyi (Cameron,1906) (Limnerium)
+      areolata (Cameron,1906) (Limnerium)
+  peruviana (Cushman,1940) (Idechthis)
+  picturator Aubert,1970
+  platyura Wahl,1987
+  plaumanni Wahl,1984
+  portalensis Wahl,1987
+  porteri (Brèthes,1913) (Hyposoter)
+  prolixa Wahl,1987
+  pseudocampoplexa Maheshwary,1977
+  pullata Wahl,1987
+  pulsator (Seyrig,1935) (Nemeritis)
+  pumila Wahl,1987
+  punctata Wahl,1987
+  quadrata Maheshwary,1977
+  roborowskii (Kokujev,1915) (Omorgus)
+  robusta (Ceballos,1955) (Nemeritis)
+  rufiventris Schrottky,1902
+  saxatilis de Santis,1975
+  scitula Wahl,1987
+  sculleni Wahl,1987
+  serpentina Maheshwary,1977
+  sessilinervis (Cameron,1906) (Limnerium)
+      africana (Enderlein,1914) (Zachresta)
+  simillima Maheshwary,1977
+  sokanakiakorum (Viereck,1917) (Casinaria)
+  spectabilis Wahl,1987
+  splendidellae (Momoi,1962) (Devorgilla)
+  sundaica Maheshwary,1977
+  taiwana (Sonan,1937) (Campoplex)
+      rufipetiola Maheshwary,1977
+  taneces Wahl,1987
+  tectonae (Perkins,1936) (Nemeritis)
+  testaceipes (Brèthes,1909) (Amorphota)
+  tetragona Wahl,1984
+  texana Wahl,1987
+  tezcatlipocai Wahl,1984
+  timocraticae (Blanchard,1946) (Notamorphota)
+  townesi (Momoi,1965) (Devorgilla)
+  townesorum Wahl,1984
+  triangulata Maheshwary,1977
+  tricolorata (Cameron,1909) (Amorphota)
+  tristis Wahl,1987
+  uttara Maheshwary,1977
+  valelaminata Maheshwary,1977
+
+Vildania Koçak & Kemal,2009
+    Allotheca Cameron,1906  [homonym]
+  annulipes (Cameron,1906) (Allotheca)
+
+Xanthocampoplex Morley,1913
+  caloptiliae Kusigemati,1982
+  chinensis Gupta,1973
+  huberti Rousse & Villemant,2012
+  hunanensis He & Chen,1992
+  kumatai Kusigemati,1982
+  luteus (Szépligeti,1906) (Charops)
+      flavus (Cushman,1922) (Hyposoter)
+      regis Girault,1925
+      lua (Cheesman,1936) (Zachresta)
+  maccus (Enderlein,1921) (Sinophorus)
+  nigromaculatus (Cameron,1907) (Zachresta)
+      orientalis Morley,1913
+  oneili (Cameron,1905) (Campoplex)
+      flavescens Morley,1917
+      continentalis Seyrig,1935
+  orbitalis (Walley,1944) (Campoctonus)
+  politus Gupta,1973
+  similis Gupta & Gupta,1971
+  spulerinae Kusigemati,1982
+  taiwanensis Gupta,1973
+  townesi Gupta,1973
+  wynaadensis (Rao,1953) (Eugnomus)
+      wynaadensis (Rao,1953) (Sinophorus)

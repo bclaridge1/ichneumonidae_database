@@ -1,0 +1,28 @@
+COLLYRIINAE Cushman,1924
+
+Aubertiella Kuslitzky & Kasparyan,2011
+  nigricator (Aubert,1964) (Collyria)
+
+Bicurta Sheng, Broad & Sun,2012
+  sinica Sheng, Broad & Sun,2012
+
+Collyria Schiødte,1839
+    Pachymerus Gravenhorst,1829  [homonym]
+  catoptron Wahl,2007
+  coxator (Villers,1789) (Ichneumon)
+      falcata (Geoffroy,1785) (Ichneumon)  [? status]
+      arcuata (Olivier,1792) (Ichneumon)  [? status]
+      calcitrator (Gravenhorst,1807) (Bassus)
+      puncticeps (Thomson,1877) (Pachymerus)
+      calcitratrix Schulz,1906
+    coxator nigrifemur Kiss,1958  [nomen nudum]
+    coxator rufa Meyer,1922
+  distincta Izquierdo & Rey del Castillo,1985
+  fuscipennis (Kriechbaumer,1894) (Pachymerus)
+  iberica Schmiedeknecht,1908
+  isparta Gürbüz & Kolarov,2006
+  orientator Aubert,1979
+      orientator Aubert,1976  [not available]
+  pronotalis Yurtcan & Kolarov,2015
+  sagitta Kuzin,1950
+  trichophthalma (Thomson,1877) (Pachymerus)

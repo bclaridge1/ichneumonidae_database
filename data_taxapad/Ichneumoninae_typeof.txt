@@ -1,0 +1,1283 @@
+Statistics/Ichneumoninae/type of
+Ichneumonidae-Abzaria
+     Abzaria latipetiolaris Cameron,1885
+Ichneumonidae-Acanthobenyllus
+     Acanthobenyllus spinifer (Heinrich,1938)
+Ichneumonidae-Acanthojoppa
+     Eccoptosage schizoaspis (Cameron,1902)
+Ichneumonidae-Acanthojoppini
+     Acanthojoppa Cameron,1902
+Ichneumonidae-Acantholabus
+     Acantholabus malaisei Heinrich,1974
+Ichneumonidae-Achaius
+     Achaius flavobalteatus Cameron,1903
+Ichneumonidae-Achaiusoides
+     Achaiusoides epistomalis Tereshkin,2011
+Ichneumonidae-Acolobus
+     Acolobus sericeus Wesmael,1845
+Ichneumonidae-Aculichneumon
+     Aculichneumon longicauda (Heinrich,1938)
+Ichneumonidae-Aculicoxa
+     Aculicoxa striata Gauld,1984
+Ichneumonidae-Adelotropis
+     Adelotropis farquharsoni Waterston,1922
+Ichneumonidae-Aeneonaenaria
+     Aeneonaenaria malaisei Heinrich,1974
+Ichneumonidae-Aethecerus
+     Aethecerus dispar Wesmael,1845
+Ichneumonidae-Aethiamblys
+     Aethiamblys congicus Heinrich,1967
+Ichneumonidae-Aethianoplis
+     Aethianoplis excavata (Roman,1910)
+Ichneumonidae-Aethiopischnus
+     Heterischnus africanus (Heinrich,1936)
+Ichneumonidae-Aethiopischnus
+     Heterischnus olsoufieffi (Heinrich,1936)
+Ichneumonidae-Aethioplites
+     Aethioplites madagascariensis Heinrich,1938
+Ichneumonidae-Aethioplitina
+     Aethioplites Heinrich,1938
+Ichneumonidae-Aethioplitops
+     Aethioplitops fulvator (Morley,1919)
+Ichneumonidae-Afrectopius
+     Afrectopius kenyae Heinrich,1936
+Ichneumonidae-Afrobystra
+     Afrobystra sinuatops Heinrich,1968
+Ichneumonidae-Afrocoelichneumon
+     Afrocoelichneumon subflavus Heinrich,1938
+Ichneumonidae-Afrogenes
+     Dentichasmias clypeodontor (Aubert,1979)
+Ichneumonidae-Afrolongichneumon
+     Afrolongichneumon tanzanicus Heinrich,1968
+Ichneumonidae-Afromelanichneumon
+     Afromelanichneumon gaullei Heinrich,1938
+Ichneumonidae-Afromevesia
+     Afromevesia birungana Roman,1924
+Ichneumonidae-Afrotrogus
+     Afrotrogus madagascariensis (Szépligeti,1903)
+Ichneumonidae-Agarenes
+     Losgna cariniscutis (Cameron,1905)
+Ichneumonidae-Aglaojoppa
+     Aglaojoppa flavomaculata Cameron,1901
+Ichneumonidae-Aglaojoppidea
+     Macrojoppa fascipennis (Cresson,1877)
+Ichneumonidae-Akymichneumon
+     Akymichneumon rufipes (Cameron,1906)
+Ichneumonidae-Algathia
+     Algathia maculiceps Cameron,1902
+Ichneumonidae-Allonotus
+     Allonotus rufus Cameron,1907
+Ichneumonidae-Aluina
+     Losgna erythropus (Cameron,1905)
+Ichneumonidae-Alystria
+     Alystria curvilineata Cameron,1904
+Ichneumonidae-Ambloplisus
+     Ambloplisus primus Heinrich,1930
+Ichneumonidae-Amblyaeneus
+     Amblyaeneus rufinotus Heinrich,1965
+Ichneumonidae-Amblyjoppa
+     Amblyjoppa rufobalteata Cameron,1902
+Ichneumonidae-Amblysmenus
+     Amblysmenus spinosus Heinrich,1975
+Ichneumonidae-Amblyteles
+     Amblyteles armatorius (Forster,1771)
+Ichneumonidae-Amblytelesina
+     Amblyteles Wesmael,1845
+Ichneumonidae-Ancyra
+     Hepiopelmus flavomaculatus (Cameron,1903)
+Ichneumonidae-Anisobas
+     Anisobas cingulatorius (Gravenhorst,1820)
+Ichneumonidae-Anisobichneumon
+     Validentia celebivaga (Heinrich,1934)
+Ichneumonidae-Anisojoppa
+     Ctenochares luteus (Cameron,1906)
+Ichneumonidae-Anisopygus
+     Anisopygus pseudonymus (Wesmael,1845)
+Ichneumonidae-Anopiesta
+     Eriplatys ardeicollis (Wesmael,1845)
+Ichneumonidae-Aoplus
+     Aoplus inermis Tischbein,1874
+Ichneumonidae-Apaeleticus
+     Apaeleticus bellicosus Wesmael,1845
+Ichneumonidae-Apatetor
+     Apatetor blandus Saussure,1892
+Ichneumonidae-Apatetorides
+     Apatetorides variabilis (Heinrich,1938)
+Ichneumonidae-Apatetorops
+     Protoleptops magnificus (Heinrich,1967)
+Ichneumonidae-Archboldiella
+     Archboldiella stresemanni Heinrich,1934
+Ichneumonidae-Arearia
+     Arearia paradoxa Seyrig,1952
+Ichneumonidae-Atanyjoppa
+     Atanyjoppa flavomaculata Cameron,1901
+Ichneumonidae-Auberteterus
+     Auberteterus alternecoloratus (Cushman,1929)
+Ichneumonidae-Aucklandella
+     Aucklandella flavomaculata Cameron,1909
+Ichneumonidae-Aulojoppa
+     Aulojoppa spilocephala Cameron,1907
+Ichneumonidae-Auritus
+     Auritus dobrogicus Constantineanu,1969
+Ichneumonidae-Automalus
+     Goedartia alboguttata (Gravenhorst,1829)
+Ichneumonidae-Badyorygma
+     Aglaojoppa flavoguttata (Uchida,1936)
+Ichneumonidae-Baeosemus
+     Baeosemus mitigosus (Gravenhorst,1829)
+Ichneumonidae-Bambuscopus
+     Bambuscopus aureolus (Tosquinet,1903)
+Ichneumonidae-Baranisobas
+     Baranisobas ridibundus (Gravenhorst,1829)
+Ichneumonidae-Barichneumon
+     Barichneumon anator (Fabricius,1793)
+Ichneumonidae-Barichneumonites
+     Barichneumonites sphaeriscutellatus Heinrich,1934
+Ichneumonidae-Barythixis
+     Barythixis xanthobapta Porter,1998
+Ichneumonidae-Belargea
+     Lareiga albomaculata (Cameron,1903)
+Ichneumonidae-Benecles
+     Notosemus rufomaculatus (Cameron,1903)
+Ichneumonidae-Benyllus
+     Benyllus rufus Cameron,1903
+Ichneumonidae-Bodargus
+     Ischnojoppa rufa (Cameron,1902)
+Ichneumonidae-Bolbomyschus
+     Chiaglas albipictus (Tosquinet,1903)
+Ichneumonidae-Bonthainiella
+     Bonthainiella fasciata Heinrich,1934
+Ichneumonidae-Bovijoppa
+     Bovijoppa rufogena Heinrich,1965
+Ichneumonidae-Brachypterus
+     Ichneumon means (Gravenhorst,1829)
+Ichneumonidae-Bureschias
+     Bureschias balcanicus Heinrich,1936
+Ichneumonidae-Bystra
+     Bystra testacea Cameron,1902
+Ichneumonidae-Caenojoppa
+     Imeria longitarsis (Cameron,1905)
+Ichneumonidae-Callajoppa
+     Callajoppa bilineata Cameron,1903
+Ichneumonidae-Callajoppina
+     Callajoppa Cameron,1903
+Ichneumonidae-Calleupalamus
+     Calleupalamus olsoufieffi (Heinrich,1938)
+Ichneumonidae-Camarota
+     Stirojoppa thoracica (Kriechbaumer,1898)
+Ichneumonidae-Carinodes
+     Carinodes spinosus Hancock,1926
+Ichneumonidae-Carlsonia
+     Carlsonia perturbator (Heinrich,1971)
+Ichneumonidae-Caspipina
+     Caspipina ferruginea Cameron,1903
+Ichneumonidae-Catadelphops
+     Catadelphops buccatus (Cresson,1877)
+Ichneumonidae-Catadelphus
+     Catadelphus arrogator (Fabricius,1781)
+Ichneumonidae-Celebarches
+     Celebarches unicus Heinrich,1934
+Ichneumonidae-Celebichneumon
+     Celebichneumon wawakarensis Heinrich,1934
+Ichneumonidae-Celebijoppa
+     Celebijoppa nigrocoerulea Heinrich,1934
+Ichneumonidae-Celmis
+     Ctenochares blanditus (Tosquinet,1896)
+Ichneumonidae-Centeterichneumon
+     Centeterichneumon denticoxatus Heinrich,1938
+Ichneumonidae-Centeterus
+     Centeterus major Wesmael,1845
+Ichneumonidae-Ceratojoppa
+     Ceratojoppa cornuta Cameron,1905
+Ichneumonidae-Ceratojoppini
+     Ceratojoppa Cameron,1905
+Ichneumonidae-Cercodinotomus
+     Psilomastax pictus Kriechbaumer,1882
+Ichneumonidae-Charitojoppa
+     Compsophorus caeruleus (Cameron,1901)
+Ichneumonidae-Charmedia
+     Charmedia chavarriai Wahl & Sime,2002
+Ichneumonidae-Chasmodes
+     Chasmias motatorius (Fabricius,1775)
+Ichneumonidae-Chasmopygium
+     Chasmopygium carotifer Heinrich,1967
+Ichneumonidae-Chauvinia
+     Chauvinia pelecinoides Heinrich,1938
+Ichneumonidae-Chauviniella
+     Chauvinia nitida (Heinrich,1938)
+Ichneumonidae-Chauviniina
+     Chauvinia Heinrich,1938
+Ichneumonidae-Chiaglas
+     Chiaglas nigripes Cameron,1902
+Ichneumonidae-Chilelabus
+     Chilelabus callistictus Porter,1998
+Ichneumonidae-Chilhoplites
+     Chilhoplites unicinctatus (Dalla Torre,1902)
+Ichneumonidae-Chlorojoppa
+     Platylabus viridis (Cameron,1907)
+Ichneumonidae-Cillimus
+     Neotypus adornatus (Tosquinet,1896)
+Ichneumonidae-Cinxaelotus
+     Dicaelotus erythrogaster (Holmgren,1890)
+Ichneumonidae-Clitiga
+     Clitiga excavata Cameron,1905
+Ichneumonidae-Clypeocava
+     Clypeocava celebica Heinrich,1934
+Ichneumonidae-Clypeodromini
+     Clypeodromus Tereshkin,1992
+Ichneumonidae-Clypeodromus
+     Clypeodromus thyridialis Tereshkin,1992
+Ichneumonidae-Clypeolabus
+     Clypeolabus lamellatus Heinrich,1974
+Ichneumonidae-Cnemojoppa
+     Cnemojoppa rufipes (Cameron,1903)
+Ichneumonidae-Cobunus
+     Cobunus pallidiolus (Matsumura,1912)
+Ichneumonidae-Coelapatetor
+     Coelapatetor aciculatior Heinrich,1967
+Ichneumonidae-Coelichneumon
+     Coelichneumon comitator (Linnaeus,1758)
+Ichneumonidae-Coelichneumonops
+     Coelichneumonops vockerothi Heinrich,1958
+Ichneumonidae-Coelojoppa
+     Coelojoppa cariniscutis Cameron,1904
+Ichneumonidae-Coelojoppa
+     Naenaria segmentalia (Uchida,1925)
+Ichneumonidae-Coeloleptops
+     Coeloleptops effigies (Heinrich,1938)
+Ichneumonidae-Colobacis
+     Ichneumon forticornis (Cameron,1901)
+Ichneumonidae-Colpognathus
+     Colpognathus celerator (Gravenhorst,1807)
+Ichneumonidae-Compsophorini
+     Compsophorus Saussure,1892
+Ichneumonidae-Compsophorus
+     Compsophorus mirandus Saussure,1892
+Ichneumonidae-Conocalama
+     Conocalama brullei (Cresson,1877)
+Ichneumonidae-Conopyge
+     Conopyge cinctipes Kriechbaumer,1898
+Ichneumonidae-Coreojoppa
+     Ichneumon flavomaculatus (Uchida,1926)
+Ichneumonidae-Cornuprocerus
+     Cornuprocerus walshiae (Ashmead,1896)
+Ichneumonidae-Cornutoplisus
+     Cornutoplisus nigrostramineus Heinrich,1957
+Ichneumonidae-Corymbichneumon
+     Corymbichneumon carinifer Morley,1919
+Ichneumonidae-Cosmiojoppa
+     Cosmiojoppa violaceipennis Cameron,1902
+Ichneumonidae-Cotiheresiarches
+     Cotiheresiarches niger Telenga,1929
+Ichneumonidae-Crathiorada
+     Crathiorada fasciata Heinrich,1965
+Ichneumonidae-Cratichneumon
+     Cratichneumon luteiventris (Gravenhorst,1820)
+Ichneumonidae-Cratichneumonina
+     Cratichneumon Thomson,1893
+Ichneumonidae-Cratojoppa
+     Cratojoppa robusta Cameron,1901
+Ichneumonidae-Cratolaboides
+     Cratolaboides palpalis Tereshkin,2009
+Ichneumonidae-Cratolabus
+     Cratolabus insulindicus (Heinrich,1934)
+Ichneumonidae-Cressonianus
+     Matara lecta (Cresson,1868)
+Ichneumonidae-Crypteffigies
+     Crypteffigies confusus (Ashmead,1902)
+Ichneumonidae-Cryptojoppa
+     Cryptojoppa semicastanea Kriechbaumer,1898
+Ichneumonidae-Cryptoplites
+     Cryptoplites ignotus Heinrich,1938
+Ichneumonidae-Cryptopyge
+     Macrojoppa picta (Guérin-Ménéville,1830)
+Ichneumonidae-Crytea
+     Crytea varicornis Cameron,1906
+Ichneumonidae-Ctenichneumon
+     Ctenichneumon funereus (Geoffroy,1785)
+Ichneumonidae-Ctenichneumonops
+     Ctenichneumonops caerulamoenus Heinrich,1967
+Ichneumonidae-Ctenocalini
+     Ctenocalus Szépligeti,1908
+Ichneumonidae-Ctenocalops
+     Ctenocalops fossifrons (Morley,1919)
+Ichneumonidae-Ctenocalus
+     Ctenocalus cephalotus Szépligeti,1908
+Ichneumonidae-Ctenochares
+     Ctenochares xanthomelas (Brullé,1846)
+Ichneumonidae-Ctenocharidea
+     Maraces luzonensis (Cushman,1922)
+Ichneumonidae-Cushmaniella
+     Cushmaniella cryptiformis Heinrich,1934
+Ichneumonidae-Cyanojoppa
+     Coelichneumon rufofemoratus (Cameron,1903)
+Ichneumonidae-Cyclolabellus
+     Cyclolabellus pertenuis Heinrich,1974
+Ichneumonidae-Cyclolabus
+     Cyclolabus nigricollis (Wesmael,1845)
+Ichneumonidae-Cylindrophanes
+     Afromevesia lucida (Szépligeti,1908)
+Ichneumonidae-Daggoo
+     Daggoo philoctetes Wahl & Sime,2002
+Ichneumonidae-Dammermaniella
+     Dammermaniella elegantula Heinrich,1934
+Ichneumonidae-Dammermaniellops
+     Dammermaniellops birmanicus Heinrich,1974
+Ichneumonidae-Darachosia
+     Darachosia fulvipes Cameron,1903
+Ichneumonidae-Darpasus
+     Barichneumon pilosus (Cameron,1904)
+Ichneumonidae-Darymna
+     Darymna pleuralis Cameron,1904
+Ichneumonidae-Degithina
+     Degithina buchanani Cameron,1901
+Ichneumonidae-Deloglyptus
+     Dicaelotus punctiventris (Thomson,1891)
+Ichneumonidae-Deniya
+     Deniya pleuralis Cameron,1905
+Ichneumonidae-Dentichasmias
+     Dentichasmias busseolae Heinrich,1968
+Ichneumonidae-Dentichasmiops
+     Dentichasmiops informis (Heinrich,1938)
+Ichneumonidae-Denticrytea
+     Denticrytea angolincola Heinrich,1968
+Ichneumonidae-Dentilabus
+     Dentilabus variegatus (Wesmael,1845)
+Ichneumonidae-Depressopyga
+     Depressopyga abercornica Heinrich,1968
+Ichneumonidae-Deuterolabops
+     Deuterolabops pulchellatus (Bridgman,1889)
+Ichneumonidae-Deuterotypus
+     Deuterotypus elongatus Heinrich,1930
+Ichneumonidae-Diacantharius
+     Diacantharius elegans Schmiedeknecht,1902
+Ichneumonidae-Diadromus
+     Diadromus troglodytes (Gravenhorst,1829)
+Ichneumonidae-Diaschisaspis
+     Diaschisaspis campoplegoides Holmgren,1890
+Ichneumonidae-Dicaelognathus
+     Dicaelognathus mongolicus Gokhman,1990
+Ichneumonidae-Dicaelotus
+     Dicaelotus pumilus (Gravenhorst,1829)
+Ichneumonidae-Dilleria
+     Dilleria erichi Tereshkin,1994
+Ichneumonidae-Dilleritomus
+     Dilleritomus apertor Aubert,1979
+Ichneumonidae-Dilopharius
+     Dilopharius otomitus (Cresson,1868)
+Ichneumonidae-Dimaetha
+     Dimaetha tibialis Cameron,1901
+Ichneumonidae-Dinotomus
+     Trogus lapidator (Fabricius,1787)
+Ichneumonidae-Diphyus
+     Diphyus tricolor Kriechbaumer,1890
+Ichneumonidae-Dirophanes
+     Dirophanes plesius (Viereck,1912)
+Ichneumonidae-Ditremops
+     Carinodes abjectus (Cresson,1874)
+Ichneumonidae-Dochyteles
+     Ctenichneumon funereus (Geoffroy,1785)
+Ichneumonidae-Dothenia
+     Dothenia hansoni Wahl & Sime,2002
+Ichneumonidae-Drepanon
+     Joppocryptus occiputalis (Cresson,1868)
+Ichneumonidae-Druscia
+     Eccoptosage quadridentata (Cameron,1905)
+Ichneumonidae-Druseia
+     Eccoptosage quadridentata (Cameron,1905)
+Ichneumonidae-Eccoptosage
+     Eccoptosage waagenii Kriechbaumer,1898
+Ichneumonidae-Eccoptosagellus
+     Compsophorus androplites (Heinrich,1967)
+Ichneumonidae-Ectopimorpha
+     Ectopimorpha anceps (Cresson,1867)
+Ichneumonidae-Ectopius
+     Ectopius rubellus (Gmelin,1790)
+Ichneumonidae-Ectopoides
+     Ectopoides teunisseni Heinrich,1951
+Ichneumonidae-Egurichneumon
+     Ulesta agitata (Matsumura & Uchida,1926)
+Ichneumonidae-Elasmognathus
+     Imeria cephalotes (Ashmead,1905)
+Ichneumonidae-Eleebichneumon
+     Eleebichneumon pittata Gauld,1984
+Ichneumonidae-Elysioreiga
+     Elysioreiga splendida Heinrich,1965
+Ichneumonidae-Enchisiades
+     Darachosia rufipes (Cameron,1903)
+Ichneumonidae-Eparces
+     Eparces grandiceps (Thomson,1891)
+Ichneumonidae-Epijoppa
+     Compsophorus verecundus (Tosquinet,1896)
+Ichneumonidae-Epiopelmidea
+     Tricholabus erythrogaster (Viereck,1913)
+Ichneumonidae-Epitomus
+     Epitomus parvus Thomson,1891
+Ichneumonidae-Eriplatys
+     Eriplatys ardeicollis (Wesmael,1845)
+Ichneumonidae-Eristicus
+     Eristicus clericus (Gravenhorst,1829)
+Ichneumonidae-Erythroischnus
+     Linycus annulicornis (Cameron,1904)
+Ichneumonidae-Erythrojoppa
+     Allonotus sauteri (Uchida,1932)
+Ichneumonidae-Erythrojoppa
+     Dimaetha ferruginea (Cameron,1902)
+Ichneumonidae-Eugyrus
+     Coelichneumon alvarado (Cresson,1868)
+Ichneumonidae-Euheresiarches
+     Euheresiarches celebensis Heinrich,1934
+Ichneumonidae-Euichneumon
+     Ichneumon sarcitorius Linnaeus,1758
+Ichneumonidae-Eujoppa
+     Joppa kriechbaumeri (Szépligeti,1900)
+Ichneumonidae-Eupalamus
+     Eupalamus oscillator Wesmael,1845
+Ichneumonidae-Euraulus
+     Cryptojoppa picturata (Cresson,1868)
+Ichneumonidae-Eurydacus
+     Eurydacus zapotecus (Cresson,1868)
+Ichneumonidae-Eurylabini
+     Eurylabus Wesmael,1845
+Ichneumonidae-Eurylabus
+     Eurylabus torvus Wesmael,1845
+Ichneumonidae-Euryptilus
+     Dicaelotus kriechenbaumeri (Holmgren,1890)
+Ichneumonidae-Eutanyacra
+     Eutanyacra pallidicoxis Cameron,1903
+Ichneumonidae-Evirchoma
+     Bystra pallidimaculata (Cameron,1903)
+Ichneumonidae-Evirchomella
+     Evirchomella validens (Heinrich,1938)
+Ichneumonidae-Exephanes
+     Exephanes hilaris (Gravenhorst,1829)
+Ichneumonidae-Exephanides
+     Coelichneumon strigosus (Morley,1915)
+Ichneumonidae-Facydes
+     Facydes purpureomaculatus Cameron,1901
+Ichneumonidae-Faesula
+     Lynteria maculata (Cameron,1904)
+Ichneumonidae-Fasciphatnus
+     Leptophatnus lamelligena (Heinrich,1967)
+Ichneumonidae-Fedalma
+     Oronotus tricolor (Cameron,1903)
+Ichneumonidae-Felargia
+     Maraces fulvipes (Cameron,1907)
+Ichneumonidae-Fileanta
+     Fileanta balteata Cameron,1901
+Ichneumonidae-Foveosculum
+     Foveosculum salebrosum Heinrich,1938
+Ichneumonidae-Gareila
+     Gareila nivata (Gravenhorst,1820)
+Ichneumonidae-Gathetus
+     Gathetus melanocerus Cameron,1901
+Ichneumonidae-Gavrana
+     Gavrana maculipes Cameron,1906
+Ichneumonidae-Genaemirum
+     Genaemirum mesoleucum Heinrich,1936
+Ichneumonidae-Gibbobystra
+     Gibbobystra flavopicta Heinrich,1968
+Ichneumonidae-Gibbosoplites
+     Gibbosoplites spilonotus (Cameron,1912)
+Ichneumonidae-Glyptichneumon
+     Tycherus phaeogenoides (Habermehl,1917)
+Ichneumonidae-Glyptojoppa
+     Amblyjoppa sulcata (Cameron,1906)
+Ichneumonidae-Gnamptopelta
+     Gnamptopelta obsidianator (Brullé,1846)
+Ichneumonidae-Gnathichneumon
+     Dicaelotus mandibulator (Aubert,1958)
+Ichneumonidae-Gnathoxys
+     Stenodontus marginellus (Gravenhorst,1829)
+Ichneumonidae-Goedartia
+     Goedartia alboguttata (Gravenhorst,1829)
+Ichneumonidae-Goedartiini
+     Goedartia Boie,1841
+Ichneumonidae-Groenlabus
+     Groenlabus thulensis Jussila,2006
+Ichneumonidae-Gurfyia
+     Barichneumon albipilosus (Cameron,1903)
+Ichneumonidae-Gyrodonta
+     Gyrodonta flavomaculata Cameron,1901
+Ichneumonidae-Gyrodontichneumon
+     Gyrodontichneumon birmanicus Heinrich,1965
+Ichneumonidae-Habrojoppa
+     Compsophorus rufopetiolatus (Cameron,1902)
+Ichneumonidae-Hadrojoppa
+     Amblyjoppa annulitarsis (Cameron,1902)
+Ichneumonidae-Haliphera
+     Achaius maculipes (Cameron,1903)
+Ichneumonidae-Harsaces
+     Barichneumon nigripes (Cameron,1903)
+Ichneumonidae-Hedyjoppa
+     Hedyjoppa aurantacea Cameron,1904
+Ichneumonidae-Heinrichia
+     Heinrichiellus hildegardae (Tereshkin,1996)
+Ichneumonidae-Hemibystra
+     Hemibystra variegaticeps Heinrich,1968
+Ichneumonidae-Hemibystrops
+     Hemibystrops vallatus (Morley,1916)
+Ichneumonidae-Hemichneumon
+     Hemichneumon suspectus Wesmael,1857
+Ichneumonidae-Hemichneumonini
+     Hemichneumon Wesmael,1857
+Ichneumonidae-Hemihoplis
+     Hemihoplis teres (Swift,1946)
+Ichneumonidae-Hemiphaisura
+     Hemiphaisura fortunata (Tosquinet,1896)
+Ichneumonidae-Henicophatnus
+     Ctenochares rufithorax (Kriechbaumer,1894)
+Ichneumonidae-Hepialichneumon
+     Hepialichneumon yulongensis Dong,1992
+Ichneumonidae-Hepiopelmus
+     Hepiopelmus leucostigmus (Gravenhorst,1820)
+Ichneumonidae-Heresiarches
+     Heresiarches eudoxius (Wesmael,1845)
+Ichneumonidae-Heresiarchoides
+     Thymebatis cerasina (Brèthes,1909)
+Ichneumonidae-Herpestomus
+     Herpestomus brunnicornis (Gravenhorst,1829)
+Ichneumonidae-Heterischnus
+     Heterischnus pulex (Müller,1776)
+Ichneumonidae-Hiorada
+     Hiorada bilineata Cameron,1902
+Ichneumonidae-Hirtolabus
+     Hirtolabus alienoris Heinrich,1974
+Ichneumonidae-Holcichneumon
+     Holcichneumon testaceus Cameron,1911
+Ichneumonidae-Holcojoppa
+     Holcojoppa flavipennis Cameron,1902
+Ichneumonidae-Holocrepis
+     Dicaelotus rufipes (Förster,1903)
+Ichneumonidae-Holojoppa
+     Holojoppa grandis Szépligeti,1900
+Ichneumonidae-Homotherus
+     Homotherus locutor (Thunberg,1822)
+Ichneumonidae-Hoplectopius
+     Afrectopius seyrigi (Heinrich,1938)
+Ichneumonidae-Hoplismenus
+     Hoplismenus moestus Gravenhorst,1829
+Ichneumonidae-Hoplojoppa
+     Matara parvispina (Kriechbaumer,1898)
+Ichneumonidae-Hoplophaeogenes
+     Hoplophaeogenes amoenus Heinrich,1938
+Ichneumonidae-Hoploplatystylus
+     Hoploplatystylus smitsvanburgsti Schmiedeknecht,1912
+Ichneumonidae-Humbert
+     Humbert humberti Wahl & Sime,2002
+Ichneumonidae-Hybophorus
+     Hybophorellus aulicus (Gravenhorst,1829)
+Ichneumonidae-Hymenura
+     Hymenura nigra (Heinrich,1930)
+Ichneumonidae-Hypomecus
+     Hypomecus albitarsis Wesmael,1845
+Ichneumonidae-Hytophatnus
+     Hytophatnus lineatus Cameron,1907
+Ichneumonidae-Ichneumon
+     Ichneumon extensorius Linnaeus,1758
+Ichneumonidae-Ichneumon unicinctatus
+     Chilhoplites Porter,1998
+Ichneumonidae-Ichneumonina
+     Ichneumon Linnaeus,1758
+Ichneumonidae-Ichneumoninae
+     Ichneumon Linnaeus,1758
+Ichneumonidae-Idiognathus
+     Aulojoppa balteata (Cushman,1922)
+Ichneumonidae-Idiostolis
+     Poecilostictus cothurnatus (Gravenhorst,1829)
+Ichneumonidae-Ileanta
+     Ileanta latitarsis Cameron,1899
+Ichneumonidae-Ileantella
+     Ileantella birmanica Heinrich,1968
+Ichneumonidae-Imeria
+     Imeria albomaculata Cameron,1903
+Ichneumonidae-Imeriella
+     Imeria seyrigi (Heinrich,1938)
+Ichneumonidae-Intermedichneumon
+     Coelichneumon ocellus (Tosquinet,1903)
+Ichneumonidae-Isandria
+     Cesandria spiniventris (Heinrich,1970)
+Ichneumonidae-Ischnogaster
+     Notosemus albibucca (Kriechbaumer,1890)
+Ichneumonidae-Ischnojoppa
+     Ischnojoppa lutea (Fabricius,1804)
+Ichneumonidae-Ischnojoppini
+     Ischnojoppa Kriechbaumer,1898
+Ichneumonidae-Ischnopsidea
+     Heterischnus thoracicus (Gravenhorst,1829)
+Ichneumonidae-Ischnopus
+     Macrojoppa longiceps (Kriechbaumer,1898)
+Ichneumonidae-Ithaechma
+     Ithaechma oneilli Porter,1998
+Ichneumonidae-Jacotitypus
+     Jacotitypus obscuricolor Heinrich,1967
+Ichneumonidae-Jethsura
+     Jethsura ferruginea Cameron,1902
+Ichneumonidae-Joppa
+     Joppa antennata Fabricius,1804
+Ichneumonidae-Joppini
+     Joppa Fabricius,1804
+Ichneumonidae-Joppites
+     Ctenochares xanthomelas (Brullé,1846)
+Ichneumonidae-Joppocryptini
+     Joppocryptus Viereck,1913
+Ichneumonidae-Joppocryptus
+     Joppocryptus egregius Viereck,1913
+Ichneumonidae-Joppoides
+     Ctenochares xanthomelas (Brullé,1846)
+Ichneumonidae-Joppomorpha
+     Losgna cariniscutis (Cameron,1907)
+Ichneumonidae-Kibalus
+     Kibalus toro Rousse, van Noort & Diller,2013
+Ichneumonidae-Lachmetha
+     Lachmetha spinitarsis Cameron,1903
+Ichneumonidae-Laderrica
+     Laderrica feenyi Wahl & Sime,2002
+Ichneumonidae-Laegula
+     Achaius annulatus (Cameron,1904)
+Ichneumonidae-Lagarista
+     Legnatia maculiscutis (Cameron,1907)
+Ichneumonidae-Lagavula
+     Lagavula gauldi Wahl & Sime,2002
+Ichneumonidae-Lagenesta
+     Eupalamus ferrugineus (Cameron,1901)
+Ichneumonidae-Lamprojoppa
+     Platylabus caeruleus (Cameron,1901)
+Ichneumonidae-Lareiga
+     Lareiga rufofemorata Cameron,1903
+Ichneumonidae-Larischia
+     Larischia animosa (Tosquinet,1896)
+Ichneumonidae-Lausoba
+     Diacantharius forticeps (Cameron,1909)
+Ichneumonidae-Legnatia
+     Legnatia fulvipes Cameron,1903
+Ichneumonidae-Leptodemas
+     Dicaelotus cariniscutis (Cameron,1906)
+Ichneumonidae-Leptojoppa
+     Leptojoppa erythrothorax Cameron,1901
+Ichneumonidae-Leptomalaisia
+     Leptomalaisia agrionopsis Heinrich,1965
+Ichneumonidae-Leptophatnus
+     Leptophatnus ruficeps Cameron,1906
+Ichneumonidae-Leptops
+     Leptops occidentalis Heinrich,1968
+Ichneumonidae-Leptothecus
+     Cratichneumon rufomaculatus (Cameron,1903)
+Ichneumonidae-Leptotogea
+     Leptotogea camelatra Heinrich,1968
+Ichneumonidae-Levansa
+     Levansa decoratoria (Fabricius,1775)
+Ichneumonidae-Lichmeres
+     Lichmeres aztecus (Cresson,1868)
+Ichneumonidae-Limerodes
+     Limerodes ophioniventris Wesmael,1845
+Ichneumonidae-Limerodops
+     Limerodops elongatus (Brischke,1865)
+Ichneumonidae-Limonethe
+     Limonethe maurator (Brullé,1846)
+Ichneumonidae-Lindigia
+     Ortezia varia (Kriechbaumer,1898)
+Ichneumonidae-Linycus
+     Linycus rufipes Cameron,1903
+Ichneumonidae-Liojoppa
+     Liojoppa lucida Szépligeti,1908
+Ichneumonidae-Liojoppites
+     Liojoppites poecilipictus Heinrich,1967
+Ichneumonidae-Lissichneumon
+     Cratichneumon levis (Cameron,1906)
+Ichneumonidae-Lissolaboides
+     Lissolaboides flavorufus Heinrich,1974
+Ichneumonidae-Lissolongichneumon
+     Lissolongichneumon paulofuscus Heinrich,1968
+Ichneumonidae-Lissophadnus
+     Lissophadnus testaceus Cameron,1907
+Ichneumonidae-Lissosculpta
+     Lissosculpta impexa (Tosquinet,1903)
+Ichneumonidae-Listrocalus
+     Magwengiella nycthemerops (Heinrich,1978)
+Ichneumonidae-Listrodromini
+     Listrodromus Wesmael,1845
+Ichneumonidae-Listrodromus
+     Listrodromus nycthemerus (Gravenhorst,1820)
+Ichneumonidae-Lobaegis
+     Lobaegis marita (Cresson,1868)
+Ichneumonidae-Lodryca
+     Coelichneumon lineaticeps (Cameron,1904)
+Ichneumonidae-Londokia
+     Londokia kasparyani Tereshkin,2015
+Ichneumonidae-Longichneumon
+     Longichneumon annaelisae Heinrich,1934
+Ichneumonidae-Lophojoppa
+     Lophojoppa tonantina Brèthes,1927
+Ichneumonidae-Lortygia
+     Bystra rufa (Cameron,1903)
+Ichneumonidae-Losgna
+     Losgna forticeps Cameron,1903
+Ichneumonidae-Lusius
+     Lusius macilentus Tosquinet,1903
+Ichneumonidae-Lusiuxta
+     Lusiuxta floreni Diller,2006
+Ichneumonidae-Luteocoelius
+     Luteocoelius popae Heinrich,1968
+Ichneumonidae-Lycaeniphilos
+     Anisobas cephalotes Kriechbaumer,1882
+Ichneumonidae-Lymantrichneumon
+     Lymantrichneumon disparis (Poda,1761)
+Ichneumonidae-Lynteria
+     Lynteria violaceipennis Cameron,1904
+Ichneumonidae-Macreupalamus
+     Megajoppa rubrocyanea (Heinrich,1930)
+Ichneumonidae-Macrojoppa
+     Macrojoppa blandita (Cresson,1874)
+Ichneumonidae-Macrophatnus
+     Diphyus rufipes (Cameron,1905)
+Ichneumonidae-Madagasgavrana
+     Madagasgavrana albipes Heinrich,1938
+Ichneumonidae-Madagasichneumon
+     Madagasichneumon tenuis Heinrich,1938
+Ichneumonidae-Magrettia
+     Compsophorus crassispina (Cameron,1901)
+Ichneumonidae-Magwenga
+     Ctenocalus maculipennis (Morley,1919)
+Ichneumonidae-Magwengiella
+     Magwengiella obtusa Heinrich,1938
+Ichneumonidae-Malaisichneumon
+     Malaisichneumon rufus Heinrich,1965
+Ichneumonidae-Maraces
+     Maraces flavobalteata Cameron,1902
+Ichneumonidae-Marlisia
+     Marlisia victoriae Heinrich,1975
+Ichneumonidae-Matara
+     Matara nigripennis Holmgren,1868
+Ichneumonidae-Matinangarches
+     Matinangarches bagus Heinrich,1934
+Ichneumonidae-Matsumuraius
+     Ichneumon grandis (Ashmead,1906)
+Ichneumonidae-Megajoppa
+     Megajoppa lineola (Brullé,1846)
+Ichneumonidae-Melanichneumon
+     Melanichneumon spectabilis (Holmgren,1864)
+Ichneumonidae-Melanomicrus
+     Eriplatys elliotti (Morley,1903)
+Ichneumonidae-Menkokia
+     Menkokia major (Heinrich,1934)
+Ichneumonidae-Merolides
+     Merolides arechavaletai Brèthes,1909
+Ichneumonidae-Merolidini
+     Merolides Brèthes,1909
+Ichneumonidae-Mesochorischnus
+     Lusius tenuissimus (Heinrich,1938)
+Ichneumonidae-Mesophadnus
+     Mesophadnus spilopterus Cameron,1907
+Ichneumonidae-Metallichneumon
+     Metallichneumon neurospastarchus Wahl & Sime,2002
+Ichneumonidae-Metopichneumon
+     Protichneumon superomediae Uchida,1935
+Ichneumonidae-Mevesia
+     Mevesia arguta (Wesmael,1845)
+Ichneumonidae-Micrandria
+     Micrandria annaelisae Heinrich,1934
+Ichneumonidae-Microjoppa
+     Joppa maculicoxis (Kriechbaumer,1898)
+Ichneumonidae-Microlongichneumon
+     Microlongichneumon abbreviatus Heinrich,1968
+Ichneumonidae-Micrope
+     Tycherus macilentus (Wesmael,1845)
+Ichneumonidae-Microsage
+     Microsage sieberi Kriechbaumer,1898
+Ichneumonidae-Miojoppa
+     Heresiarches rufus (Cameron,1902)
+Ichneumonidae-Mischophorus
+     Eurylabus flavosignatus (Kriechbaumer,1894)
+Ichneumonidae-Misetus
+     Misetus oculatus Wesmael,1845
+Ichneumonidae-Mokajoppa
+     Mokajoppa respinozai (Ward & Gauld,1987)
+Ichneumonidae-Monodontichneumon
+     Monodontichneumon monotonus Heinrich,1968
+Ichneumonidae-Monontos
+     Monontos niphonicus Uchida,1926
+Ichneumonidae-Musakia
+     Holcichneumon arieticornis (Strand,1911)
+Ichneumonidae-Myermo
+     Stenichneumon rufipes (Cameron,1901)
+Ichneumonidae-Myocious
+     Myocious orientalis Wahl & Sime,2002
+Ichneumonidae-Naenaria
+     Naenaria grandiceps Cameron,1903
+Ichneumonidae-Naenarides
+     Naenarides superior Heinrich,1969
+Ichneumonidae-Naenarosculum
+     Naenarosculum tricolor Heinrich,1967
+Ichneumonidae-Narthecura
+     Narthecura munita (Cresson,1868)
+Ichneumonidae-Neamblyaeneus
+     Neamblyaeneus cyanopygus Heinrich,1965
+Ichneumonidae-Neamblyjoppa
+     Catadelphops nasutus (Heinrich,1962)
+Ichneumonidae-Neamblymorpha
+     Neamblymorpha milva (Cresson,1867)
+Ichneumonidae-Neeurylabia
+     Neeurylabia spiloptera (Morley,1919)
+Ichneumonidae-Neischnus
+     Neischnus oxypygus Heinrich,1952
+Ichneumonidae-Nematomicrus
+     Nematomicrus tenellus Wesmael,1845
+Ichneumonidae-Neoclitiga
+     Clitiga rarissima Heinrich,1965
+Ichneumonidae-Neocratichneumon
+     Crytea frequentior (Heinrich,1938)
+Ichneumonidae-Neocratojoppa
+     Neocratojoppa flavescipes Heinrich,1969
+Ichneumonidae-Neodiphyus
+     Neodiphyus flavovarius (Cresson,1865)
+Ichneumonidae-Neofacydes
+     Neofacydes sinensis (Heinrich,1960)
+Ichneumonidae-Neoheresiarches
+     Neoheresiarches albipilosus Uchida,1937
+Ichneumonidae-Neolareiga
+     Neolareiga rufocoerulea Heinrich,1980
+Ichneumonidae-Neolevansa
+     Neolevansa hirsuta Gauld,1984
+Ichneumonidae-Neolinycus
+     Neolinycus michaelis Heinrich,1971
+Ichneumonidae-Neonaenaria
+     Ctenichneumon albomaculatus (Uchida,1956)
+Ichneumonidae-Neoplatylabus
+     Poecilostictus cothurnatus (Gravenhorst,1829)
+Ichneumonidae-Neopristiceros
+     Pristiceros lascivus (Cresson,1867)
+Ichneumonidae-Neopyga
+     Plagiotrypes armatus (Heinrich,1930)
+Ichneumonidae-Neotropichneumon
+     Lophojoppa convergens (Heinrich,1930)
+Ichneumonidae-Neotypus
+     Neotypus lapidator (Fabricius,1793)
+Ichneumonidae-Nesostenodontus
+     Nesostenodontus bakeri Cushman,1922
+Ichneumonidae-Netanyacra
+     Netanyacra nuevoleonis Heinrich,1968
+Ichneumonidae-Nimbolabus
+     Afrectopius silvaemontis (Heinrich,1967)
+Ichneumonidae-Nimbolareiga
+     Cratichneumon merucapitis (Heinrich,1968)
+Ichneumonidae-Nonpropodeum
+     Nonpropodeum silvaemontis Heinrich,1934
+Ichneumonidae-Notacma
+     Notacma accliva (Cresson,1868)
+Ichneumonidae-Notophasma
+     Notophasma mavithae Porter,1998
+Ichneumonidae-Notoplatylabus
+     Notoplatylabus podolicus Heinrich,1936
+Ichneumonidae-Notosemini
+     Notosemus Förster,1869
+Ichneumonidae-Notosemus
+     Notosemus dives Brischke,1887
+Ichneumonidae-Obba
+     Compsophorus caelatus (Tosquinet,1896)
+Ichneumonidae-Obtusodonta
+     Obtusodonta obscuricolor (Heinrich,1961)
+Ichneumonidae-Octatomus
+     Exephanes tricolor (Tischbein,1881)
+Ichneumonidae-Odontojoppa
+     Odontojoppa metallica Cameron,1903
+Ichneumonidae-Oedicephalini
+     Oedicephalus Cresson,1868
+Ichneumonidae-Oedicephalopsis
+     Diacantharius peruensis (Heinrich,1930)
+Ichneumonidae-Oedicephalus
+     Oedicephalus longicornis Cresson,1868
+Ichneumonidae-Ogulnia
+     Ogulnia fuscitarsis Cameron,1904
+Ichneumonidae-Oiorhinus
+     Oiorhinus pallipalpis Wesmael,1845
+Ichneumonidae-Oreohoplis
+     Oreohoplis astarte (Cameron,1884)
+Ichneumonidae-Orgichneumon
+     Orgichneumon calcatorius (Thunberg,1822)
+Ichneumonidae-Oriphatnus
+     Oriphatnus triangulifer (Morley,1919)
+Ichneumonidae-Oronotus
+     Oronotus coarctatus Wesmael,1845
+Ichneumonidae-Orotylus
+     Orotylus mitis (Wesmael,1848)
+Ichneumonidae-Ortezia
+     Ortezia egregia (Cresson,1868)
+Ichneumonidae-Otohimea
+     Tricholabus niger (Uchida,1926)
+Ichneumonidae-Oxyjoppa
+     Compsophorus flavobalteatus (Cameron,1906)
+Ichneumonidae-Oxysoma
+     Limerodops unilineatus (Gravenhorst,1829)
+Ichneumonidae-Pachyjoppa
+     Pachyjoppa tibialis Cameron,1901
+Ichneumonidae-Pagarenes
+     Pagarenes erythropus Cameron,1903
+Ichneumonidae-Paracoelichneumon
+     Paracoelichneumon rubens (Fonscolombe,1847)
+Ichneumonidae-Paraditremops
+     Paraditremops albipectus (Brullé,1846)
+Ichneumonidae-Paraethecerus
+     Paraethecerus elongatus Perkins,1953
+Ichneumonidae-Paraphyscoteles
+     Diphyus celsus (Tosquinet,1896)
+Ichneumonidae-Paraplatylabus
+     Paraplatylabus vietnamensis Riedel,2011
+Ichneumonidae-Parvaoplus
+     Parvaoplus townesi Heinrich,1968
+Ichneumonidae-Patrocloides
+     Patrocloides perluctuosus (Provancher,1877)
+Ichneumonidae-Patroclus
+     Patroclus nigrocaeruleus (Cresson,1874)
+Ichneumonidae-Pectinorex
+     Pectinorex vilavelhae Graf,1976
+Ichneumonidae-Pedinojoppa
+     Holcojoppa orientalis (Szépligeti,1900)
+Ichneumonidae-Pedinopelte
+     Pedinopelte gravenhorstii (Guérin-Ménéville,1830)
+Ichneumonidae-Pentelophus
+     Pentelophus concolor (Szépligeti,1900)
+Ichneumonidae-Pepsijoppa
+     Pepsijoppa gryps (Morley,1919)
+Ichneumonidae-Peritaenius
+     Hoplismenus bavaricus (Clément,1927)
+Ichneumonidae-Phaeneumon
+     Phaeneumon phoenix Gauld,1984
+Ichneumonidae-Phaeogenes
+     Phaeogenes semivulpinus (Gravenhorst,1829)
+Ichneumonidae-Phairichneumon
+     Phairichneumon orbitalis Gauld,1984
+Ichneumonidae-Phaisura
+     Phaisura nigriceps Cameron,1906
+Ichneumonidae-Phaisurella
+     Phaisurella nigrifacies Heinrich,1938
+Ichneumonidae-Phaisurellops
+     Phaisurellops rugifrons Heinrich,1967
+Ichneumonidae-Physcoteles
+     Diphyus palliatorius (Gravenhorst,1829)
+Ichneumonidae-Pielia
+     Gyrodonta concava (Uchida,1937)
+Ichneumonidae-Pithotomus
+     Pithotomus rufiventris Kriechbaumer,1888
+Ichneumonidae-Plagiotrypes
+     Plagiotrypes concinnus (Say,1829)
+Ichneumonidae-Platybirmania
+     Platybirmania acutinota Heinrich,1974
+Ichneumonidae-Platyjoppa
+     Platyjoppa naxae Uchida,1932
+Ichneumonidae-Platylabini
+     Platylabus Wesmael,1845
+Ichneumonidae-Platylabops
+     Platylabops apricus (Gravenhorst,1820)
+Ichneumonidae-Platylabus
+     Platylabus rufus Wesmael,1845
+Ichneumonidae-Platymischos
+     Platymischos bassicus Tischbein,1868
+Ichneumonidae-Poecilodromops
+     Poecilodromops victoriae Heinrich,1975
+Ichneumonidae-Poecilodromus
+     Poecilodromus birmanicus Heinrich,1975
+Ichneumonidae-Poecilojoppa
+     Poecilojoppa histrio Kriechbaumer,1898
+Ichneumonidae-Poecilojoppoides
+     Poecilojoppoides sanfordi Heinrich,1934
+Ichneumonidae-Poecilostictus
+     Poecilostictus octopunctatus Ratzeburg,1852
+Ichneumonidae-Posocentrus
+     Heterischnus huardi (Provancher,1875)
+Ichneumonidae-Pramha
+     Oronotus mandibularis (Cameron,1903)
+Ichneumonidae-Pristicerops
+     Pristicerops bakeri (Davis,1898)
+Ichneumonidae-Pristiceros
+     Pristiceros serrarius Gravenhorst,1829
+Ichneumonidae-Proboloides
+     Degithina glabrata (Morley,1903)
+Ichneumonidae-Probolus
+     Probolus fossorius Wesmael,1845
+Ichneumonidae-Procerochasmias
+     Procerochasmias septemcingulatus Heinrich,1938
+Ichneumonidae-Projoppa
+     Projoppa anomala (Morley,1915)
+Ichneumonidae-Proscus
+     Tycherus cephalotes (Wesmael,1845)
+Ichneumonidae-Protichneumon
+     Protichneumon fusorius (Linnaeus,1761)
+Ichneumonidae-Protichneumonini
+     Protichneumon Thomson,1893
+Ichneumonidae-Protoleptops
+     Protoleptops heinrichi Heinrich,1967
+Ichneumonidae-Protopelmus
+     Protopelmus atrocaeruleus (Cresson,1868)
+Ichneumonidae-Provancherides
+     Provancherides saecularis Heinrich,1968
+Ichneumonidae-Pseudalomya
+     Pseudalomya praevara Telenga,1930
+Ichneumonidae-Pseudamblyteles
+     Diphyus palliatorius (Gravenhorst,1829)
+Ichneumonidae-Pseudeupalamus
+     Pseudeupalamus flavescens Heinrich,1980
+Ichneumonidae-Pseudevirchoma
+     Pseudevirchoma antennata (Heinrich,1938)
+Ichneumonidae-Pseudichneumon
+     Spilichneumon primarius (Kokujev,1909)
+Ichneumonidae-Pseudischnojoppa
+     Pseudischnojoppa mbeyana Heinrich,1967
+Ichneumonidae-Pseudoamblyteles
+     Pseudoamblyteles homocerus (Wesmael,1854)
+Ichneumonidae-Pseudochasmias
+     Chasmias major (Uchida,1926)
+Ichneumonidae-Pseudocillimops
+     Pseudocillimops rufoniger Heinrich,1969
+Ichneumonidae-Pseudocillimus
+     Pseudocillimus major (Szépligeti,1908)
+Ichneumonidae-Pseudocoelichneumon
+     Pseudocoelichneumon gracilipictor Heinrich,1967
+Ichneumonidae-Pseudodinotomus
+     Compsophorus tricolor (Uchida,1925)
+Ichneumonidae-Pseudojoppa
+     Ctenochares instructor (Fabricius,1793)
+Ichneumonidae-Pseudomaraces
+     Pseudomaraces birmanicus Heinrich,1975
+Ichneumonidae-Pseudophatnus
+     Leptophatnus lucifer (Morley,1917)
+Ichneumonidae-Pseudoplatylabops
+     Pseudoplatylabops mundulus (Tosquinet,1896)
+Ichneumonidae-Pseudoplatylabus
+     Pseudoplatylabus caudatus Smits van Burgst,1931
+Ichneumonidae-Pseudotogea
+     Pseudotogea cordata (Tosquinet,1896)
+Ichneumonidae-Psilomastax
+     Psilomastax pyramidalis Tischbein,1868
+Ichneumonidae-Pterocormina
+     Pterocormus Förster,1850
+Ichneumonidae-Punctileptops
+     Punctileptops robusticeps (Heinrich,1938)
+Ichneumonidae-Pycnopyge
+     Satrius bellus (Cushman,1922)
+Ichneumonidae-Pyramidamblys
+     Pyramidamblys pygidifer (Morley,1919)
+Ichneumonidae-Pyramidellus
+     Compsophorus metallicus (Szépligeti,1908)
+Ichneumonidae-Pyramidophorus
+     Pyramidophorus flavoguttatus Tischbein,1882
+Ichneumonidae-Quandrus
+     Quandrus pepsoides (Smith,1852)
+Ichneumonidae-Queequeg
+     Queequeg flavibasalis (Uchida,1932)
+Ichneumonidae-Raninia
+     Raninia genalis Diller,1985
+Ichneumonidae-Rhabdotus
+     Oezdemirus intentus (Cresson,1873)
+Ichneumonidae-Rhadinodonta
+     Rhadinodonta maculata Szépligeti,1908
+Ichneumonidae-Rhadinodontoplisus
+     Rhadinodontoplisus tricolor Heinrich,1938
+Ichneumonidae-Rhadinodontops
+     Rhadinodontops townesi Heinrich,1968
+Ichneumonidae-Rhexidermus
+     Heterischnus japonicus (Ashmead,1906)
+Ichneumonidae-Rhysaspis
+     Rhysaspis rugosus Tischbein,1874
+Ichneumonidae-Rictichneumon
+     Rictichneumon residuus (Say,1829)
+Ichneumonidae-Rimbusia
+     Rimbusia rufocoerulea Heinrich,1980
+Ichneumonidae-Rodwayia
+     Tetragonochora balteata (Cameron,1911)
+Ichneumonidae-Rossella
+     Diphyus violaceipennis (Cameron,1906)
+Ichneumonidae-Rossitera
+     Gavrana tiphiipuppis (Vachal,1907)
+Ichneumonidae-Rubicundiella
+     Rubicundiella mucronata (Provancher,1875)
+Ichneumonidae-Rugosculpta
+     Rugosculpta alboornata (Cameron,1906)
+Ichneumonidae-Ryssolabus
+     Platymischos bassicus Tischbein,1868
+Ichneumonidae-Saltagenes
+     Saltagenes osteni Schönitzer,1995
+Ichneumonidae-Saranaca
+     Saranaca elegans (Cresson,1868)
+Ichneumonidae-Satrius
+     Satrius ornatus Tosquinet,1903
+Ichneumonidae-Semitogea
+     Semitogea angolana Heinrich,1968
+Ichneumonidae-Serratosculum
+     Serratosculum flavonigrum Heinrich,1968
+Ichneumonidae-Setanta
+     Setanta rufipes Cameron,1901
+Ichneumonidae-Setantops
+     Setantops seminiger (Szépligeti,1908)
+Ichneumonidae-Seyrighoplites
+     Seyrighoplites pilosus Heinrich,1938
+Ichneumonidae-Seyrigichneumon
+     Seyrigichneumon curticauda (Heinrich,1938)
+Ichneumonidae-Seyrigiella
+     Seyrigiella superba Heinrich,1938
+Ichneumonidae-Shalisha
+     Coelichneumon fulvipes (Cameron,1904)
+Ichneumonidae-Sogna
+     Listrodromus crassipes (Cameron,1907)
+Ichneumonidae-Solitosculum
+     Solitosculum congicum Heinrich,1967
+Ichneumonidae-Spanophatnus
+     Spanophatnus ruficeps Cameron,1905
+Ichneumonidae-Spilichneumon
+     Spilichneumon occisorius (Fabricius,1793)
+Ichneumonidae-Spilojoppa
+     Coelichneumon fulvipes (Cameron,1904)
+Ichneumonidae-Spiloteles
+     Spilichneumon occisorius (Fabricius,1793)
+Ichneumonidae-Spilothyrateles
+     Spilothyrateles fabricii (Schrank,1802)
+Ichneumonidae-Spinallonotus
+     Spinallonotus oweni Heinrich,1967
+Ichneumonidae-Spinamblys
+     Spinamblys tricolor Heinrich,1968
+Ichneumonidae-Spinellamblys
+     Spinellamblys simplex Heinrich,1968
+Ichneumonidae-Stenaoplus
+     Stenaoplus filiformis Heinrich,1938
+Ichneumonidae-Stenapatetor
+     Stenapatetor superbus Heinrich,1938
+Ichneumonidae-Stenarches
+     Stenarches idiotes Heinrich,1934
+Ichneumonidae-Stenarchops
+     Stenarchops dispersus Heinrich,1967
+Ichneumonidae-Stenichneumon
+     Stenichneumon pistorius (Gravenhorst,1829)
+Ichneumonidae-Stenichneumonoides
+     Stenichneumon posticalis (Matsumura,1912)
+Ichneumonidae-Stenichneumonopsis
+     Stenichneumonopsis albifasciata Heinrich,1934
+Ichneumonidae-Stenobarichneumon
+     Stenobarichneumon citator (Thunberg,1822)
+Ichneumonidae-Stenobenyllus
+     Stenobenyllus pictus Heinrich,1938
+Ichneumonidae-Stenogynaia
+     Stenogynaia tenuicornis Heinrich,1965
+Ichneumonidae-Stenolabus
+     Asthenolabus latiscapus (Thomson,1894)
+Ichneumonidae-Stenolonche
+     Stenolonche areolata Kriechbaumer,1898
+Ichneumonidae-Stenophorus
+     Ctenochares amoenus (Saussure,1892)
+Ichneumonidae-Stictichneumon
+     Barichneumon macariae (Cameron,1905)
+Ichneumonidae-Stirexephanes
+     Stirexephanes melanarius Cameron,1912
+Ichneumonidae-Stirojoppa
+     Stirojoppa violaceipennis Cameron,1911
+Ichneumonidae-Stresemanniella
+     Deniya bantimurungica (Heinrich,1934)
+Ichneumonidae-Sycaonia
+     Sycaonia rufofacies Cameron,1903
+Ichneumonidae-Syspasis
+     Syspasis scutellator (Gravenhorst,1829)
+Ichneumonidae-Taeniaspis
+     Hoplismenus flavitarsis (Clément,1927)
+Ichneumonidae-Takanona
+     Oronotus ishiyamanus (Uchida,1926)
+Ichneumonidae-Talimeda
+     Ctenochares pallidiceps (Cameron,1912)
+Ichneumonidae-Tanyjoppa
+     Cratichneumon sanguineoplagiatus (Cameron,1904)
+Ichneumonidae-Tanyphatnus
+     Coelichneumon multimaculatus (Cameron,1905)
+Ichneumonidae-Taphanes
+     Coelichneumon rufiventris (Cameron,1903)
+Ichneumonidae-Tashtego
+     Tashtego janzeni Wahl & Sime,2002
+Ichneumonidae-Terebraella
+     Terebraella culiciops Heinrich,1972
+Ichneumonidae-Tetragonochora
+     Tetragonochora melanopyga (Brullé,1846)
+Ichneumonidae-Tetragonochorini
+     Tetragonochora Kriechbaumer,1898
+Ichneumonidae-Thascia
+     Thascia pilosa Cameron,1904
+Ichneumonidae-Thaumatocephalus
+     Thaumatocephalus mandibularis Heinrich,1930
+Ichneumonidae-Thaumatoplites
+     Thaumatoplites lamelligenus Heinrich,1968
+Ichneumonidae-Thaumatoplitops
+     Thaumatoplitops guineensis Heinrich,1968
+Ichneumonidae-Thaumatoteles
+     Ambloplisus ornatus (Cresson,1868)
+Ichneumonidae-Thymebatis
+     Thymebatis bicolor Brèthes,1909
+Ichneumonidae-Thyraeella
+     Diadromus collaris (Gravenhorst,1829)
+Ichneumonidae-Thyrateles
+     Thyrateles camelinus (Wesmael,1845)
+Ichneumonidae-Thyridoplites
+     Thyridoplites hildegardae Heinrich,1968
+Ichneumonidae-Tmetogaster
+     Tmetogaster nubilipennis (Haldeman,1846)
+Ichneumonidae-Togea
+     Togea albofasciata Uchida,1926
+Ichneumonidae-Togeella
+     Togeella melli Heinrich,1980
+Ichneumonidae-Torquaoplus
+     Torquaoplus dimidiatus (Morley,1919)
+Ichneumonidae-Trachichneumon
+     Aoplus confirmatus (Cresson,1877)
+Ichneumonidae-Trachyarus
+     Trachyarus corvinus Thomson,1891
+Ichneumonidae-Triangulora
+     Oriphatnus pseudileantus (Heinrich,1967)
+Ichneumonidae-Tricholaboides
+     Celebarches fujitai (Uchida,1956)
+Ichneumonidae-Tricholabus
+     Tricholabus femoralis (Thomson,1894)
+Ichneumonidae-Tricyphus
+     Tricyphus cuspidiger Kriechbaumer,1898
+Ichneumonidae-Triptognathops
+     Triptognathops bicolor (Kriechbaumer,1882)
+Ichneumonidae-Triptognathus
+     Triptognathus uniguttatus (Gravenhorst,1829)
+Ichneumonidae-Trogichneumon
+     Trogichneumon annaeliesae Heinrich,1968
+Ichneumonidae-Trogini
+     Trogus Panzer,1806
+Ichneumonidae-Trogomorpha
+     Trogomorpha trogiformis (Cresson,1864)
+Ichneumonidae-Trogopyga
+     Trogopyga microcephala Heinrich,1969
+Ichneumonidae-Trogus
+     Trogus coerulator (Fabricius,1804)
+Ichneumonidae-Tropicolabus
+     Tropicolabus foxi (Davis,1898)
+Ichneumonidae-Tyanites
+     Ichneumon rufipes (Cameron,1903)
+Ichneumonidae-Tycherus
+     Tycherus elongatus (Thomson,1891)
+Ichneumonidae-Ulesta
+     Ulesta varicornis Cameron,1903
+Ichneumonidae-Uloola
+     Uloola brevis Gauld,1984
+Ichneumonidae-Vabsaris
+     Ichneumon forticornis (Cameron,1903)
+Ichneumonidae-Validentia
+     Validentia varilonga Heinrich,1934
+Ichneumonidae-Virgichneumon
+     Virgichneumon zebratus (Cresson,1867)
+Ichneumonidae-Vulgichneumon
+     Vulgichneumon brevicinctor (Say,1825)
+Ichneumonidae-Xanthosomnium
+     Xanthosomnium froesei Wahl & Sime,2002
+Ichneumonidae-Xestojoppa
+     Xestojoppa olivacea Cameron,1901
+Ichneumonidae-Yeppoona
+     Yeppoona grandis Gauld,1984
+Ichneumonidae-Zanthojoppa
+     Zanthojoppa trilineata Cameron,1901
+Ichneumonidae-Zestocormus
+     Degithina melanopus (Cameron,1901)
+Ichneumonidae-Zimmeria
+     Cotiheresiarches dirus (Wesmael,1853)
+Ichneumonidae-Zonojoppa
+     Atanyjoppa violaceipennis (Cameron,1902)
+Ichneumonidae-Zophoplites
+     Zophoplites hyloscia Porter,1998

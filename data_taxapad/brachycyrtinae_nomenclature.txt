@@ -1,0 +1,32 @@
+BRACHYCYRTINAE Viereck,1919
+
+Brachycyrtus Kriechbaumer,1880
+    Proterocryptus Ashmead,1906
+    Xanthocharops Morley,1912
+    Vakau Cheesman,1928
+    Brachycyrtomorpha Kreibohm de la Vega,1940
+    Habryllia Walkley,1956
+  australis Roman,1915
+  baltazarae Walkley,1956
+  convergens Cushman,1936
+  cosmetus (Walkley,1956) (Habryllia)
+  eublemmae (Rao,1953) (Hemigaster)
+  fianarensis Seyrig,1952
+  luteoniger Seyrig,1952
+  muesebecki (Walkley,1956) (Habryllia)
+  nawaii (Ashmead,1906) (Proterocryptus)
+  noggius Gauld & Ward,2000
+  obelix Gauld & Ward,2000
+  oculatus Cushman,1936
+  ornatus Kriechbaumer,1880
+      chrysopae Walley,1940
+  pretiosus Cushman,1936
+      crossi (Blanchard,1942) (Brachycyrtomorpha)
+  primus (Morley,1912) (Xanthocharops)
+  sinui Sudheer,2009
+  taitensis (Cheesman,1928) (Vakau)
+  veriatrix Gauld & Ward,2000
+  walkleyae Gauld & Ward,2000
+  wardae Bennett,2009
+  xorix Gauld & Ward,2000
+  zani Gauld & Ward,2000

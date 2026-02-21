@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/*.db
+data/*.db.bak
+data/*.db.pre_migration

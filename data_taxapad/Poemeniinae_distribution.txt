@@ -1,0 +1,331 @@
+Statistics/Poemeniinae/country
+Albania
+     Neoxorides nitens (Gravenhorst,1829)
+Algeria
+     Poemenia notata Holmgren,1859
+Argentina
+     Ganodes balteatus Townes,1957; Ganodes townesi Díaz,2008
+Austria
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Azerbaijan
+     Deuteroxorides elevator (Panzer,1799); Poemenia hectica (Gravenhorst,1829)
+Bangladesh
+     Eugalta nigricollis Cameron,1899; Eugalta punctulata Cameron,1899
+Belarus
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Belgium
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859
+Brazil
+     Ganodes balteatus Townes,1957; Ganodes bocaina Díaz,2008; Ganodes wahli Díaz,2008
+Brazil-main
+     Ganodes balteatus Townes,1957; Ganodes bocaina Díaz,2008; Ganodes wahli Díaz,2008
+Bulgaria
+     Cnastis bulgarica Kolarov,1996; Deuteroxorides elevator (Panzer,1799); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859
+Canada
+     Neoxorides borealis (Cresson,1870); Neoxorides caryae (Harrington,1891); Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia thoracica (Cresson,1879); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Canada-Alberta
+     Neoxorides borealis (Cresson,1870); Neoxorides pilulus Townes,1960; Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia thoracica (Cresson,1879); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Canada-British Columbia
+     Neoxorides borealis (Cresson,1870); Neoxorides pilulus Townes,1960; Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia thoracica (Cresson,1879)
+Canada-Manitoba
+     Neoxorides borealis (Cresson,1870); Poemenia albipes (Cresson,1870)
+Canada-New Brunswick
+     Neoxorides pilulus Townes,1960; Poemenia albipes (Cresson,1870)
+Canada-Northwest Territories
+     Neoxorides pilulus Townes,1960
+Canada-Nova Scotia
+     Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870)
+Canada-Ontario
+     Neoxorides caryae (Harrington,1891); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Canada-Quebec
+     Neoxorides caryae (Harrington,1891); Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Pseudorhyssa alpestris (Holmgren,1860)
+Canada-Saskatchewan
+     Poemenia albipes (Cresson,1870); Poemenia thoracica (Cresson,1879)
+Canada-Yukon Territory
+     Neoxorides pilulus Townes,1960
+China
+     Cnastis albifacialis Sheng,2009; Cnastis sichuanensis Wang & Gupta,1995; Deuteroxorides orientalis (Uchida,1928); Dolichotrochanter peculiaris Sheng,2006; Eugalta albimarginalis (Uchida,1928); Eugalta albitarsis Cameron,1899; Eugalta cameroni Cushman,1933; Eugalta chinensis Wang & Gupta,1995; Eugalta ganensis Sheng & Sun,2010; Eugalta hubeiensis He,1996; Eugalta linearis Morley,1913; Eugalta mayanki Gupta,1980; Eugalta nigricollis Cameron,1899; Eugalta pilosa (Szépligeti,1914); Eugalta shaanxiensis He,1996; Eugalta strigosa Cameron,1899; Eugalta sulcinervis Sheng & Sun,2013; Eugalta yunnanensis (He,1996); Neoxorides collaris (Gravenhorst,1829); Neoxorides longiacer Sheng,1998; Neoxorides tenuis Wang & Gupta,1995; Neoxorides varipes (Holmgren,1860); Podoschistus alpensis (Uchida,1928); Podoschistus luridus Sheng & Sun,2010; Podoschistus mushanus (Sonan,1936); Poemenia brevis Sheng & Sun,2010; Poemenia depressa Wang & Gupta,1995; Poemenia hectica (Gravenhorst,1829); Poemenia pedunculata He,1996; Poemenia taiwana Sonan,1936; Pseudorhyssa maculiventris Sheng & Sun,2010; Pseudorhyssa nigricornis (Ratzeburg,1852); Rodrigama longissima (Sheng & Sun,2010); Rodrigama maculata (Sheng & Sun,2010); Rodrigama takakuwai Matsumoto & Broad,2011
+China-Beijing
+     Neoxorides longiacer Sheng,1998; Podoschistus luridus Sheng & Sun,2010; Rodrigama longissima (Sheng & Sun,2010)
+China-Fujian
+     Rodrigama maculata (Sheng & Sun,2010)
+China-Gansu
+     Poemenia hectica (Gravenhorst,1829)
+China-Guangxi
+     Eugalta linearis Morley,1913; Eugalta pilosa (Szépligeti,1914)
+China-Hainan Island
+     Eugalta albitarsis Cameron,1899
+China-Hebei
+     Podoschistus mushanus (Sonan,1936)
+China-Heilongjiang
+     Deuteroxorides orientalis (Uchida,1928); Neoxorides collaris (Gravenhorst,1829); Neoxorides tenuis Wang & Gupta,1995; Neoxorides varipes (Holmgren,1860); Podoschistus alpensis (Uchida,1928)
+China-Henan
+     Cnastis albifacialis Sheng,2009; Dolichotrochanter peculiaris Sheng,2006; Eugalta hubeiensis He,1996; Neoxorides longiacer Sheng,1998
+China-Hubei
+     Eugalta chinensis Wang & Gupta,1995; Eugalta hubeiensis He,1996
+China-Jiangxi
+     Eugalta cameroni Cushman,1933; Eugalta ganensis Sheng & Sun,2010; Eugalta hubeiensis He,1996; Eugalta sulcinervis Sheng & Sun,2013; Rodrigama maculata (Sheng & Sun,2010)
+China-Jilin
+     Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Eugalta hubeiensis He,1996; Neoxorides varipes (Holmgren,1860); Podoschistus alpensis (Uchida,1928); Podoschistus mushanus (Sonan,1936); Poemenia hectica (Gravenhorst,1829); Poemenia pedunculata He,1996; Pseudorhyssa nigricornis (Ratzeburg,1852); Rodrigama longissima (Sheng & Sun,2010)
+China-Liaoning
+     Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Eugalta hubeiensis He,1996; Neoxorides longiacer Sheng,1998; Neoxorides varipes (Holmgren,1860); Podoschistus alpensis (Uchida,1928); Poemenia depressa Wang & Gupta,1995; Poemenia hectica (Gravenhorst,1829); Pseudorhyssa maculiventris Sheng & Sun,2010; Pseudorhyssa nigricornis (Ratzeburg,1852); Rodrigama longissima (Sheng & Sun,2010)
+China-Ningxia
+     Podoschistus alpensis (Uchida,1928)
+China-Qinghai
+     Neoxorides collaris (Gravenhorst,1829); Poemenia brevis Sheng & Sun,2010
+China-Shaanxi
+     Eugalta shaanxiensis He,1996; Neoxorides longiacer Sheng,1998
+China-Sichuan
+     Cnastis albifacialis Sheng,2009; Cnastis sichuanensis Wang & Gupta,1995; Eugalta albitarsis Cameron,1899; Eugalta chinensis Wang & Gupta,1995; Eugalta hubeiensis He,1996
+China-Taiwan
+     Eugalta cameroni Cushman,1933; Eugalta mayanki Gupta,1980; Eugalta pilosa (Szépligeti,1914); Eugalta strigosa Cameron,1899; Podoschistus mushanus (Sonan,1936); Poemenia taiwana Sonan,1936; Rodrigama takakuwai Matsumoto & Broad,2011
+China-Yunnan
+     Eugalta albitarsis Cameron,1899; Eugalta linearis Morley,1913; Eugalta nigricollis Cameron,1899; Eugalta yunnanensis (He,1996)
+Costa Rica
+     Ganodes matai Gauld,1991; Rodrigama gamezi Gauld,1991
+Croatia
+     Neoxorides nitens (Gravenhorst,1829); Poemenia collaris (Haupt,1917); Poemenia notata Holmgren,1859
+Czech Republic
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Czechoslovakia
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860)
+Finland
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+France
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+France-Corsica
+     Deuteroxorides elevator (Panzer,1799); Poemenia hectica (Gravenhorst,1829)
+France-main
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Germany
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Greece
+     Poemenia hectica (Gravenhorst,1829)
+Greece-main
+     Poemenia hectica (Gravenhorst,1829)
+Hungary
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+India
+     Cnastis vittata (Morley,1913); Deuteroxorides indicus Gupta,1980; Eugalta albitarsis Cameron,1899; Eugalta dravida (Gupta,1980); Eugalta flavorbitalis Gupta,1980; Eugalta leucopus Townes, Townes & Gupta,1961; Eugalta linearis Morley,1913; Eugalta longipes (Cameron,1906); Eugalta nigricollis Cameron,1899; Eugalta punctulata Cameron,1899; Eugalta spinosa Cameron,1899; Eugalta strigosa Cameron,1899; Podoschistus mushanus (Sonan,1936); Podoschistus scutellaris (Desvignes,1856); Poemenia kashmirica Gupta,1980
+Indonesia
+     Cnastis vittata (Morley,1913); Eugalta nigricollis Cameron,1899; Eugalta nigrita Gupta,1980; Eugalta santoshae Gupta,1980; Eugalta sulawensis Gupta,1980
+Indonesia-Java
+     Eugalta nigricollis Cameron,1899; Eugalta nigrita Gupta,1980; Eugalta santoshae Gupta,1980
+Indonesia-Sulawesi
+     Cnastis vittata (Morley,1913); Eugalta sulawensis Gupta,1980
+Indonesia-Sumatra
+     Eugalta nigricollis Cameron,1899
+Ireland
+     Deuteroxorides elevator (Panzer,1799)
+Israel
+     Poemenia notata Holmgren,1859
+Italy (country)
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa nigricornis (Ratzeburg,1852)
+Italy-main
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa nigricornis (Ratzeburg,1852)
+Italy-Sicily
+     Poemenia notata Holmgren,1859
+Japan
+     Cnastis assimilis (Uchida,1928); Cnastis vulgaris (Uchida,1928); Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Eugalta cameroni Cushman,1933; Eugalta pilosa (Szépligeti,1914); Neoxorides collaris (Gravenhorst,1829); Neoxorides matsuyamensis (Uchida,1928); Podoschistus alpensis (Uchida,1928); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Pseudorhyssa acutidentata Kusigemati,1984; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852); Rodrigama gauldi Matsumoto & Broad,2011
+Japan-main
+     Cnastis assimilis (Uchida,1928); Cnastis vulgaris (Uchida,1928); Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Neoxorides collaris (Gravenhorst,1829); Neoxorides matsuyamensis (Uchida,1928); Podoschistus alpensis (Uchida,1928); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Pseudorhyssa acutidentata Kusigemati,1984; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Japan-Okinawa
+     Eugalta cameroni Cushman,1933; Eugalta pilosa (Szépligeti,1914); Rodrigama gauldi Matsumoto & Broad,2011
+Kazakhstan
+     Poemenia brachyura Holmgren,1860
+Korea
+     Cnastis assimilis (Uchida,1928); Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928)
+Laos
+     Eugalta nigricollis Cameron,1899
+Latvia
+     Deuteroxorides elevator (Panzer,1799); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829)
+Luxembourg
+     Poemenia notata Holmgren,1859
+Malaysia
+     Cnastis vittata (Morley,1913); Eugalta comis (Tosquinet,1903); Eugalta maculiseutis (Cameron,1908); Eugalta nigricollis Cameron,1899; Eugalta nigrita Gupta,1980; Eugalta santoshae Gupta,1980
+Malaysia-Peninsular
+     Eugalta nigricollis Cameron,1899; Eugalta nigrita Gupta,1980; Eugalta santoshae Gupta,1980
+Malaysia-Sabah
+     Cnastis vittata (Morley,1913); Eugalta maculiseutis (Cameron,1908)
+Malaysia-Sarawak
+     Eugalta comis (Tosquinet,1903); Eugalta maculiseutis (Cameron,1908); Eugalta nigricollis Cameron,1899
+Mexico
+     Ganodes matai Gauld,1991; Ganodes mexicanus Díaz,2008
+Mongolia
+     Poemenia brachyura Holmgren,1860
+Myanmar
+     Deuteroxorides brumhus Gupta,1980; Eugalta albitarsis Cameron,1899; Eugalta linearis Morley,1913; Eugalta longipes (Cameron,1906); Eugalta lucida Gupta,1980; Eugalta nigricollis Cameron,1899; Eugalta punctulata Cameron,1899; Eugalta spinosa Cameron,1899; Eugalta strigosa Cameron,1899; Poemenia burmanica Gupta,1980
+Netherlands
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829)
+Norway
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860)
+Norway-main
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860)
+Peru
+     Ganodes atayupanquii Castillo & Sääksjärvi,2014; Ganodes wahli Díaz,2008
+Philippines (country)
+     Cnastis longicaudis (Baltazar,1955); Eugalta bakeri Baltazar,1955; Eugalta furcifera (Bingham,1895); Eugalta linearis Morley,1913; Eugalta lunata Baltazar,1955; Eugalta pulchra Baltazar,1955; Eugalta victoria Baltazar,1955
+Philippines-Bohol
+     Eugalta lunata Baltazar,1955
+Philippines-Luzon
+     Cnastis longicaudis (Baltazar,1955); Eugalta furcifera (Bingham,1895); Eugalta linearis Morley,1913; Eugalta pulchra Baltazar,1955
+Philippines-Mindanao
+     Cnastis longicaudis (Baltazar,1955); Eugalta bakeri Baltazar,1955; Eugalta furcifera (Bingham,1895); Eugalta linearis Morley,1913; Eugalta lunata Baltazar,1955; Eugalta pulchra Baltazar,1955
+Philippines-Mindoro
+     Eugalta furcifera (Bingham,1895)
+Philippines-Negros
+     Eugalta pulchra Baltazar,1955; Eugalta victoria Baltazar,1955
+Philippines-Panay
+     Eugalta pulchra Baltazar,1955; Eugalta victoria Baltazar,1955
+Philippines-Samar
+     Eugalta furcifera (Bingham,1895); Eugalta linearis Morley,1913; Eugalta lunata Baltazar,1955
+Poland
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Romania
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Russia
+     Cnastis tinctor Kasparyan & Khalaim,2007; Deuteroxorides atratus Kasparyan,1976; Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Eugalta propodeator Kasparyan & Khalaim,2007; Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus alpensis (Uchida,1928); Podoschistus caudatus Kasparyan,1976; Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Russia-Astrakhanskaya Oblast
+     Neoxorides nitens (Gravenhorst,1829); Poemenia hectica (Gravenhorst,1829)
+Russia-Bryansk Oblast
+     Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856)
+Russia-Irkutsk Oblast
+     Neoxorides nitens (Gravenhorst,1829)
+Russia-Kamchatka Oblast
+     Pseudorhyssa nigricornis (Ratzeburg,1852)
+Russia-Khabarovsk Kray
+     Cnastis tinctor Kasparyan & Khalaim,2007; Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Poemenia hectica (Gravenhorst,1829)
+Russia-Kirov Oblast
+     Neoxorides collaris (Gravenhorst,1829); Poemenia hectica (Gravenhorst,1829)
+Russia-Komi Respublika
+     Poemenia hectica (Gravenhorst,1829)
+Russia-Krasnodar Kray
+     Poemenia notata Holmgren,1859
+Russia-Moscow Oblast
+     Poemenia hectica (Gravenhorst,1829)
+Russia-Murmansk Oblast
+     Neoxorides montanus Oehlke,1966
+Russia-Nizhegorodskaya Oblast
+     Neoxorides collaris (Gravenhorst,1829)
+Russia-Omsk Oblast
+     Neoxorides collaris (Gravenhorst,1829)
+Russia-Primor'ye Kray
+     Deuteroxorides orientalis (Uchida,1928); Eugalta albimarginalis (Uchida,1928); Eugalta propodeator Kasparyan & Khalaim,2007; Neoxorides varipes (Holmgren,1860); Podoschistus alpensis (Uchida,1928); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Russia-Sakhalin Oblast
+     Deuteroxorides atratus Kasparyan,1976; Deuteroxorides orientalis (Uchida,1928); Neoxorides collaris (Gravenhorst,1829); Podoschistus caudatus Kasparyan,1976; Poemenia hectica (Gravenhorst,1829)
+Russia-Sankt Petersburg
+     Neoxorides collaris (Gravenhorst,1829); Neoxorides montanus Oehlke,1966; Podoschistus scutellaris (Desvignes,1856); Poemenia hectica (Gravenhorst,1829)
+Russia-Saratov Oblast
+     Poemenia notata Holmgren,1859
+Russia-Tomsk Oblast
+     Poemenia hectica (Gravenhorst,1829)
+Russia-Tuvinskaya Respublika
+     Neoxorides varipes (Holmgren,1860)
+Russia-Vologda Oblast
+     Poemenia brachyura Holmgren,1860
+Russia-Voronezhskaya Oblast
+     Neoxorides nitens (Gravenhorst,1829); Poemenia hectica (Gravenhorst,1829)
+Russia-Yaroslavl Oblast
+     Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829)
+Serbia & Montenegro
+     Deuteroxorides elevator (Panzer,1799); Neoxorides nitens (Gravenhorst,1829); Poemenia hectica (Gravenhorst,1829)
+Slovenia
+     Pseudorhyssa alpestris (Holmgren,1860)
+South Africa
+     Guptella gilviculus Wahl & Gauld,1998
+Spain
+     Deuteroxorides elevator (Panzer,1799); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859
+Spain-main
+     Deuteroxorides elevator (Panzer,1799); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859
+Sweden
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Podoschistus scutellaris (Desvignes,1856); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Switzerland
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Poemenia brachyura Holmgren,1860; Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa nigricornis (Ratzeburg,1852)
+Thailand
+     Cnastis vittata (Morley,1913); Eugalta longipes (Cameron,1906)
+Turkey
+     Eugalta cinctipes (Kriechbaumer,1899); Neoxorides nitens (Gravenhorst,1829); Poemenia hectica (Gravenhorst,1829)
+U.S.A.
+     Neoxorides borealis (Cresson,1870); Neoxorides caryae (Harrington,1891); Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia pacifica Habeck & Townes,1960; Poemenia thoracica (Cresson,1879); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+U.S.A.-Arizona
+     Neoxorides borealis (Cresson,1870); Poemenia americana (Cresson,1870); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+U.S.A.-California
+     Neoxorides borealis (Cresson,1870); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia pacifica Habeck & Townes,1960; Poemenia thoracica (Cresson,1879); Pseudorhyssa alpestris (Holmgren,1860)
+U.S.A.-Colorado
+     Neoxorides borealis (Cresson,1870); Neoxorides pilulus Townes,1960; Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia thoracica (Cresson,1879); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+U.S.A.-Connecticut
+     Neoxorides caryae (Harrington,1891); Poemenia americana (Cresson,1870)
+U.S.A.-Delaware
+     Poemenia albipes (Cresson,1870)
+U.S.A.-Florida
+     Podoschistus vittifrons (Cresson,1868); Poemenia americana (Cresson,1870)
+U.S.A.-Georgia
+     Neoxorides borealis (Cresson,1870); Neoxorides caryae (Harrington,1891); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870)
+U.S.A.-Idaho
+     Neoxorides borealis (Cresson,1870); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia thoracica (Cresson,1879)
+U.S.A.-Illinois
+     Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia thoracica (Cresson,1879)
+U.S.A.-Kansas
+     Poemenia albipes (Cresson,1870)
+U.S.A.-Louisiana
+     Poemenia albipes (Cresson,1870)
+U.S.A.-Maine
+     Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Pseudorhyssa alpestris (Holmgren,1860)
+U.S.A.-Maryland
+     Neoxorides caryae (Harrington,1891); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870)
+U.S.A.-Massachusetts
+     Neoxorides caryae (Harrington,1891); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870)
+U.S.A.-Michigan
+     Neoxorides caryae (Harrington,1891); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Pseudorhyssa alpestris (Holmgren,1860)
+U.S.A.-Minnesota
+     Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868)
+U.S.A.-Montana
+     Neoxorides borealis (Cresson,1870); Poemenia albipes (Cresson,1870); Poemenia thoracica (Cresson,1879)
+U.S.A.-Nebraska
+     Podoschistus vittifrons (Cresson,1868)
+U.S.A.-New Hampshire
+     Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870)
+U.S.A.-New Jersey
+     Neoxorides caryae (Harrington,1891); Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870)
+U.S.A.-New Mexico
+     Poemenia albipes (Cresson,1870); Pseudorhyssa nigricornis (Ratzeburg,1852)
+U.S.A.-New York
+     Neoxorides borealis (Cresson,1870); Neoxorides caryae (Harrington,1891); Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+U.S.A.-North Carolina
+     Neoxorides caryae (Harrington,1891); Neoxorides pilulus Townes,1960; Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Pseudorhyssa nigricornis (Ratzeburg,1852)
+U.S.A.-Ohio
+     Neoxorides caryae (Harrington,1891); Poemenia albipes (Cresson,1870)
+U.S.A.-Oregon
+     Neoxorides borealis (Cresson,1870); Neoxorides pilulus Townes,1960; Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870); Poemenia pacifica Habeck & Townes,1960; Poemenia thoracica (Cresson,1879)
+U.S.A.-Pennsylvania
+     Neoxorides caryae (Harrington,1891); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870)
+U.S.A.-South Carolina
+     Poemenia albipes (Cresson,1870)
+U.S.A.-South Dakota
+     Poemenia albipes (Cresson,1870)
+U.S.A.-Tennessee
+     Pseudorhyssa alpestris (Holmgren,1860)
+U.S.A.-Texas
+     Podoschistus vittifrons (Cresson,1868); Poemenia americana (Cresson,1870)
+U.S.A.-Utah
+     Neoxorides borealis (Cresson,1870); Podoschistus vittifrons (Cresson,1868)
+U.S.A.-Vermont
+     Podoschistus vittifrons (Cresson,1868)
+U.S.A.-Virginia
+     Neoxorides caryae (Harrington,1891); Podoschistus vittifrons (Cresson,1868); Poemenia albipes (Cresson,1870)
+U.S.A.-Washington
+     Neoxorides borealis (Cresson,1870); Neoxorides pilulus Townes,1960; Poemenia pacifica Habeck & Townes,1960
+U.S.A.-West Virginia
+     Poemenia albipes (Cresson,1870); Poemenia americana (Cresson,1870)
+U.S.A.-Wisconsin
+     Neoxorides pilulus Townes,1960; Poemenia albipes (Cresson,1870)
+U.S.A.-Wyoming
+     Poemenia thoracica (Cresson,1879)
+Ukraine
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829); Neoxorides varipes (Holmgren,1860); Poemenia brachyura Holmgren,1860; Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+United Kingdom
+     Deuteroxorides elevator (Panzer,1799); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856); Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859; Pseudorhyssa alpestris (Holmgren,1860)
+Venezuela
+     Ganodes garciai Díaz,2008; Ganodes wahli Díaz,2008
+Yugoslavia
+     Neoxorides nitens (Gravenhorst,1829); Poemenia collaris (Haupt,1917); Poemenia hectica (Gravenhorst,1829); Poemenia notata Holmgren,1859

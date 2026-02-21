@@ -1,0 +1,35 @@
+Statistics/Agriotypinae/host
+Glossosomatidae-Glossosoma boltoni
+     Agriotypus armatus Curtis,1832
+Limnephilidae-Goera japonica
+     Agriotypus gracilis Waterston,1930
+Limnephilidae-Goera pilosa
+     Agriotypus armatus Curtis,1832
+Limnephilidae-Neophylax
+     Agriotypus himalensis Mason,1971
+Limnephilidae-Neophylax japonicus
+     Agriotypus silvestris Konishi & Aoyagi,1994
+Limnephilidae-Neophylax ussuriensis
+     Agriotypus silvestris Konishi & Aoyagi,1994
+Odontoceridae-Psilotreta kisoensis
+     Agriotypus Curtis,1832; Agriotypus gracilis Waterston,1930; Agriotypus silvestris Konishi & Aoyagi,1994
+Trichoptera-Aspatherium picicorne
+     Agriotypus armatus Curtis,1832
+Trichoptera-Lithax niger
+     Agriotypus armatus Curtis,1832
+Trichoptera-Lithax obscurus
+     Agriotypus armatus Curtis,1832
+Trichoptera-Odontocerum albicorne
+     Agriotypus armatus Curtis,1832
+Trichoptera-Silo graellsi
+     Agriotypus armatus Curtis,1832
+Trichoptera-Silo nigricornis
+     Agriotypus armatus Curtis,1832
+Trichoptera-Silo pallipes
+     Agriotypus armatus Curtis,1832
+Trichoptera-Silo piceus
+     Agriotypus armatus Curtis,1832
+Trichoptera-Silo variipilosa
+     Agriotypus armatus Curtis,1832
+Trichoptera-Trichostoma picicorne
+     Agriotypus armatus Curtis,1832

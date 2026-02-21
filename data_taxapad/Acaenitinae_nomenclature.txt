@@ -1,0 +1,437 @@
+ACAENITINAE Förster,1869
+ACAENITINI Förster,1869
+
+Acaenitus Latreille,1809
+    Acoenites Latreille,1810
+    Acoenitus Griffith,1832
+  defunctus (Brues,1906) (Acoenites)  [fossil]
+  dubitator (Panzer,1800) (Ichneumon)
+      nigriventris Constantineanu,1958  [infra-subspecies]
+  incisurator (Lepeletier & Serville,1825) (Acoenites)  [? status]
+  lividus (Heer,1850) (Acoenitus)  [fossil]
+  rossicus (Meyer,1922) (Acoenitus)
+
+Arotes Gravenhorst,1829
+    Asthenomeris Förster,1869
+    Sphalerus Kriechbaumer,1878
+    Retanisia Cameron,1886
+  albicinctus Gravenhorst,1829
+      bifasciatus (Kriechbaumer,1878) (Sphalerus)
+      annulicornis Kriechbaumer,1894
+  amoenus Cresson,1868
+      elegans (Provancher,1874) (Tropistes)
+  decorus (Say,1835) (Acaenitus)
+  facialis (Cameron,1886) (Retanisia)
+  flaviscutatus Wang & Huang,1993
+  japonicus Ito & Watanabe,2014
+  maculatus Sheng & Sun,2007
+  maurus Rohwer,1920
+  melleus (Say,1835) (Acaenitus)
+  moiwanus (Matsumura,1912) (Phaenolobus)
+      alboannulatus Uchida,1928
+  nigricoxis (Förster,1888) (Asthenomeris)
+  odontus Uchida,1934
+  pammae Gauld,1991
+  sugiharai Uchida,1934
+  ucumari Castillo & Sääksjärvi,2011
+  ustulatus Kriechbaumer,1894
+      maculipennis Strobl,1902
+
+Asperpunctatus Wang,1989
+  nigrus Wang,1989
+  pracerspiraculus Wang,1989
+
+Boloderma Morley,1913
+  cadmus Morley,1913
+
+Dentifemura Sheng & Sun,2010
+  maculata Sheng & Sun,2010
+
+Dimorphonyx Seyrig,1932
+  chauvini Seyrig,1932
+
+Hieroceryx Tosquinet,1896
+  ascalaphoides Ceballos,1923
+  bomansi Benoit,1951
+  congoensis Benoit,1951
+  glomiger Tosquinet,1896
+  pseudoglomiger Benoit,1951
+
+Ishigakia Uchida,1928
+  alaica Sheng & Sun,2010
+  alecto (Morley,1913) (Acaenitus)
+  corpora Wang,1983
+  exetasea Uchida,1928
+  longipedis Wang,1980
+  maculata Sun & Sheng,2009
+  nigra Wang,1983
+  nigripes (Meyer,1930) (Arotes)
+  rufa Sheng & Sun,2010
+  tertia Momoi,1968
+  wahlbergii (Roman,1910) (Arotes)
+
+Jezarotes Uchida,1928
+  apicalis (Sonan,1936) (Siphimedia)
+      sonani Townes,1971
+  dentatus Lee & Lee,2009
+  levis Sheng,1999
+  mitai Ito & Maeto,2015
+  tamanukii Uchida,1928
+      yamatonis Uchida,1928
+      tetragonis Lee & Lee,2009
+  yanensis Sheng & Sun,2013
+
+Metachorischizus Uchida,1928
+  melanotarsus Wang,1989
+  rufus (Cushman,1933) (Siphimedia)
+  unicolor Uchida,1928
+
+Notaulites Seyrig,1932
+  albicornis (Seyrig,1932) (Siphimedia)
+  crassicornis (Seyrig,1932) (Siphimedia)
+  filicornis (Seyrig,1932) (Siphimedia)
+  kivuensis Benoit,1952
+  nigriventris (Seyrig,1934) (Siphimedia)
+
+Paracollyria Cameron,1906
+    Seydelia Fahringer,1936
+  calosoma Benoit,1956
+  carinifrons Cameron,1911
+  dapsilis (Tosquinet,1896) (Acoenites)
+  fenestrata (Kriechbaumer,1895) (Acoenites)
+      macrodactyla (Tosquinet,1896) (Acoenites)
+      curiosa (Fahringer,1936) (Seydelia)
+  germana (Tosquinet,1896) (Acoenites)
+      clavator (Thunberg,1789) (Ichneumon)  [homonym]
+      flavescens (Cameron,1906) (Arotes)
+  lutea (Holmgren,1868) (Acoenites)
+  pulchripennis Cameron,1906
+      flavipennis Cameron,1906
+      fumipennis Cameron,1906
+  ruficollis Cameron,1906
+  terebrator Szépligeti,1914
+
+Phaenolobus Förster,1869
+    Chorischizus Förster,1869
+    Moldacoenitus Constantineanu & Constantineanu,1968
+  amurensis Kasparyan & Khalaim,2007
+  antennator Kasparyan & Khalaim,2007
+  araxicola Kasparyan,1985
+  areolator (Constantineanu & Constantineanu,1968) (Moldacoenitus)
+  arvernus Piton,1940  [fossil]
+  atrator (Constantineanu & Pisica,1977) (Chorischizus)
+  clavicornis (Schmiedeknecht,1900) (Acoenites)
+  cornutus Viktorov,1962
+  fraudator Bauer,1961
+  fulvicornis (Gravenhorst,1829) (Acoenites)
+      erythrogaster (Lucas,1849) (Collyria)
+      basirufus Constantineanu,1929  [infra-subspecies]
+      rufifemur Constantineanu,1929  [infra-subspecies]
+    fulvicornis nigricaudatus Seyrig,1927
+  hilalii Kolarov & Gürbüz,2010
+  koreanus Uchida,1932
+  kuroashii Uchida,1955
+  longinotaulices Wang,1982
+  luctator Viktorov,1968
+  maior Szépligeti,1914
+  maruyamensis Uchida,1932
+  melanus Sheng & Sun,2010
+  mucronatus (Constantineanu & Constantineanu,1968) (Chorischizus)
+  nigripennis (Gravenhorst,1829) (Acoenites)
+      tristis (Gravenhorst,1829) (Acoenites)
+  quadratareas Wang,1992
+  rusticus (Kriechbaumer,1896) (Acoenites)
+  saltans (Gravenhorst,1829) (Acoenites)
+      interstitialis Constantineanu, Ciochia, Andriescu & Pisica,1958  [infra-subspecies]
+    saltans niger Bajári,1959
+    saltans nigrifemur Bajári,1959
+  terebrator (Scopoli,1763) (Ichneumon)
+      arator (Rossi,1790) (Ichneumon)
+  trochanteralis Coruh & Kolarov,2013
+  tsunekii Uchida,1955
+
+Phalgea Cameron,1905
+    Phalega Cameron,1905
+  lutea Cameron,1905
+      lutea (Cameron,1905) (Phalega)  [homonym]
+  maculata Pham & van Achterberg,2015
+  melaptera Wang,1989
+
+Phorotrophus Saussure,1892
+    Dischizella Seyrig,1934
+  acarinatus Benoit,1952
+  alcides (Wilkinson,1930) (Phaenolobus)
+      elevatus Benoit,1952
+      ugandensis Benoit,1952
+  ater (Tosquinet,1896) (Acoenites)
+      cunctator (Tosquinet,1896) (Acoenites)
+  bivittatus (Morley,1916) (Acaenitus)
+      caffrariae Benoit,1952
+  capensis (Holmgren,1868) (Acoenites)
+      trimaculatus (Tosquinet,1896) (Acoenites)
+  congoensis Benoit,1952
+      katangensis Benoit,1952
+      maynei Benoit,1953
+  cyranodebergeraci Maquart, Rousse & van Noort,2014
+  ealensis Benoit,1952
+  fernando Maquart, Rousse & van Noort,2014
+  flavus (Roman,1910) (Phaenolobus)
+      luteus (Szépligeti,1908) (Phaenolobus)  [homonym]
+  frodoni Maquart, Rousse & van Noort,2014
+  hastatus (Seyrig,1932) (Phaenolobus)
+  hephaistosi Maquart, Rousse & van Noort,2014
+  kaluleus Benoit,1952
+  maculiceps (Seyrig,1932) (Phaenolobus)
+  magnificus (Seyrig,1932) (Phaenolobus)
+  malaisei Benoit,1952
+  mameti Benoit,1952
+      basilewskyi Benoit,1952
+      nigromaculatus Benoit,1952
+      limpidus Benoit,1955
+  mangbetuorum Benoit,1952
+  perplexus Benoit,1952
+  problematicus Maquart, Rousse & van Noort,2014
+  pulcher (Szépligeti,1914) (Siphimedia)
+  radialis (Seyrig,1932) (Phaenolobus)
+  schoutedeni Benoit,1952
+  solitarius Benoit,1952
+  stictor Benoit,1952
+  thouvenoti (Seyrig,1932) (Phaenolobus)
+  tosquineti (Benoit,1951) (Hieroceryx)
+  tricolor (Seyrig,1934) (Dischizella)
+  trilobus Saussure,1892
+      lunulatus (Seyrig,1932) (Phaenolobus)
+  vulcani Maquart, Rousse & van Noort,2014
+  youpi Maquart, Rousse & van Noort,2014
+  zoutpansbergensis Maquart, Rousse & van Noort,2014
+
+Prosacron Townes,1971
+  ochreatum Townes,1971
+
+Siphimedia Cameron,1902
+    Lethulia Cameron,1903
+  bifasciata Cameron,1902
+  flavipes (Cameron,1903) (Lethulia)
+  grandipes (Morley,1913) (Acaenitus)
+  nigriscuta Sheng & Sun,2010
+  varipes (Cameron,1899) (Macrogaster)
+
+Spilopteron Townes,1960
+  alishanum Chiu,1971
+  apicale (Matsumura,1912) (Chorischizus)
+  baiyanense Wang,1982
+  bellulon Wang,2004
+  bigeminatum Wang,1992
+  crassifacialium Wang,2004
+  dualis Wang,2004
+  flavescutatum Wang,2004
+  flaviapicus Wang & Huang,1993
+  flavicans Sheng,2009
+  formosum (Cresson,1868) (Arotes)
+      australe Townes,1960
+  franclemonti Townes,1960
+  fuscomaculatum Wang,1988
+  hongmaoense Wang,1982
+  hubeiense Wang,1997
+  latiareolatum Wang,1988
+  longiareolatum Wang,1988
+  longitubus Wang,2004
+  luculentum Wang,1992
+  luteum (Uchida,1930) (Acoenitus)
+  mucronatum Lee,2008
+  occiputale (Cresson,1869) (Arotes)
+      apicatum (Davis,1898) (Arotes)
+  pyrrhonae Kusigemati,1981
+  sichuanense Wang,1997
+  splendidum Wang,1988
+  strenus Wang,1997
+  subflaviapicus Wang & Huang,1993
+  tosaense (Uchida,1934) (Siphimedia)
+      yakushimense (Uchida,1934) (Siphimedia)
+  vicinum (Cresson,1869) (Arotes)
+      venustum (Cresson,1869) (Arotes)
+      superbum (Provancher,1874) (Arotes)
+      melanderi Townes,1960
+  wulingense Wang,1992
+
+Yamatarotes Uchida,1929
+    Pseudarotes Uchida,1929
+    Pseudarotes Meyer,1930  [homonym]
+    Pararotes Meyer,1934
+  aequoris Momoi,1968
+  bicolor Uchida,1929
+  chishimensis (Uchida,1929) (Pseudarotes)
+    chishimensis grahami Momoi,1968
+  convexus Chiu,1971
+  evanidus Momoi,1968
+  filipjevi (Meyer,1930) (Pseudarotes)
+  nigrimaculans Wang,1986
+  obtusus Momoi,1968
+  qianensis Sheng & Sun,2010
+  undentalis Wang,1986
+  yunnanensis Wang,1986
+
+Yezoceryx (Yezoceryx) Uchida,1928
+  albimaculatus Sheng & Sun,2010
+  amaryllyx Gauld,1984
+  angustus Chiu,1971
+  apicipennis (Turner,1919) (Chorischizus)
+  biumbratus (Morley,1913) (Acaenitus)
+  carinatus Sheng & Sun,2013
+  choui Chiu,1971
+  coelyx Gauld,1984
+  continuus Chiu,1971
+  cristaexcels Wang,1982
+  dinyx Gauld,1984
+  elatus Wang,1982
+  emeiensis Wang,1982
+  eurysternites Wang,1982
+  ferrugineus (Cameron,1899) (Macrogaster)
+  flavidus Chiu,1971
+  flaviscutellum Wang,1997
+  fui Chao,1981
+  fulvus Wang,1982
+  hengduanensis Wang,1993
+  intermedius (Sonan,1936) (Siphimedia)
+  iridicolor (Cameron,1905) (Siphimedia)
+  isshikii (Uchida,1929) (Yamatarotes)
+  jilinensis Sheng & Sun,2010
+  lii Sheng & Sun,2013
+  luteus (Cameron,1899) (Macrogaster)
+  maculatus Chao,1981
+  montanus Chiu,1971
+  monticola Chao,1981
+  nebulosus Wang,1982
+  nigricans (Cameron,1899) (Macrogaster)
+      niger (Cushman,1933) (Siphimedia)
+  nigricephalus (Sonan,1936) (Siphimedia)
+  nigrolineatus (Tosquinet,1903) (Acoenites)
+  punctatus Chiu,1971
+  purpuratus (Sonan,1936) (Siphimedia)
+  qinlingensis Wang,1993
+  rishiriensis (Uchida,1934) (Siphimedia)
+  rupinsulensis (Cresson,1870) (Acoenites)
+  scutellaris Uchida,1928
+  sonani Townes, Townes & Gupta,1961
+      scutellaris (Sonan,1936) (Siphimedia)  [homonym]
+  tantalyx Gauld,1984
+  ternifolius Wang,1993
+  testaceus (Tosquinet,1903) (Acoenites)
+  townesi Chiu,1971
+  varicolor (Cushman,1933) (Siphimedia)
+  walkleyae Momoi,1968
+  wuyiensis Chao,1981
+  xanthorius (Morley,1913) (Acaenitus)
+
+Yezoceryx (Brevitergus) Wang,1993
+  angulareolus Wang,1993
+  apicicarinus Wang,1993
+  areolus Wang,1993
+  breviculus Wang,1982
+  daqingshanensis Wang,1982
+  maculataexcels Wang,1993
+  u-maculosus Wang,1982
+
+Yezoceryx (Longitergus) Wang,1993
+  breviclypeus Wang,1982
+  corporalis Wang,1982
+  jinpingensis Wang,1982
+  longiareolus Wang,1982
+  melanothoractus Wang,1982
+  nigroscutatus Wang,1982
+  subcorporalis Wang,1982
+
+COLEOCENTRINI Clément,1938
+
+Coleocentrus Gravenhorst,1829
+    Macrocoleus Desvignes,1850
+  albitarsus Sheng & Sun,2010
+  alpinus Chiu,1971
+  borcei Constantineanu,1929
+  caligatus Gravenhorst,1829
+      maximus Rudow,1881
+  chipsanii (Matsumura,1911) (Lytarmes)
+  croceicornis (Gravenhorst,1829) (Macrus)
+  exareolatus Kriechbaumer,1894
+  excitator (Poda,1761) (Ichneumon)
+      segmentator (Fabricius,1793) (Ichneumon)
+      gigantor (Thunberg,1822) (Ichneumon)
+      longiventris (Gravenhorst,1829) (Macrus)
+      segmentatrix (Schulz,1906) (Lissonota)
+  flavipes (Provancher,1874) (Acaenitus)
+      canadensis (Provancher,1880) (Acoenites)
+      minor Cushman,1920
+      niger Cushman,1920
+  fulvus Sheng & Luo,2005
+  gurnetensis Cockerell,1921  [fossil] [? status]
+  harringtoni Cushman,1920
+      canadensis Harrington,1893  [homonym]
+  heteropus Thomson,1894
+  incertus (Ashmead,1906) (Calliclisis)
+      sapporensis (Matsumura,1911) (Lytarmes)
+  karafutonis (Matsumura,1911) (Epirhyssa)
+  lineacus Sheng & Shen,2008
+  manni Cushman,1920
+      coloradensis Townes,1960
+  nigriantennatus Sheng & Sun,2010
+  occidentalis Cresson,1879
+    occidentalis pulchripennis Cushman,1920
+  pettiti Cresson,1868
+  quebecensis Provancher,1874
+  rufocoxatus Pratt,1936
+  rufus Provancher,1876
+      similis Cushman,1920
+  sixii Vollenhoven,1873  [? status]
+  soldanskii Bischoff,1915
+  soleatus (Gravenhorst,1829) (Macrus)
+
+Cumatocinetus Sheng,2002
+  inareolatus Sheng,2002
+
+Eremocinetus Viktorov,1964
+  avius Viktorov,1964
+
+Hallocinetus Viktorov,1962
+  levigatus Viktorov,1962
+
+Leptacoenites Strobl,1902
+  notabilis (Desvignes,1856) (Lampronota)
+      frauenfeldi (Tschek,1869) (Lissonota)
+      marginatus (Kriechbaumer,1889) (Heterolabis)
+      petiolatus (Kriechbaumer,1889) (Heterolabis)
+      tscheki (Strobl,1902) (Procinetus)
+  russatus Wang,1981
+
+Mesoclistus Förster,1869
+  aletaiensis Wang,1983
+  atuberculatus Wang,1983
+  casalei Scaramozzino,1986
+  cushmani Townes,1960
+  rufipes (Gravenhorst,1829) (Acoenites)
+      ruficornis (Rudow,1881) (Coleocentrus)
+      absidatus (Tosquinet,1900) (Coleocentrus)
+      kleissli Kiss,1924
+      bulgaricus Gregor,1933  [infra-subspecies]
+      flavomaculatus Constantineanu,1958  [infra-subspecies]
+      rufometathoracicus Constantineanu,1958  [infra-subspecies]
+
+Procinetus Förster,1869
+    Heterolabis Kriechbaumer,1889
+  algericus Schmiedeknecht,1907
+      fasciatus Smits van Burgst,1913
+  brevicauda Kasparyan,1985
+    brevicauda caucasicus Kasparyan,1985
+  crudelis (Kriechbaumer,1896) (Heterolabis)
+    crudelis nigriventris Habermehl,1917
+  decimator (Gravenhorst,1829) (Lissonota)
+      maculatus (Gravenhorst,1829) (Tryphon)
+      aberrans (Kriechbaumer,1889) (Heterolabis)
+      crassulus (Kriechbaumer,1889) (Heterolabis)
+      interstitialis Constantineanu,1958  [infra-subspecies]
+      postfurcalis Constantineanu,1958  [infra-subspecies]
+  kokujevi Kasparyan,1985
+  venator Viktorov,1968
+  vipioniformis Schmiedeknecht,1907
+
+Combivena Sheng & Sun,2014
+  sulcata Sheng & Sun,2014

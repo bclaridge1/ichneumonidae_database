@@ -1,0 +1,21 @@
+Statistics/Brachycyrtinae/host
+Chrysopidae-Chrysopa
+     Brachycyrtus cosmetus (Walkley,1956)
+Chrysopidae-Chrysopa boninensis
+     Brachycyrtus nawaii (Ashmead,1906)
+Chrysopidae-Chrysopa comanche
+     Brachycyrtus nawaii (Ashmead,1906)
+Chrysopidae-Chrysopa lateralis
+     Brachycyrtus pretiosus Cushman,1936
+Chrysopidae-Chrysopa septempunctata
+     Brachycyrtus nawaii (Ashmead,1906)
+Chrysopidae-Mallada desjardinsi
+     Brachycyrtus Kriechbaumer,1880
+Chrysopidae-Nodita pavida
+     Brachycyrtus pretiosus Cushman,1936
+Noctuidae-Alabama argillacea
+     Brachycyrtus pretiosus Cushman,1936
+Noctuidae-Eublemma
+     Brachycyrtus eublemmae (Rao,1953)
+Pieridae-Aporia crataegi
+     Brachycyrtus ornatus Kriechbaumer,1880

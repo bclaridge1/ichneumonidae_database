@@ -1,0 +1,191 @@
+POEMENIINAE Narayanan & Lal,1953
+POEMENIINI Narayanan & Lal,1953
+
+Cnastis Townes,1957
+  albifacialis Sheng,2009
+  assimilis (Uchida,1928) (Xorides)
+  bulgarica Kolarov,1996
+  longicaudis (Baltazar,1955) (Neoxorides)
+    longicaudis mindanensis (Baltazar,1955) (Neoxorides)
+  sichuanensis Wang & Gupta,1995
+  tinctor Kasparyan & Khalaim,2007
+  vittata (Morley,1913) (Eugalta)
+  vulgaris (Uchida,1928) (Xorides)
+
+Deuteroxorides Viereck,1914
+  atratus Kasparyan,1976
+  brumhus Gupta,1980
+  elevator (Panzer,1799) (Ichneumon)
+      albitarsus (Gravenhorst,1829) (Xorides)
+      nigricornis Clément,1938
+      nigritarsus Clément,1938
+    elevator nigrifacies Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+  indicus Gupta,1980
+  orientalis (Uchida,1928) (Xorides)
+
+Dolichotrochanter Sheng,2006
+  peculiaris Sheng,2006
+
+Eugalta Cameron,1899
+    Achorocephalus Kriechbaumer,1899
+    Baliena Cameron,1900
+    Pseudeugalta Ashmead,1900
+    Tilgida Cameron,1900
+    Aethria Tosquinet,1903  [homonym]
+    Bathymeris Cameron,1906
+    Allostomus Cameron,1908
+    Paraxylophrurus Cameron,1908
+    Aethriella Schulz,1911
+    Formoxorides Uchida,1928
+  albimarginalis (Uchida,1928) (Xorides)
+      albifacies (Meyer,1930) (Xorides)
+  albitarsis Cameron,1899
+    albitarsis mysorensis Gupta,1980
+  bakeri Baltazar,1955
+  cameroni Cushman,1933
+  chinensis Wang & Gupta,1995
+  cinctipes (Kriechbaumer,1899) (Achorocephalus)
+  comis (Tosquinet,1903) (Xorides)
+  dravida (Gupta,1980) (Pseudeugalta)
+  flavorbitalis Gupta,1980
+  furcifera (Bingham,1895) (Pimpla)
+  ganensis Sheng & Sun,2010
+  hubeiensis He,1996
+  leucopus Townes, Townes & Gupta,1961
+      albitarsis (Cameron,1900) (Tilgida)  [homonym]
+  linearis Morley,1913
+    linearis kumaonensis Gupta,1980
+    linearis philippina Baltazar,1955
+  longipes (Cameron,1906) (Bathymeris)
+      indica (Szépligeti,1914) (Xorides)
+  lucida Gupta,1980
+  lunata Baltazar,1955
+    lunata visaya Baltazar,1955
+  maculiseutis (Cameron,1908) (Allostomus)
+      borneensis Townes, Townes & Gupta,1961
+  mayanki Gupta,1980
+  nigricollis Cameron,1899
+      aspasia (Turner,1919) (Pseudeugalta)
+    nigricollis conspicua (Tosquinet,1903) (Aethria)
+    nigricollis maculiseutis (Cameron,1908) (Paraxylophrurus)
+    nigricollis malayana (Gupta,1980) (Pseudeugalta)
+  nigrita Gupta,1980
+  pilosa (Szépligeti,1914) (Achorocephalus)
+      formosana Cushman,1933
+    pilosa nigricoxa (He,1996) (Achorocephalus)
+  propodeator Kasparyan & Khalaim,2007
+  pulchra Baltazar,1955
+  punctulata Cameron,1899
+      leptopus (Cameron,1900) (Baliena)
+    punctulata yamuna (Gupta,1980) (Pseudeugalta)
+  santoshae Gupta,1980
+  shaanxiensis He,1996
+  spinosa Cameron,1899
+  strigosa Cameron,1899
+    strigosa rufithorax (Szépligeti,1914) (Xorides)
+  sulawensis Gupta,1980
+  sulcinervis Sheng & Sun,2013
+  victoria Baltazar,1955
+  yunnanensis (He,1996) (Achorocephalus)
+
+Ganodes Townes,1957
+  atayupanquii Castillo & Sääksjärvi,2014
+  balteatus Townes,1957
+  bocaina Díaz,2008
+  garciai Díaz,2008
+  matai Gauld,1991
+  mexicanus Díaz,2008
+  townesi Díaz,2008
+  wahli Díaz,2008
+
+Guptella Wahl & Gauld,1998
+  gilviculus Wahl & Gauld,1998
+
+Neoxorides Clément,1938
+  borealis (Cresson,1870) (Xorides)
+      occidentalis (Cresson,1879) (Xorides)
+  caryae (Harrington,1891) (Xorides)
+  collaris (Gravenhorst,1829) (Xorides)
+    collaris harpii (Fahringer,1935) (Xorides)
+    collaris picicoxis Clément,1938
+  longiacer Sheng,1998
+  matsuyamensis (Uchida,1928) (Xorides)
+      maruyamanus (Uchida,1928) (Xorides)
+  montanus Oehlke,1966
+  nitens (Gravenhorst,1829) (Xorides)
+      opacus (Kokujev,1903) (Xorides)
+      kissi (Ulbricht,1911) (Xorides)
+      albicollis Clément,1938
+    nitens nigrifacis Clément,1938
+  pilulus Townes,1960
+  tenuis Wang & Gupta,1995
+  varipes (Holmgren,1860) (Xorides)
+    varipes niger Kasparyan,1976
+
+Podoschistus Townes,1957
+  alpensis (Uchida,1928) (Xorides)
+  caudatus Kasparyan,1976
+  luridus Sheng & Sun,2010
+  mushanus (Sonan,1936) (Xorides)
+  scutellaris (Desvignes,1856) (Xorides)
+      wahlbergi (Holmgren,1860) (Xorides)
+      erosus (Tschek,1869) (Xorides)
+  vittifrons (Cresson,1868) (Xorides)
+      schlingeri Townes,1960
+
+Poemenia Holmgren,1859
+    Ophiodes Hartig,1847  [homonym]
+    Calliclisis Förster,1869
+    Phthinodes Tschek,1869
+    Euxorides Cresson,1870
+    Ophiogastra Ashmead,1900
+    Lissonotopsis Habermehl,1917
+  albipes (Cresson,1870) (Ephialtes)
+  americana (Cresson,1870) (Euxorides)
+    americana nebulosa Habeck & Townes,1960
+  brachyura Holmgren,1860
+      patria (Shestakov,1927) (Calliclisis)
+      hokkaidensis Kusigemati,1984
+  brevis Sheng & Sun,2010
+  burmanica Gupta,1980
+  collaris (Haupt,1917) (Calliclisis)
+      picta (Haupt,1938) (Calliclisis)
+  depressa Wang & Gupta,1995
+  hectica (Gravenhorst,1829) (Ephialtes)
+      montana (Hartig,1847) (Ophiodes)
+      tipularia Holmgren,1860
+  kashmirica Gupta,1980
+  notata Holmgren,1859
+      novakii Strobl,1902
+      rufa (Habermehl,1918) (Lissonotopsis)
+      rufa (Habermehl,1918) (Xorides)  [homonym]
+      intermedia Constantineanu & Constantineanu,1969
+      moldavica Constantineanu & Constantineanu,1969
+  pacifica Habeck & Townes,1960
+  pedunculata He,1996
+  taiwana Sonan,1936
+  thoracica (Cresson,1879) (Ephialtes)
+      vancouveriensis (Provancher,1888) (Euxorides)
+      vancouverensis (Harrington,1894) (Ephialtes)
+
+PSEUDORHYSSINI Wahl & Gauld,1998
+
+Pseudorhyssa Merrill,1915
+  acutidentata Kusigemati,1984
+  alpestris (Holmgren,1860) (Rhyssa)
+      ruficoxis (Kriechbaumer,1887) (Rhyssa)
+      hungarica (Mocsáry,1905) (Rhyssa)
+  maculiventris Sheng & Sun,2010
+  nigricornis (Ratzeburg,1852) (Rhyssa)
+      maculicoxis (Kriechbaumer,1889) (Rhyssa)
+      sternata Merrill,1915
+      praealpina (Györfi,1946) (Rhyssa)
+
+RODRIGAMINI Wahl & Gauld,1998
+
+Rodrigama Gauld,1991
+  gamezi Gauld,1991
+  gauldi Matsumoto & Broad,2011
+  longissima (Sheng & Sun,2010) (Pimplaetus)
+  maculata (Sheng & Sun,2010) (Pimplaetus)
+  takakuwai Matsumoto & Broad,2011

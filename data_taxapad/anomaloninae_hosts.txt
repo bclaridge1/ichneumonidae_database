@@ -1,0 +1,1367 @@
+Statistics/Anomaloninae/host
+Aganaidae-Digama hearseyana
+     Agrypon nox Morley,1913
+Arctiidae-Callimorpha dominula
+     Agrypon varitarsum (Wesmael,1849); Aphanistes ruficornis (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775)
+Arctiidae-Cycnia inopinata
+     Therion longipes (Provancher,1886); Therion morio (Fabricius,1781); Therion sassacus Viereck,1917
+Arctiidae-Cycnia tenera
+     Agrypon anale (Say,1829); Therion longipes (Provancher,1886); Therion sassacus Viereck,1917
+Arctiidae-Cymbalophora pudica
+     Habronyx perspicuus (Wesmael,1849)
+Arctiidae-Estigmene acraea
+     Agrypon alpinum (Davis,1898); Erigorgus aquilonius Dasch,1984; Therion fuscipenne (Norton,1863); Therion morio (Fabricius,1781)
+Arctiidae-Grammia quenseli
+     Heteropelma amictum (Fabricius,1775)
+Arctiidae-Halysidota caryae
+     Aphanistes nigrorufus (Norton,1863)
+Arctiidae-Halysidota tessellaris
+     Therion morio (Fabricius,1781); Therion nigripes Dreisbach,1947; Therion sassacus Viereck,1917
+Arctiidae-Halysidota tessellaris (Acer negundo)
+     Therion sassacus Viereck,1917
+Arctiidae-Halysidota tessellaris (Salix nigra)
+     Therion sassacus Viereck,1917
+Arctiidae-Hemihyalea edwardsi
+     Agrypon prismaticum (Norton,1863)
+Arctiidae-Hyphantria cunea
+     Agrypon anale (Say,1829); Agrypon brunneum Dasch,1984; Barylypa sulcata (Provancher,1886); Erigorgus ambiguus (Norton,1863); Therion morio (Fabricius,1781); Therion sassacus Viereck,1917
+Arctiidae-Hyphantria cunea (Acer negundo)
+     Therion sassacus Viereck,1917
+Arctiidae-Hyphantria cunea (Salix nigra)
+     Agrypon anale (Say,1829); Therion sassacus Viereck,1917
+Arctiidae-Lophocampa argentata
+     Erigorgus aquilonius Dasch,1984
+Arctiidae-Lophocampa maculata
+     Barylypa elongata (Davis,1898); Barylypa imitata Dasch,1984; Therion circumflexum (Linnaeus,1758); Therion fuscipenne (Norton,1863); Therion morio (Fabricius,1781); Therion sassacus Viereck,1917
+Arctiidae-Ocnogyna boetica
+     Erigorgus melanobatus (Gravenhorst,1829)
+Arctiidae-Paracles tapina (Juncus ebracteatus)
+     Habronyx nigrifrons Alvarado,2015
+Arctiidae-Platyprepia virginalis
+     Erigorgus aquilonius Dasch,1984
+Arctiidae-Rhyparia purpurata
+     Erigorgus melanops (Förster,1855)
+Arctiidae-Spilosoma congruum
+     Agrypon anale (Say,1829)
+Arctiidae-Spilosoma virginicum
+     Heteropelma datanae Riley,1888; Therion morio (Fabricius,1781); Therion tenuipes (Norton,1863)
+Arctiidae-Utetheisa jacobaeae
+     Agrypon flexorium (Thunberg,1822); Barylypa propugnator (Förster,1855)
+Bombycidae-Rondotia menciana
+     Habronyx discoidellus (Sonan,1930)
+Buprestidae-Agrilus biguttatus
+     Agrypon gracilipes (Curtis,1839)
+Cecidomyiidae-Contarinia loti
+     Agrypon flexorium (Thunberg,1822)
+Choreutidae-Choreutis pariana
+     Parania geniculata (Holmgren,1857)
+Coleophoridae-Coleophora currucipennella
+     Atrometus insignis Förster,1878
+Coleophoridae-Coleophora lutipennella
+     Agrypon clandestinum (Gravenhorst,1829)
+Ctenuchidae-Ctenucha virginica
+     Agrypon alpinum (Davis,1898)
+Curculionidae-Hypera postica
+     Brachynervus beijingensis Wang,1983
+Cynipidae-Adleria kollari
+     Parania geniculata (Holmgren,1857)
+Cynipidae-Cynips quercusfolii
+     Agrypon clandestinum (Gravenhorst,1829)
+Depressariidae-Agonopterix heracliana
+     Agrypon flexorium (Thunberg,1822)
+Depressariidae-Agonopterix subpropinquella
+     Agrypon gracilipes (Curtis,1839)
+Depressariidae-Depressaria albipunctella
+     Trichomma enecator (Rossi,1790)
+Depressariidae-Depressaria pastinacella
+     Agrypon gracilipes (Curtis,1839)
+Depressariidae-Psilocorsis
+     Parania geniculata (Holmgren,1857)
+Depressariidae-Psilocorsis cryptolechiella
+     Agrypon prismaticum (Norton,1863)
+Depressariidae-Psilocorsis quercicella
+     Ophionellus foutsi (Cushman,1922)
+Depressariidae-Psilocorsis reflexella
+     Agrypon prismaticum (Norton,1863); Ophionellus foutsi (Cushman,1922)
+Dilobidae-Diloba caeruleocephala
+     Erigorgus cerinops (Gravenhorst,1829); Erigorgus fibulator (Gravenhorst,1829); Erigorgus latro (Schrank,1781); Erigorgus thomsonii (Dalla Torre,1901)
+Diprionidae-Diprion pini
+     Agrypon flaveolatum (Gravenhorst,1807)
+Drepanidae-Drepana arcuata
+     Agrypon anale (Say,1829)
+Drepanidae-Drepana bilineata
+     Agrypon alpinum (Davis,1898); Agrypon anale (Say,1829); Agrypon drepanae Dasch,1984
+Drepanidae-Drepana falcataria
+     Agrypon flexorium (Thunberg,1822)
+Drepanidae-Drepana lacertinaria
+     Agrypon flexorium (Thunberg,1822)
+Elateridae-Conoderus vespertinus
+     Anomalon ejuncidum Say,1835
+Elateridae-Heteroderes laurentii
+     Anomalon ejuncidum Say,1835
+Endromidae-Endromis versicolora
+     Aphanistes ruficornis (Gravenhorst,1829)
+Eupterotidae-Eupterote geminata
+     Aphanistes eupterotes Cushman,1937
+Galacticidae-Homadaula anisocentra
+     Ophionellus foutsi (Cushman,1922); Parania geniculata (Holmgren,1857)
+Galacticidae-Homadaula anisocentra (Gleditsia triacanthos inermis)
+     Parania geniculata (Holmgren,1857)
+Gelechiidae-Anarsia lineatella
+     Parania geniculata (Holmgren,1857)
+Gelechiidae-Aroga trialbamaculella
+     Parania geniculata (Holmgren,1857)
+Gelechiidae-Arogalea cristifasciella
+     Ophionellus foutsi (Cushman,1922)
+Gelechiidae-Chrysoesthia sexguttella
+     Agrypon flexorium (Thunberg,1822)
+Gelechiidae-Dichomeris ligulella
+     Parania geniculata (Holmgren,1857)
+Gelechiidae-Fascista cercerisella
+     Ophionellus foutsi (Cushman,1922)
+Gelechiidae-Gelechia sororealella
+     Trichomma enecator (Rossi,1790)
+Gelechiidae-Scrobipalpa costella
+     Agrypon clandestinum (Gravenhorst,1829)
+Gelechiidae-Teleiodes luculella
+     Agrypon anxium (Wesmael,1849)
+Geometridae-Agriopis aurantiaria
+     Agrypon flaveolatum (Gravenhorst,1807); Aphanistes gliscens (Hartig,1838)
+Geometridae-Agriopis bajaria
+     Aphanistes gliscens (Hartig,1838); Erigorgus procerus (Gravenhorst,1829)
+Geometridae-Agriopis leucophaearia
+     Agrypon anxium (Wesmael,1849); Agrypon flaveolatum (Gravenhorst,1807); Aphanistes gliscens (Hartig,1838)
+Geometridae-Alsophila aceraria
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Alsophila aescularia
+     Agrypon anxium (Wesmael,1849); Agrypon batis (Ratzeburg,1855); Agrypon flexorium (Thunberg,1822)
+Geometridae-Anavitrinella pampinaria
+     Aphanistes walleyi Hopper,1981
+Geometridae-Aplocera plagiata
+     Agrypon flexorium (Thunberg,1822)
+Geometridae-Archiearis notha
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Arichanna melanaria
+     Heteropelma megarthrum (Ratzeburg,1848)
+Geometridae-Biston betularia
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Biston suppressaria
+     Therion Curtis,1829
+Geometridae-Bupalus piniarius
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon flaveolatum (Gravenhorst,1807); Agrypon flexorium (Thunberg,1822); Aphanistes gliscens (Hartig,1838); Erigorgus cerinops (Gravenhorst,1829); Habrocampulum biguttatum (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775); Heteropelma megarthrum (Ratzeburg,1848)
+Geometridae-Cabera pusaria
+     Agrypon flexorium (Thunberg,1822); Perisphincter brevicollis (Wesmael,1849)
+Geometridae-Campaea perlata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807); Agrypon provancheri (Dalla Torre,1901)
+Geometridae-Caripeta angustiorata
+     Agrypon drepanae Dasch,1984
+Geometridae-Caripeta divisata
+     Aphanistes hopperi Dasch,1984; Aphanistes nigrorufus (Norton,1863); Aphanistes townesi Hopper,1981; Habrocampulum biguttatum (Gravenhorst,1829)
+Geometridae-Carsia sororiata
+     Agrypon flexorium (Thunberg,1822)
+Geometridae-Chlorissa viridata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Chloroclystis v-ata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Cingilia catenaria
+     Therion morio (Fabricius,1781)
+Geometridae-Cladara limitata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807); Aphanistes enargiae Hopper,1981; Aphanistes hopperi Dasch,1984; Aphanistes rheumapterae Dasch,1984; Aphanistes townesi Hopper,1981; Habronyx aclerivorus (Rohwer,1915)
+Geometridae-Cleorodes lichenaria
+     Agrypon canaliculatum (Ratzeburg,1844); Habronyx perspicuus (Wesmael,1849)
+Geometridae-Colotois pennaria
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Cyclophora albipunctata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Cyclophora punctaria
+     Barylypa propugnator (Förster,1855)
+Geometridae-Cyclophora ruficiliaria
+     Agrypon gracilipes (Curtis,1839)
+Geometridae-Dysstroma brunneata
+     Agrypon alaskense (Ashmead,1902)
+Geometridae-Dysstroma brunneata ethela
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Dysstroma truncata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Ectropis crepuscularia
+     Aphanistes bellicosus (Wesmael,1849); Aphanistes coxatus Hopper,1981; Aphanistes enargiae Hopper,1981; Aphanistes ruficornis (Gravenhorst,1829); Habronyx nigricornis (Wesmael,1849); Therion circumflexum (Linnaeus,1758); Trichomma intermedium Krieger,1904
+Geometridae-Ectropis excellens
+     Barylypa propugnator (Förster,1855)
+Geometridae-Ematurga atomaria
+     Heteropelma megarthrum (Ratzeburg,1848)
+Geometridae-Enypia griseata
+     Aphanistes enargiae Hopper,1981
+Geometridae-Epirranthis substriataria danbyi
+     Therion longipes (Provancher,1886); Therion sassacus Viereck,1917
+Geometridae-Epirrita autumnata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Epirrita dilutata
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Epirrita pulchraria
+     Agrypon alaskense (Ashmead,1902)
+Geometridae-Erannis defoliaria
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eufidonia notataria
+     Aphanistes coxatus Hopper,1981; Habronyx amoenus Dasch,1984
+Geometridae-Eupithecia absinthiata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Eupithecia actaeata
+     Agrypon anxium (Wesmael,1849); Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eupithecia centaureata
+     Agrypon flexorium (Thunberg,1822)
+Geometridae-Eupithecia cimicifugata
+     Therion nigripes Dreisbach,1947
+Geometridae-Eupithecia innotata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Eupithecia intricata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Eupithecia lariciata
+     Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eupithecia linariata
+     Agrypon clandestinum (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775)
+Geometridae-Eupithecia palpata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eupithecia perfusca
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Eupithecia placidata
+     Habronyx oregonus Dasch,1984
+Geometridae-Eupithecia subfuscata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Eupithecia tripunctaria
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Eupithecia trisignaria
+     Agrypon delarvatum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eupithecia valerianata
+     Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eupithecia veratraria
+     Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Eutrapela clemataria
+     Aphanistes gracilis Hopper,1981
+Geometridae-Geometra
+     Anomalon luteum Rudow,1883
+Geometridae-Geometra crepuscularia
+     Aphanistes enargiae Hopper,1981
+Geometridae-Glacies coracina
+     Erigorgus cerinops (Gravenhorst,1829)
+Geometridae-Gymnoscelis rufifasciata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Hemithea aestivaria
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Hesperumia sulphuraria
+     Agrypon flaveolatum (Gravenhorst,1807); Agrypon provancheri (Dalla Torre,1901)
+Geometridae-Hydriomena furcata
+     Agrypon flaveolatum (Gravenhorst,1807); Agrypon provancheri (Dalla Torre,1901); Agrypon varitarsum (Wesmael,1849)
+Geometridae-Hydriomena impluviata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Hypagyrtis unipunctata
+     Therion circumflexum (Linnaeus,1758)
+Geometridae-Lomographa vestaliata
+     Aphanistes heinrichi Hopper,1981
+Geometridae-Lycia hirtaria
+     Aphanistes gliscens (Hartig,1838)
+Geometridae-Macaria granitata
+     Aphanistes gracilis Hopper,1981; Aphanistes heinrichi Hopper,1981; Habrocampulum biguttatum (Gravenhorst,1829); Therion sassacus Viereck,1917
+Geometridae-Macaria liturata
+     Agrypon clandestinum (Gravenhorst,1829); Habrocampulum biguttatum (Gravenhorst,1829)
+Geometridae-Macaria loricaria
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Macaria loricaria julia
+     Agrypon flaveolatum (Gravenhorst,1807)
+Geometridae-Macaria notata
+     Agrypon flexorium (Thunberg,1822)
+Geometridae-Macaria sexmaculata
+     Aphanistes hopperi Dasch,1984; Aphanistes townesi Hopper,1981
+Geometridae-Melanolophia canadaria
+     Aphanistes heinrichi Hopper,1981
+Geometridae-Melanolophia imitata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807); Aphanistes dreisbachi Hopper,1981; Aphanistes enargiae Hopper,1981; Aphanistes hopperi Dasch,1984; Aphanistes rheumapterae Dasch,1984
+Geometridae-Melanolophia imitata (Tsuga heterophylla)
+     Agrypon alaskense (Ashmead,1902)
+Geometridae-Mnesampela privata
+     Habronyx pammi Gauld,1976; Heteropelma scaposum (Morley,1913)
+Geometridae-Mnesampela privata (Eucalyptus)
+     Heteropelma scaposum (Morley,1913)
+Geometridae-Operophtera
+     Agrypon operophterae Dasch,1984
+Geometridae-Operophtera bruceata
+     Agrypon flaveolatum (Gravenhorst,1807); Agrypon provancheri (Dalla Torre,1901)
+Geometridae-Operophtera brumata
+     Agrypon flaveolatum (Gravenhorst,1807); Barylypa propugnator (Förster,1855)
+Geometridae-Perizoma alchemillata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Perizoma blandiata
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Phigalia pilosaria
+     Aphanistes gliscens (Hartig,1838)
+Geometridae-Probole amicaria
+     Agrypon hyperetis Dasch,1984
+Geometridae-Protitame hulstiaria
+     Aphanistes enargiae Hopper,1981
+Geometridae-Protitame matilda
+     Agrypon prismaticum (Norton,1863)
+Geometridae-Protitame virginalis
+     Metoa exilis (Provancher,1874); Parania geniculata (Holmgren,1857)
+Geometridae-Protoboarmia porcelaria
+     Aphanistes coxatus Hopper,1981; Aphanistes enargiae Hopper,1981
+Geometridae-Pseudocoremia suavis
+     Habronyx kayi (Gauld,1980)
+Geometridae-Rheumaptera hastata
+     Agrypon alpinum (Davis,1898); Aphanistes enargiae Hopper,1981; Aphanistes rheumapterae Dasch,1984
+Geometridae-Selenia lunularia
+     Agrypon flexorium (Thunberg,1822)
+Geometridae-Spargania luctuata
+     Agrypon alpinum (Davis,1898); Habronyx peltatus Dasch,1984
+Geometridae-Thalera fimbrialis
+     Agrypon clandestinum (Gravenhorst,1829)
+Geometridae-Thera variata
+     Agrypon canaliculatum (Ratzeburg,1844)
+Geometridae-Theria rupicapraria
+     Agrypon flaveolatum (Gravenhorst,1807)
+Gracillariidae-Parornix finitimella
+     Trichomma enecator (Rossi,1790)
+Hesperiidae-Hesperilla chrysotricha
+     Agrypon coarctatum (Brullé,1846)
+Hesperiidae-Hesperilla ornata
+     Agrypon coarctatum (Brullé,1846)
+Hesperiidae-Hesperilla picta
+     Agrypon coarctatum (Brullé,1846)
+Hesperiidae-Oreisplanus perornatus
+     Agrypon coarctatum (Brullé,1846)
+Hesperiidae-Parnara guttata
+     Agrypon japonicum Uchida,1928; Agrypon suzukii (Matsumura,1912)
+Hesperiidae-Potanthus flavum
+     Agrypon halpee (Uchida,1958)
+Hesperiidae-Pyrgus malvae
+     Agrypon flexorium (Thunberg,1822)
+Hesperiidae-Saturnus saturnus
+     Encardia picta Tosquinet,1896
+Hesperiidae-Thoressa varia
+     Agrypon halpee (Uchida,1958)
+Hesperiidae-Thymelicus lineola
+     Agrypon alpinum (Davis,1898); Agrypon delarvatum (Gravenhorst,1829)
+Lasiocampidae-Dendrolimus albolineatus
+     Aphanistes jozankeanus (Matsumura,1912); Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Therion circumflexum (Linnaeus,1758); Therion giganteum (Gravenhorst,1829)
+Lasiocampidae-Dendrolimus jezoensis
+     Aphanistes jozankeanus (Matsumura,1912)
+Lasiocampidae-Dendrolimus pini
+     Habrocampulum biguttatum (Gravenhorst,1829); Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Therion circumflexum (Linnaeus,1758); Therion giganteum (Gravenhorst,1829)
+Lasiocampidae-Dendrolimus pini (Pinus nigra)
+     Therion circumflexum (Linnaeus,1758)
+Lasiocampidae-Dendrolimus pini (Pinus sylvestris)
+     Therion circumflexum (Linnaeus,1758)
+Lasiocampidae-Dendrolimus punctatus
+     Habronyx heros (Wesmael,1849)
+Lasiocampidae-Dendrolimus sibiricus
+     Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Therion circumflexum (Linnaeus,1758); Therion giganteum (Gravenhorst,1829)
+Lasiocampidae-Dendrolimus spectabilis
+     Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Therion circumflexum (Linnaeus,1758)
+Lasiocampidae-Dendrolimus superans
+     Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Therion circumflexum (Linnaeus,1758)
+Lasiocampidae-Dendrolimus tabulaeformis
+     Heteropelma amictum (Fabricius,1775)
+Lasiocampidae-Dinometa maputuana
+     Encardia picta Tosquinet,1896
+Lasiocampidae-Eriogaster henckei
+     Gravenhorstia picta Boie,1836
+Lasiocampidae-Eriogaster lanestris
+     Aphanistes ruficornis (Gravenhorst,1829); Heteropelma signatum (Gravenhorst,1829)
+Lasiocampidae-Eriogaster philippsi
+     Heteropelma signatum (Gravenhorst,1829)
+Lasiocampidae-Eriogaster philippsi (Quercus coccifera calliprinos)
+     Heteropelma signatum (Gravenhorst,1829)
+Lasiocampidae-Euthrix potatoria
+     Aphanistes ruficornis (Gravenhorst,1829)
+Lasiocampidae-Eutricha capensis
+     Barylypa delictor (Thunberg,1822)
+Lasiocampidae-Gastropacha quercifolia
+     Therion giganteum (Gravenhorst,1829)
+Lasiocampidae-Lasiocampa
+     Gravenhorstia picta Boie,1836; Therion circumflexum (Linnaeus,1758)
+Lasiocampidae-Lasiocampa dryophaga
+     Habronyx heros (Wesmael,1849)
+Lasiocampidae-Lasiocampa quercus
+     Gravenhorstia picta Boie,1836; Therion giganteum (Gravenhorst,1829)
+Lasiocampidae-Lasiocampa trifolii
+     Gravenhorstia picta Boie,1836; Heteropelma signatum (Gravenhorst,1829); Therion circumflexum (Linnaeus,1758); Therion giganteum (Gravenhorst,1829)
+Lasiocampidae-Macrothylacia rubi
+     Barylypa delictor (Thunberg,1822); Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775)
+Lasiocampidae-Malacosoma
+     Metoa exilis (Provancher,1874)
+Lasiocampidae-Malacosoma americanum
+     Agrypon anale (Say,1829); Metoa exilis (Provancher,1874)
+Lasiocampidae-Malacosoma americanum (Prunus serotina)
+     Agrypon anale (Say,1829)
+Lasiocampidae-Malacosoma californicum
+     Agrypon anale (Say,1829)
+Lasiocampidae-Malacosoma castrense
+     Barylypa delictor (Thunberg,1822); Erigorgus fibulator (Gravenhorst,1829)
+Lasiocampidae-Malacosoma disstria
+     Agrypon anale (Say,1829)
+Lasiocampidae-Malacosoma neustria
+     Agrypon flaveolatum (Gravenhorst,1807); Barylypa delictor (Thunberg,1822); Barylypa rufa (Holmgren,1857)
+Lasiocampidae-Nadiasa undulata
+     Barylypa rufa (Holmgren,1857)
+Lasiocampidae-Pachypasa otus
+     Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775)
+Lasiocampidae-Pararguda australasiae
+     Heteropelma flavitarse (Brullé,1846); Heteropelma scaposum (Morley,1913)
+Lasiocampidae-Poecilocampa populi
+     Agrypon flaveolatum (Gravenhorst,1807)
+Lasiocampidae-Psilogaster loti
+     Agrypon flexorium (Thunberg,1822)
+Lasiocampidae-Selenephera lobulina pinivora
+     Erigorgus melanops (Förster,1855)
+Lemoniidae-Crateronyx dumi
+     Erigorgus villosus (Gravenhorst,1829)
+Limacodidae-Phobetron horrida
+     Brachynervus confusus Gauld,1976
+Lycaenidae-Agrodiaetus
+     Agrypon anomelas (Gravenhorst,1829)
+Lycaenidae-Brephidium exilis
+     Agrypon lycaenae Dasch,1984
+Lycaenidae-Callophrys rubi
+     Agrypon flexorium (Thunberg,1822)
+Lycaenidae-Celastrina argiolus
+     Agrypon cushmani Dasch,1984; Agrypon pseudargioli (Howard,1889)
+Lycaenidae-Celastrina sugitanii
+     Agrypon celastrinae Uchida,1954
+Lycaenidae-Incisalia eryphon
+     Agrypon alaskense (Ashmead,1902); Agrypon cushmani Dasch,1984
+Lycaenidae-Incisalia niphon
+     Agrypon cushmani Dasch,1984
+Lycaenidae-Lycaeides melissa
+     Parania geniculata (Holmgren,1857)
+Lycaenidae-Lysandra coridon
+     Agrypon anomelas (Gravenhorst,1829)
+Lycaenidae-Neozephyrus hayashii
+     Agrypon favoniuse Uchida,1954
+Lycaenidae-Neozephyrus quercus
+     Agrypon anomelas (Gravenhorst,1829)
+Lycaenidae-Neozephyrus ultramarinus
+     Agrypon favoniuse Uchida,1954
+Lycaenidae-Paralucia aurifera
+     Habronyx victorianus (Morley,1913)
+Lycaenidae-Plebejus acmon
+     Agrypon lycaenae Dasch,1984
+Lycaenidae-Shirozua jonasi
+     Habronyx insidiator (Smith,1874)
+Lycaenidae-Strymon melinus
+     Agrypon pseudargioli (Howard,1889)
+Lycaenidae-Thecla betulae
+     Agrypon flaveolatum (Gravenhorst,1807)
+Lymantriidae-Calliteara pudibunda
+     Aphanistes ruficornis (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775)
+Lymantriidae-Dasychira grisefacta
+     Erigorgus aquilonius Dasch,1984
+Lymantriidae-Dasychira plagiata
+     Erigorgus aquilonius Dasch,1984; Erigorgus bilineatus Dasch,1984
+Lymantriidae-Dasychira pseudabietis
+     Heteropelma amictum (Fabricius,1775)
+Lymantriidae-Euproctis chrysorrhoea
+     Agrypon polyxenae (Szépligeti,1899); Metoa exilis (Provancher,1874)
+Lymantriidae-Lymantria dispar
+     Agrypon anale (Say,1829); Agrypon flaveolatum (Gravenhorst,1807); Barylypa delictor (Thunberg,1822); Barylypa pallida (Gravenhorst,1829); Therion longipes (Provancher,1886); Trichomma enecator (Rossi,1790)
+Lymantriidae-Lymantria monacha
+     Aphanistes ruficornis (Gravenhorst,1829)
+Lymantriidae-Orgyia dubia
+     Barylypa rufa (Holmgren,1857)
+Lymantriidae-Orgyia leucostigma
+     Agrypon anale (Say,1829)
+Micropterigidae-Micropterix aureatella
+     Agrypon clandestinum (Gravenhorst,1829); Agrypon varitarsum (Wesmael,1849)
+Momphidae-Mompha decorella
+     Metoa convergens Dasch,1984
+Noctuidae-Achatia distincta
+     Aphanistes heinrichi Hopper,1981
+Noctuidae-Achytonix praeacuta
+     Agrypon alaskense (Ashmead,1902)
+Noctuidae-Acronicta americana
+     Therion circumflexum (Linnaeus,1758); Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta cinerea
+     Heteropelma amictum (Fabricius,1775); Therion brevicorne (Gravenhorst,1829)
+Noctuidae-Acronicta cuspis
+     Aphanistes gliscens (Hartig,1838)
+Noctuidae-Acronicta dactylina
+     Therion circumflexum (Linnaeus,1758); Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta grisea
+     Agrypon alpinum (Davis,1898); Barylypa elongata (Davis,1898)
+Noctuidae-Acronicta hastulifera
+     Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta hesperida
+     Therion circumflexum (Linnaeus,1758); Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta impressa
+     Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta leporina
+     Barylypa elongata (Davis,1898); Therion circumflexum (Linnaeus,1758); Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta lepusculina
+     Therion fuscipenne (Norton,1863)
+Noctuidae-Acronicta megacephala
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Acronicta menyanthidis
+     Barylypa delictor (Thunberg,1822)
+Noctuidae-Actinotia hyperici
+     Barylypa delictor (Thunberg,1822)
+Noctuidae-Agrotis
+     Therion rufomaculatum (Uchida,1928)
+Noctuidae-Agrotis ipsilon
+     Anomalon cruentatum (Geoffroy,1785); Barylypa pallida (Gravenhorst,1829); Erigorgus coreanus Uchida,1936
+Noctuidae-Agrotis orthogonia
+     Erigorgus curtus (Norton,1863)
+Noctuidae-Agrotis ripae
+     Erigorgus cerinops (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775)
+Noctuidae-Agrotis segetum
+     Barylypa amabilis (Tosquinet,1900); Barylypa formosa (Schmiedeknecht,1900); Barylypa rufa (Holmgren,1857); Erigorgus cerinops (Gravenhorst,1829); Habrocampulum biguttatum (Gravenhorst,1829)
+Noctuidae-Agrotis venerabilis
+     Erigorgus curtus (Norton,1863)
+Noctuidae-Alabama argillacea
+     Ophionellus imitatorius (Blanchard,1942)
+Noctuidae-Allophyes oxyacanthae
+     Heteropelma amictum (Fabricius,1775)
+Noctuidae-Amphipyra pyramidea
+     Aphanistes ruficornis (Gravenhorst,1829)
+Noctuidae-Anarta myrtilli
+     Agrypon flexorium (Thunberg,1822); Barylypa propugnator (Förster,1855); Heteropelma megarthrum (Ratzeburg,1848)
+Noctuidae-Androloma maccullochii
+     Barylypa sulcata (Provancher,1886)
+Noctuidae-Anticarsia gemmatalis
+     Corsoncus magus (Cresson,1874)
+Noctuidae-Archanara sparganii
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Aseptis binotata
+     Aphanistes enargiae Hopper,1981
+Noctuidae-Autographa ampla
+     Agrypon provancheri (Dalla Torre,1901)
+Noctuidae-Autographa gamma
+     Erigorgus fibulator (Gravenhorst,1829); Erigorgus melanobatus (Gravenhorst,1829)
+Noctuidae-Baileya ophthalmica
+     Aphanistes hyalinis (Norton,1863)
+Noctuidae-Brachylomia viminalis
+     Agrypon anxium (Wesmael,1849)
+Noctuidae-Calophasia lunula
+     Barylypa delictor (Thunberg,1822)
+Noctuidae-Catocala electa
+     Barylypa propugnator (Förster,1855)
+Noctuidae-Catocala nupta
+     Agrypon flaveolatum (Gravenhorst,1807)
+Noctuidae-Catocala nymphaea
+     Agrypon clandestinum (Gravenhorst,1829); Barylypa rufa (Holmgren,1857)
+Noctuidae-Catocala nymphagoga
+     Agrypon clandestinum (Gravenhorst,1829); Barylypa rufa (Holmgren,1857)
+Noctuidae-Characoma
+     Agrypon tibiale Kriechbaumer,1894
+Noctuidae-Cirrhophanus triangulifer
+     Barylypa clavata (Davis,1898); Barylypa pallitarsis (Cresson,1872)
+Noctuidae-Coenipeta bibitrix
+     Parania peraltai Gauld & Bradshaw,1997
+Noctuidae-Colocasia coryli
+     Aphanistes bellicosus (Wesmael,1849); Aphanistes ruficornis (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775)
+Noctuidae-Conisania leineri
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Cryphia domestica
+     Agrypon flaveolatum (Gravenhorst,1807)
+Noctuidae-Cucullia absinthii
+     Barylypa propugnator (Förster,1855)
+Noctuidae-Cucullia artemisiae
+     Barylypa propugnator (Förster,1855)
+Noctuidae-Diarsia deparca
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Discestra trifolii
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Dryobota labecula
+     Aphanistes gliscens (Hartig,1838)
+Noctuidae-Egira dolosa
+     Agrypon alpinum (Davis,1898); Aphanistes enargiae Hopper,1981
+Noctuidae-Enargia decolor
+     Aphanistes enargiae Hopper,1981
+Noctuidae-Eudryas grata
+     Therion nigripes Dreisbach,1947
+Noctuidae-Eudryas unio
+     Barylypa sulcata (Provancher,1886)
+Noctuidae-Eumicremma minima
+     Parania geniculata (Holmgren,1857)
+Noctuidae-Euplexia lucipara
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Euxoa flavicollis
+     Erigorgus ambiguus (Norton,1863)
+Noctuidae-Euxoa ochrogaster
+     Erigorgus ambiguus (Norton,1863)
+Noctuidae-Faronta albilinea
+     Barylypa apicalis (Cresson,1865)
+Noctuidae-Faronta diffusa
+     Barylypa fulvescens (Cresson,1865)
+Noctuidae-Feltia jaculifera
+     Erigorgus ambiguus (Norton,1863); Erigorgus curtus (Norton,1863)
+Noctuidae-Feralia comstocki
+     Aphanistes nigrorufus (Norton,1863)
+Noctuidae-Feralia jocosa
+     Aphanistes coxatus Hopper,1981
+Noctuidae-Gortyna flavago
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Hadena bicruris
+     Agrypon flexorium (Thunberg,1822)
+Noctuidae-Hadena bicruris (Silene latifolia)
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Hadena perplexa
+     Habronyx heros (Wesmael,1849)
+Noctuidae-Helicoverpa armigera
+     Agrypon nox Morley,1913; Barylypa amabilis (Tosquinet,1900); Barylypa pallida (Gravenhorst,1829); Barylypa rufa (Holmgren,1857); Heteropelma scaposum (Morley,1913); Parania prima Gauld,1980; Therion longipes (Provancher,1886)
+Noctuidae-Helicoverpa zea
+     Barylypa propugnator (Förster,1855); Barylypa rufa (Holmgren,1857); Heteropelma scaposum (Morley,1913); Therion longipes (Provancher,1886)
+Noctuidae-Heliothis peltigera
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Heliothis phloxiphaga
+     Therion longipes (Provancher,1886)
+Noctuidae-Heliothis viriplaca
+     Barylypa amabilis (Tosquinet,1900); Barylypa delictor (Thunberg,1822); Barylypa propugnator (Förster,1855); Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Hypena abalienalis
+     Parania geniculata (Holmgren,1857)
+Noctuidae-Hypena bijugalis
+     Therion longipes (Provancher,1886)
+Noctuidae-Hypena crassalis
+     Agrypon rugifer (Thomson,1894)
+Noctuidae-Hypena deceptalis
+     Agrypon prismaticum (Norton,1863)
+Noctuidae-Ipimorpha pleonectusa
+     Aphanistes enargiae Hopper,1981; Erigorgus xanthopsis (Ashmead,1890)
+Noctuidae-Lacanobia oleracea
+     Erigorgus cerinops (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775); Therion circumflexum (Linnaeus,1758)
+Noctuidae-Lacanobia thalassina
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Leucania obsoleta
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Lithophane ornitopus
+     Heteropelma amictum (Fabricius,1775)
+Noctuidae-Lycophotia porphyrea
+     Therion giganteum (Gravenhorst,1829)
+Noctuidae-Macronoctua onusta
+     Therion morio (Fabricius,1781)
+Noctuidae-Melanchra persicariae
+     Therion brevicorne (Gravenhorst,1829); Therion circumflexum (Linnaeus,1758)
+Noctuidae-Melanchra persicariae (Lupinus)
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Merolonche lupini
+     Therion fuscipenne (Norton,1863)
+Noctuidae-Mocis latipes
+     Corsoncus magus (Cresson,1874)
+Noctuidae-Moma alpium
+     Aphanistes bellicosus (Wesmael,1849); Trichomma enecator (Rossi,1790)
+Noctuidae-Naranga aenescens
+     Agrypon suzukii (Matsumura,1912)
+Noctuidae-Neotuerta sabulosa
+     Corsoncus magus (Cresson,1874)
+Noctuidae-Noctua pronuba
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Nycteola frigidana
+     Agrypon prismaticum (Norton,1863)
+Noctuidae-Oligia violacea
+     Therion longipes (Provancher,1886)
+Noctuidae-Oria musculosa
+     Barylypa rufa (Holmgren,1857); Erigorgus latro (Schrank,1781)
+Noctuidae-Orthosia cruda
+     Aphanistes gliscens (Hartig,1838)
+Noctuidae-Orthosia gothica
+     Agrypon flaveolatum (Gravenhorst,1807); Erigorgus latro (Schrank,1781)
+Noctuidae-Orthosia gracilis
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Orthosia hibisci
+     Aphanistes enargiae Hopper,1981; Erigorgus xanthopsis (Ashmead,1890)
+Noctuidae-Orthosia incerta
+     Agrypon anxium (Wesmael,1849); Agrypon flaveolatum (Gravenhorst,1807)
+Noctuidae-Orthosia miniosa
+     Agrypon flaveolatum (Gravenhorst,1807); Aphanistes bellicosus (Wesmael,1849)
+Noctuidae-Orthosia rubescens
+     Erigorgus xanthopsis (Ashmead,1890)
+Noctuidae-Oxicesta geographica
+     Agrypon flexorium (Thunberg,1822)
+Noctuidae-Pachetra sagittigera
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Panolis flammea
+     Aphanistes gliscens (Hartig,1838); Aphanistes ruficornis (Gravenhorst,1829); Barylypa propugnator (Förster,1855); Habrocampulum biguttatum (Gravenhorst,1829); Habronyx nigricornis (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Heteropelma megarthrum (Ratzeburg,1848); Therion circumflexum (Linnaeus,1758)
+Noctuidae-Panthea acronyctoides
+     Therion morio (Fabricius,1781)
+Noctuidae-Panthea portlandia
+     Therion morio (Fabricius,1781); Therion sassacus Viereck,1917
+Noctuidae-Panthea virginaria
+     Therion morio (Fabricius,1781)
+Noctuidae-Papaipema nebris
+     Erigorgus ontariensis Dasch,1984
+Noctuidae-Parallelia bistriaris
+     Habronyx edwardsii (Cresson,1879)
+Noctuidae-Peridroma saucia
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Perigrapha i-cinctum
+     Erigorgus latro (Schrank,1781)
+Noctuidae-Phalaenoides glycine
+     Heteropelma flavitarse (Brullé,1846)
+Noctuidae-Phosphila turbulenta
+     Aphanistes gracilis Hopper,1981; Aphanistes hyalinis (Norton,1863); Therion petiolatum (Davis,1898)
+Noctuidae-Polia hepatica
+     Heteropelma amictum (Fabricius,1775)
+Noctuidae-Polia nebulosa
+     Heteropelma amictum (Fabricius,1775)
+Noctuidae-Polia purpurissata
+     Therion nigrovarium (Brullé,1846)
+Noctuidae-Polychrysia moneta
+     Heteropelma megarthrum (Ratzeburg,1848)
+Noctuidae-Pseudaletia separata
+     Agrypon japonicum Uchida,1928; Agrypon suzukii (Matsumura,1912); Therion circumflexum (Linnaeus,1758); Therion rufomaculatum (Uchida,1928)
+Noctuidae-Pseudaletia unipuncta
+     Therion circumflexum (Linnaeus,1758); Therion giganteum (Gravenhorst,1829); Therion longipes (Provancher,1886); Therion nigrovarium (Brullé,1846); Therion sassacus Viereck,1917
+Noctuidae-Pseudaletia unipuncta (Zea mays)
+     Therion sassacus Viereck,1917
+Noctuidae-Psychomorpha epimenis
+     Therion texanum (Ashmead,1890)
+Noctuidae-Shargacucullia lychnitis
+     Heteropelma amictum (Fabricius,1775)
+Noctuidae-Shargacucullia scrophulariae
+     Therion brevicorne (Gravenhorst,1829)
+Noctuidae-Simyra nervosa
+     Barylypa delictor (Thunberg,1822)
+Noctuidae-Spaelotis clandestina
+     Therion longipes (Provancher,1886); Therion nigrovarium (Brullé,1846)
+Noctuidae-Spodoptera
+     Barylypa rufa (Holmgren,1857)
+Noctuidae-Spodoptera exigua
+     Barylypa pallida (Gravenhorst,1829); Barylypa rufa (Holmgren,1857); Therion longipes (Provancher,1886)
+Noctuidae-Spodoptera exigua (Medicago sativa)
+     Barylypa amabilis (Tosquinet,1900)
+Noctuidae-Spodoptera exigua (Zea mays)
+     Barylypa amabilis (Tosquinet,1900)
+Noctuidae-Spodoptera frugiperda
+     Anomalon ejuncidum Say,1835; Parania tricolor (Szépligeti,1906)
+Noctuidae-Spodoptera litura
+     Barylypa rufa (Holmgren,1857); Heteropelma scaposum (Morley,1913)
+Noctuidae-Xestia c-nigrum
+     Therion circumflexum (Linnaeus,1758)
+Noctuidae-Xestia elimata
+     Agrypon alaskense (Ashmead,1902); Agrypon flaveolatum (Gravenhorst,1807)
+Noctuidae-Xylena exsoleta
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Xylena vetusta
+     Erigorgus cerinops (Gravenhorst,1829)
+Noctuidae-Zale duplicata
+     Therion longipes (Provancher,1886)
+Noctuidae-Zale galbanata
+     Therion longipes (Provancher,1886)
+Noctuidae-Zale galbanata (Acer negundo)
+     Therion longipes (Provancher,1886)
+Noctuidae-Zale helata
+     Aphanistes coxatus Hopper,1981; Therion longipes (Provancher,1886); Therion sassacus Viereck,1917
+Noctuidae-Zale lunata
+     Agrypon anale (Say,1829)
+Noctuidae-Zale lunata (Salix nigra)
+     Agrypon anale (Say,1829)
+Nolidae-Bena prasinana
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon flaveolatum (Gravenhorst,1807); Aphanistes ruficornis (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775); Heteropelma megarthrum (Ratzeburg,1848)
+Nolidae-Earias biplaga
+     Agrypon tibiale Kriechbaumer,1894
+Nolidae-Earias clorana
+     Agrypon flaveolatum (Gravenhorst,1807); Agrypon flexorium (Thunberg,1822); Parania geniculata (Holmgren,1857); Trichomma enecator (Rossi,1790)
+Nolidae-Meganola togatulalis
+     Agrypon flexorium (Thunberg,1822)
+Nolidae-Pseudoips fagana britannica
+     Heteropelma amictum (Fabricius,1775); Heteropelma megarthrum (Ratzeburg,1848)
+Notodontidae-Cerura bifida
+     Agrypon flexorium (Thunberg,1822)
+Notodontidae-Cerura palestinensis
+     Anomalon cruentatum (Geoffroy,1785)
+Notodontidae-Cerura vinula
+     Aphanistes ruficornis (Gravenhorst,1829)
+Notodontidae-Clostera inclusa
+     Agrypon alpinum (Davis,1898); Agrypon anale (Say,1829); Agrypon extensor Dasch,1984
+Notodontidae-Clostera inclusa (Salix nigra)
+     Agrypon anale (Say,1829)
+Notodontidae-Clostera pigra
+     Agrypon flexorium (Thunberg,1822)
+Notodontidae-Datana angusi
+     Therion morio (Fabricius,1781)
+Notodontidae-Datana contracta
+     Aphanistes edemae (Davis,1898); Aphanistes nigrorufus (Norton,1863); Heteropelma datanae Riley,1888
+Notodontidae-Datana integerrima
+     Aphanistes edemae (Davis,1898); Barylypa paeneferruginea (Viereck,1905); Barylypa relicta (Fabricius,1798); Heteropelma datanae Riley,1888
+Notodontidae-Datana ministra
+     Aphanistes edemae (Davis,1898); Barylypa relicta (Fabricius,1798); Heteropelma datanae Riley,1888
+Notodontidae-Datana perspicua
+     Heteropelma datanae Riley,1888
+Notodontidae-Drymonia ruficornis
+     Aphanistes gliscens (Hartig,1838); Erigorgus leucopus (Szépligeti,1905)
+Notodontidae-Eligmodonta ziczac
+     Therion circumflexum (Linnaeus,1758)
+Notodontidae-Gluphisia septentrionalis
+     Therion circumflexum (Linnaeus,1758); Therion longipes (Provancher,1886)
+Notodontidae-Heterocampa guttivitta
+     Agrypon alpinum (Davis,1898); Agrypon anale (Say,1829)
+Notodontidae-Notodonta dromedaria
+     Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Notodontidae-Notodonta tepida
+     Therion circumflexum (Linnaeus,1758)
+Notodontidae-Ochrostigma velitaris
+     Aphanistes ruficornis (Gravenhorst,1829)
+Notodontidae-Phalera bucephala
+     Barylypa mesozona (Förster,1878); Heteropelma amictum (Fabricius,1775)
+Notodontidae-Ptilodon capucina
+     Anomalon cruentatum (Geoffroy,1785)
+Notodontidae-Schizura concinna
+     Agrypon brunneum Dasch,1984; Agrypon schizurae Dasch,1984; Aphanistes nigrorufus (Norton,1863); Heteropelma datanae Riley,1888
+Notodontidae-Schizura ipomaeae
+     Agrypon schizurae Dasch,1984
+Notodontidae-Schizura unicornis
+     Agrypon schizurae Dasch,1984
+Notodontidae-Symmerista albifrons
+     Aphanistes edemae (Davis,1898); Aphanistes hyalinis (Norton,1863)
+Notodontidae-Symmerista canicosta
+     Aphanistes hyalinis (Norton,1863)
+Nymphalidae-Aphantopus hyperantus
+     Erigorgus foersteri (Mocsáry,1897)
+Nymphalidae-Araschnia levana
+     Agrypon hakusense Uchida,1958; Heteropelma megarthrum (Ratzeburg,1848)
+Nymphalidae-Araschnia levana obscura
+     Agrypon hakusense Uchida,1958
+Nymphalidae-Chlosyne harrisii
+     Agrypon alpinum (Davis,1898)
+Nymphalidae-Chlosyne nycteis
+     Agrypon prismaticum (Norton,1863)
+Nymphalidae-Coenonympha
+     Agrypon delarvatum (Gravenhorst,1829)
+Nymphalidae-Lasiommata maera
+     Agrypon delarvatum (Gravenhorst,1829); Heteropelma fulvitarse Cameron,1899
+Nymphalidae-Maniola jurtina
+     Erigorgus melanops (Förster,1855)
+Nymphalidae-Melanargia galathea
+     Erigorgus melanops (Förster,1855)
+Nymphalidae-Pararge
+     Heteropelma fulvitarse Cameron,1899
+Nymphalidae-Pyronia tithonus
+     Erigorgus foersteri (Mocsáry,1897)
+Nymphalidae-Tisiphone
+     Agrypon coarctatum (Brullé,1846)
+Nymphalidae-Tisiphone abeona
+     Agrypon coarctatum (Brullé,1846)
+Nymphalidae-Vanessa cardui
+     Therion morio (Fabricius,1781)
+Oecophoridae-Diurnea fagella
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon flexorium (Thunberg,1822); Agrypon gracilipes (Curtis,1839)
+Oecophoridae-Diurnea lipsiella
+     Agrypon flexorium (Thunberg,1822)
+Oecophoridae-Endrosis sarcitrella
+     Agrypon varitarsum (Wesmael,1849)
+Oecophoridae-Garrha
+     Trichomma clavipes Krieger,1904
+Papilionidae-Archon apollinus
+     Agrypon flexorium (Thunberg,1822); Agrypon polyxenae (Szépligeti,1899)
+Papilionidae-Papilio glaucus
+     Therion morio (Fabricius,1781)
+Papilionidae-Papilio marcellus
+     Therion morio (Fabricius,1781)
+Papilionidae-Parnassius apollo
+     Erigorgus apollinis Kriechbaumer,1900
+Papilionidae-Zerynthia medesicaste
+     Agrypon flexorium (Thunberg,1822)
+Papilionidae-Zerynthia polyxena
+     Agrypon flexorium (Thunberg,1822); Agrypon polyxenae (Szépligeti,1899)
+Papilionidae-Zerynthia rumina
+     Agrypon polyxenae (Szépligeti,1899)
+Pieridae-Anthocharis cardamines
+     Erigorgus yezonis (Uchida,1928)
+Pieridae-Anthocharis cardamines isshikii
+     Erigorgus yezonis (Uchida,1928)
+Pieridae-Anthocharis euphenoides
+     Clypeocampulum barbarae Schnee,2014
+Pieridae-Anthocharis euphenoides (Biscutella laevigata)
+     Clypeocampulum barbarae Schnee,2014
+Pieridae-Anthocharis scolymus
+     Erigorgus yezonis (Uchida,1928)
+Pieridae-Euchloe ausonia (Isatis lusitanica)
+     Clypeocampulum lubricum (Atanasov,1975)
+Pieridae-Euchloe belemia (Rapistrum rugosum)
+     Clypeocampulum lubricum (Atanasov,1975)
+Pieridae-Leptidea morsei
+     Agrypon leptideae (Kusigemati,1986)
+Pieridae-Pontia daplidice
+     Heteropelma amictum (Fabricius,1775)
+Pieridae-Zegris eupheme
+     Clypeocampulum lubricum (Atanasov,1975)
+Pieridae-Zegris eupheme (Erucaria)
+     Clypeocampulum lubricum (Atanasov,1975)
+Plutellidae-Tonza purella
+     Agrypon flexorium (Thunberg,1822)
+Psychidae-Amicta quadrangularis
+     Barylypa rufa (Holmgren,1857)
+Psychidae-Canephora hirsuta
+     Barylypa propugnator (Förster,1855)
+Psychidae-Clania ignobilis
+     Habronyx coarctatus (Ashmead,1900)
+Psychidae-Clania lewinii
+     Habronyx coarctatus (Ashmead,1900)
+Psychidae-Pachythelia villosella
+     Atrometus insignis Förster,1878; Trichomma enecator (Rossi,1790)
+Psychidae-Psyche casta
+     Parania geniculata (Holmgren,1857)
+Pterophoridae-Oidaematophorus elliottii
+     Agrypon alpinum (Davis,1898); Agrypon prismaticum (Norton,1863)
+Pyralidae-Acrobasis comptoniella
+     Habronyx aclerivorus (Rohwer,1915)
+Pyralidae-Acrobasis consociella
+     Agrypon flaveolatum (Gravenhorst,1807); Agrypon flexorium (Thunberg,1822); Trichomma enecator (Rossi,1790)
+Pyralidae-Acrobasis rubrifasciella
+     Habronyx aclerivorus (Rohwer,1915); Metoa exilis (Provancher,1874); Parania geniculata (Holmgren,1857)
+Pyralidae-Ancylosis ulmiarrosorella
+     Trichomma reticulatum Davis,1898
+Pyralidae-Cactoblastis cactorum
+     Podogaster cactorum Cushman,1927
+Pyralidae-Cnaphalocrocis exigua
+     Trichomma cnaphalocrocis Uchida,1928
+Pyralidae-Cnaphalocrocis medinalis
+     Agrypon suzukii (Matsumura,1912); Barylypa apicate (Cameron,1905); Trichomma cnaphalocrocis Uchida,1928
+Pyralidae-Cnaphalocrocis medinalis (Oryza sativa)
+     Trichomma cnaphalocrocis Uchida,1928
+Pyralidae-Cnaphalocrocis patnalis
+     Trichomma cnaphalocrocis Uchida,1928
+Pyralidae-Conobathra tumidana
+     Trichomma occisor Habermehl,1909
+Pyralidae-Crypsiptya coclesalis
+     Trichomma decorum (Cameron,1897)
+Pyralidae-Diaphania hyalinata
+     Agrypon caribbaeum Bland,1984
+Pyralidae-Dioryctria abietella
+     Trichomma dioryctri Gauld,1976; Trichomma enecator (Rossi,1790)
+Pyralidae-Dioryctria abietivorella
+     Agrypon dioryctriae Dasch,1984; Parania geniculata (Holmgren,1857)
+Pyralidae-Dioryctria auranticella
+     Trichomma maceratum (Cresson,1879)
+Pyralidae-Dioryctria disclusa
+     Agrypon dioryctriae Dasch,1984
+Pyralidae-Etiella zinckenella
+     Agrypon batis (Ratzeburg,1855); Trichomma maceratum (Cresson,1879)
+Pyralidae-Etiella zinckenella (Lathyrus paluster)
+     Trichomma maceratum (Cresson,1879)
+Pyralidae-Haritalodes derogata
+     Parania prima Gauld,1980; Trichomma nigricans Cameron,1905
+Pyralidae-Herculia thymetusalis
+     Agrypon dioryctriae Dasch,1984
+Pyralidae-Homoeosoma electellum (Helianthus annuus)
+     Trichomma maceratum (Cresson,1879)
+Pyralidae-Hypsipyla grandella
+     Podogaster townesi (Graf,1983)
+Pyralidae-Loxostege sticticalis
+     Agrypon flexorium (Thunberg,1822); Agrypon gracilipes (Curtis,1839)
+Pyralidae-Melitara dentata
+     Trichomma maceratum (Cresson,1879)
+Pyralidae-Meroptera pravella
+     Parania geniculata (Holmgren,1857)
+Pyralidae-Myrlaea marmorata
+     Agrypon batis (Ratzeburg,1855)
+Pyralidae-Nephopterix adelphella
+     Trichomma occisor Habermehl,1909
+Pyralidae-Nephopterix angustella
+     Trichomma occisor Habermehl,1909
+Pyralidae-Nephopterix subfuscella
+     Trichomma reticulatum Davis,1898
+Pyralidae-Orthospila orissusalis
+     Trichomma nigricans Cameron,1905
+Pyralidae-Ostrinia nubilalis
+     Agrypon prismaticum (Norton,1863); Parania geniculata (Holmgren,1857); Trichomma cnaphalocrocis Uchida,1928
+Pyralidae-Ostrinia obumbratalis
+     Agrypon extensor Dasch,1984; Agrypon prismaticum (Norton,1863)
+Pyralidae-Ostrinia penitalis
+     Agrypon prismaticum (Norton,1863)
+Pyralidae-Palpita machaeralis
+     Trichomma decorum (Cameron,1897); Trichomma nigricans Cameron,1905
+Pyralidae-Phycita roborella
+     Agrypon anxium (Wesmael,1849); Agrypon flexorium (Thunberg,1822); Agrypon gracilipes (Curtis,1839)
+Pyralidae-Pima granitella
+     Trichomma maceratum (Cresson,1879)
+Pyralidae-Pococera asperatella
+     Agrypon alpinum (Davis,1898); Habronyx aclerivorus (Rohwer,1915)
+Pyralidae-Psorosina hammondi
+     Ophionellus foutsi (Cushman,1922)
+Pyralidae-Pyrausta cingulata
+     Agrypon flexorium (Thunberg,1822)
+Pyralidae-Sciota hostilis
+     Agrypon flexorium (Thunberg,1822)
+Pyralidae-Stericta albifasciata
+     Phaenolabrorychus almendaresi Gauld & Bradshaw,1997
+Saturniidae-Anisota oslari
+     Habronyx magniceps (Cresson,1872)
+Saturniidae-Anisota senatoria
+     Habronyx magniceps (Cresson,1872)
+Saturniidae-Anisota stigma
+     Habronyx magniceps (Cresson,1872)
+Saturniidae-Anisota virginiensis
+     Habronyx magniceps (Cresson,1872)
+Saturniidae-Antheraea
+     Habronyx australasiae (Morley,1913)
+Saturniidae-Antheraea pernyi
+     Habronyx insidiator (Smith,1874)
+Saturniidae-Antheraea ringleri
+     Encardia picta Tosquinet,1896
+Saturniidae-Antheraea yamamai
+     Habronyx insidiator (Smith,1874)
+Saturniidae-Arsenura armida (Bombacopsis quinata)
+     Barylypa broweri Gauld,2000
+Saturniidae-Arsenura armida (Guazuma ulmifolia)
+     Barylypa broweri Gauld,2000
+Saturniidae-Arsenura armida (Rollinia membranacea)
+     Barylypa broweri Gauld,2000
+Saturniidae-Automeris io
+     Podogaster rosteri Gauld & Bradshaw,1997
+Saturniidae-Bunaea alcinoe
+     Encardia picta Tosquinet,1896
+Saturniidae-Caligula boisduvali
+     Habronyx insidiator (Smith,1874)
+Saturniidae-Caligula japonica
+     Habronyx insidiator (Smith,1874)
+Saturniidae-Dryocampa rubicunda
+     Habronyx magniceps (Cresson,1872)
+Saturniidae-Eriogyna pyretorum
+     Habronyx pyretorum (Cameron,1912)
+Saturniidae-Gonimbrasia tyrrhea
+     Encardia picta Tosquinet,1896
+Saturniidae-Gynanisa maia
+     Encardia picta Tosquinet,1896
+Saturniidae-Hemileuca eglanterina
+     Therion sassacus Viereck,1917
+Saturniidae-Hylesia lineata
+     Podogaster rosteri Gauld & Bradshaw,1997
+Saturniidae-Hylesia metabus
+     Podogaster Brullé,1846
+Saturniidae-Imbrasia cytherea
+     Encardia picta Tosquinet,1896
+Saturniidae-Imbrasia petiveri
+     Encardia picta Tosquinet,1896
+Saturniidae-Imbrasia wahlbergi
+     Encardia picta Tosquinet,1896
+Saturniidae-Imbrasia zambesina
+     Encardia picta Tosquinet,1896
+Saturniidae-Lobobunaea angasana
+     Encardia picta Tosquinet,1896
+Saturniidae-Nudaurelia dione
+     Encardia picta Tosquinet,1896
+Saturniidae-Saturnia pavonia
+     Heteropelma signatum (Gravenhorst,1829)
+Saturniidae-Tagoropsis flavinata
+     Encardia picta Tosquinet,1896
+Schreckensteiniidae-Schreckensteinia festaliella
+     Agrypon anxium (Wesmael,1849)
+Sesiidae-Paranthrene tabaniformis
+     Agrypon flexorium (Thunberg,1822); Parania geniculata (Holmgren,1857)
+Sphingidae-Choerocampa porcellus
+     Barylypa propugnator (Förster,1855)
+Sphingidae-Deilephila elpenor
+     Barylypa propugnator (Förster,1855)
+Sphingidae-Hemaris diffinis
+     Barylypa necator Dasch,1984; Habronyx magniceps (Cresson,1872)
+Sphingidae-Hyles gallii
+     Habronyx heros (Wesmael,1849)
+Sphingidae-Laothoe populi
+     Aphanistes ruficornis (Gravenhorst,1829); Heteropelma amictum (Fabricius,1775)
+Sphingidae-Lapara bombycoides
+     Agrypon alpinum (Davis,1898)
+Sphingidae-Lapara coniferarum
+     Therion morio (Fabricius,1781)
+Sphingidae-Mimas tiliae
+     Aphanistes klugii (Hartig,1838); Aphanistes ruficornis (Gravenhorst,1829)
+Sphingidae-Paonias excaecata
+     Therion morio (Fabricius,1781)
+Sphingidae-Smerinthus ocellatus
+     Erigorgus fibulator (Gravenhorst,1829)
+Sphingidae-Sphinx chersis
+     Agrypon schizurae Dasch,1984
+Sphingidae-Sphinx ligustri
+     Aphanistes ruficornis (Gravenhorst,1829); Erigorgus procerus (Gravenhorst,1829); Therion circumflexum (Linnaeus,1758)
+Sphingidae-Sphinx luscitiosa
+     Heteropelma datanae Riley,1888
+Sphingidae-Sphinx pinastri
+     Aphanistes bellicosus (Wesmael,1849); Aphanistes klugii (Hartig,1838); Aphanistes ruficornis (Gravenhorst,1829); Erigorgus latro (Schrank,1781); Habronyx heros (Wesmael,1849); Heteropelma amictum (Fabricius,1775); Heteropelma megarthrum (Ratzeburg,1848); Therion circumflexum (Linnaeus,1758)
+Syrphidae-Episyrphus balteatus
+     Agrypon flavifrontatum (Dalla Torre,1901)
+Tenebrionidae-Gonocephalum carpentariae
+     Anomalon australense (Morley,1912)
+Tenebrionidae-Gonocephalum macleayi
+     Anomalon morleyi Gauld,1976
+Tenebrionidae-Gonocephalum rusticum
+     Anomalon cruentatum (Geoffroy,1785)
+Tenebrionidae-Leichenum caniculatum variegatum
+     Anomalon ejuncidum Say,1835
+Tenebrionidae-Pterohelaeus darlingensis
+     Anomalon morleyi Gauld,1976
+Tenthredinidae-Heterarthrus nemoratus
+     Agrypon metallicum (Norton,1863)
+Tephritidae-Plioreocepta poeciloptera
+     Trichomma enecator (Rossi,1790)
+Thaumetopoeidae-Thaumetopoea pityocampa
+     Barylypa delictor (Thunberg,1822); Erigorgus femorator Aubert,1960; Erigorgus latro (Schrank,1781)
+Thaumetopoeidae-Thaumetopoea processionea
+     Heteropelma amictum (Fabricius,1775)
+Thaumetopoeidae-Thaumetopoea wilkinsoni
+     Erigorgus melanobatus (Gravenhorst,1829)
+Thyatiridae-Achlya flavicornis
+     Agrypon flexorium (Thunberg,1822)
+Thyatiridae-Asphalia ruficollis
+     Aphanistes gliscens (Hartig,1838)
+Thyatiridae-Ochropacha duplaris
+     Heteropelma megarthrum (Ratzeburg,1848)
+Thyatiridae-Tethea or
+     Agrypon flexorium (Thunberg,1822)
+Thyatiridae-Thyatira batis
+     Agrypon anxium (Wesmael,1849); Agrypon batis (Ratzeburg,1855); Agrypon flaveolatum (Gravenhorst,1807)
+Tortricidae-Acleris
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Acleris comariana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Acleris hastiana
+     Agrypon anxium (Wesmael,1849); Agrypon canaliculatum (Ratzeburg,1844); Trichomma enecator (Rossi,1790)
+Tortricidae-Acleris logiana
+     Agrypon anxium (Wesmael,1849); Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Acleris oxycoccana
+     Agrypon melleum (Cresson,1872)
+Tortricidae-Acleris schalleriana
+     Agrypon anxium (Wesmael,1849)
+Tortricidae-Acleris semiannula
+     Agrypon prismaticum (Norton,1863)
+Tortricidae-Acleris senescens
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Acleris shepherdana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Acleris variana
+     Agrypon varitarsum (Wesmael,1849); Habronyx aclerivorus (Rohwer,1915); Parania geniculata (Holmgren,1857)
+Tortricidae-Adoxophyes orana
+     Agrypon canaliculatum (Ratzeburg,1844)
+Tortricidae-Amorbia cuneana
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Amorbia humerosana
+     Agrypon prismaticum (Norton,1863)
+Tortricidae-Ancylis burgessiana
+     Agrypon melleum (Cresson,1872)
+Tortricidae-Ancylis comptana
+     Agrypon melleum (Cresson,1872); Parania geniculata (Holmgren,1857)
+Tortricidae-Ancylis nubeculana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Ancylis tineana
+     Agrypon flaveolatum (Gravenhorst,1807)
+Tortricidae-Aphelia alleniana
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Aphelia amplana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Aphelia viburnana
+     Agrypon canaliculatum (Ratzeburg,1844)
+Tortricidae-Apotomis turbidana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Archips argyrospila
+     Agrypon prismaticum (Norton,1863); Parania badia (Schmid,1969)
+Tortricidae-Archips betulana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Archips cerasivorana
+     Agrypon prismaticum (Norton,1863)
+Tortricidae-Archips cerasivorana (Prunus virginiana)
+     Agrypon prismaticum (Norton,1863)
+Tortricidae-Archips crataegana
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Archips fervidana
+     Agrypon alpinum (Davis,1898); Agrypon prismaticum (Norton,1863)
+Tortricidae-Archips oporana
+     Agrypon canaliculatum (Ratzeburg,1844); Trichomma enecator (Rossi,1790)
+Tortricidae-Archips packardiana
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Archips rileyana
+     Agrypon prismaticum (Norton,1863)
+Tortricidae-Archips rosana
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon clandestinum (Gravenhorst,1829); Trichomma enecator (Rossi,1790)
+Tortricidae-Archips rosana (Ribes nigrum)
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Archips strianus
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Archips xylosteana
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon flaveolatum (Gravenhorst,1807); Habronyx nigricornis (Wesmael,1849); Trichomma enecator (Rossi,1790)
+Tortricidae-Argyrotaenia citrana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Argyrotaenia occultana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Argyrotaenia pinatubana
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Argyrotaenia velutinana
+     Agrypon flaveolatum (Gravenhorst,1807); Habronyx aclerivorus (Rohwer,1915); Parania geniculata (Holmgren,1857)
+Tortricidae-Barbara colfaxiana taxifoliella
+     Trichomma maceratum (Cresson,1879)
+Tortricidae-Cacoecimorpha pronubana
+     Heteropelma Wesmael,1849
+Tortricidae-Celypha lacunana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Choristoneura conflictana
+     Agrypon provancheri (Dalla Torre,1901); Erigorgus stenotus Dasch,1984
+Tortricidae-Choristoneura fumiferana
+     Agrypon dioryctriae Dasch,1984; Agrypon prismaticum (Norton,1863); Agrypon varitarsum (Wesmael,1849); Habronyx aclerivorus (Rohwer,1915); Parania geniculata (Holmgren,1857)
+Tortricidae-Choristoneura hebenstreitella
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Choristoneura lambertiana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Choristoneura lambertiana ponderosana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Choristoneura murinana
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon varitarsum (Wesmael,1849); Habronyx nigricornis (Wesmael,1849)
+Tortricidae-Choristoneura murinana (Abies alba)
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Choristoneura occidentalis
+     Agrypon varitarsum (Wesmael,1849); Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Choristoneura pinus
+     Agrypon alpinum (Davis,1898)
+Tortricidae-Choristoneura pinus (Pinus banksiana)
+     Agrypon alpinum (Davis,1898)
+Tortricidae-Choristoneura rosaceana
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Choristoneura rosaceana (Malus sylvestris)
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Cnephasia chrysantheana
+     Agrypon gracilipes (Curtis,1839)
+Tortricidae-Croesia albicomana
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Croesia semipurpurana
+     Agrypon chlamidatum (Provancher,1886)
+Tortricidae-Ctenopseustis obliquana
+     Habronyx kayi (Gauld,1980)
+Tortricidae-Cydia latiferreana
+     Trichomma reticulatum Davis,1898
+Tortricidae-Cydia pomonella
+     Agrypon flaveolatum (Gravenhorst,1807); Habronyx nigricornis (Wesmael,1849); Parania geniculata (Holmgren,1857); Trichomma enecator (Rossi,1790)
+Tortricidae-Cydia pomonella (Malus)
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Cymolomia
+     Anomalon californicum (Cresson,1879)
+Tortricidae-Epinotia
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Epinotia caprana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Epinotia sordidana
+     Agrypon canaliculatum (Ratzeburg,1844)
+Tortricidae-Epinotia tetraquetrana
+     Agrypon flaveolatum (Gravenhorst,1807); Trichomma enecator (Rossi,1790)
+Tortricidae-Epinotia timidella
+     Agrypon melleum (Cresson,1872)
+Tortricidae-Epiphyas postvittana (Euonymus japonicus)
+     Agrypon clandestinum (Gravenhorst,1829)
+Tortricidae-Epiphyas postvittana (Genista monspessulana)
+     Agrypon clandestinum (Gravenhorst,1829)
+Tortricidae-Epiphyas postvittana (Rosmarinus officinalis)
+     Agrypon clandestinum (Gravenhorst,1829)
+Tortricidae-Episimus argutanus
+     Agrypon melleum (Cresson,1872); Ophionellus foutsi (Cushman,1922)
+Tortricidae-Eucosma pylonitis
+     Trichomma dioryctri Gauld,1976
+Tortricidae-Eupoecilia ambiguella
+     Agrypon anxium (Wesmael,1849)
+Tortricidae-Grapholita molesta
+     Agrypon prismaticum (Norton,1863); Parania geniculata (Holmgren,1857); Trichomma enecator (Rossi,1790); Trichomma reticulatum Davis,1898
+Tortricidae-Grapholita molesta (Prunus persica)
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Grapholita prunivora
+     Agrypon provancheri (Dalla Torre,1901)
+Tortricidae-Gypsonoma aceriana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Homona coffearia
+     Habronyx discoidellus (Sonan,1930); Habronyx sonani (Uchida,1958)
+Tortricidae-Lobesia botrana
+     Agrypon anxium (Wesmael,1849); Trichomma enecator (Rossi,1790)
+Tortricidae-Lobesia liriodendrana
+     Agrypon melleum (Cresson,1872)
+Tortricidae-Lobesia viteana
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Merophyas divulsana
+     Trichomma clavipes Krieger,1904
+Tortricidae-Notocelia uddmanniana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Olethreutes connecta
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Pammene fasciana
+     Trichomma enecator (Rossi,1790)
+Tortricidae-Pammene inquilina
+     Agrypon anxium (Wesmael,1849); Agrypon flaveolatum (Gravenhorst,1807)
+Tortricidae-Pammene rhediella
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Pandemis canadana
+     Agrypon prismaticum (Norton,1863); Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Pandemis corylana
+     Agrypon gracilipes (Curtis,1839)
+Tortricidae-Pandemis heparana
+     Agrypon flaveolatum (Gravenhorst,1807)
+Tortricidae-Phalonidia manniana
+     Agrypon anxium (Wesmael,1849)
+Tortricidae-Phaneta amphorana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Platynota idaeusalis (Malus domestica)
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Procalyptis parooptera
+     Trichomma clavipes Krieger,1904
+Tortricidae-Proteoteras willingana (Acer negundo)
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Pseudexentera oregonana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Pseudosciaphila branderiana
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Ptycholoma lecheana
+     Habronyx nigricornis (Wesmael,1849)
+Tortricidae-Ptycholomoides aeriferanus
+     Habronyx nigricornis (Wesmael,1849)
+Tortricidae-Rhopobota finitimana
+     Agrypon melleum (Cresson,1872)
+Tortricidae-Rhyacionia buoliana
+     Parania geniculata (Holmgren,1857); Trichomma atrum Dasch,1984; Trichomma enecator (Rossi,1790)
+Tortricidae-Rhyacionia bushnelli
+     Parania geniculata (Holmgren,1857); Parania pulchra Dasch,1984
+Tortricidae-Rhyacionia frustrana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Rhyacionia neomexicana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Sparganothis pettitana
+     Agrypon varitarsum (Wesmael,1849)
+Tortricidae-Sparganothis pilleriana
+     Agrypon anxium (Wesmael,1849); Agrypon clandestinum (Gravenhorst,1829)
+Tortricidae-Sparganothis sulfureana
+     Habronyx aclerivorus (Rohwer,1915)
+Tortricidae-Spilonota ocellana
+     Agrypon anxium (Wesmael,1849); Agrypon prismaticum (Norton,1863); Habronyx aclerivorus (Rohwer,1915); Parania geniculata (Holmgren,1857)
+Tortricidae-Strepsicrates smithiana
+     Parania geniculata (Holmgren,1857)
+Tortricidae-Syllomatia pertinax
+     Trichomma clavipes Krieger,1904
+Tortricidae-Tortrix viridana
+     Agrypon canaliculatum (Ratzeburg,1844); Agrypon clandestinum (Gravenhorst,1829); Agrypon flexorium (Thunberg,1822); Agrypon varitarsum (Wesmael,1849); Habronyx nigricornis (Wesmael,1849); Trichomma enecator (Rossi,1790)
+Tortricidae-Triedris paleana
+     Agrypon canaliculatum (Ratzeburg,1844)
+Tortricidae-Zeiraphera griseana
+     Agrypon flaveolatum (Gravenhorst,1807); Agrypon opaculum Heinrich,1952; Habronyx nigricornis (Wesmael,1849)
+Tortricidae-Zeiraphera rufimitrana
+     Agrypon canaliculatum (Ratzeburg,1844)
+Yponomeutidae-Euhyponomeutoides ribesiellus
+     Agrypon anxium (Wesmael,1849)
+Yponomeutidae-Yponomeuta cagnagella
+     Agrypon anxium (Wesmael,1849); Agrypon canaliculatum (Ratzeburg,1844); Agrypon flaveolatum (Gravenhorst,1807)
+Yponomeutidae-Yponomeuta evonymella
+     Agrypon anxium (Wesmael,1849); Agrypon canaliculatum (Ratzeburg,1844); Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807); Agrypon flexorium (Thunberg,1822); Agrypon varitarsum (Wesmael,1849)
+Yponomeutidae-Yponomeuta irrorella
+     Agrypon flaveolatum (Gravenhorst,1807)
+Yponomeutidae-Yponomeuta malinella
+     Agrypon anxium (Wesmael,1849); Agrypon batis (Ratzeburg,1855); Agrypon canaliculatum (Ratzeburg,1844); Agrypon flaveolatum (Gravenhorst,1807); Agrypon flexorium (Thunberg,1822); Agrypon varitarsum (Wesmael,1849)
+Yponomeutidae-Yponomeuta padella
+     Agrypon anxium (Wesmael,1849); Agrypon batis (Ratzeburg,1855); Agrypon canaliculatum (Ratzeburg,1844); Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807); Agrypon flexorium (Thunberg,1822); Agrypon varitarsum (Wesmael,1849); Heteropelma amictum (Fabricius,1775)
+Yponomeutidae-Yponomeuta padella (Euonymus europaeus)
+     Agrypon flaveolatum (Gravenhorst,1807)
+Yponomeutidae-Yponomeuta plumbella
+     Agrypon anxium (Wesmael,1849)
+Ypsolophidae-Ypsolopha alpella
+     Agrypon anxium (Wesmael,1849)
+Ypsolophidae-Ypsolopha dentella
+     Agrypon flaveolatum (Gravenhorst,1807)
+Ypsolophidae-Ypsolopha parenthesella
+     Agrypon clandestinum (Gravenhorst,1829)
+Ypsolophidae-Ypsolopha ustella
+     Agrypon clandestinum (Gravenhorst,1829); Agrypon flaveolatum (Gravenhorst,1807)
+Zygaenidae-Zygaena
+     Barylypa helleni Schnee,1989
+Zygaenidae-Zygaena angelicae
+     Atrometus insignis Förster,1878
+Zygaenidae-Zygaena ephialtes
+     Erigorgus fibulator (Gravenhorst,1829)
+Zygaenidae-Zygaena filipendulae
+     Erigorgus fibulator (Gravenhorst,1829)
+Zygaenidae-Zygaena laeta
+     Atrometus insignis Förster,1878

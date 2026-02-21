@@ -1,0 +1,51 @@
+ALOMYINAE Förster,1869
+
+Alomya Panzer,1806
+    Halomya Billberg,1820
+  cheni He & Chen,1990
+  debellator (Fabricius,1775) (Ichneumon)
+      fischeri (Schrank,1776) (Ichneumon)
+      trituberculata (Gmelin,1790) (Ichneumon)
+      ovator (Fabricius,1793) (Ichneumon)
+      victor Curtis,1826
+      nigra Gravenhorst,1829
+      debellatrix Schulz,1906
+      victrix Schulz,1906
+      silvicola Ulbricht,1909  [infra-subspecies]
+  japonica Uchida,1929
+  punctalata (Schellenberg,1802) (Sphex)
+      ripulator Bauer,1966
+  pygmaea Heinrich,1949
+  semiflava Stephens,1835
+      minor Ulbricht,1909  [infra-subspecies]
+      minor Ulbricht,1911
+  telenga Abdinbekova,1961
+
+Dessartodontus Diller,2001
+  rufigaster (Tosquinet,1903) (Gnathoxys)
+
+Dicaelodontus Diller,1994
+  haesitator Diller,1994
+
+Hintelmannia Diller & Schönitzer,1997
+  elisabethae Diller & Schönitzer,1997
+
+Liaodontus Diller,1994
+  maxfischeri Diller,1994
+
+Maxodontus Diller,1994
+  costaricator Diller,1994
+  ecuadorator Diller,1994
+
+Megalomya Uchida,1940
+  emeishanensis He,1991
+  hepialivora He,1991
+  longiabdominalis Uchida,1940
+  townesi He,1991
+
+Wahliodontus Diller,1999
+  melzeri Schönitzer,1999
+  nichoator Diller,1999
+  wensaueri Schönitzer,1999
+    wensaueri brasilator Schönitzer,1999
+    wensaueri ecuadorator Schönitzer,1999

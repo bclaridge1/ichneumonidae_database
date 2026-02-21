@@ -1,0 +1,137 @@
+Statistics/Collyriinae/country
+Afghanistan
+     Collyria coxator (Villers,1789)
+Austria
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Azerbaijan
+     Collyria coxator (Villers,1789)
+Belgium
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Bulgaria
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Canada
+     Collyria coxator (Villers,1789)
+Canada-Alberta
+     Collyria coxator (Villers,1789)
+Canada-Ontario
+     Collyria coxator (Villers,1789)
+Canada-Saskatchewan
+     Collyria coxator (Villers,1789)
+China
+     Bicurta sinica Sheng, Broad & Sun,2012; Collyria catoptron Wahl,2007; Collyria coxator (Villers,1789); Collyria fuscipennis (Kriechbaumer,1894)
+China-Gansu
+     Collyria catoptron Wahl,2007
+China-Jiangxi
+     Bicurta sinica Sheng, Broad & Sun,2012
+China-Qinghai
+     Collyria catoptron Wahl,2007; Collyria coxator (Villers,1789)
+China-Tianjin
+     Collyria fuscipennis (Kriechbaumer,1894)
+Czech Republic
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Czechoslovakia
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Finland
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+France
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+France-main
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Georgia
+     Collyria coxator (Villers,1789)
+Germany
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Greece
+     Collyria coxator (Villers,1789)
+Greece-main
+     Collyria coxator (Villers,1789)
+Hungary
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Iran
+     Collyria coxator (Villers,1789)
+Israel
+     Aubertiella nigricator (Aubert,1964); Collyria orientator Aubert,1979
+Italy (country)
+     Collyria coxator (Villers,1789); Collyria orientator Aubert,1979; Collyria trichophthalma (Thomson,1877)
+Italy-main
+     Collyria coxator (Villers,1789); Collyria orientator Aubert,1979; Collyria trichophthalma (Thomson,1877)
+Italy-Sardinia
+     Collyria coxator (Villers,1789)
+Jordan
+     Collyria coxator (Villers,1789)
+Kazakhstan
+     Collyria coxator (Villers,1789); Collyria sagitta Kuzin,1950
+Latvia
+     Collyria coxator (Villers,1789)
+Lithuania
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Luxembourg
+     Collyria coxator (Villers,1789)
+Moldova
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Netherlands
+     Collyria coxator (Villers,1789)
+Norway
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Norway-main
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Poland
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Portugal
+     Collyria coxator (Villers,1789)
+Romania
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Russia
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Russia-Astrakhanskaya Oblast
+     Collyria coxator (Villers,1789)
+Russia-Kamchatka Oblast
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Russia-Krasnodar Kray
+     Collyria coxator (Villers,1789)
+Russia-Pskov Oblast
+     Collyria coxator (Villers,1789)
+Russia-Rostov Oblast
+     Collyria coxator (Villers,1789)
+Russia-Sakhalin Oblast
+     Collyria trichophthalma (Thomson,1877)
+Russia-Sankt Petersburg
+     Collyria coxator (Villers,1789)
+Russia-Stavropolskiy Kray
+     Collyria coxator (Villers,1789)
+Russia-Tambov Oblast
+     Collyria coxator (Villers,1789)
+Spain
+     Collyria coxator (Villers,1789); Collyria distincta Izquierdo & Rey del Castillo,1985; Collyria iberica Schmiedeknecht,1908; Collyria trichophthalma (Thomson,1877)
+Spain-main
+     Collyria coxator (Villers,1789); Collyria distincta Izquierdo & Rey del Castillo,1985; Collyria iberica Schmiedeknecht,1908; Collyria trichophthalma (Thomson,1877)
+Sweden
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Switzerland
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Syria
+     Aubertiella nigricator (Aubert,1964); Collyria coxator (Villers,1789); Collyria orientator Aubert,1979
+Tunisia
+     Collyria iberica Schmiedeknecht,1908
+Turkey
+     Collyria coxator (Villers,1789); Collyria isparta Gürbüz & Kolarov,2006; Collyria pronotalis Yurtcan & Kolarov,2015
+U.S.A.
+     Collyria coxator (Villers,1789)
+U.S.A.-Delaware
+     Collyria coxator (Villers,1789)
+U.S.A.-Maryland
+     Collyria coxator (Villers,1789)
+U.S.A.-New Jersey
+     Collyria coxator (Villers,1789)
+U.S.A.-New York
+     Collyria coxator (Villers,1789)
+U.S.A.-Pennsylvania
+     Collyria coxator (Villers,1789)
+U.S.A.-Virginia
+     Collyria coxator (Villers,1789)
+Ukraine
+     Collyria coxator (Villers,1789)
+United Kingdom
+     Collyria coxator (Villers,1789); Collyria trichophthalma (Thomson,1877)
+Uzbekistan
+     Collyria coxator (Villers,1789)

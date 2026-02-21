@@ -1,0 +1,209 @@
+Statistics/Adelognathinae/country
+Armenia
+     Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822)
+Austria
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus aciculatus Thomson,1883; Adelognathus brevicornis Holmgren,1857; Adelognathus cubiceps Roman,1925; Adelognathus longithorax Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pusillus Holmgren,1857
+Azerbaijan
+     Adelognathus laevicollis Thomson,1883; Adelognathus maculosus Kasparyan,1990; Adelognathus nigrifrons Holmgren,1857; Adelognathus rufithorax Kasparyan,1990; Adelognathus xenocerus Kasparyan,1990
+Belarus
+     Adelognathus brevis Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883
+Belgium
+     Adelognathus tetratinctorius (Thunberg,1822)
+Bulgaria
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus brevis Kasparyan,1986; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus maculosus Kasparyan,1990; Adelognathus nigriceps Thomson,1888; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus rufithorax Kasparyan,1990; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tenthredinarum (Giraud,1872); Adelognathus thomsoni Schmiedeknecht,1911
+Canada
+     Adelognathus adventor Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus flavopictus Davis,1897; Adelognathus frigidus Holmgren,1883; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822)
+Canada-British Columbia
+     Adelognathus adventor Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus difformis Holmgren,1857; Adelognathus flavopictus Davis,1897; Adelognathus frigidus Holmgren,1883; Adelognathus nigrifrons Holmgren,1857; Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822)
+Canada-Newfoundland & Labrador
+     Adelognathus tetratinctorius (Thunberg,1822)
+Canada-Quebec
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829)
+Canada-Yukon Territory
+     Adelognathus brevicornis Holmgren,1857
+China
+     Adelognathus dealbatus Kasparyan,1990; Adelognathus eurus Kasparyan,1990; Adelognathus formosus Kasparyan,1990; Adelognathus kuandianicus Sheng & Sun,2014; Adelognathus pallipes (Gravenhorst,1829); Adelognathus palpalis Kasparyan,1990
+China-Liaoning
+     Adelognathus kuandianicus Sheng & Sun,2014
+China-Taiwan
+     Adelognathus dealbatus Kasparyan,1990; Adelognathus eurus Kasparyan,1990; Adelognathus formosus Kasparyan,1990; Adelognathus pallipes (Gravenhorst,1829); Adelognathus palpalis Kasparyan,1990
+Czech Republic
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829)
+Czechoslovakia
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus nigriceps Thomson,1888; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus tenthredinarum (Giraud,1872)
+Finland
+     Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus cubiceps Roman,1925; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus frigidus Holmgren,1883; Adelognathus marginellus Holmgren,1857; Adelognathus nigriceps Thomson,1888; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus pumilio Holmgren,1857; Adelognathus puncticollis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tetratinctorius (Thunberg,1822)
+France
+     Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus nigriceps Thomson,1888; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872)
+France-Corsica
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829)
+France-main
+     Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus nigriceps Thomson,1888; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872)
+Georgia
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872)
+Germany
+     Adelognathus brevicornis Holmgren,1857; Adelognathus brevis Kasparyan,1986; Adelognathus britannicus Perkins,1943; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus ctenonyx Kasparyan,1986; Adelognathus cubiceps Roman,1925; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus facialis Thomson,1883; Adelognathus laevicollis Thomson,1883; Adelognathus nigriceps Thomson,1888; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus puncticollis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus rufithorax Kasparyan,1990; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911
+Greece
+     Adelognathus acantholydae Kasparyan,1986
+Greece-main
+     Adelognathus acantholydae Kasparyan,1986
+Hungary
+     Adelognathus pallipes (Gravenhorst,1829)
+Ireland
+     Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911
+Isle of Man
+     Adelognathus chrysopygus (Gravenhorst,1829)
+Italy (country)
+     Adelognathus brevis Kasparyan,1986; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus maculosus Kasparyan,1990; Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883
+Italy-main
+     Adelognathus brevis Kasparyan,1986; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus maculosus Kasparyan,1990; Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883
+Italy-Sardinia
+     Adelognathus maculosus Kasparyan,1990
+Japan
+     Adelognathus dorsalis (Gravenhorst,1829); Adelognathus pallipes (Gravenhorst,1829); Adelognathus tetratinctorius (Thunberg,1822)
+Japan-main
+     Adelognathus dorsalis (Gravenhorst,1829); Adelognathus pallipes (Gravenhorst,1829); Adelognathus tetratinctorius (Thunberg,1822)
+Kazakhstan
+     Adelognathus dorsalis (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus xenocerus Kasparyan,1990
+Kyrgyzstan
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus xenocerus Kasparyan,1990
+Latvia
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829)
+Lithuania
+     Adelognathus pusillus Holmgren,1857
+Moldova
+     Adelognathus pilosus Thomson,1888
+Mongolia
+     Adelognathus tenthredinarum (Giraud,1872)
+Netherlands
+     Adelognathus chrysopygus (Gravenhorst,1829)
+Norway
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus cubiceps Roman,1925; Adelognathus dealbatus Kasparyan,1990; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus frigidus Holmgren,1883; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus rufithorax Kasparyan,1990; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus trochanteratus Kasparyan,1986
+Norway-main
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus cubiceps Roman,1925; Adelognathus dealbatus Kasparyan,1990; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus frigidus Holmgren,1883; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus rufithorax Kasparyan,1990; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus trochanteratus Kasparyan,1986
+Poland
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus aciculatus Thomson,1883; Adelognathus brevicornis Holmgren,1857; Adelognathus brevis Kasparyan,1986; Adelognathus britannicus Perkins,1943; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus ctenonyx Kasparyan,1986; Adelognathus cubiceps Roman,1925; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus facialis Thomson,1883; Adelognathus laevicollis Thomson,1883; Adelognathus marginellus Holmgren,1857; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus puncticollis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus rufithorax Kasparyan,1990; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911; Adelognathus ungularis Kasparyan,1990
+Romania
+     Adelognathus brevicornis Holmgren,1857
+Russia
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus brevis Kasparyan,1986; Adelognathus cephalotes Kasparyan,1999; Adelognathus chelonus Kasparyan,1990; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus cubiceps Roman,1925; Adelognathus dealbatus Kasparyan,1990; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus elongator Kasparyan,1990; Adelognathus eurus Kasparyan,1990; Adelognathus facialis Thomson,1883; Adelognathus frigidus Holmgren,1883; Adelognathus genator Kasparyan,1990; Adelognathus laevicollis Thomson,1883; Adelognathus longithorax Kasparyan,1986; Adelognathus marginellus Holmgren,1857; Adelognathus nigrifrons Holmgren,1857; Adelognathus obscurus Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus puncticollis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus rufithorax Kasparyan,1990; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911; Adelognathus trochanteratus Kasparyan,1986; Adelognathus tumidus Kasparyan,1990; Adelognathus ussuriensis Kasparyan,1986
+Russia-Adygeyskaya
+     Adelognathus thomsoni Schmiedeknecht,1911
+Russia-Arkhangel'sk Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus frigidus Holmgren,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857
+Russia-Buryatskaya Respublika
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus longithorax Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus rufithorax Kasparyan,1990; Adelognathus tetratinctorius (Thunberg,1822)
+Russia-Chita Oblast
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus elongator Kasparyan,1990; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822)
+Russia-Dagestanskaya Respublika
+     Adelognathus pilosus Thomson,1888
+Russia-Irkutsk Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus tetratinctorius (Thunberg,1822)
+Russia-Ivanovo Oblast
+     Adelognathus chrysopygus (Gravenhorst,1829)
+Russia-Kabardino-Balkarskaya Respublika
+     Adelognathus stelfoxi Fitton, Gauld & Shaw,1982
+Russia-Kaliningrad Oblast
+     Adelognathus nigrifrons Holmgren,1857
+Russia-Kamchatka Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus facialis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus trochanteratus Kasparyan,1986
+Russia-Karachayevo-Cherkesskaya Oblast
+     Adelognathus xenocerus Kasparyan,1990
+Russia-Karel'skaya Respublika
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dealbatus Kasparyan,1990; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus longithorax Kasparyan,1986; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857
+Russia-Khabarovsk Kray
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dealbatus Kasparyan,1990; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus elongator Kasparyan,1990; Adelognathus eurus Kasparyan,1990; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus tumidus Kasparyan,1990
+Russia-Komi Respublika
+     Adelognathus brevicornis Holmgren,1857; Adelognathus difformis Holmgren,1857; Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus trochanteratus Kasparyan,1986
+Russia-Kostroma Oblast
+     Adelognathus pusillus Holmgren,1857
+Russia-Krasnodar Kray
+     Adelognathus brevis Kasparyan,1986; Adelognathus laevicollis Thomson,1883; Adelognathus pallipes (Gravenhorst,1829)
+Russia-Krasnoyarsk Kray
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822); Adelognathus trochanteratus Kasparyan,1986
+Russia-Magadanskaya Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus cephalotes Kasparyan,1999; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829)
+Russia-Moscow Oblast
+     Adelognathus pallipes (Gravenhorst,1829); Adelognathus thomsoni Schmiedeknecht,1911
+Russia-Murmansk Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus nigrifrons Holmgren,1857; Adelognathus punctulatus Thomson,1883; Adelognathus tetratinctorius (Thunberg,1822)
+Russia-Orenburg Oblast
+     Adelognathus punctulatus Thomson,1883
+Russia-Primor'ye Kray
+     Adelognathus brevicornis Holmgren,1857; Adelognathus brevis Kasparyan,1986; Adelognathus chelonus Kasparyan,1990; Adelognathus dealbatus Kasparyan,1990; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus eurus Kasparyan,1990; Adelognathus genator Kasparyan,1990; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus tumidus Kasparyan,1990; Adelognathus ussuriensis Kasparyan,1986
+Russia-Pskov Oblast
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus difformis Holmgren,1857
+Russia-Sakhalin Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus eurus Kasparyan,1990; Adelognathus nigrifrons Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tenthredinarum (Giraud,1872)
+Russia-Sankt Petersburg
+     Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dealbatus Kasparyan,1990; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus facialis Thomson,1883; Adelognathus nigrifrons Holmgren,1857; Adelognathus obscurus Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus puncticollis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus rufithorax Kasparyan,1990; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911
+Russia-Stavropolskiy Kray
+     Adelognathus rufithorax Kasparyan,1990
+Russia-Tuvinskaya Respublika
+     Adelognathus tetratinctorius (Thunberg,1822)
+Russia-Tyumen Oblast
+     Adelognathus cephalotes Kasparyan,1999; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus difformis Holmgren,1857; Adelognathus rufithorax Kasparyan,1990
+Russia-Volgograd Oblast
+     Adelognathus chrysopygus (Gravenhorst,1829)
+Russia-Voronezhskaya Oblast
+     Adelognathus acantholydae Kasparyan,1986; Adelognathus marginellus Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883
+Russia-Yakutskaya Respublika
+     Adelognathus brevicornis Holmgren,1857; Adelognathus cubiceps Roman,1925; Adelognathus difformis Holmgren,1857; Adelognathus frigidus Holmgren,1883; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus trochanteratus Kasparyan,1986
+Russia-Yaroslavl Oblast
+     Adelognathus brevicornis Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822)
+Serbia & Montenegro
+     Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888
+Spain
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus nigriceps Thomson,1888; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872)
+Spain-main
+     Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus nigriceps Thomson,1888; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus tenthredinarum (Giraud,1872)
+Sweden
+     Adelognathus aciculatus Thomson,1883; Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus cubiceps Roman,1925; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus facialis Thomson,1883; Adelognathus frigidus Holmgren,1883; Adelognathus laevicollis Thomson,1883; Adelognathus longithorax Kasparyan,1986; Adelognathus marginellus Holmgren,1857; Adelognathus nigrifrons Holmgren,1857; Adelognathus obscurus Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus pumilio Holmgren,1857; Adelognathus puncticollis Thomson,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911
+Turkey
+     Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883
+Turkmenistan
+     Adelognathus ungularis Kasparyan,1990
+U.S.A.
+     Adelognathus adventor Kasparyan,1986; Adelognathus americanus Cushman,1922; Adelognathus brevicornis Holmgren,1857; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus flavopictus Davis,1897; Adelognathus frigidus Holmgren,1883; Adelognathus pallipes (Gravenhorst,1829); Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822)
+U.S.A.-Alaska
+     Adelognathus brevicornis Holmgren,1857; Adelognathus difformis Holmgren,1857; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus frigidus Holmgren,1883; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus tetratinctorius (Thunberg,1822)
+U.S.A.-California
+     Adelognathus tetratinctorius (Thunberg,1822)
+U.S.A.-Colorado
+     Adelognathus adventor Kasparyan,1986; Adelognathus brevicornis Holmgren,1857; Adelognathus frigidus Holmgren,1883; Adelognathus tetratinctorius (Thunberg,1822)
+U.S.A.-District of Columbia
+     Adelognathus pallipes (Gravenhorst,1829)
+U.S.A.-Georgia
+     Adelognathus dorsalis (Gravenhorst,1829)
+U.S.A.-Illinois
+     Adelognathus flavopictus Davis,1897
+U.S.A.-Maryland
+     Adelognathus pallipes (Gravenhorst,1829)
+U.S.A.-Michigan
+     Adelognathus flavopictus Davis,1897
+U.S.A.-Minnesota
+     Adelognathus pallipes (Gravenhorst,1829)
+U.S.A.-New Hampshire
+     Adelognathus americanus Cushman,1922; Adelognathus dorsalis (Gravenhorst,1829); Adelognathus pallipes (Gravenhorst,1829)
+U.S.A.-New Jersey
+     Adelognathus flavopictus Davis,1897
+U.S.A.-New York
+     Adelognathus brevicornis Holmgren,1857; Adelognathus pallipes (Gravenhorst,1829); Adelognathus tetratinctorius (Thunberg,1822)
+U.S.A.-North Carolina
+     Adelognathus pallipes (Gravenhorst,1829)
+U.S.A.-Ohio
+     Adelognathus dorsalis (Gravenhorst,1829)
+U.S.A.-Virginia
+     Adelognathus brevicornis Holmgren,1857
+U.S.A.-Washington
+     Adelognathus tetratinctorius (Thunberg,1822)
+Ukraine
+     Adelognathus brevicornis Holmgren,1857; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus maculosus Kasparyan,1990; Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus rufithorax Kasparyan,1990; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822); Adelognathus xenocerus Kasparyan,1990
+United Kingdom
+     Adelognathus brevicornis Holmgren,1857; Adelognathus britannicus Perkins,1943; Adelognathus chrysopygus (Gravenhorst,1829); Adelognathus dorsalis (Gravenhorst,1829); Adelognathus laevicollis Thomson,1883; Adelognathus leucotrochi Shaw & Wahl,2014; Adelognathus nigriceps Thomson,1888; Adelognathus nigrifrons Holmgren,1857; Adelognathus obscurus Kasparyan,1986; Adelognathus pallipes (Gravenhorst,1829); Adelognathus pilosus Thomson,1888; Adelognathus punctulatus Thomson,1883; Adelognathus pusillus Holmgren,1857; Adelognathus stelfoxi Fitton, Gauld & Shaw,1982; Adelognathus tenthredinarum (Giraud,1872); Adelognathus tetratinctorius (Thunberg,1822); Adelognathus thomsoni Schmiedeknecht,1911
+Uzbekistan
+     Adelognathus punctulatus Thomson,1883; Adelognathus xenocerus Kasparyan,1990
+Yugoslavia
+     Adelognathus pilosus Thomson,1888
+Yugoslavia-Montenegro
+     Adelognathus pilosus Thomson,1888

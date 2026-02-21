@@ -1,0 +1,123 @@
+Statistics/Brachycyrtinae/country
+American Samoa
+     Brachycyrtus wardae Bennett,2009
+Argentina
+     Brachycyrtus pretiosus Cushman,1936
+Australia
+     Brachycyrtus australis Roman,1915
+Australia-Western Australia
+     Brachycyrtus australis Roman,1915
+Austria
+     Brachycyrtus ornatus Kriechbaumer,1880
+Brazil
+     Brachycyrtus convergens Cushman,1936; Brachycyrtus cosmetus (Walkley,1956); Brachycyrtus muesebecki (Walkley,1956); Brachycyrtus oculatus Cushman,1936; Brachycyrtus pretiosus Cushman,1936; Brachycyrtus veriatrix Gauld & Ward,2000; Brachycyrtus walkleyae Gauld & Ward,2000; Brachycyrtus xorix Gauld & Ward,2000; Brachycyrtus zani Gauld & Ward,2000
+Brazil-main
+     Brachycyrtus convergens Cushman,1936; Brachycyrtus cosmetus (Walkley,1956); Brachycyrtus muesebecki (Walkley,1956); Brachycyrtus oculatus Cushman,1936; Brachycyrtus pretiosus Cushman,1936; Brachycyrtus veriatrix Gauld & Ward,2000; Brachycyrtus walkleyae Gauld & Ward,2000; Brachycyrtus xorix Gauld & Ward,2000; Brachycyrtus zani Gauld & Ward,2000
+Bulgaria
+     Brachycyrtus ornatus Kriechbaumer,1880
+Canada
+     Brachycyrtus ornatus Kriechbaumer,1880
+Canada-British Columbia
+     Brachycyrtus ornatus Kriechbaumer,1880
+China
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Fujian
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Guangdong
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Hebei
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Hubei
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Jiangxi
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Shaanxi
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Sichuan
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Taiwan
+     Brachycyrtus nawaii (Ashmead,1906)
+China-Zhejiang
+     Brachycyrtus nawaii (Ashmead,1906)
+Costa Rica
+     Brachycyrtus convergens Cushman,1936; Brachycyrtus cosmetus (Walkley,1956); Brachycyrtus noggius Gauld & Ward,2000; Brachycyrtus obelix Gauld & Ward,2000; Brachycyrtus oculatus Cushman,1936; Brachycyrtus pretiosus Cushman,1936; Brachycyrtus veriatrix Gauld & Ward,2000; Brachycyrtus walkleyae Gauld & Ward,2000; Brachycyrtus xorix Gauld & Ward,2000; Brachycyrtus zani Gauld & Ward,2000
+Croatia
+     Brachycyrtus ornatus Kriechbaumer,1880
+Czech Republic
+     Brachycyrtus ornatus Kriechbaumer,1880
+Czechoslovakia
+     Brachycyrtus ornatus Kriechbaumer,1880
+Ecuador
+     Brachycyrtus pretiosus Cushman,1936; Brachycyrtus veriatrix Gauld & Ward,2000
+Fiji
+     Brachycyrtus wardae Bennett,2009
+France
+     Brachycyrtus ornatus Kriechbaumer,1880
+France-Corsica
+     Brachycyrtus ornatus Kriechbaumer,1880
+France-main
+     Brachycyrtus ornatus Kriechbaumer,1880
+Germany
+     Brachycyrtus ornatus Kriechbaumer,1880
+India
+     Brachycyrtus eublemmae (Rao,1953); Brachycyrtus nawaii (Ashmead,1906); Brachycyrtus sinui Sudheer,2009
+Iran
+     Brachycyrtus ornatus Kriechbaumer,1880
+Japan
+     Brachycyrtus nawaii (Ashmead,1906); Brachycyrtus ornatus Kriechbaumer,1880
+Japan-main
+     Brachycyrtus nawaii (Ashmead,1906); Brachycyrtus ornatus Kriechbaumer,1880
+Japan-Okinawa
+     Brachycyrtus nawaii (Ashmead,1906)
+Macedonia
+     Brachycyrtus ornatus Kriechbaumer,1880
+Madagascar
+     Brachycyrtus fianarensis Seyrig,1952; Brachycyrtus luteoniger Seyrig,1952
+Mexico
+     Brachycyrtus cosmetus (Walkley,1956); Brachycyrtus ornatus Kriechbaumer,1880; Brachycyrtus pretiosus Cushman,1936; Brachycyrtus veriatrix Gauld & Ward,2000; Brachycyrtus xorix Gauld & Ward,2000
+Moldova
+     Brachycyrtus ornatus Kriechbaumer,1880
+Panama
+     Brachycyrtus convergens Cushman,1936; Brachycyrtus oculatus Cushman,1936; Brachycyrtus walkleyae Gauld & Ward,2000; Brachycyrtus xorix Gauld & Ward,2000
+Peru
+     Brachycyrtus pretiosus Cushman,1936; Brachycyrtus zani Gauld & Ward,2000
+Philippines (country)
+     Brachycyrtus baltazarae Walkley,1956; Brachycyrtus nawaii (Ashmead,1906)
+Philippines-Luzon
+     Brachycyrtus baltazarae Walkley,1956; Brachycyrtus nawaii (Ashmead,1906)
+Poland
+     Brachycyrtus ornatus Kriechbaumer,1880
+Romania
+     Brachycyrtus ornatus Kriechbaumer,1880
+Seychelles
+     Brachycyrtus primus (Morley,1912)
+Society Islands
+     Brachycyrtus taitensis (Cheesman,1928)
+Spain
+     Brachycyrtus ornatus Kriechbaumer,1880
+Spain-main
+     Brachycyrtus ornatus Kriechbaumer,1880
+Suriname
+     Brachycyrtus cosmetus (Walkley,1956)
+Sweden
+     Brachycyrtus ornatus Kriechbaumer,1880
+Trinidad & Tobago
+     Brachycyrtus cosmetus (Walkley,1956); Brachycyrtus walkleyae Gauld & Ward,2000; Brachycyrtus zani Gauld & Ward,2000
+Turkey
+     Brachycyrtus ornatus Kriechbaumer,1880
+U.S.A.
+     Brachycyrtus nawaii (Ashmead,1906); Brachycyrtus ornatus Kriechbaumer,1880; Brachycyrtus pretiosus Cushman,1936
+U.S.A.-Arizona
+     Brachycyrtus ornatus Kriechbaumer,1880
+U.S.A.-Florida
+     Brachycyrtus pretiosus Cushman,1936
+U.S.A.-Hawaii
+     Brachycyrtus nawaii (Ashmead,1906)
+U.S.A.-Maryland
+     Brachycyrtus ornatus Kriechbaumer,1880
+U.S.A.-Ohio
+     Brachycyrtus ornatus Kriechbaumer,1880
+Venezuela
+     Brachycyrtus cosmetus (Walkley,1956); Brachycyrtus oculatus Cushman,1936; Brachycyrtus veriatrix Gauld & Ward,2000
+Yugoslavia
+     Brachycyrtus ornatus Kriechbaumer,1880

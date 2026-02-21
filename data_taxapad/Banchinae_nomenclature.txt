@@ -1,0 +1,2735 @@
+BANCHINAE Wesmael,1845
+ATROPHINI Seyrig,1932
+
+Alloplasta Förster,1869
+    Asymmictus Förster,1869
+    Trysicampe Förster,1869
+    Trichopimpla Cameron,1903
+  brunnipes (Gravenhorst,1829) (Exetastes)
+  burmensis Chandra & Gupta,1977
+  coahuila Khalaim & Ruíz-Cancino,2008
+  depressa Chandra & Gupta,1977
+  kondara Kasparyan,2007
+  kuslitzkii Kasparyan,2007
+  longipetiolaris (Uchida,1952) (Amersibia)
+  maruyamana (Uchida,1928) (Meniscus)
+  multicolor Townes,1978
+  nigripes (Meyer,1930) (Meniscus)
+  nigrofrons (Davis,1897) (Asymmictus)  [? status]
+  oblongata Chandra & Gupta,1977
+  piceator (Thunberg,1822) (Ichneumon)
+      creditor (Thunberg,1822) (Ichneumon)
+      albitarsus (Gravenhorst,1829) (Exetastes)
+      lata (Gravenhorst,1829) (Exetastes)
+      murina (Gravenhorst,1829) (Lissonota)
+      murina (Gravenhorst,1829) (Tryphon)
+      albitarsoria (Zetterstedt,1838) (Tryphon)
+      genucincta (Rudow,1886) (Cryptus)
+      variipes (Szépligeti,1899) (Meniscus)
+    piceator bullata (Davis,1895) (Lampronota)
+    piceator exannulata Townes,1978
+    piceator kentuckiensis Townes,1978
+  pilosa (Cameron,1903) (Trichopimpla)
+  plantaria (Gravenhorst,1829) (Phytodietus)
+    plantaria rufilegus (Meyer,1922) (Meniscus)
+  simplex (Tosquinet,1889) (Meniscus)
+  subgrisea Kasparyan,2007
+  superba (Provancher,1874) (Meniscus)
+    superba finitima Townes,1978
+    superba iridescens (Davis,1897) (Asymmictus)
+    superba picta Townes,1978
+  tomentosa (Gravenhorst,1829) (Lissonota)
+      grisea (Gravenhorst,1829) (Lissonota)
+      similis (Habermehl,1917) (Meniscus)
+  verae Kasparyan,2007
+  vernalis Kasparyan,2007
+
+Amphirhachis Townes,1970
+    Fintona Cameron,1909
+  fasciata Chandra & Gupta,1977
+  nigra Townes,1970
+  nigripalpis (Cameron,1909) (Fintona)
+  rubriventris Chandra & Gupta,1977
+  tertia (Momoi,1970) (Fintona)
+      quadripunctata Kuslitzky,1995
+
+Archoprotus Brèthes,1913  [? status]
+  porteri Brèthes,1913  [? status]
+
+Arenetra Holmgren,1859
+    Lasiops Holmgren,1856  [homonym]
+  agrotidis Kokujev,1906
+      favonii Kuzin,1950
+  autumnalis Townes,1978
+  canadensis Cresson,1868
+  criddlei Townes,1978
+  fumipennis Townes,1978
+  genangusta Sheng, Zhang & Yang,1997
+  hirsutula Walley,1931
+  leucotaenia Viereck,1905
+      occulta Walley,1931
+  nigrita Cresson,1870
+      ventralis Cresson,1870
+  pallipes Harrington,1894
+      pallidipes Dalla Torre,1901
+  pilosella (Gravenhorst,1829) (Tryphon)
+  rufipes Cresson,1870
+      vernalis Walley,1931
+  tenuis Townes,1978
+
+Atropatopsis Sudheer & Narendran,2007
+  abudhabiensis Sudheer & Narendran,2007
+
+Atropha Kriechbaumer,1894
+    Pseudatropha Seyrig,1932
+  amabilis Seyrig,1932
+  babaulti Seyrig,1935
+  bredoi Benoit,1953
+  fragilis Seyrig,1932
+  gibbosa Benoit,1955
+  gracilis Seyrig,1932
+  leucostoma (Cameron,1912) (Lissonota)
+  luteipes Benoit,1953
+  luteoclypeata Benoit,1955
+  magnifica Benoit,1955
+  mansuetor Benoit,1955
+  olbrechtsi Benoit,1955
+  quadriannulata Kriechbaumer,1894
+  sectator Benoit,1955
+  terribilis Benoit,1955
+  tricolor (Szépligeti,1908) (Ctenopelma)
+      bisannulata (Morley,1926) (Syzeuctus)
+    tricolor insularis Seyrig,1932
+  vernalis Seyrig,1932
+
+Brachychroa Townes,1978
+  curticornis Townes,1978
+  labiosa Townes,1978
+  scabra Townes,1978
+
+Cecidopimpla Brèthes,1920
+  montana Ugalde & Gauld,2002
+  ronnai Brèthes,1920
+
+Cordeleboea Ugalde & Gauld,2002
+  nasuta Ugalde & Gauld,2002
+  nigrata Ugalde & Gauld,2002
+  nubena Ugalde & Gauld,2002
+  ovaresi Ugalde & Gauld,2002
+
+Cryptopimpla Taschenberg,1863
+    Aphanodon Förster,1869
+    Xenacis Förster,1869
+    Harrimaniella Ashmead,1900
+    Xenocornia Schmiedeknecht,1900
+  alpivaga (Strobl,1902) (Lissonota)
+  amplipennis Townes,1978
+  anomala (Holmgren,1860) (Lissonota)
+  arvicola (Gravenhorst,1829) (Lissonota)
+      brachycentra (Gravenhorst,1829) (Lissonota)
+      connexoria Constantineanu,1929  [infra-subspecies]
+      kaisdii (Kiss,1929) (Arenetra)
+  brevicaudis (Habermehl,1903) (Lissonota)
+  brevigena Kuslitzky,2007
+  brevis Sheng,2005
+  breviungula Kuslitzky,2007
+  buareoleta Chandra & Gupta,1977
+  buccinata Chandra & Gupta,1977
+  calceolata (Gravenhorst,1829) (Phytodietus)
+      leptogaster (Holmgren,1860) (Lissonota)
+  caligata (Gravenhorst,1829) (Lissonota)
+      ruficoxis (Kiss,1926) (Xenacis)
+    caligata armeniator Aubert,1977
+  carinifacialis Sheng,2011
+  collaris Kuslitzky,2007
+  cristula Chandra & Gupta,1977
+  ecarinata Townes,1978
+    ecarinata nigrifemur Townes,1978
+  eleganta Kolarov,1984
+  errabunda (Gravenhorst,1829) (Phytodietus)
+      quinquerufata Constantineanu,1929  [infra-subspecies]
+  fasciolurida Chandra & Gupta,1977
+  flavifacialis Sheng,2011
+  flavipedalis Sheng,2011
+  flavopterum Chandra & Gupta,1977
+  genalis (Thomson,1877) (Lissonota)
+      memoranda Shestakov,1927
+    genalis obscurella (Cresson,1879) (Phytodietus)
+        yukakensis (Ashmead,1900) (Harrimaniella)
+        kukakensis (Ashmead,1902) (Harrimaniella)
+        luctuosa (Walley,1934) (Aphanodon)
+  helvetica Brauns,1901
+  helvicoxis Chandra & Gupta,1977
+  henanensis Sheng,2005
+  hertrichi Heinrich,1952
+  kerzhneri Kuslitzky,2007
+  labralis Townes,1978
+  maculifacialis Sheng,2011
+  maculitarsalis Sheng & Sun,2014
+  maurocoxis Chandra & Gupta,1977
+  melana Sheng & Sun,2014
+  miltotibialis Chandra & Gupta,1977
+  nigricoxis Sheng & Sun,2013
+  pleuralis (Cresson,1870) (Lampronota)
+      sesiavora (Rohwer,1913) (Stilbopoides)
+  procul Momoi,1970
+  pulloris Townes,1978
+  quadrilineata (Gravenhorst,1829) (Tryphon)
+      blanda (Gravenhorst,1829) (Phytodietus)
+      altipes (Holmgren,1860) (Lissonota)
+      hungarica (Szépligeti,1899) (Xenacis)
+      vaga (Szépligeti,1899) (Lissonota)
+    quadrilineata carolina Townes,1978
+    quadrilineata clara Townes,1978
+    quadrilineata jocosa (Cresson,1870) (Lampronota)
+        agilis (Cresson,1870) (Lampronota)
+        angusta (Provancher,1886) (Mesoleptus)
+        decorata (Provancher,1886) (Polyblastus)
+        fracta (Provancher,1886) (Tryphon)
+        inornata (Provancher,1886) (Polyblastus)
+  rubrithorax Morley,1916
+  rufipedalis Sheng,2011
+  rutilana Chandra & Gupta,1977
+  solitaria (Schmiedeknecht,1900) (Xenocornia)
+  sordida (Hedwig,1932) (Lissonota)
+  subfumata (Thomson,1877) (Lissonota)
+      alpina Hedwig,1956  [infra-subspecies]
+  sulawesiensis Konishi & Takasuka,2011
+  taiwanensis (Momoi,1968) (Fintona)
+  turana (Habermehl,1917) (Meniscus)
+
+Deleboea Cameron,1903
+  albomaculata Cameron,1903
+
+Diradops Townes,1946
+  alternata (Cresson,1874) (Meniscus)
+  azopa Ugalde & Gauld,2002
+  bethunei (Cresson,1869) (Meniscus)
+      johnsonii (Davis,1894) (Meniscus)
+  bionica Ugalde & Gauld,2002
+  cardena Ugalde & Gauld,2002
+  castanea (Brullé,1846) (Exetastes)
+  curvatoria (Fabricius,1804) (Bassus)
+  diora Ugalde & Gauld,2002
+  empuza Ugalde & Gauld,2002
+  fixata Ugalde & Gauld,2002
+  granulata Ugalde & Gauld,2002
+  horta Ugalde & Gauld,2002
+  hyphantriae Kasparyan & Pinson,2007
+  jesusandresi Ugalde & Gauld,2002
+  maculata (Brullé,1846) (Exetastes)
+  maijae Ugalde & Gauld,2002
+  mexicana (Cresson,1874) (Meniscus)
+  nishidai Ugalde & Gauld,2002
+  norae Ugalde & Gauld,2002
+  opeva Ugalde & Gauld,2002
+  poirena Ugalde & Gauld,2002
+  pulchra Kasparyan,2007
+  quila Ugalde & Gauld,2002
+  rabida Ugalde & Gauld,2002
+  rugosa Ugalde & Gauld,2002
+  runea Ugalde & Gauld,2002
+  surena Ugalde & Gauld,2002
+  tamaska Ugalde & Gauld,2002
+  tamayoae Ugalde & Gauld,2002
+  vilmae Ugalde & Gauld,2002
+  wangora Ugalde & Gauld,2002
+  wiensi Ugalde & Gauld,2002
+  xenika Ugalde & Gauld,2002
+  yovera Ugalde & Gauld,2002
+  zootita Ugalde & Gauld,2002
+
+Hadeleboea Ugalde & Gauld,2002
+  haberi Ugalde & Gauld,2002
+
+Hadrostethus Townes,1970
+  eberhardi Ugalde & Gauld,2002
+  hansoni Ugalde & Gauld,2002
+  pullum Townes,1970
+  ruficrus Chandra & Gupta,1977
+  scitulus Townes,1978
+
+Hapsinotus Townes,1970
+  albomaculatus Ugalde & Gauld,2002
+  atripleurum Townes,1970
+  brevicaudus Ugalde & Gauld,2002
+  carinatus Ugalde & Gauld,2002
+  convexus Ugalde & Gauld,2002
+  granulatus Ugalde & Gauld,2002
+  morenus Ugalde & Gauld,2002
+  nigrogena Ugalde & Gauld,2002
+  notaulator Ugalde & Gauld,2002
+  parvatus Ugalde & Gauld,2002
+  planifascies Ugalde & Gauld,2002
+  scutellatus Ugalde & Gauld,2002
+  singulatus Ugalde & Gauld,2002
+  transversus Ugalde & Gauld,2002
+
+Helotorus Townes,1978
+  argyresthiae (Walley,1961) (Pimplopterus)
+  capitator Townes,1978
+    capitator europeator Aubert,1978
+  glaber Townes,1978
+  pallicoxis Townes,1978
+
+Himertosoma Schmiedeknecht,1900
+    Ctenonyx Seyrig,1934
+  aberrans (Tosquinet,1896) (Meniscus)
+  acuticauda (Seyrig,1932) (Asphragis)
+  alaotrum (Seyrig,1932) (Asphragis)
+  ambaniandrum (Seyrig,1932) (Asphragis)
+  ankovum (Seyrig,1932) (Asphragis)
+  annulatum (Seyrig,1934) (Asphragis)
+  antsirabicum (Seyrig,1932) (Asphragis)
+  basilewskyi (Benoit,1955) (Asphragis)
+  bebourense (Benoit,1957) (Asphragis)
+  betrokanum (Seyrig,1932) (Asphragis)
+  betsileum (Seyrig,1932) (Asphragis)
+  betsimisarum (Seyrig,1932) (Asphragis)
+  brincki (Benoit,1959) (Asphragis)
+  coloratum (Seyrig,1932) (Asphragis)
+  compressicauda (Seyrig,1932) (Asphragis)
+  decoratum (Seyrig,1932) (Asphragis)
+  densepunctatum (Benoit,1956) (Asphragis)
+  flavoorbitale (Cameron,1906) (Asphragis)
+  forticauda (Seyrig,1934) (Asphragis)
+  humerale (Seyrig,1935) (Asphragis)
+  imerinum (Seyrig,1932) (Asphragis)
+  infantile (Seyrig,1934) (Asphragis)
+  interruptum (Seyrig,1934) (Asphragis)
+  isabelae (Rey del Castillo,1990) (Lissonotidea)
+  juvenile (Seyrig,1934) (Asphragis)
+  kivuense (Benoit,1955) (Asphragis)
+  kuslitzkii Watanabe & Maeto,2012
+  longicaudatum (Benoit,1955) (Ctenonyx)
+  madecassum (Seyrig,1932) (Asphragis)
+  magnificum (Seyrig,1934) (Asphragis)
+  mandrakanum (Seyrig,1932) (Asphragis)
+  marlieri (Benoit,1955) (Asphragis)
+  pauliani (Benoit,1955) (Asphragis)
+  philippense Chandra & Gupta,1977
+  pictum (Seyrig,1932) (Asphragis)
+  pulchrum (Seyrig,1932) (Asphragis)
+      areolatum (Seyrig,1934) (Asphragis)
+      elegans (Seyrig,1934) (Asphragis)
+  recalcitrans (Benoit,1956) (Asphragis)
+  retuliger (Benoit,1959) (Asphragis)
+  rogezianum (Seyrig,1932) (Asphragis)
+  rufinum (Seyrig,1932) (Asphragis)
+  rufipes (Cameron,1905) (Asphragis)
+  rufum (Szépligeti,1908) (Asphragis)
+      punctatum (Szépligeti,1908) (Asphragis)
+  rutshuruense (Benoit,1955) (Asphragis)
+  schoutedeni (Benoit,1954) (Asphragis)
+  senile (Seyrig,1934) (Asphragis)
+  seyrigi Townes,1970
+      superbum (Seyrig,1934) (Ctenonyx)  [homonym]
+  splendidum (Seyrig,1934) (Asphragis)
+  stramineum (Morley,1926) (Asphragis)
+  striatum (Seyrig,1932) (Asphragis)
+      aciculatum (Seyrig,1932) (Asphragis)
+      dubiosum (Seyrig,1934) (Asphragis)
+  sulcatum (Szépligeti,1908) (Asphragis)
+  superbum Schmiedeknecht,1900
+  tanosum (Seyrig,1932) (Asphragis)
+  townesi Chandra & Gupta,1977
+  tsiavika (Seyrig,1934) (Asphragis)
+      nigripleuris (Seyrig,1934) (Asphragis)
+      nigriventris (Seyrig,1934) (Asphragis)
+  uchidai Kuslitzky,2007
+      sulcatum Kuslitzky,1995  [homonym]
+  vakinankaratrum (Seyrig,1932) (Asphragis)
+  variegatum (Seyrig,1932) (Asphragis)
+  vatondranganum (Seyrig,1932) (Asphragis)
+  zairense (Benoit,1955) (Asphragis)
+
+Hylesicida Ugalde & Gauld,2002
+  crassitarsus (Cresson,1874) (Meniscus)
+
+Leptobatopsis Ashmead,1900
+    Tanera Cameron,1905
+    Sauterellus Enderlein,1912
+    Megacremastus Meyer,1932  [? status]
+  abuelita Ugalde & Gauld,2002
+  annularis Kasparyan,2007
+  annularis Sheng & Sun,2013  [homonym]
+  appendiculata Momoi,1960
+  ashmeadii Brues,1910  [fossil]
+  badia Momoi,1970
+  bicolor Cushman,1933
+  cardinalis Chandra & Gupta,1977
+  caudator (Fabricius,1775) (Ichneumon)
+  daedeokensis Lee & Kang,2015
+  flavoannulata Chandra & Gupta,1977
+  guanshanica Sheng & Sun,2013
+  indica (Cameron,1897) (Cryptus)
+      annulipes (Cameron,1900) (Mesoleptus)  [homonym]
+      australiensis Ashmead,1900
+      albovaria (Tosquinet,1903) (Nemeritis)
+      clypearia (Ashmead,1904) (Atropha)
+      annulipes (Cameron,1905) (Tanera)  [homonym]
+      javanica (Schmiedeknecht,1907) (Syzeuctus)
+      apicalis (Szépligeti,1910) (Atropha)
+  koreana Lee & Kang,2015
+  lepida (Cameron,1908) (Lissonota)
+      compressa (Morley,1913) (Syzeuctus)
+  luridofasciata Chandra & Gupta,1977
+  luteocorpa Chandra & Gupta,1977
+  maai Momoi,1968
+  melanomera Momoi,1971
+  mesominiata Chandra,1976
+  moloch (Morley,1913) (Pseudeugalta)
+  mongolica (Meyer,1932) (Megacremastus)  [? status]
+  nigra Cushman,1933
+    nigra immaculata Momoi,1971
+  nigrescens Chao,1975
+      atrosoma Chandra & Gupta,1977
+  nigricapitis Chandra & Gupta,1977
+  ochromaculata Chandra & Gupta,1977
+  orientalis Chandra & Gupta,1977
+  peterseni Momoi,1971
+  planiscutellata (Enderlein,1912) (Sauterellus)
+  prolata Chandra & Gupta,1977
+  quannanensis Sheng & Sun,2013
+  spilopus (Cameron,1908) (Lissonota)
+  v-maculata (Cameron,1907) (Lissonota)
+      binghami (Cameron,1907) (Lissonota)
+      grandicolor Rao,1953
+
+Lissocaulus Townes,1966
+  emaceratus (Cresson,1868) (Mesoleptus)
+
+Lissonota (Lissonota) Gravenhorst,1829
+    Lampronota Curtis,1832
+    Stilbonota Stephens,1835
+    Meniscus Schiødte,1839
+    Asynida Gistel,1848
+    Amersibia Förster,1869
+    Bathycetes Förster,1869
+    Bothynophrys Förster,1869
+    Ensimus Förster,1869  [homonym]
+    Opisorhyssa Kriechbaumer,1890
+    Ctenopimpla Cameron,1899  [homonym]
+    Anarthronota Schmiedeknecht,1900
+    Campocineta Schmiedeknecht,1900
+    Echthrodoca Schmiedeknecht,1900
+    Pimplopterus Ashmead,1900
+    Trevoria Ashmead,1900
+    Adelopimpla Schulz,1906
+    Stilbopoides Rohwer,1913
+    Lophantium Clément,1925
+    Gibbonota Heinrich,1937
+    Lissonotoides Benoit,1955
+    Isomeris Townes,1970
+  absenta Chandra & Gupta,1977
+  accusator (Fabricius,1793) (Ichneumon)
+      rusticator (Thunberg,1822) (Ichneumon)
+      humeralis (Zetterstedt,1838) (Tryphon)  [homonym]
+      unicincta Holmgren,1860
+      thomsoni Schmiedeknecht,1900
+      nigricoxa Strobl,1902
+      accusatrix Schulz,1906
+      segmentellator Aubert,1967
+    accusator delphiniana Seyrig,1926
+  aciculata Townes,1978
+  acrobasidis (Ashmead,1896) (Ensimus)
+  admontensis Strobl,1902
+      alpina Strobl,1902
+      praebellator Aubert,1967
+  adornata Chandra,1976
+  aequalis (Constantineanu & Constantineanu,1968) (Asphragis)
+  albiannulata Sheng & Sun,2013
+  albicaudata Chandra & Gupta,1977
+  albicoxis Kriechbaumer,1888
+  albipennis Townes,1978
+  albivitta Townes,1978
+  albomaculata (Cameron,1899) (Ctenopimpla)
+  albopicta Smith,1878
+      comparata (Cameron,1898) (Mesoleptus)
+      tinctipennis Cameron,1898
+  aleutiana (Cresson,1879) (Mesoleius)
+      yukatatensis (Ashmead,1900) (Trevoria)
+      yakutatensis (Ashmead,1902) (Trevoria)
+  alpestris (Cameron,1886) (Mesoleptus)
+  alpina Habermehl,1926  [homonym]
+  alpinicola Bauer,1985
+  alpinistor Aubert,1978
+      alpinator Aubert,1969  [homonym]
+  alpivagator Aubert,1976
+  alutacea Townes,1978
+  alveata Townes,1978
+  amabilis Habermehl,1918
+  amatellae Townes,1978
+  amphithyris Townes,1978
+  angulata Townes,1978
+  angusta Taschenberg,1863
+  anipta Townes,1978
+  antennalis Thomson,1877
+  anthophila Townes,1978
+  aorba Ugalde & Gauld,2002
+  apprima Townes,1978
+  argiola Gravenhorst,1829
+      eximia Habermehl,1918
+  aspera Bain,1970
+  atra Bain,1970
+  atrella Townes,1978
+  atrimalis Townes,1978
+  atropos Schmiedeknecht,1900
+  aurantia Chandra,1976
+  axillaris Townes,1978
+  aziba Ugalde & Gauld,2002
+  azteca (Cresson,1874) (Lampronota)
+  babela Ugalde & Gauld,2002
+  balia Townes,1978
+  barbator Aubert,1972
+  bella Chandra,1976
+  benoiti Townes,1973
+      africana Benoit,1959  [homonym]
+  bezaga Ugalde & Gauld,2002
+  bicincta Szépligeti,1899
+    bicincta corsicator Aubert,1972
+  biguttata Holmgren,1860
+      femorata Holmgren,1860
+      crassipes Thomson,1877
+  bilineata Gravenhorst,1829
+  bipartita Costa,1886
+  bispota Chandra & Gupta,1977
+  bistrigata Holmgren,1860
+      algerica Habermehl,1918
+      schmiedeknechti Habermehl,1918  [homonym]
+      thuringiaca Schmiedeknecht,1935  [homonym]
+  bivittata Gravenhorst,1829
+      semirufa Strobl,1902  [homonym]
+      pictipleuris Kokujev,1905
+      dalmatica Schmiedeknecht,1907
+    bivittata gallicator Aubert,1969
+  brevipappus Townes,1978
+  breviseta Ratzeburg,1852  [? status]
+  breviventris (Walsh,1873) (Lampronota)
+      pictiventris (Walsh,1873) (Lampronota)
+  brunnea Cresson,1868
+      brunea (Dalla Torre,1901) (Lampronota)  [homonym]
+      apalachia (Viereck,1902) (Nadia)
+  buccator (Thunberg,1822) (Ichneumon)
+      varicoxa Thomson,1877
+      iridipennis Kriechbaumer,1900
+  buolianae Hartig,1838
+      nigricoxis Habermehl,1918  [homonym]
+      saxonica Schmiedeknecht,1935
+      orientalis Hedwig,1959  [infra-subspecies]
+  burmensis Chandra & Gupta,1977
+  busoma Chandra & Gupta,1977
+  calva Townes,1978
+  canula Ugalde & Gauld,2002
+  carbonaria Holmgren,1860
+      melania Holmgren,1860
+      artemisiae Tschek,1871
+  carinulata Sheng,2000
+  castaneae Chandra & Gupta,1977
+  catamelas Townes,1978
+  cephalotes Townes,1978
+      yakutatensis (Ashmead,1902) (Pimplopterus)  [homonym]
+    cephalotes rufibasis Townes,1978
+  chelata Townes,1978
+  chinensis (Cushman,1922) (Asphragis)
+  chosensis (Uchida,1955) (Meniscus)
+    chosensis obsoleta (Uchida,1928) (Meniscus)  [homonym]
+  cincta (Cresson,1865) (Tryphon)
+  clypealis Thomson,1877
+      albobarbata Strobl,1902
+  clypearis Costa,1886
+  clypeator (Gravenhorst,1820) (Ichneumon)
+      coccinea (Christ,1791) (Ichneumon)  [homonym] [? status]
+      unicornis Strobl,1902
+      nigrescens Constantineanu,1929  [infra-subspecies]
+      spectabilis Schmiedeknecht,1935
+      magna Heinrich,1952
+    clypeator brachialis Townes,1978
+    clypeator clypearia (Ashmead,1902) (Echthrodoca)
+    clypeator jugicola Strobl,1902
+    clypeator montana (Cresson,1865) (Lampronota)
+        consimilis (Cresson,1865) (Exetastes)
+        gelida (Cresson,1879) (Lampronota)
+        bibrevicincta (Davis,1895) (Lampronota)
+        ariel (Viereck,1903) (Harrimaniella)
+        occidentalis (Viereck,1903) (Meniscus)
+    clypeator nigritegulis Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+    clypeator sapporensis Uchida,1928
+    clypeator similis Sheng,2000
+    clypeator varia (Cresson,1870) (Lampronota)
+        americana (Cresson,1870) (Lampronota)
+        amphimilaena (Walsh,1873) (Lampronota)
+        puritana (Ashmead,1890) (Lampronota)
+        relativa (Viereck,1902) (Harrimaniella)
+    clypeator vivida (Cresson,1879) (Lampronota)
+        edwardsii (Cresson,1879) (Lampronota)
+  coloradensis (Cresson,1870) (Lampronota)
+  compar Fonscolombe,1854
+      cognata Fonscolombe,1854
+  complicator Aubert,1967
+  compressa Townes,1978
+  compta Townes,1978
+  conferta Townes,1978
+    conferta guttula Townes,1978
+  conflagrata Gravenhorst,1829
+      fumipennis (Rudow,1881) (Meniscus)
+  conocola Rohwer,1920
+  conulla Ugalde & Gauld,2002
+  coracina (Gmelin,1790) (Ichneumon)
+      bellator (Gravenhorst,1807) (Ichneumon)  [homonym]
+      tricoloria (Thunberg,1822) (Ichneumon)
+      frigida Cresson,1868
+      interpellata (Walsh,1873) (Lampronota)
+      irrigua Thomson,1888
+      alaskensis (Ashmead,1900) (Pimplopterus)
+      bellatrix Schulz,1906
+      meridionalis Seyrig,1928
+    coracina nigrotibiata Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+  coracinata Chandra & Gupta,1977
+  costulata Townes,1978
+  cracens Townes,1978
+  cracentis Chandra & Gupta,1977
+  crevieri (Provancher,1874) (Meniscus)
+  cribraria Townes,1978
+  crudeta Ugalde & Gauld,2002
+  cruralis Townes,1978
+  culiciformis Gravenhorst,1829
+      lateralis Gravenhorst,1829
+      cruenta Vollenhoven,1858
+      assimilis Brischke,1880
+      sziladyi Kiss,1926
+  curticauda Townes,1978
+  curtiterebra Chandra & Gupta,1977
+  curtiventris Horstmann & Yu,1999
+      breviventris (Hellén,1915) (Meniscus)  [homonym]
+  dakrumae (Ashmead,1896) (Meniscus)
+      dioryctriae Rohwer,1920
+  danielsi Chandra & Gupta,1977
+  daschi Townes,1978
+  davisi (Townes,1944) (Pimplopterus)
+      angusta (Davis,1895) (Lampronota)  [homonym]
+  densata Townes,1978
+  densipuncta Sheng & Sun,2013
+  depressifronta Chandra & Gupta,1977
+  deversor Gravenhorst,1829
+    deversor exareolata Habermehl,1923
+  digestor (Thunberg,1822) (Ichneumon)
+      vocator (Thunberg,1822) (Ichneumon)
+      hians Thomson,1877
+    digestor robusta (Uchida,1928) (Syzeuctus)  [homonym]
+  dineta Ugalde & Gauld,2002
+  distincta Bridgman,1889
+      bipunctata Constantineanu & Pisica,1960  [infra-subspecies]
+  dreisbachorum Townes,1978
+  dubia Holmgren,1856
+      jugorum (Strobl,1903) (Mesoleius)
+      vitosaensis Gregor,1933  [infra-subspecies]
+      duplanae (Heinrich,1937) (Gibbonota)
+  dusmeti (Seyrig,1927) (Meniscus)
+  electra Viereck,1903
+  elegantissima (Hellén,1940) (Meniscus)
+      elegans (Hellén,1915) (Meniscus)  [homonym]
+  elongator (Schiødte,1839) (Meniscus)  [? status]
+  erythrina Holmgren,1860
+      pusilla Habermehl,1918
+  eurycorsa Townes,1978
+  evetriae Rohwer,1920
+  excelsa Schmiedeknecht,1900
+  exculta Chandra & Gupta,1977
+  exigua (Cresson,1870) (Lampronota)
+    exigua oregona Townes,1978
+  exilis (Cresson,1870) (Lampronota)
+  exophthalmus Townes,1978
+  extrema Hedwig,1932
+  fascipennis Townes,1978
+  fenella Viereck,1903
+  filiformis Sheng,2000
+  fissa Brischke,1865
+  flavicruris Chandra & Gupta,1977
+  flavipectus Townes,1978
+  flavofasciata Chandra & Gupta,1977
+  flavopicta Smith,1878
+      sybarita (Cameron,1898) (Mesoleptus)
+      rubriplagiata Cameron,1901
+  fletcheri Bridgman,1882
+    fletcheri breviventris Strobl,1904  [homonym]
+  folii Thomson,1877
+      transversa Bridgman,1889
+      areolata (Kiss,1924) (Clistopyga)  [homonym]
+  freyi (Hellén,1915) (Meniscus)
+      tuberculata (Hellén,1915) (Meniscus)
+      sesiae Habermehl,1918
+  frontalis (Desvignes,1856) (Lampronota)
+      canaliculata (Szépligeti,1899) (Meniscus)
+      sulcator (Morley,1908) (Meniscus)
+  fugata Ugalde & Gauld,2002
+  fulva Bain,1970
+  fulvicornis Townes,1978
+  fulvipes (Desvignes,1856) (Lampronota)
+      piffardi (Morley,1908) (Meniscus)
+  fundator (Thunberg,1822) (Ichneumon)
+      sulphurifera Gravenhorst,1829
+      rimator Thomson,1877
+      affinis (Szépligeti,1899) (Meniscus)  [homonym]
+      caudata (Szépligeti,1899) (Meniscus)
+      ruficoxis Schmiedeknecht,1900
+      nigricoxis Pfankuch,1920  [infra-subspecies] [homonym]
+  funebris Habermehl,1923
+  fuscifacies Chandra & Gupta,1977
+  fuscipes (Cameron,1903) (Deleboea)
+  fuscipilis Townes,1978
+  genator Aubert,1972
+  genoplana Townes,1978
+  gibboclypeata Chandra,1976
+  giganta (Uchida,1928) (Meniscus)
+  gracilenta Holmgren,1860
+  gracilipes Thomson,1877
+  granulata Chandra,1976
+  greeni Cameron,1905
+  gurna Ugalde & Gauld,2002
+  halidayi Holmgren,1860
+      nigriventris Hedwig,1937  [infra-subspecies]
+  hamus (Uchida,1940) (Bathycetes)
+  heinrichi Townes,1978
+  henanensis Sheng,2009
+      striata Sheng,2000  [homonym]
+  heterodoxa Fonscolombe,1854  [? status]
+  hilaris (Cresson,1879) (Lampronota)
+  hildae (Györfi,1941) (Meniscus)
+  himachala Chandra & Gupta,1977
+  holcocerica Sheng,2012
+  horpa Ugalde & Gauld,2002
+  hortorum Gravenhorst,1829
+  humerella Thomson,1877
+  hungarica Schmiedeknecht,1900
+  imitatrix (Walsh,1873) (Lampronota)
+      paeneimitatrix (Viereck,1905) (Harrimaniella)
+  impressor Gravenhorst,1829
+      basalis Brischke,1865
+      signata (Szépligeti,1899) (Meniscus)
+      nigricoxis Ulbricht,1913  [infra-subspecies] [homonym]
+      humerella Habermehl,1918  [homonym]
+  inareolata Pfeffer,1913
+  inconspicua Schmiedeknecht,1935
+  inconstans Cushman,1940
+  incrassata Chandra & Gupta,1977
+  infulata Townes,1978
+  insita (Cresson,1870) (Lampronota)
+      pulchella (Cresson,1870) (Lampronota)
+  irrasa Townes,1978
+  jacobi (Walley,1942) (Asphragis)
+  jaei Townes,1978
+    jaei ardens Townes,1978
+    jaei pediaca Townes,1978
+  japonica (Ashmead,1906) (Pimplopterus)
+  jianica Sheng & Sun,2013
+  jonathani Chandra & Gupta,1977
+  justina Ugalde & Gauld,2002
+  kamathi Chandra & Gupta,1977
+  kambaitensis Chandra & Gupta,1977
+  kircosa Chandra & Gupta,1977
+  kolae (Morley,1933) (Asphragis)
+  kolpa Ugalde & Gauld,2002
+  kurilensis Uchida,1928
+  laeviceps Townes,1978
+  laevigata (Cresson,1870) (Lampronota)
+  lathami Townes,1978
+  laticincta Townes,1978
+  leionotum Townes,1978
+  leiponeura Townes,1978
+  lema Ugalde & Gauld,2002
+  lenis Townes,1978
+  leptalea Townes,1978
+  leptura Townes,1978
+  leucogenys Townes,1978
+  leucophrys Townes,1978
+  leucopoda Cameron,1886
+  leucopus Townes,1978
+  leucoscelis Townes,1978
+    leucoscelis colorata Townes,1978
+  leurosa Chandra & Gupta,1977
+  limbata Townes,1978
+  linearis Gravenhorst,1829
+      varicornis (Schmiedeknecht,1900) (Campocineta)
+      incerta Habermehl,1918
+  lineolaris (Gmelin,1790) (Ichneumon)
+      catenator (Panzer,1804) (Ichneumon)
+      gladiator (Thunberg,1822) (Ichneumon)  [homonym]
+      mammillator (Thunberg,1822) (Ichneumon)
+      signator (Thunberg,1822) (Ichneumon)
+      excavator (Zetterstedt,1838) (Tryphon)
+      facialis (Desvignes,1862) (Ephialtes)
+      sachalinensis (Matsumura,1911) (Stenolabis)
+    lineolaris nigriceps (Constantineanu, Ciochia, Petcu, Gavrilescu, Constantineanu & Mustata,1966) (Bathycetes)
+    lineolaris nigrifacies (Schmiedeknecht,1935) (Meniscus)
+        nigrifacies (Hellén,1915) (Meniscus)  [not available]
+  lirata Townes,1978
+  lissolabis Townes,1978
+  lissonotator Aubert,1977
+  longigena Bauer,1985
+  longior Townes,1978
+  longispiracularis (Uchida,1940) (Meniscus)
+  longisulcata Sheng & Sun,2013
+  lophota Townes,1978
+  luffiator Aubert,1969
+  macqueeni Chandra,1976
+  macra (Cresson,1870) (Lampronota)
+  maculata Brischke,1865
+      affinis Brischke,1865
+    maculata alpinator Aubert,1967
+  maculifronta Sheng & Sun,2013
+  maculiventris (Rohwer,1913) (Stilbopoides)
+  magdalenae Pfankuch,1921
+      vernalis Roman,1925
+  malaisei Chandra & Gupta,1977
+  manca Brauns,1896
+      solitaria (Habermehl,1918) (Anarthronota)
+  mandschurica (Uchida,1942) (Meniscus)
+  marginata (Provancher,1873) (Lampronota)
+  mesorufa (Momoi,1970) (Pimplopterus)
+  mexicana (Cameron,1886) (Mesoleptus)
+      cameroni (Townes,1966) (Lampronota)
+  michaelis Rey del Castillo,1990
+  microstoma Townes,1978
+  minuenta Morley,1913
+  monona Ugalde & Gauld,2002
+  monosticta Kriechbaumer,1900
+  morum Morley,1913
+  muertae Ugalde & Gauld,2002
+  mulleola Chandra & Gupta,1977
+  multicolor Colenso,1885
+  mutator Aubert,1969
+  neixiangica Sheng,2000
+  nigra Brischke,1880
+  nigricornis (Provancher,1873) (Lampronota)
+      minor (Viereck,1903) (Harrimaniella)
+  nigricorpa Chandra & Gupta,1977
+  nigridens Thomson,1889
+  nigripoda Sheng & Sun,2013
+  nigromacra Townes,1978
+  nigrominiata Chandra & Gupta,1977
+  nigroscutellata Chandra,1976
+  nirna Ugalde & Gauld,2002
+  nishiguchii (Momoi,1962) (Pimplopterus)
+  nitida (Gravenhorst,1829) (Tryphon)
+      agnata Gravenhorst,1829
+      rhenana (Ulbricht,1916) (Meniscus)  [infra-subspecies]
+      lissonotoides (Habermehl,1917) (Meniscus)
+  oblongata Chandra & Gupta,1977
+  obscuripes Strobl,1902
+  obsoleta Bridgman,1889
+  occidentalis (Cresson,1870) (Lampronota)  [homonym]
+      cressoni Viereck,1917  [homonym]
+  ocularis Townes,1978
+  oculatoria (Fabricius,1798) (Ichneumon)
+      elector Gravenhorst,1829
+      hungarica (Kiss,1924) (Odinophora)  [homonym]
+      decorata (Seyrig,1927) (Meniscus)
+  oncolaba Townes,1978
+  orophila Townes,1978
+  otaruensis (Uchida,1928) (Meniscus)
+  pallipleuris Townes,1978
+  palpalis Thomson,1889
+      oudemansi Smits van Burgst,1912
+      exareolata (Habermehl,1923) (Meniscus)
+      inareolata (Kiss,1924) (Meniscus)  [homonym]
+  parasitellae Horstmann,2003
+  parva (Cresson,1870) (Lampronota)
+      penuria (Davis,1897) (Aperileptus)
+      tropica (Davis,1897) (Aperileptus)
+  paula Chandra & Gupta,1977
+  peckorum Townes,1978
+  pectinata (Benoit,1955) (Lissonotoides)
+  pectinator Aubert,1972
+  penerecta Townes,1978
+    penerecta defricta Townes,1978
+    penerecta genualis Townes,1978
+  pentazona Townes,1978
+  perina Ugalde & Gauld,2002
+  perkovskyi Khalaim,2011
+  persimilis (Cameron,1886) (Mesoleptus)
+  petila Townes,1978
+  petiolata Sheng,2000
+  pevola Ugalde & Gauld,2002
+  philippinensis Chandra & Gupta,1977
+  picta Boie,1850  [? status]
+  picticoxis Schmiedeknecht,1900
+    picticoxis nigrithorax Habermehl,1918
+  pimplator (Zetterstedt,1838) (Tryphon)
+      flavipes Lucas,1849
+  pinguicula Townes,1978
+  pleuralis Brischke,1880
+      strigifrons Schmiedeknecht,1900
+      intermedia Constantineanu & Pisica,1960  [infra-subspecies] [homonym]
+      nigropostscutellara Constantineanu & Pisica,1960  [infra-subspecies]
+  populi Townes,1978
+  posticalis Townes,1978
+  prionoxysti (Rohwer,1915) (Amersibia)
+  pristina (Brues,1910) (Lampronota)  [fossil]
+  prolixa Chandra & Gupta,1977
+  proxima Fonscolombe,1854
+      varipes (Desvignes,1856) (Lampronota)
+      commixta Holmgren,1860
+      lapponica Holmgren,1860
+      opacula Szépligeti,1899
+      variipes Dalla Torre,1901  [homonym]
+      bimaculata Constantineanu & Pisica,1960  [infra-subspecies]
+      nigra Constantineanu & Pisica,1960  [infra-subspecies] [homonym]
+      nigriceps Constantineanu & Pisica,1960  [infra-subspecies]
+      triangularis Constantineanu & Pisica,1960  [infra-subspecies]
+    proxima flavofacialis Aubert,1959
+    proxima nigrotibiata Constantineanu & Ciochia,1968  [homonym]
+    proxima valesiator Aubert,1967
+  pseudeleboea Ugalde & Gauld,2002
+  punctata (Cresson,1870) (Lampronota)
+      albifacies (Provancher,1873) (Lampronota)
+      areolata (Provancher,1874) (Bassus)  [homonym]
+  punctipleuris Townes,1978
+  punctiventrator Aubert,1977
+    punctiventrator epomidia Townes,1978
+  punctiventris Thomson,1877
+      errabunda Holmgren,1860  [homonym]
+  punctor Aubert,1976
+  punctulata Szépligeti,1899
+      punctulator Aubert,1978
+  purpurea Seyrig,1928
+  pygmaea Strobl,1902
+  qilianica Sheng,2006
+  quadrata Szépligeti,1899
+  quadrinotata Gravenhorst,1829
+      leucogona Gravenhorst,1829
+      carinifrons Thomson,1877
+    quadrinotata ruforientor Aubert,1977
+  quinqueangularis Ratzeburg,1852  [? status]
+  rasilis Townes,1978
+  reniculellae Townes,1978
+  risola Ugalde & Gauld,2002
+  robusta Ratzeburg,1852  [? status]
+  roveba Ugalde & Gauld,2002
+  rubida Chandra,1976
+  rubrica (Cresson,1870) (Lampronota)
+      humeralis (Provancher,1873) (Lampronota)  [homonym]
+      nigripes (Provancher,1886) (Lampronota)
+      philipi Viereck,1917
+  rubricosa Brischke,1880
+  rufescens Boie,1850  [? status]
+  rufina Costa,1886
+  rufipes Brischke,1865
+      impressifrons Thomson,1889
+      scapularis (Kriechbaumer,1890) (Meniscus)
+      facialis Habermehl,1918  [homonym]
+      nigrifacies Constantineanu & Pisica,1960  [infra-subspecies] [homonym]
+  rufipes Szépligeti,1899  [homonym]
+  rufitarsis Szépligeti,1899
+  rufithorax (Cresson,1865) (Lampronota)
+  rugitergia Sheng & Sun,2013
+  rugosa Chandra,1976
+  rushi Townes,1978
+  russata Townes,1978
+  russula Chandra & Gupta,1977
+  sahlbergi Hellén,1915
+  sakala Cushman,1942
+      alaskensis Ashmead,1902  [homonym]
+  salubria Ugalde & Gauld,2002
+  samuelsoni (Momoi,1970) (Pimplopterus)
+  sapinea Townes, Momoi & Townes,1965
+      evetriae Uchida,1930  [homonym]
+  sardanator Aubert,1969
+  saturator (Thunberg,1822) (Ichneumon)
+      pubescens (Zetterstedt,1838) (Bassus)
+      vicina Holmgren,1860
+      basalis Thomson,1889  [homonym]
+      mutanda Schmiedeknecht,1900
+  saxenai Chandra & Gupta,1977
+  scabra Brischke,1880
+  scabricauda Townes,1978
+  schmiedeknechti Smits van Burgst,1914
+      burgsti Meyer,1934
+  scutellaris (Cresson,1870) (Lampronota)
+    scutellaris nidia (Viereck,1903) (Bathycetes)
+  sector (Thunberg,1822) (Ichneumon)
+      binotator (Thunberg,1822) (Ichneumon)
+  segnis (Cresson,1879) (Lampronota)
+  semirufa (Desvignes,1856) (Lampronota)
+  semitropis Townes,1978
+  serrulota Sheng,2000
+  setosa (Geoffroy,1785) (Ichneumon)
+      immaculata (Gmelin,1790) (Ichneumon)  [? status]
+      enervator (Fabricius,1793) (Ichneumon)  [homonym]
+      cryptator (Thunberg,1822) (Ichneumon)
+      renovator (Thunberg,1822) (Ichneumon)
+      nigra (Szépligeti,1914) (Odinophora)  [homonym]
+  sevina Ugalde & Gauld,2002
+  sexcincta (Ashmead,1890) (Pimpla)
+    sexcincta fucata Townes,1978
+    sexcincta recurvariae Cushman,1935
+  shenefelti Townes,1978
+  sheni Sheng,2000
+  silvatica Habermehl,1918
+      palpator Aubert,1969
+  spilocephala Cameron,1906
+  spilostethus Townes,1978
+      flavopicta (Kriechbaumer,1890) (Opisorhyssa)  [homonym]
+  stenops Townes,1978
+  stenostoma Townes,1978
+  sternalis Costa,1886
+      pectoralis Costa,1885  [homonym]
+  stigmator Aubert,1972
+  striatopetiolata Chandra & Gupta,1977
+  stygialis (Brues,1910) (Lampronota)  [fossil]
+  subaciculata Bridgman,1886
+      nitida Bridgman,1886  [homonym]
+  subcalva Townes,1978
+  subnodifer Townes,1978
+  subnuda Townes,1978
+  sulcula Townes,1978
+  superbator Aubert,1967
+  szepligetii Dalla Torre,1901
+      annulata Szépligeti,1899  [homonym]
+  tacnaensis (Brèthes,1916) (Synetaeris)
+  taeniata Townes,1978
+  tanyterebrata Chandra & Gupta,1977
+  tarsata Townes,1978
+  tauriscorum Strobl,1902
+  tegularis (Cresson,1870) (Lampronota)
+      rufipes Cresson,1868  [homonym]
+      quebecensis (Provancher,1875) (Arenetra)
+      provancheri (Dalla Torre,1901) (Lampronota)
+    tegularis schmidi Townes,1978
+  temporalis Townes,1978
+  tenebrosa (Brues,1910) (Lampronota)  [fossil]
+  tenerrima Thomson,1877
+    tenerrima alpicolator Aubert,1978
+  tenuipes Townes,1978
+  terebrans Sheng,2000
+  tergolata Chandra & Gupta,1977
+  tetrazona Townes,1978
+  thuringiaca (Schmiedeknecht,1900) (Anarthronota)
+  tincta Townes,1978
+  tinctibasis Townes,1978
+  tostada Ugalde & Gauld,2002
+  transsylvanica Constantineanu & Ciochia,1968  [homonym]
+  transversostriata (Smits van Burgst,1921) (Meniscus)
+  trichota Townes,1978
+  trifasciola Chandra & Gupta,1977
+  tristis Brischke,1888
+  trochanterator Aubert,1972
+  ulbrichtii (Ulbricht,1909) (Meniscus)
+      nonagriae (Smits van Burgst,1920) (Meniscus)
+      tolli (Heinrich,1929) (Meniscus)
+      speciosa Schmiedeknecht,1935
+  uncata Townes,1978
+  ustulata Chandra & Gupta,1977
+  variabilis Holmgren,1860
+      fracta Taschenberg,1863
+      rufomedia Bridgman,1886
+      trochanterata Bridgman,1889  [homonym]
+      trochanteralis Dalla Torre,1901
+      procera Pfeffer,1913
+      bimaculata Constantineanu & Ciochia,1968  [homonym]
+    variabilis rubrorientor Aubert,1977
+  vebena Ugalde & Gauld,2002
+  veris Townes,1978
+  versicolor Holmgren,1860
+      formosa Bridgman,1887
+      coxator Smits van Burgst,1914
+      rufithorax Habermehl,1918
+    versicolor meridionator Aubert,1972
+  verticalis Sheng & Sun,2013
+  vidua Townes,1978
+  vincta Townes,1978
+    vincta vitticeps Townes,1978
+  wuyiensis Sheng & Sun,2013
+  xanthofacia Chandra & Gupta,1977
+  xanthomus Townes,1978
+  xanthophrys Townes,1978
+  xanthopyga Holmgren,1868
+  xuthosoma Chandra & Gupta,1977
+  zonalis Townes,1978
+
+Lissonota (Loxonota) Aubert,1993
+    Loxonota Aubert,1978  [not available]
+  camptoneura Townes,1978
+  confusa Rey del Castillo,1992
+      confusa Hellén,1937  [not available]
+  cruentator (Panzer,1809) (Alomya)
+      insignita Gravenhorst,1829
+      verberans Gravenhorst,1829
+      cruentatrix (Schulz,1906) (Alomya)
+      rufifemur Kiss,1926
+      szepligeti Kiss,1926  [homonym]
+    cruentator basirufa Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+    cruentator bimarginata Constantineanu & Ciochia,1968
+    cruentator bipunctata Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967  [homonym]
+  flavovariegata (Lucas,1849) (Mesoleptus)
+      lineolator Aubert,1972
+  histrio (Fabricius,1798) (Banchus)
+      marginator (Fabricius,1804) (Bassus)
+      parallela Gravenhorst,1829
+      dioszeghyi (Kiss,1924) (Syzeuctus)
+      worelli Constantineanu,1958  [infra-subspecies]
+      albopostscutellata Constantineanu & Pisica,1960  [infra-subspecies]
+      nigrobasalis Constantineanu & Pisica,1960  [infra-subspecies]
+      variegata Constantineanu & Pisica,1960  [infra-subspecies] [homonym]
+    histrio transsylvanica Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+  ibericator Aubert,1972
+  kaiyuanensis Uchida,1942
+  lineata Gravenhorst,1829
+      nigricoxis Strobl,1902
+      cingulatoria Horstmann,1997
+  mediterranea Seyrig,1927
+  perspicillator Gravenhorst,1829
+      intermedia Szépligeti,1899
+      perspicillatrix Schulz,1906
+      hispanica Habermehl,1927
+  polonica Habermehl,1918
+
+Lissonotidea Hellén,1949
+  ornatula Hellén,1949
+
+Loxodocus Townes,1970
+  apimelus Townes,1978
+  cressoni (Cameron,1886) (Phytodietus)
+      guatemalensis (Cameron,1886) (Phytodietus)
+  genalis Ugalde & Gauld,2002
+  luteator Ugalde & Gauld,2002
+  micrommatus Townes,1978
+  nigratus Ugalde & Gauld,2002
+  nitidus Ugalde & Gauld,2002
+  obscurus Townes,1978
+  opacus Townes,1978
+  oppositus Townes,1978
+  orizabensis (Cameron,1886) (Phytodietus)
+      mexicanus (Cresson,1874) (Lampronota)
+  pallidus Ugalde & Gauld,2002
+  palloranus (Davis,1895) (Lampronota)
+  parvus Ugalde & Gauld,2002
+  vulgator Ugalde & Gauld,2002
+
+Meniscomorpha Schmiedeknecht,1907
+    Eudeleboea Blanchard,1935
+    Austrolissonota Blanchard,1941  [nomen nudum]
+  albomaculata (Ashmead,1894) (Lampronota)
+  alhambra Ugalde & Gauld,2002
+  astrema Ugalde & Gauld,2002
+  atrorubra (Townes,1978) (Eudeleboea)
+  besheba Ugalde & Gauld,2002
+  bilineata (Ashmead,1900) (Asphragis)
+  brachydocis (Townes,1978) (Eudeleboea)
+  bullata Ugalde & Gauld,2002
+  castroi Ugalde & Gauld,2002
+  citrivaria (Townes,1978) (Eudeleboea)
+  cleiae Graf,1979
+  culiota Ugalde & Gauld,2002
+  devisa Ugalde & Gauld,2002
+  elizondoi Ugalde & Gauld,2002
+  enura Ugalde & Gauld,2002
+  frebeta Ugalde & Gauld,2002
+  gamezi Ugalde & Gauld,2002
+  glasta Ugalde & Gauld,2002
+  gomezi Ugalde & Gauld,2002
+  govinda Ugalde & Gauld,2002
+  grossa (Townes,1978) (Eudeleboea)
+  habecki (Townes,1978) (Eudeleboea)
+  helspina Ugalde & Gauld,2002
+  hembrata Ugalde & Gauld,2002
+  hiljei Ugalde & Gauld,2002
+  implaza Ugalde & Gauld,2002
+  janzeni Ugalde & Gauld,2002
+  kerna Ugalde & Gauld,2002
+  kevla Ugalde & Gauld,2002
+  leoni Ugalde & Gauld,2002
+  leva Ugalde & Gauld,2002
+  lizanoi Ugalde & Gauld,2002
+  lopezi (Blanchard,1935) (Eudeleboea)
+  maculiceps (Cameron,1887) (Lissonota)
+  michiganensis (Davis,1894) (Meniscus)
+  minutoria (Fabricius,1804) (Bassus)
+      minoria (Thunberg,1822) (Ichneumon)
+  mirabilis (Cresson,1870) (Meniscus)
+      pulcherrima (Ashmead,1898) (Asphragis)
+    mirabilis pleuralis (Ashmead,1890) (Clistopyga)
+        ostentator (Davis,1894) (Meniscus)
+    mirabilis pyrodes (Townes,1978) (Eudeleboea)
+  mitica Ugalde & Gauld,2002
+  nerda Ugalde & Gauld,2002
+  nufa Ugalde & Gauld,2002
+  ocala Ugalde & Gauld,2002
+  orbitalis (Cresson,1874) (Lampronota)
+  pensita Ugalde & Gauld,2002
+  perfida Ugalde & Gauld,2002
+  prolixa (Townes,1978) (Eudeleboea)
+  proximans (Townes,1978) (Eudeleboea)
+  pulchra Schmiedeknecht,1907
+  quava Ugalde & Gauld,2002
+  robusta (Townes,1978) (Eudeleboea)
+  romata Ugalde & Gauld,2002
+  salasi Ugalde & Gauld,2002
+  sanchoi Ugalde & Gauld,2002
+  sotoi Ugalde & Gauld,2002
+  subflava (Davis,1898) (Meniscus)
+    subflava basimacula (Townes,1978) (Eudeleboea)
+  tamaska Ugalde & Gauld,2002
+  thoracica (Brullé,1846) (Lissonota)
+  valerioi Ugalde & Gauld,2002
+  venusia Ugalde & Gauld,2002
+  vomia Ugalde & Gauld,2002
+  wasenia Ugalde & Gauld,2002
+  wigelia Ugalde & Gauld,2002
+  xeresha Ugalde & Gauld,2002
+  yoventa Ugalde & Gauld,2002
+  zacasta Ugalde & Gauld,2002
+
+Mnioes Townes,1946
+  albispina (Cameron,1886) (Lissonota)
+  arves Ugalde & Gauld,2002
+  bores Ugalde & Gauld,2002
+  cerves Ugalde & Gauld,2002
+  dormes Ugalde & Gauld,2002
+  erythropoda (Cameron,1886) (Lissonota)
+  flomes Ugalde & Gauld,2002
+  garnes Ugalde & Gauld,2002
+  hiles Ugalde & Gauld,2002
+  jucundus (Cresson,1874) (Lampronota)
+      pulcher (Cameron,1886) (Lissonota)
+  kebes Ugalde & Gauld,2002
+  leucozona (Cameron,1886) (Lissonota)
+  lunatus Kennedy,1966
+  mores Ugalde & Gauld,2002
+  nalbes Ugalde & Gauld,2002
+  orbitalis (Cresson,1874) (Meniscus)
+  teves Ugalde & Gauld,2002
+
+Occia Tosquinet,1903
+    Spilanomalon Morley,1913
+    Enderleinia Cushman,1924  [homonym]
+    Aulosyta Strand,1928
+    Caligulina Strand,1928
+    Hymenenderleinia Cushman,1930
+  ashmeadi (Enderlein,1912) (Opheltoideus)
+  elegans (Cresson,1874) (Anomalon)
+  jereza Ugalde & Gauld,2002
+  politissima (Enderlein,1912) (Opheltoideus)
+  pulchella Tosquinet,1903
+      sannio (Enderlein,1912) (Opheltoideus)
+
+Odinophora Förster,1869
+    Ctenopimpla Kriechbaumer,1898
+    Gnathophya Schmiedeknecht,1900
+  cruenta Viktorov,1967
+  dorsalis (Gravenhorst,1829) (Lissonota)
+      nigrolineata (Lucas,1849) (Pimpla)  [homonym]
+      perezi (Kriechbaumer,1898) (Pimpla)
+      occidentalis (Tosquinet,1900) (Gnathophya)
+      rubroatra Kiss,1926
+  graecator Aubert,1978
+  mediterranea (Schmiedeknecht,1900) (Gnathophya)
+  melanoptera Schwarz,2004
+  siderea Schwarz,2004
+
+Pellis Sheng & Sun,2014
+  acarinata Sheng & Sun,2014
+
+Podeleboea Ugalde & Gauld,2002
+  altissima Ugalde & Gauld,2002
+  bifenestralis Ugalde & Gauld,2002
+  bricenoi Ugalde & Gauld,2002
+  cacaoi Ugalde & Gauld,2002
+  limoni Ugalde & Gauld,2002
+  morena Ugalde & Gauld,2002
+  perplexa Ugalde & Gauld,2002
+  pitillai Ugalde & Gauld,2002
+  punctiblanca Ugalde & Gauld,2002
+  vitoi Ugalde & Gauld,2002
+
+Pristiboea Broad, Sääksjärvi & Veijalainen,2011
+  leiomano Broad, Sääksjärvi & Veijalainen,2011
+
+Procestus Townes,1970
+  nabis Townes,1970
+  pammae Ugalde & Gauld,2002
+  simplex Townes,1970
+
+Ptychopsis Sanborne,1981
+  phalara Sanborne,1981
+  sanchoi Ugalde & Gauld,2002
+
+Quillonota Ugalde & Gauld,2002
+  cangrejae Ugalde & Gauld,2002
+  fondai Ugalde & Gauld,2002
+  incompleta Ugalde & Gauld,2002
+  petronae Ugalde & Gauld,2002
+  zurquia Ugalde & Gauld,2002
+
+Shortia Gauld,1984
+  siccula Gauld,1984
+
+Spilopimpla Cameron,1904
+    Afronyx Benoit,1953
+  alluaudi (Seyrig,1935) (Asphragis)
+  annulicornis (Benoit,1955) (Asphragis)
+  antennalis (Seyrig,1935) (Asphragis)
+  arambourgi (Seyrig,1935) (Asphragis)
+  bara (Seyrig,1932) (Asphragis)
+  bicolor (Szépligeti,1908) (Asphragis)
+  bifasciata (Brullé,1846) (Lissonota)
+  chappuisi (Seyrig,1935) (Asphragis)
+      nigricaudata (Benoit,1955) (Asphragis)
+  concolor (Szépligeti,1908) (Asphragis)
+  facialis (Seyrig,1935) (Asphragis)
+  flaviceps (Cameron,1906) (Philotymma)
+  grabensis (Benoit,1955) (Asphragis)
+  impura (Seyrig,1932) (Asphragis)
+  jeanneli (Seyrig,1935) (Asphragis)
+  leleupi (Benoit,1955) (Asphragis)
+  mayumbensis (Benoit,1955) (Asphragis)
+  rubricosa (Morley,1917) (Asphragis)
+  rufithorax Cameron,1904
+  seynaevei (Benoit,1955) (Asphragis)
+  spinata (Benoit,1953) (Afronyx)
+
+Stictolissonota Cameron,1907
+  amplipuncta Chandra & Gupta,1977
+  arcuata Chandra & Gupta,1977
+  bimaculata Chandra & Gupta,1977
+  densipuncta Chandra & Gupta,1977
+  foveata Cameron,1907
+      brevicauda (Morley,1913) (Lissonota)
+  interrupta Chandra & Gupta,1977
+  longiterebra Chandra & Gupta,1977
+
+Syzeuctus Förster,1869
+    Diceratops Förster,1869
+    Syzeucta Thomson,1889
+    Meyva Cameron,1899
+    Rhynchotrevoria Cameron,1906
+    Ephialtina Szépligeti,1908
+    Leptoglyphis Brèthes,1927
+    Paratanera Rao,1953
+  abonis Ugalde & Gauld,2002
+  aequatorialis Benoit,1959
+  africanus (Cameron,1904) (Lissonota)
+  annulatus (Brullé,1846) (Lissonota)
+      longicaudatus Benoit,1959
+  apicifer (Walker,1874) (Macrus)
+  apicipennis (Cameron,1902) (Lissonota)
+  baezi Ortega,1989
+  balius Townes,1978
+  baluchistanensis (Cameron,1906) (Lissonota)
+  besamis Ugalde & Gauld,2002
+  bicolor Szépligeti,1899
+      maculatorius (Fabricius,1787) (Ichneumon)  [homonym]
+  bicornis (Gravenhorst,1829) (Lissonota)
+  canis Seyrig,1932
+  capensis (Holmgren,1868) (Lissonota)
+  caper (Seyrig,1927) (Diceratops)
+  catagraphus (Tosquinet,1896) (Lissonota)
+  caudulator Shaumar,1966
+  ceballosi Seyrig,1926
+  cenitus Ugalde & Gauld,2002
+  claripennis (Cameron,1902) (Lissonota)
+  clovis Ugalde & Gauld,2002
+  comptus (Davis,1894) (Meniscus)
+  conformis Chandra,1976
+  congoensis (Benoit,1955) (Diceratops)
+  coreanus Uchida,1928
+  coronatus Townes,1978
+  crassitarsis Telenga,1930
+      bicolor Telenga,1930  [homonym]
+  cribrosimimus Benoit,1959
+  cribrosoideus Benoit,1959
+  cribrosus (Kriechbaumer,1894) (Lissonota)
+  curvilineatus (Cameron,1904) (Lissonota)
+  decoratus (Costa,1890) (Lissonota)
+      formosus (Tosquinet,1900) (Lissonota)  [homonym]
+      hortobagyensis (Kiss,1926) (Lissonota)
+  demitus Ugalde & Gauld,2002
+  diplolepis Townes,1978
+  distinctus Benoit,1959
+  dorcus Ugalde & Gauld,2002
+  dusmeti Seyrig,1928
+  electus (Tosquinet,1896) (Lissonota)
+  elegans (Cresson,1870) (Meniscus)
+      slossonae (Davis,1894) (Meniscus)
+  elongatus Benoit,1959
+  ephialtinus Roman,1910
+      apicalis (Szépligeti,1908) (Ephialtina)  [homonym]
+  epischniae Cushman,1926
+    epischniae balteatus Townes,1978
+    epischniae bisellatus Townes,1978
+    epischniae schmidi Townes,1978
+    epischniae sigmoidalis Cushman,1926
+  eximius Walley,1934
+  exsculptus (Fonscolombe,1854) (Lissonota)
+      pubescens (Fonscolombe,1854) (Lissonota)
+  felis Seyrig,1932
+  flavimargo Meyer,1926
+  forpis Ugalde & Gauld,2002
+  fulvipalpis (Cameron,1906) (Lissonota)
+  fuscator (Panzer,1809) (Ophion)
+      buculus Seyrig,1927
+      quadripunctorius Kiss,1929
+      rufipes Kiss,1933
+      hispanicus Hedwig,1939
+  fuscicornis (Cameron,1906) (Lissonota)
+  galbinus Chandra,1976
+  gaullei Seyrig,1932
+      rufiventris Seyrig,1932
+  globiceps Benoit,1959
+  guatemalensis (Cameron,1886) (Mesoleptus)
+  heluanensis Schmiedeknecht,1900
+  hessei Benoit,1959
+  hezonicus Ugalde & Gauld,2002
+  hyalinipennis Szépligeti,1901
+  iampus Ugalde & Gauld,2002
+  immedicatus Chandra & Gupta,1977
+  inaequalis (Fonscolombe,1854) (Lissonota)
+      steckii (Brauns,1888) (Lissonota)
+  incompletus Szépligeti,1908
+  indicus Nikam & Kanhekar,1987  [homonym]
+  insolitus Chandra,1976
+  interstitialis (Cameron,1905) (Lissonota)
+  irrisorius (Rossi,1794) (Ichneumon)
+  ituriensis Benoit,1959
+  judtitus Ugalde & Gauld,2002
+  kasparyator Aubert,1977
+  kenyensis (Seyrig,1935) (Diceratops)
+  kespius Ugalde & Gauld,2002
+  kivuensis Benoit,1959
+  kwiluensis Benoit,1959
+  lacustris Benoit,1959
+  laminatus Townes,1978
+    laminatus floridanus Townes,1978
+    laminatus texensis Townes,1978
+  lemur Seyrig,1932
+  leo (Seyrig,1926) (Diceratops)
+  leptopunctatus Chandra & Gupta,1977
+  lineaticeps (Cameron,1906) (Lissonota)
+      pulchribalteatus (Cameron,1906) (Lissonota)
+  longiceps Benoit,1959
+  longigenus Uchida,1940
+  longivalvator Aubert,1977
+  lurinus Ugalde & Gauld,2002
+  macrospiracularis Momoi,1971
+  maculatus Sheng,2009
+  maculipennis (Costa,1883) (Lissonota)
+      luniger (Brauns,1888) (Lissonota)
+      ducalis (Costa,1890) (Lissonota)
+      multipictus (Kriechbaumer,1895) (Lissonota)  [homonym]
+      braunsii Szépligeti,1899
+  marshalli (Cameron,1906) (Lissonota)
+  meridionalis Benoit,1959
+  minasensis (Brèthes,1927) (Leptoglyphis)
+  movicus Ugalde & Gauld,2002
+  multipictus (Saussure,1892) (Macrus)
+  nagzirae Nikam & Kanhekar,1987
+  namaquensis Benoit,1959
+  nanus Benoit,1959
+  pallidator Aubert,1966
+  peringueyi (Cameron,1905) (Lissonota)
+  petiolaris (Gravenhorst,1829) (Lissonota)
+      apicalis (Gravenhorst,1829) (Lissonota)
+    petiolaris wolguensis Meyer,1922
+  possitus Ugalde & Gauld,2002
+  puberulus (Kriechbaumer,1895) (Lissonota)
+      schmiedeknechti Brauns,1901
+  robustor Aubert,1978
+      robustus Telenga,1930  [homonym]
+  rodhaini Benoit,1959
+  rostratus (Cameron,1906) (Rhynchotrevoria)
+    rostratus kaokoensis Benoit,1959
+  ruberrimus Benoit,1959
+    ruberrimus mossambicanus Benoit,1959
+  sambonis Uchida,1928
+  senegalensis Benoit,1959
+  sparsus Sheng,2009
+  speciosus (Girault,1925) (Tanera)
+  spilostoma (Cameron,1905) (Lissonota)
+      aethiopicus (Cameron,1906) (Lissonota)
+  szilagysagiensis Kiss,1926
+      elegans Szépligeti,1899  [homonym]
+  takaozanus Uchida,1928
+  tanycorpus Chandra,1976
+  tenuifasciatus Schmiedeknecht,1900
+      punctiventris (Thomson,1894) (Lissonota)  [homonym]
+  tigris Seyrig,1926
+  tonganus (Kriechbaumer,1894) (Lissonota)
+  torrevillasi Momoi,1971
+  tricolor Szépligeti,1908
+  turcator Aubert,1984
+  vedoris Ugalde & Gauld,2002
+  vigil (Tosquinet,1900) (Lissonota)
+  villosus (Cameron,1899) (Meyva)
+  zairensis Benoit,1959
+  zanthorius (Cameron,1902) (Lissonota)
+      indicus (Rao,1953) (Paratanera)
+  zixiensis Sheng & Sun,2013
+
+Terrylee Broad, Sääksjärvi & Veijalainen,2011
+  olearius Broad, Sääksjärvi & Veijalainen,2011
+  peruensis Broad, Sääksjärvi & Veijalainen,2011
+
+Tossinola Viktorov,1958
+  breviterebra Chandra & Gupta,1977
+  lamellata (Benoit,1955) (Asphragis)
+  pamianorum Bennett,2009
+  pulchra Viktorov,1958
+  ryukyuensis Watanabe, Ishikawa & Konishi,2010
+  striata Chandra & Gupta,1977
+
+Tossinolodes Aubert,1984
+  felicitor Aubert,1984
+
+Wahlamia Ugalde & Gauld,2002
+  anasiphaga Ugalde & Gauld,2002
+  brevigena Ugalde & Gauld,2002
+  corticauda Ugalde & Gauld,2002
+  illuminata Ugalde & Gauld,2002
+  incognita Ugalde & Gauld,2002
+  phloridifobia Ugalde & Gauld,2002
+  taliskiphila Ugalde & Gauld,2002
+
+BANCHINI Wesmael,1845
+
+Agathilla Westwood,1882
+  bohartorum Wahl,1985
+  bradleyi (Viereck,1905) (Agathobanchus)
+  fulvopicta Westwood,1882
+  hurdi Townes,1978
+  physothorax Wahl,1985
+
+Banchopsis Rudow,1886
+    Banchopsis Kriechbaumer,1886  [homonym]
+    Banchoides Dalla Torre,1888
+    Euceribanchus Costa,1888
+    Ephonites Cameron,1905
+  caudata Kasparyan & Ruíz-Cancino,2001
+  crassicornis Rudow,1886
+      graeca Kriechbaumer,1886
+      maculipennis (Costa,1888) (Euceribanchus)
+  ruficornis (Cameron,1905) (Ephonites)
+      scutellaris (Morley,1913) (Ephonites)
+
+Banchus Fabricius,1798
+    Corynephanus Wesmael,1849
+    Cidaphurus Förster,1869
+    Nawaia Ashmead,1906
+  agathae Fitton,1985
+  altaiensis Meyer,1927
+  apenes Townes,1978
+  canadensis Cresson,1868
+  ceratura Townes,1978
+  cerinus Chandra & Gupta,1977
+  ciliatus Townes,1978
+  cinctus Townes,1978
+  crefeldensis Ulbricht,1916
+      croaticus Hensch,1928
+  cressonii (Viereck,1902) (Cidaphurus)
+  dilatatorius (Thunberg,1822) (Ichneumon)
+      acuminator (Fabricius,1787) (Ichneumon)  [homonym]
+      compressus (Fabricius,1787) (Ichneumon)  [homonym]
+      sibiricus Meyer,1927
+  epactius Townes,1978
+  falcatorius (Fabricius,1775) (Ichneumon)
+      variegator (Fabricius,1775) (Ichneumon)
+      tricolor (Schrank,1776) (Ichneumon)
+      intersectus (Geoffroy,1785) (Ichneumon)
+      aries (Christ,1791) (Ichneumon)
+      notatorius (Olivier,1792) (Ichneumon)  [homonym]
+      histrio (Schrank,1802) (Ichneumon)  [homonym]
+      labiatus (Schrank,1802) (Ichneumon)
+      falcator Fabricius,1804
+      luteofasciatus Ulbricht,1911  [infra-subspecies]
+      sachalinensis (Matsumura,1911) (Corynephanus)
+      nobilitator Morley,1915
+      sanguinator Meyer,1922
+      lavrovi Meyer,1927
+      nigromarginatus Constantineanu & Pisica,1960  [infra-subspecies]
+      propitius Kuslitzky,1979
+  flavescens Cresson,1868
+      ferrugator (Kirby,1837) (Ichneumon)  [homonym]
+      borealis Cresson,1868
+      ferrugineus Provancher,1877
+  flavicauda Townes,1978
+  flavomaculatus (Cameron,1904) (Cidaphurus)
+  gilvus Townes,1978
+  gudrunae Fitton,1985
+  hastator (Fabricius,1793) (Ichneumon)
+      pungitor (Thunberg,1822) (Ichneumon)
+      reticulator (Thunberg,1822) (Ichneumon)
+      femoralis Thomson,1897
+      kolosovi Meyer,1925
+  inermis Provancher,1874
+      flavovariegatus Provancher,1874
+      tricolor Cameron,1905  [homonym]
+      reparandus Schulz,1906
+  insulanus Roman,1938
+  japonicus (Ashmead,1906) (Nawaia)
+  leptoceras Townes,1978
+  leptura Townes,1978
+  mauricettae Fitton,1985
+  mexicanus Cameron,1886
+  minor Townes,1978
+  moppiti Fitton,1985
+  nigroflavus Townes,1978
+    nigroflavus varians Townes,1978
+  nigrolineatus (Cameron,1905) (Cidaphurus)
+  nox Morley,1913
+  nubilus Townes,1978
+  pallescens Provancher,1874
+      insignis Provancher,1874
+      tarsalis (Ashmead,1902) (Corynephanus)  [nomen nudum]
+  palpalis Ruthe,1859
+      spinosus Cresson,1865
+      formidabilis Provancher,1874
+      groenlandicus Aurivillius,1890
+      alticola (Ashmead,1901) (Cidaphurus)
+  pictus Fabricius,1798
+      cultratus (Gmelin,1790) (Ichneumon)  [homonym]
+      mutillatus (Christ,1791) (Ichneumon)  [homonym]
+      bipunctatus Hensch,1928
+      zagoriensis Hensch,1928
+  polychromus Provancher,1888
+  poppiti Fitton,1985
+  punkettai Fitton,1985
+  robustus Rudow,1883  [? status]
+  rufescens Townes,1978
+  russiator Aubert,1981
+      russiator Aubert,1978  [not available]
+  sanjozanus Uchida,1929
+  superbus Cresson,1865
+  teres Townes,1978
+  tholus Fitton,1985
+  tumidus Chandra & Gupta,1977
+  turcator Aubert,1981
+      turcator Aubert,1978  [not available]
+  vittosus Townes,1978
+  volutatorius (Linnaeus,1758) (Ichneumon)
+      venator (Linnaeus,1758) (Ichneumon)
+      umbellatarum (Schrank,1786) (Ichneumon)
+      certator (Thunberg,1822) (Ichneumon)  [homonym]
+      monileatus Gravenhorst,1829
+      farrani Curtis,1836
+      moniliatus Marshall,1872
+      alticola Schmiedeknecht,1910  [homonym]
+      calcaratus Szépligeti,1910
+      obscurus Meyer,1926
+  zonatus Rudow,1883
+      algericus Schmiedeknecht,1910
+
+Catadacus Townes,1970
+  haywardi Townes,1970
+
+Ceratogastra Ashmead,1900
+    Ceratosoma Cresson,1865  [homonym]
+  ornata (Say,1835) (Agathis)
+      polita (Say,1835) (Agathis)
+      apicalis (Cresson,1865) (Ceratosoma)
+      fasciata (Cresson,1865) (Ceratosoma)
+      rubyata (Davis,1898) (Ceratosoma)
+      trifasciata Cushman,1927
+    ornata sicca Townes,1978
+  pulchricolor Aubert,1976
+
+Exetastes Gravenhorst,1829
+    Leptobatus Gravenhorst,1829
+    Rhimphalea Förster,1869  [homonym]
+    Semnophrys Förster,1869
+    Icyona Cameron,1903
+    Allexetastes Kokujev,1904
+    Rhynchexetastes Cameron,1906
+    Tegona Morley,1913
+    Pseudexetastes Meyer,1927
+  abdominalis Cresson,1865
+    abdominalis infumatricus Cushman,1937
+    abdominalis matricus Provancher,1879
+  adpressorius (Thunberg,1822) (Ichneumon)
+      guttatorius Gravenhorst,1829
+      tristis Gravenhorst,1829
+      procera Kriechbaumer,1894  [infra-subspecies]
+      guttifer Thomson,1897
+      medianus Szépligeti,1898
+      albopictus Aubert,1959
+      nigritarsis Constantineanu & Pisica,1960  [infra-subspecies]
+      albopictor Aubert,1972
+    adpressorius corsicator Aubert,1969
+    adpressorius karafutonis Uchida,1928
+    adpressorius syriacus Schmiedeknecht,1910
+        ruficoxalis Cushman,1937
+    adpressorius ussuriensis Meyer,1927
+  adustus Chandra & Gupta,1977
+  aethiops Rudow,1886  [homonym]
+  affinis Cresson,1865
+      alternatipes Cushman,1937
+  albicoxa Townes,1978
+  albiger Kriechbaumer,1886
+      scutellaris Brauns,1888  [homonym]
+      braunsii Dalla Torre,1901
+      csikii Szépligeti,1901
+      signatus Kokujev,1904
+      lugens Seyrig,1928
+    albiger bipunctatus Bajári,1960
+  albitarsis Provancher,1874
+      rugosus Cushman,1937
+    albitarsis arizonicus Townes,1978
+    albitarsis concavus Cushman,1937
+    albitarsis crassisculptus Cushman,1937
+  albomaculatus Meyer,1921
+  alexejevi Kuslitzky,2007
+  allopus Meyer,1927
+  alpius (Heinrich,1952) (Leptobatus)
+  alticola Cushman,1937
+      dilutipes Cushman,1937
+  amancoi Gauld & Ugalde,2002
+  angustithorax Rey del Castillo,1990
+  angustoralis Cushman,1937
+  annulator Morley,1916
+  arteagus Khalaim & Ruíz-Cancino,2012
+  atlanticus Rey del Castillo,1990
+  atrator (Forster,1771) (Ichneumon)
+      cinctipes (Retzius,1783) (Ichneumon)
+      junci (Geoffroy,1785) (Ichneumon)
+      osculatorius (Fabricius,1787) (Ichneumon)
+      obscurator (Gmelin,1790) (Ichneumon)
+      clavator (Fabricius,1793) (Ichneumon)  [homonym]
+      tarsator (Fabricius,1804) (Ophion)
+      sinuatorius (Thunberg,1822) (Ichneumon)
+  bifenestratus Cushman,1937
+      bifasciatus (Say,1829) (Ichneumon)  [homonym]
+  bilineatus Gravenhorst,1829
+    bilineatus obscurus Seyrig,1928  [homonym]
+  bimaculatus (Uchida,1928) (Tegona)
+  bioculatus Cresson,1872
+      brevicorpus (Davis,1897) (Rhimphalea)
+  bituminosus Cushman,1937
+    bituminosus foxleei Townes,1978
+  brevicornis Cushman,1937
+  buccatus Cushman,1937
+  caeruleus Cresson,1865
+  caliginosus (Walley,1931) (Arenetra)
+  callipterus Cushman,1937
+    callipterus torquatus Townes,1978
+  calobatus Gravenhorst,1829
+      calobates Dalla Torre,1901
+  carinatifrons Cushman,1937
+  carinatus Cushman,1937
+  comatus Viktorov,1967
+  confidens Townes,1978
+  costaricensis (Cameron,1886) (Mesoleius)
+  crassivena Townes,1978
+  crassus Gravenhorst,1829
+      bicoloratus Gravenhorst,1829
+  curvator Aubert,1977
+  cushmani Townes,1978
+      pilosus Cushman,1940  [homonym]
+  cyaneus Szépligeti,1914
+  degener (Gravenhorst,1829) (Leptobatus)
+  demerus Gauld & Ugalde,2002
+  desertus Kuslitzky,2007
+  deuteromaurus Dalla Torre,1901
+      maurus Cresson,1879  [homonym]
+  diakonovi (Meyer,1927) (Pseudexetastes)
+  dichrous Cushman,1937
+      corvinus Cushman,1937
+  discretus (Morley,1917) (Tegona)
+  dvoraki Riedel,2015
+  eithus Gauld & Ugalde,2002
+  engelhardti Townes,1978
+  fasciatus Brullé,1846
+  fascipennis Cresson,1865
+      flavitarsis Cresson,1865
+      cressonii Dalla Torre,1901
+  femoratops Riedel,2015
+  femorator Desvignes,1856
+  flavofasciatus Chandra & Gupta,1977
+  flavus Cushman,1937
+  fornicator (Fabricius,1781) (Ichneumon)
+      expansor (Thunberg,1822) (Ichneumon)
+      punctulatus Kokujev,1905
+    fornicator anthracinus Cushman,1937
+        geminus Cushman,1937
+    fornicator exploratus Davis,1898
+    fornicator flavipennis Cresson,1865
+    fornicator intermedius Cushman,1937
+    fornicator miniatus Uchida,1928
+        longigena Uchida,1928
+        rebunensis Uchida,1931
+        chosensis Uchida,1955
+    fornicator nervulus (Say,1835) (Banchus)
+    fornicator niger Cresson,1865
+    fornicator persimilis Cushman,1937
+    fornicator rufofemoratus Provancher,1877
+        rufofemoratus Provancher,1879  [homonym]
+  fukuchiyamanus Uchida,1928
+  gauldi Khalaim & Ruíz-Cancino,2012
+  genalis Riedel,2015
+  geniculosus Holmgren,1860
+  georginae Gauld & Ugalde,2002
+  gracilicornis Gravenhorst,1829
+      variegatus Szépligeti,1898
+      biguttatus Meyer,1927
+  granulosus Riedel,2015
+  gussakovskii Meyer,1929
+  hamatus Gauld & Ugalde,2002
+  hastatus Viktorov,1958
+  holomelaenus Meyer,1927
+  hungaricus (Bajári,1959) (Leptobatus)
+  ichneumoniformis Gravenhorst,1829
+      scutellaris Matsumura,1912  [homonym]
+      tsunekii Uchida,1955
+  igneipennis Cushman,1937
+  illinoiensis (Walsh,1873) (Leptobatus)
+  illusor Gravenhorst,1829
+      minor Szépligeti,1901
+      annulatus Habermehl,1927
+    illusor convergens Cushman,1937
+        angustus Cushman,1937
+        nigribasis Cushman,1937
+        rufobalteatus Cushman,1937
+        subimpressus Cushman,1937
+  illyricus Strobl,1904
+  inquisitor Gravenhorst,1829
+      flavitarsus Gravenhorst,1829
+      agrotidis Kokujev,1913
+      falcifer Roman,1936
+  inveteratus Brues,1910  [fossil]
+  ishikawensis Uchida,1928
+    ishikawensis murayamai Uchida,1929
+        keijoensis Uchida,1929
+  kenagai Townes,1978
+  komarovi Kokujev,1904
+      coreanus Kokujev,1904
+  kotenkoi Kuslitzky,2007
+  kravitus Gauld & Ugalde,2002
+  laevigator (Villers,1789) (Ichneumon)
+      compensator (Fabricius,1793) (Ichneumon)
+      cothurnatus (Gravenhorst,1807) (Ichneumon)  [homonym]
+      incurvator (Thunberg,1822) (Ichneumon)
+      alpinus Kriechbaumer,1888
+      puberulus Szépligeti,1898
+      levigator Dalla Torre,1901
+      similis Kokujev,1905
+      nigriventris Meyer,1927
+  larinus Townes,1978
+  lascivus Khalaim & Ruíz-Cancino,2012
+  lasius Cushman,1937
+  longipes (Smith,1878) (Campoplex)
+      rufipes (Cameron,1903) (Icyona)  [homonym]
+      rufipes (Morley,1913) (Tegona)  [homonym]
+      cameroni Townes, Townes & Gupta,1961
+  longipes Uchida,1928  [homonym]
+  longiterebra Riedel,2015
+  lorinus Gauld & Ugalde,2002
+  lucifer Morley,1913
+  luteofacies Chandra & Gupta,1977
+  madecassus Seyrig,1934
+  majevskajae Kuslitzky,2007
+  manchuricus Naora,1933  [fossil]
+  maurus Desvignes,1856
+      facialis Desvignes,1856
+      benoisti Seyrig,1926
+      melanopus Meyer,1927
+      croaticus Hensch,1928
+      albicoxis Kiss,1933  [nomen nudum]
+      albicoxis Bajári,1958
+  metallicus Riedel,2015
+  metapleurator Riedel,2015
+  mexicanus Cresson,1874
+  moczari Momoi,1973
+  mongoliensis Kuslitzky,1979
+  navetus Gauld & Ugalde,2002
+  nematura Townes,1978
+  niblus Gauld & Ugalde,2002
+  nigellus Chandra & Gupta,1977
+  nigripes Gravenhorst,1829
+      atrifacies Constantineanu & Pisica,1960  [infra-subspecies]
+  nigritibialis Chandra & Gupta,1977
+  nigritor Riedel,2015
+  nitidus Cameron,1906
+  notatus Holmgren,1860
+  obscurus Cresson,1865
+      decoloratus Cresson,1865
+  ocellaris Kuslitzky,2007
+  ocellatus Rey del Castillo,1990
+  ometus Gauld & Ugalde,2002
+  ornatus Cushman,1937
+  pallidus Cushman,1937
+  paradoxus Meyer,1929
+  paraillusor Riedel,2015
+  pasculus Gauld & Ugalde,2002
+  paucidens Townes,1978
+  pectinatus Cushman,1937
+  peronatus Cameron,1906
+  pictus Cushman,1937
+  pillosus Meyer,1929
+  pilosus (Brischke,1892) (Rhimphalea)  [homonym] [? status]
+  pivai Gauld & Ugalde,2002
+  postornatus Theobald,1937  [fossil]
+  pratensis Townes,1978
+    pratensis rubens Townes,1978
+  problematicus Riedel,2015
+  propinquus Cushman,1937
+  purpureus Cushman,1937
+      rufipes Cresson,1865  [homonym]
+  pyramidatus Riedel,2015
+  quarus Gauld & Ugalde,2002
+  recavus Sheng & Sun,2014
+  rempeli Townes,1978
+  rhampha Townes,1978
+  ridens Cushman,1937
+    ridens atriventris Townes,1978
+    ridens brunnipennis Townes,1978
+    ridens claripennis Townes,1978
+  robustus Gravenhorst,1829
+      jozankeanus Uchida,1929
+      muelleri (Kiss,1930) (Procinetus)
+  rubrinotum Morley,1915
+  rufifemur Horstmann & Yu,1999
+      rufipes (Gmelin,1790) (Ichneumon)  [homonym]
+      scutellaris (Rudow,1881) (Coleocentrus)  [homonym]
+  rufigaster Riedel,2015
+  rufiventris Meyer,1929  [homonym]
+  rufiventris (Brullé,1846) (Banchus)
+  sapporensis Uchida,1931
+  scabriceps Townes,1978
+  schuttei Gauld & Ugalde,2002
+  scutellaris Cresson,1865
+      caudatus (Provancher,1886) (Banchus)
+  segmentarius Pérez,1895
+      ibericus Seyrig,1927
+      obscuripes Seyrig,1927
+  septum Cushman,1937
+  sinensis Riedel,2015
+  songicus Sheng & Sun,2008
+  suaveolens Walsh,1873
+      quebecensis (Provancher,1874) (Paniscus)
+  taiwanensis Kusigemati,1986
+  tarsalis Cresson,1874
+      zapotecus (Cameron,1886) (Mesoleius)
+  telengai Townes, Momoi & Townes,1965
+      similis (Telenga,1930) (Pseudexetastes)  [homonym]
+  tibialis Pfankuch,1921
+  tisiphone Morley,1913
+  tobiasi Kuslitzky,2007
+  tomentosus (Gravenhorst,1829) (Banchus)
+  tricolor Chandra & Gupta,1977
+  tuberculus Kuslitzky,2007
+  vacillans (Cameron,1897) (Ichneumon)
+  violaceipennis (Cameron,1906) (Rhynchexetastes)
+  vittatipes Cresson,1874
+  zelotypus Cresson,1879
+    zelotypus erythrogaster Cushman,1937
+        coloradensis Cushman,1937
+        concoloripes Cushman,1937
+  ziegleri (Gravenhorst,1829) (Leptobatus)
+      gracilis (Brauns,1896) (Leptobatus)
+
+Geraldus Fitton,1987
+  cambrensis Fitton,1987
+  fittoni Broad,2010
+
+Neoexetastes Graf,1984
+  xiphocampilus Graf,1984
+
+Philogalleria Cameron,1912
+  basili Fitton,1987
+  bobbyi Fitton,1987
+  catkinae Fitton,1987
+  harrietae Fitton,1987
+  hazelae Fitton,1987
+  sextuberculata Cameron,1912
+
+Rynchobanchus Kriechbaumer,1894
+    Acrogonia Kriechbaumer,1896  [homonym]
+    Acrogoniella Schulz,1911
+  bicolor Kriechbaumer,1894
+      scutellaris (Kriechbaumer,1896) (Acrogonia)
+      semirufus (Kriechbaumer,1896) (Acrogonia)
+      multiguttatus (Strobl,1904) (Exetastes)
+      bulgaricus Kolarov,1981
+  flavopictus Heinrich,1937
+    flavopictus orientalis Kuslitzky,2007
+  maculicornis Sheng, Liu & Wang,1995
+  minomensis (Uchida,1933) (Exetastes)
+  niger Sheng, Li & Pang,1997
+  nigriventris Meyer,1927
+  rufus Sheng & Sun,2014
+
+Tetractenion Seyrig,1932
+  acaule Seyrig,1932
+  luteum Seyrig,1935
+
+GLYPTINI Cushman & Rohwer,1920
+
+Apophua Morley,1913
+  aquilonia (Momoi,1963) (Glypta)
+  badia Chiu,1965
+  bipunctoria (Thunberg,1822) (Ichneumon)
+      cubitoria (Thunberg,1822) (Ichneumon)
+      flavolineata (Gravenhorst,1829) (Glypta)
+      baltica (Habermehl,1926) (Glypta)
+    bipunctoria nigritibiis Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+  bredoi (Benoit,1953) (Glypta)
+  carinata Morley,1913
+  cicatricosa (Ratzeburg,1848) (Glypta)
+      crenulata (Thomson,1889) (Glypta)
+      rufoclypeata (Constantineanu & Pisica,1960) (Glypta)  [infra-subspecies] [homonym]
+  concinna Morley,1914
+  cornea (Seyrig,1932) (Glypta)
+      australis (Seyrig,1934) (Glypta)
+  elegans Watanabe & Maeto,2014
+  evanescens (Ratzeburg,1848) (Glypta)
+      albifrons (Holmgren,1856) (Glypta)
+      sapporensis (Uchida,1928) (Glypta)
+    evanescens flavopostscutellata (Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967) (Glypta)
+    evanescens rufoscutellata (Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967) (Glypta)
+  flavocingulata (Tosquinet,1903) (Glypta)
+  formosana Cushman,1933
+  genalis (Möller,1883) (Glypta)
+      superba (Hellén,1915) (Glypta)
+      rufina (Ulbricht,1926) (Glypta)  [infra-subspecies]
+  hispida (Benoit,1953) (Glypta)
+  honmai Momoi,1978
+  iridipennis (Smith,1860) (Glypta)
+  karenkona Sonan,1936
+  kikuchii (Uchida,1932) (Glypta)
+      gracilis Cushman,1933
+  leucotretae (Wilkinson,1931) (Glypta)
+  maetai Momoi,1978
+      kasparyani Kuslitzky,2007
+  micacea (Seyrig,1932) (Glypta)
+  micaceamima (Benoit,1959) (Glypta)
+  parasitica (Benoit,1953) (Glypta)
+  rufomaculata Sheng & Sun,2014
+  sanguinea (Seyrig,1932) (Glypta)
+  schoutedeni (Benoit,1953) (Glypta)
+  semicarinata (Benoit,1953) (Glypta)
+  simplicipes (Cresson,1870) (Glypta)
+      aldrichii (Davis,1898) (Glypta)
+      rosaceanae (Viereck,1926) (Glypta)
+  stena (Momoi,1963) (Glypta)
+  subfusca (Tosquinet,1903) (Glypta)
+  sugaharai Momoi,1978
+  suturalis (Morley,1914) (Glypta)
+    suturalis italicator (Aubert,1972) (Glypta)
+  suzannae (Benoit,1953) (Glypta)
+  temporalis (Benoit,1953) (Glypta)
+  testacea (Seyrig,1932) (Glypta)
+  tobensis (Uchida,1928) (Glypta)
+  tricarinata (Cameron,1908) (Glypta)
+      metopiiformis Morley,1913
+  yamato Watanabe & Maeto,2014
+
+Australoglypta Gauld,1977
+  latrobei Gauld,1977
+
+Avnia Gupta,2002
+  indica Gupta,2002
+
+Cephaloglypta Obrtel,1956
+  murinanae (Bauer,1941) (Glypta)
+      murinanae (Bauer,1942) (Glypta)  [homonym]
+      excavata Obrtel,1956
+      laricis Momoi,1963
+
+Diblastomorpha Förster,1869
+  cylindrator (Fabricius,1787) (Ichneumon)
+      erythrogaster (Lucas,1849) (Glypta)
+      bicornis (Boie,1850) (Glypta)
+      bicornis (Desvignes,1856) (Glypta)  [homonym]
+      rostrata (Holmgren,1860) (Glypta)
+      corniculata (Brischke,1865) (Glypta)
+      elegans (Vollenhoven,1873) (Glypta)
+      ephippigera (Kriechbaumer,1895) (Glypta)
+      ruficornis (Szépligeti,1898) (Glypta)  [homonym]
+      paleanae (Kriechbaumer,1900) (Glypta)
+      szepligetii (Dalla Torre,1901) (Glypta)
+      cylindatrix (Schulz,1906) (Lissonota)
+      abundans (Hellén,1915) (Glypta)  [not available]
+      abundans Schmiedeknecht,1934
+      capra (Kuslitzky,1974) (Glypta)
+    cylindrator nigerrima Schmiedeknecht,1934
+        nigerrima (Hellén,1915) (Glypta)  [not available]
+    cylindrator rufescens Schmiedeknecht,1934
+        rufescens (Hellén,1915) (Glypta)  [not available]
+    cylindrator sachalinensis (Townes, Momoi & Townes,1965) (Glypta)
+        sachalinensis Uchida,1928  [not available]
+
+Glypta (Glypta) Gravenhorst,1829
+    Hemiepialtes Ashmead,1906
+    Foveoglypta Hellén,1915
+  abbreviata Dasch,1988
+  abrupta Dasch,1988
+  accentuata Dasch,1988
+  aclerivora Dasch,1988
+  adachii Uchida,1928
+  adornata Dasch,1988
+  aequorea Dasch,1988
+  alameda Dasch,1988
+  alaskensis Dasch,1988
+  albanica Habermehl,1926
+  alberta Dasch,1988
+  albifaciens Dasch,1988
+  albilineata Dasch,1988
+  albitibia Dasch,1988
+  albonotata Dasch,1988
+  algida Dasch,1988
+  alpestris Dasch,1988
+  altamirai Godoy & Gauld,2002
+  alternata Dasch,1988
+  amabilis Dasch,1988
+  ambigua Dasch,1988
+  amoena Dasch,1988
+  angelica Dasch,1988
+  angulata Dasch,1988
+  angusta Dasch,1988
+  animalcula Shestakov,1927
+  animosa Cresson,1870
+      monita Cresson,1870
+      albiscutellaris Walsh,1873
+      brunneisigna Viereck,1905
+  antiochensis Dasch,1988
+  antonioi Godoy & Gauld,2002
+  applanata Dasch,1988
+  aprilis Viereck,1905
+  aquila Chiu,1965
+  arctata Dasch,1988
+  arctica Dasch,1988
+  arcuata Dasch,1988
+  areolata Viereck,1903
+  argyrotaeniae Dasch,1988
+  aridella Dasch,1988
+  asperata Dasch,1988
+  atrata Dasch,1988
+  aurea Godoy & Gauld,2002
+  aurora Brues,1910  [fossil]
+  australis Dasch,1988  [homonym]
+  bakeri Dasch,1988
+  banffensis Dasch,1988
+  barri Dasch,1988
+  bequaerti Dasch,1988
+  bicarinata Dasch,1988
+  bifoveolata Gravenhorst,1829
+      setosa Roman,1909
+    bifoveolata ponojensis Hellén,1915
+  bisinuata Momoi,1963
+  blandita Dasch,1988
+  boharti Dasch,1988
+  borealis Cresson,1870
+  bradleyi Dasch,1988
+  brevipetiolata Thomson,1889
+  breviterebra Momoi,1963
+  breviungulata Kuslitzky,1976
+  buccata Dasch,1988
+  bugaczensis Kiss,1926
+  bulbosa Dasch,1988
+  buolianae Dasch,1988
+  calianensis Constantineanu & Voicu,1975
+  californica Provancher,1886
+  caliginosa Dasch,1988
+  calva Dasch,1988
+  canadensis Cresson,1870
+  carinifrons Dasch,1988
+  carlsoni Dasch,1988
+  carolellae Dasch,1988
+  caryae Dasch,1988
+  caucasica Telenga,1929
+  caudata Thomson,1889
+    caudata alpestrator Aubert,1978
+  caulicola Cushman,1933
+      rufiscutellaris Walsh,1873  [homonym]
+  cesta Dasch,1988
+  choristoneurae Dasch,1988
+  ciliata Schiødte,1839  [? status]
+  clypeata Kuslitzky,2007
+  cockerelli Dasch,1988
+  colfaxiana Dasch,1988
+  collina Dasch,1988
+  coloradana Dasch,1988
+  columbiana Dasch,1988
+  concava Dasch,1988
+  concisa Dasch,1988
+  concolor Ratzeburg,1844
+  conflictanae Dasch,1988
+  confragosa Dasch,1988
+  confusa Dasch,1988
+  consimilis Holmgren,1860
+      brevicornis Rudow,1883
+      parvicornuta Bridgman,1886
+      xanthognatha Thomson,1889
+      berolinae (Strand,1918) (Conoblasta)
+    consimilis parvula Hellén,1915
+  contrasta Dasch,1988
+  convexa Dasch,1988
+  cornigera Dasch,1988
+  cornuta Brischke,1865
+  costata Dasch,1988
+  costulata Kuslitzky,2007
+  crassa Dasch,1988
+  crebraria Dasch,1988
+  cudonigerae Dasch,1988
+  cuericiensis Godoy & Gauld,2002
+  curta Dasch,1988
+  cyclostoma Szépligeti,1898
+  dakota Cresson,1870
+  davisii Dalla Torre,1901
+      longicauda Davis,1898  [homonym]
+  decepta Dasch,1988
+  decora Dasch,1988
+  deflexa Dasch,1988
+  deleta Dasch,1988
+  delicata Dasch,1988
+  densa Momoi,1970
+  dentata Golovisnin,1928
+  dentifera Thomson,1889
+  depressa Dasch,1988
+  deserta Kuslitzky,1976
+  diminuta Dasch,1988
+  divaricata (Say,1835) (Anomalon)
+  diversipes Walsh,1873
+  divisa Dasch,1988
+  dorsiatomanae Dasch,1988
+  dreisbachi Dasch,1988
+  dubia Ratzeburg,1852
+  dupla Dasch,1988
+  eberhardi Godoy & Gauld,2002
+  ecostata Szépligeti,1898
+  egregiafovea Viereck,1905
+  ejuncida Dasch,1988
+  elevata Dasch,1988
+  elongata Holmgren,1860
+    elongata asiatica Kuslitzky,2007
+    elongata helveticator Aubert,1969
+    elongata montana Kuslitzky,1977
+  enigmatica Dasch,1988
+  epiblemae Dasch,1988
+  epinotiae Dasch,1988
+  erratica Cresson,1870
+      inversa Cresson,1870
+  erugata Dasch,1988
+  eucosmae Walley & Barron,1977
+  evansi Dasch,1988
+  evetriae Cushman,1917
+  exartemae Walley,1934
+  exigua Dasch,1988
+  exophthalmus Kriechbaumer,1887
+      exophthalmica Schmiedeknecht,1907
+      kawalli Ozols,1927
+  exposita Dasch,1988
+  extensor Dasch,1988
+  faceta Dasch,1988
+  fasciata Dasch,1988
+  femorator Desvignes,1856
+      filicornis Thomson,1889
+      femoratrix Schulz,1906
+      elegantula Hellén,1915
+      pellucida Hellén,1915  [not available]
+      triangularis Hellén,1915  [not available]
+      pellucida Schmiedeknecht,1935
+      triangularis Schmiedeknecht,1935
+      curvicoxa Kuslitzky,1977
+  ferruginea Dasch,1988
+  filicauda Dasch,1988
+  flagellaris Kuslitzky,1973
+  flaviscutator Aubert,1964
+  flavomaculata Dasch,1988
+  flavopicta Dasch,1988
+  floridana Dasch,1988
+  foutsi Dasch,1988
+  franciscana Dasch,1988
+  fronticornis Gravenhorst,1829
+      dispar Schiødte,1839
+  fulgida Dasch,1988
+  fulvipes Schiødte,1839  [? status]
+  fumiferanae (Viereck,1912) (Conoblasta)
+  fumosa Dasch,1988
+  furcata Dasch,1988
+  fuscata Dasch,1988
+  fuscitibia Dasch,1988
+  gainesiana Dasch,1988
+  gelida Dasch,1988
+  georgiana Dasch,1988
+  georginensis Godoy & Gauld,2002
+  glabra Dasch,1988
+  glacialis Dasch,1988
+  glypta (Ashmead,1906) (Hemiepialtes)
+  gouldiana Dasch,1988
+  gracilis Hellén,1915
+  griseldae Dasch,1988
+  haesitator Gravenhorst,1829
+      haesitatrix Schulz,1906
+      australis (Hedwig,1959) (Lycorina)
+  hastata Dasch,1988
+  heinrichi Dasch,1988
+  herschelana Dasch,1988
+  heterocera Thomson,1889
+  hondoana Dasch,1988
+  hoodiana Dasch,1988
+  humilis Spinola,1851  [? status]
+  ignota Dasch,1988
+  imitator Dasch,1988
+  implana Dasch,1988
+  impressa Davis,1898
+  improba Dasch,1988
+  improcera Dasch,1988
+  incisa Gravenhorst,1829
+  incognita Dasch,1988
+  incompleta Dasch,1988
+  inculta Dasch,1988
+  indivisa Dasch,1988
+  infrequens Dasch,1988
+  infumata Walley,1934
+  insignis Dasch,1988
+  interrupta Dasch,1988
+  interstincta Dasch,1988
+  inusitata Dasch,1988
+  ithacensis Dasch,1988
+  jacintana Dasch,1988
+  juncta Dasch,1988
+  juxta Dasch,1988
+  kansensis Dasch,1988
+  kasparyani Kuslitzky,1976
+  kincaidi Dasch,1988
+  kozlovi Kuslitzky,1976
+  kukakensis Ashmead,1902
+  kunashirica Kuslitzky,2007
+  laevis Dasch,1988
+  lapponica Holmgren,1860
+      annulata Bridgman,1890
+      areolaris Hellén,1915
+      nigricoxa (Kokujev,1927) (Conoblasta)
+      alpina (Heinrich,1949) (Conoblasta)
+  lata Dasch,1988
+  latigaster Dasch,1988
+  lenis Dasch,1988
+  lepida Dasch,1988
+  limatula Dasch,1988
+  limbata Dasch,1988
+  linearis Dasch,1988
+  lineata Desvignes,1856
+    lineata nigriventris Ozols,1973  [homonym]
+  lirata Dasch,1988
+  longicauda Hartig,1838
+      nigrotrochanterata Strobl,1902
+      ruficoxis Constantineanu,1929  [infra-subspecies]
+  longipalpus Dasch,1988
+  longispinis (Gmelin,1790) (Ichneumon)
+      provincialis Fonscolombe,1854
+      rubicunda Bridgman,1890
+      algerica Habermehl,1917
+      zangezurica Kuslitzky,1974
+    longispinis nigrifemur Constantineanu & Ciochia,1968
+  longiungula Kuslitzky,2007
+  longiventris Cresson,1870
+  longula Godoy & Gauld,2002  [homonym]
+  longula Kuslitzky,2007  [homonym]
+  macilenta Dasch,1988
+  macra Cresson,1870
+      coloradensis Cresson,1870
+      ruficornis Provancher,1873  [homonym]
+  maculata Dasch,1988
+  magnifica Dasch,1988
+  mainensis Dasch,1988
+  manitobae Dasch,1988
+  marianae Dasch,1988
+  martini Dasch,1988
+  maruyamensis Uchida,1928
+  masoni Dasch,1988
+  mattagamiana Dasch,1988
+  mcallisteri Dasch,1988
+  mckinleyi Dasch,1988
+  media Momoi,1963
+  mensurator (Fabricius,1775) (Ichneumon)
+      lugubrina Holmgren,1860
+      macropyga Hellén,1915
+      heydeni Habermehl,1917
+      jaroslavensis Shestakov,1927
+  meritanae Yarger,1976
+  metadecoris Godoy & Gauld,2002
+  michiganica Dasch,1988
+  microcera Thomson,1889
+      segrex Kokujev,1913
+  militaris Cresson,1870
+  mimica Dasch,1988
+  mimula Dasch,1988
+  minnesotae Dasch,1988
+  minuta Dasch,1988
+  missouriana Dasch,1988
+  momoii Kuslitzky,2007
+      annulata Momoi,1970  [homonym]
+  monoceros Gravenhorst,1829
+  montana Dasch,1988  [homonym]
+  monticolae Kuslitzky,1978
+  munda Dasch,1988
+  mutica Cushman,1919
+  nana Dasch,1988
+  nebulosa Dasch,1988
+  nederlandica Dasch,1988
+  nevadana Dasch,1988
+  nigra Dasch,1988
+  nigricornis Thomson,1889
+      rufipes Brischke,1865  [homonym]
+      brischkei Dalla Torre,1901  [homonym]
+      papyri Speiser,1908
+    nigricornis mediana Szépligeti,1898
+    nigricornis rufomarginata Constantineanu & Ciochia,1968  [homonym]
+  nigrina Desvignes,1856
+      flavipes Desvignes,1856
+      ruficeps Desvignes,1856
+      fractigena Thomson,1889
+      obscura Pfankuch,1924  [infra-subspecies]
+      clypeodentata Bauer,1958
+      habermani Ozols,1959
+    nigrina rufigaster Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+    nigrina rufotrochanterata Constantineanu, Ciochia, Constantineanu, Mustata & Ularu,1967
+  nigripes Strobl,1902
+  nigrita Dasch,1988
+  nigroplica Thomson,1889
+  notata Szépligeti,1898
+  novaconcordica Dasch,1988
+  novascotiae Dasch,1988
+  novomexicana Dasch,1988
+  nuda Dasch,1988
+  nulla Dasch,1988
+  nursei Cameron,1902
+  obscura Dasch,1988
+  occidentalis Dasch,1988
+  occulta Dasch,1988
+  ohioensis Dasch,1988
+  ontariana Dasch,1988
+  oregonica Dasch,1988
+  orientalis Cushman,1933
+  ornata Kuslitzky,1978
+  ottawaensis Dasch,1988
+  palustra Dasch,1988
+  panamintana Dasch,1988
+  pansa Dasch,1988
+  parallela Dasch,1988
+  partita Dasch,1988
+  parvicaudata Bridgman,1889
+      breviventris Thomson,1889
+      crassitarsis Thomson,1889
+      tenuitarsis Thomson,1889
+      obscurata Kiss,1929
+  patula Dasch,1988
+  pecki Dasch,1988
+  pectinata Dasch,1988
+  pedata Desvignes,1856
+  pennsylvanica Dasch,1988
+  petila Dasch,1988
+  pettitanae Dasch,1988
+  phanetae Dasch,1988
+  phantasmaria Dasch,1988
+  picea Dasch,1988
+  picta Kuslitzky,2007
+  pictipes Taschenberg,1863
+  pilula Dasch,1988
+  pisici Kolarov,1981
+  placida Dasch,1988
+  plana Dasch,1988
+  platynotae Dasch,1988
+  polita Dasch,1988
+  popofensis Ashmead,1902
+  prognatha Dasch,1988
+  prolata Dasch,1988
+  prolixa Dasch,1988
+  prominens Dasch,1988
+  prostata Dasch,1988
+  protrusa Dasch,1988
+  pulchra Dasch,1988
+  pulchripes Cresson,1870
+  pumila Dasch,1988
+  punctata Godoy & Gauld,2002
+  punctifera Dasch,1988
+  purpuranae Dasch,1988
+  quebecensis Dasch,1988
+  ralla Dasch,1988
+  resinanae Hartig,1838
+      arreptans Hellén,1915
+      summimontis Heinrich,1953
+  rhyacioniae Walley & Barron,1977
+  robsonensis Dasch,1988
+  robusta Dasch,1988
+  rohweri Dasch,1988
+  rotunda Dasch,1988
+  rubricator Aubert,1972
+  rubripes Cresson,1870
+  rufa Uchida,1928
+  rufata Bridgman,1887
+  ruficornis Walsh,1873
+  rufipes Spinola,1851  [? status]
+  rufipluralis Walsh,1873
+  rufiscutellaris Cresson,1870
+      idahoensis Davis,1898
+      brevis Cushman,1915
+  rufitibialis Dasch,1988
+  rufiventris Kriechbaumer,1894
+      mauritanica Smits van Burgst,1913
+  rufofasciata Cresson,1870
+  rufomarginata Cameron,1886  [? status]
+  rufonotata Dasch,1988
+  rufula Dasch,1988
+  runcinata Dasch,1988
+  rutilata Dasch,1988
+  salicis Thomson,1889
+  salsolicola Schmiedeknecht,1907
+  santapaulae Dasch,1988
+  sanvita Godoy & Gauld,2002
+  saperdae Dasch,1988
+  saskatchewan Dasch,1988
+  satanas Dasch,1988
+  scabrosa Dasch,1988
+  scalaris Gravenhorst,1829
+      punctifrons Bridgman,1890
+  schneideri Krieger,1897
+  sculpturata Gravenhorst,1829
+      macrura Habermehl,1918
+      nigroantennata Kiss,1924
+      rufoclypeata Kiss,1924
+  scutellaris Thomson,1889
+  separata Dasch,1988
+  severa Dasch,1988
+  sierrae Dasch,1988
+  similis Bridgman,1886
+      rufipes Thomson,1889  [homonym]
+      thomsonii Dalla Torre,1901
+      thomsoni Strobl,1902  [homonym]
+      nigricoxis Constantineanu,1958  [infra-subspecies]
+  solida Dasch,1988
+  sonomae Dasch,1988
+  spectabilis Dasch,1988
+  spissa Dasch,1988
+  stenota Dasch,1988
+  striatifrons Dasch,1988
+  strigosa Dasch,1988
+  subcornuta Gravenhorst,1829
+  subtilis Dasch,1988
+  succincta Dasch,1988
+  succineipennis Viereck,1905
+  sulcata Dasch,1988
+  synnomae Dasch,1988
+  taiheizana (Sonan,1936) (Apophua)
+  talamanca Godoy & Gauld,2002
+  talitzkii Kuslitzky,1974
+  tama Kuslitzky,1976
+  tamanukii Uchida,1928
+  tappanensis Dasch,1988
+  tecta Dasch,1988
+  tegularis Thomson,1889
+      rufitegulis (Constantineanu & Pisica,1960) (Conoblasta)  [infra-subspecies]
+  tenebrosa Dasch,1988
+  tenuata Dasch,1988
+  tenuicornis Thomson,1889
+      pygmaea Shestakov,1927
+  teres Gravenhorst,1829
+      flavitegulis Constantineanu & Pisica,1960  [infra-subspecies]
+  tetonia Dasch,1988
+  tibialis Kuslitzky,1974
+  timberlakei Dasch,1988
+  tobiasi Kuslitzky,1974
+  tornata Dasch,1988
+  tortricis Dasch,1988
+  transversa Dasch,1988
+  transversalis Scudder,1890  [fossil]
+  triangularis Momoi,1963  [homonym]
+  tricincta Provancher,1890
+  trilineata Dasch,1988
+  tripartita Dasch,1988
+  trochanterata Bridgman,1886
+  truncata (Provancher,1883) (Clistopyga)
+  tuberculator Aubert,1972
+  tuberculifrons Cresson,1870
+  tumifrons Godoy & Gauld,2002
+  turgida Dasch,1988
+  tuta Kuslitzky,1976
+  ulbrichti Habermehl,1926
+  undulata Dasch,1988
+  unita Dasch,1988
+  utahensis Dasch,1988
+  varianae Dasch,1988
+  varicoxa Thomson,1889
+  variegata Dasch,1988
+  varipes Cresson,1865
+  verecunda Dasch,1988
+  vernalis Dasch,1988
+  verticalis Dasch,1988
+  vespertina Dasch,1988
+  victoriana Dasch,1988
+  viktorovi Kuslitzky,1974
+  vinnula Dasch,1988
+  virginiensis Cresson,1870
+  vittata Godoy & Gauld,2002
+  vulgaris Cresson,1870
+  vulnerator Gravenhorst,1829
+      vulneratrix Schulz,1906
+      monstrosa Hellén,1915
+      globulithorax Hedwig,1956  [infra-subspecies]
+  wahli Godoy & Gauld,2002
+  washingtoniana Dasch,1988
+  werneri Dasch,1988
+  willsiana Dasch,1988
+  wisconsinensis Dasch,1988
+  woerzi (Hedwig,1952) (Conoblasta)
+  wuyiensis Sheng & Sun,2013
+  xanthogastra Cameron,1905
+  yasumatsui (Uchida,1952) (Conoblasta)
+  yukonensis Dasch,1988
+  zomariae Dasch,1988
+  zonata Dasch,1988
+  zozanae Walley & Barron,1977
+  zurquiensis Godoy & Gauld,2002
+
+Glypta (Conoblasta) Förster,1869
+  acares Momoi,1965
+      parva Momoi,1963  [homonym]
+  biauriculata Strobl,1901
+      laminata Kuslitzky,1973
+  ceratites Gravenhorst,1829
+    ceratites nigricoxis (Constantineanu, Ciochia, Petcu, Gavrilescu, Constantineanu & Mustata,1966) (Conoblasta)
+  chinensis (Uchida,1952) (Conoblasta)
+  cognata Watanabe & Maeto,2014
+  cymolomiae Uchida,1932
+  daisetsuzana Watanabe & Maeto,2014
+  delicatula Kuslitzky,2007
+  densepunctata Watanabe & Maeto,2014
+  extincta Ratzeburg,1852
+      nigriventris Thomson,1889
+    extincta subarctica Hellén,1915
+  flavitarsus Watanabe & Maeto,2014
+  ichitai Watanabe & Maeto,2014
+  kamijoi Momoi,1966
+  karasawensis Watanabe & Maeto,2014
+  nipponica Watanabe & Maeto,2014
+  shigaensis Watanabe & Maeto,2014
+  suwai Watanabe & Maeto,2014
+  touyaensis Watanabe & Maeto,2014
+  tumor Momoi,1970
+  zenibakoensis Watanabe & Maeto,2014
+
+Glyptopimpla Morley,1913
+    Zygoglypta Momoi,1965
+    Orientoglypta Kuslitzky,1973
+  aditiae Gupta,2002
+  anooshkae Gupta,2002
+  avniae Gupta,2002
+  babai (Momoi,1978) (Zygoglypta)
+  iwatai (Momoi,1963) (Glypta)
+  lota (Chiu,1965) (Teleutaea)
+      townesi (Chiu,1965) (Teleutaea)
+  macrofossa (Momoi,1963) (Glypta)
+  minor (Seyrig,1935) (Teleutaea)
+  prima Morley,1913
+  shromilae Gupta,2002
+  uchidai (Momoi,1963) (Glypta)
+  watanabei (Momoi,1963) (Glypta)
+
+Levibasis Townes,1970
+  nubila Townes,1970
+
+Sachtlebenia Townes,1963
+  dmitrii Broad,2014
+  gillae Broad,2014
+  sexmaculata Townes,1963
+
+Sjostedtiella Szépligeti,1908
+  angustifrons Benoit,1953
+  bicoloriceps Benoit,1953
+  claripennis Seyrig,1932
+  erythrostoma Morley,1926
+  fumipennis Seyrig,1932
+  griseipennis Seyrig,1934
+  impressa Benoit,1953
+  montana Seyrig,1934
+  musaia Benoit,1952
+  nigripectus (Brullé,1846) (Glypta)
+      nigroornata (Cameron,1906) (Glypta)
+  nimbipennis Seyrig,1932
+  pictipennis Seyrig,1932
+  plicata Morley,1914
+  pulchella Szépligeti,1908
+  rubrithorax Benoit,1952
+  rufescens (Tosquinet,1896) (Glypta)
+  schoutedeni Benoit,1953
+  unirufa Morley,1926
+  versicolor Benoit,1953
+  vitripennis Seyrig,1934
+  vittinota Morley,1926
+
+Sphelodon Townes,1966
+  annulicornis (Morley,1914) (Glypta)
+  beameri Dasch,1988
+  boraceiensis Herrera,2011
+  botucatensis Herrera,2011
+  brunicornis Herrera,2011
+  concolor Dasch,1988
+  guanacastensis Godoy & Gauld,2002
+  nomene (Davis,1898) (Glypta)
+  phoxopteridis (Weed,1888) (Glypta)
+      leucozonatus (Ashmead,1890) (Glypta)
+  plaumanni Herrera,2011
+  ugaldei Godoy & Gauld,2002
+  wardae Godoy & Gauld,2002
+  zuleidei Herrera,2011
+
+Teleutaea Förster,1869
+    Hoplitophrys Förster,1869
+    Teleutea Thomson,1889
+  acarinata Kuslitzky,1973
+  arisana Sonan,1936
+  brischkei (Holmgren,1860) (Glypta)
+  convexa Sheng & Sun,2014
+  diminuta Momoi,1978
+      kasparyani Kuslitzky,1979
+  flavomaculata (Uchida,1928) (Hoplitophrys)
+  gracilis Cushman,1933
+  macilenta Tosquinet,1903
+  minamikawai Momoi,1963
+  mishae Kuslitzky,1973
+  nigra Momoi,1978
+  nigricoxalis (Uchida,1928) (Hoplitophrys)
+      longiterebra Kuslitzky,1973
+  occidentalis Morley,1914
+  orientalis Kuslitzky,1973
+  pleuralis Sheng,2008
+  rufa Sheng,2008
+  sachalinensis Uchida,1928
+  striata (Gravenhorst,1829) (Lissonota)
+      corniculata Momoi,1978
+  ussuriensis (Golovisnin,1928) (Hoplitophrys)
+      japonica (Uchida,1928) (Hoplitophrys)
+      uchidai Momoi,1963
+
+Townesion Kasparyan,1993
+  japonicus Kasparyan,1999
+  ussuriensis Kasparyan,1993
+
+Valdiviglypta Broad, Notton, Sääksjärvi & Veijalainen,2011
+  nimbus Broad, Notton, Sääksjärvi & Veijalainen,2011
+
+Zaglyptomorpha Viereck,1913
+    Pectiniglypta Blanchard,1939  [nomen nudum]
+  albopicta (Cresson,1874) (Glypta)
+  alinae Godoy & Gauld,2002
+  attenuata Viereck,1913
+  auxiliadorae Godoy & Gauld,2002
+  bella Godoy & Gauld,2002
+  betilafea Godoy & Gauld,2002
+  cornuta Godoy & Gauld,2002
+  danunciae Graf,1979
+  daschi Godoy & Gauld,2002
+  decolorata (Cresson,1874) (Glypta)
+  flaquis Godoy & Gauld,2002
+  gabrieli Godoy & Gauld,2002
+  hansoni Godoy & Gauld,2002
+  hebeae Godoy & Gauld,2002
+  longula (Cresson,1874) (Glypta)
+  lorraineae Godoy & Gauld,2002
+  metafurva Godoy & Gauld,2002
+  minuta Godoy & Gauld,2002
+  mitchellae Godoy & Gauld,2002
+  nigra Godoy & Gauld,2002
+  niloi Godoy & Gauld,2002
+  obscura Godoy & Gauld,2002
+  pediflava Godoy & Gauld,2002
+  sinocornis Godoy & Gauld,2002
+  ventura Godoy & Gauld,2002

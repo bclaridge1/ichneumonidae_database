@@ -1,0 +1,17 @@
+Statistics/Alomyinae/host
+Hepialidae-Hepialus humuli
+     Alomya debellator (Fabricius,1775)
+Hepialidae-Hypophassus signifer sinensis
+     Megalomya hepialivora He,1991
+Hepialidae-Korscheltellus lupulinus
+     Alomya debellator (Fabricius,1775); Alomya semiflava Stephens,1835
+Hepialidae-Triodia sylvina
+     Alomya debellator (Fabricius,1775)
+Lasiocampidae-Euthrix potatoria
+     Alomya debellator (Fabricius,1775)
+Noctuidae-Autographa gamma (Mentha spicata)
+     Alomya debellator (Fabricius,1775)
+Noctuidae-Xestia triangulum
+     Alomya debellator (Fabricius,1775)
+Sphingidae-Sphinx ligustri
+     Alomya debellator (Fabricius,1775)

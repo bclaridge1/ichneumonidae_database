@@ -1,0 +1,740 @@
+#!/usr/bin/env python3
+"""
+Ichneumonidae Database CLI
+
+A command-line interface for querying and updating the database.
+
+Usage:
+    ichdb search <query>           Search for taxa by name
+    ichdb species <genus> <epithet> Show species details with synonyms
+    ichdb genus <name>              Show genus details
+    ichdb hosts <genus> <epithet>   Show host records for a species
+    ichdb distribution <genus> <epithet>  Show distribution
+    ichdb stats                     Show database statistics
+
+    ichdb add-source <key> <authors> <year> <title>
+        Add a literature source (key is like "Heinrich1967")
+
+    ichdb add-species <genus> <epithet> <author> <year> <source_key> [original_genus]
+        Add a new species to an existing genus
+
+    ichdb add-synonym <genus> <epithet> <syn_epithet> <syn_author> <syn_year> <source_key> [original_genus]
+        Add a synonym to an existing species
+
+    ichdb add-distribution <genus> <epithet> <region> <source_key>
+        Add a distribution record for a species
+
+    ichdb move-genus <genus> <tribe_or_subfamily> <source_key> [--no-tribe] [--correction]
+        Move a genus to a different tribe (or subfamily with --no-tribe)
+
+    ichdb move-species <genus> <epithet> <new_genus> <source_key> [--correction]
+        Transfer a species to a different genus
+
+    ichdb promote-tribe <tribe> <author> <year> <source_key>
+        Promote a tribe to subfamily rank
+
+    ichdb demote-subfamily <subfamily> <target_subfamily> <author> <year> <source_key>
+        Demote a subfamily to tribe rank within another subfamily
+
+    ichdb merge-tribes <tribe_to_absorb> <surviving_tribe> <source_key>
+        Merge one tribe into another
+
+    ichdb changes [limit]
+        Show recent taxonomic changes (default: 20)
+
+Examples:
+    ichdb add-source Heinrich1967 "Heinrich" 1967 "Synopsis of Nearctic Ichneumoninae"
+    ichdb add-species Coelichneumon testsp Heinrich 1967 Heinrich1967
+    ichdb add-synonym Coelichneumon validus oldname Smith 1900 Heinrich1967 Ichneumon
+    ichdb add-distribution Coelichneumon validus "New York" Heinrich1967
+    ichdb move-genus Capitojoppa ICHNEUMONINI Smith2023
+    ichdb move-genus Capitojoppa ICHNEUMONINAE Smith2023 --no-tribe
+    ichdb promote-tribe PHYGADEUONTINI "Santos" 2024 Santos2024
+    ichdb merge-tribes CERATOJOPPINI ICHNEUMONINI Smith2023
+"""
+
+import sqlite3
+import sys
+import json
+from pathlib import Path
+
+# Resolve symlinks to get the real script location
+SCRIPT_DIR = Path(__file__).resolve().parent
+DB_PATH = SCRIPT_DIR / "data" / "ichneumonidae.db"
+
+# Add scripts/ to path for shared modules
+sys.path.insert(0, str(SCRIPT_DIR / "scripts"))
+from reclassify import (move_genus as _move_genus, move_species as _move_species,
+                         promote_tribe as _promote_tribe, demote_subfamily as _demote_subfamily,
+                         merge_tribes as _merge_tribes, get_recent_changes)
+
+
+def get_connection():
+    if not DB_PATH.exists():
+        print(f"Database not found at {DB_PATH}")
+        print("Run: python scripts/import_all.py to create it")
+        sys.exit(1)
+    return sqlite3.connect(DB_PATH)
+
+
+def cmd_search(query, limit=20):
+    """Search for taxa by name."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    query_pattern = f"%{query}%"
+
+    # Search genera
+    cursor.execute("""
+        SELECT 'genus', g.name, g.subgenus, g.author, g.year, t.name as tribe, sf.name as subfamily
+        FROM genera g
+        LEFT JOIN tribes t ON g.tribe_id = t.id
+        LEFT JOIN subfamilies sf ON g.subfamily_id = sf.id
+        WHERE g.name LIKE ? OR g.subgenus LIKE ?
+        LIMIT ?
+    """, (query_pattern, query_pattern, limit))
+    genera = cursor.fetchall()
+
+    # Search species - exclude malformed entries (epithet should be lowercase only)
+    cursor.execute("""
+        SELECT 'species', g.name, s.epithet, s.author, s.year, s.original_genus
+        FROM species s
+        JOIN genera g ON s.genus_id = g.id
+        WHERE (s.epithet LIKE ? OR g.name LIKE ?)
+        AND s.epithet GLOB '[a-z]*'
+        AND s.epithet NOT LIKE '%,%'
+        ORDER BY g.name, s.epithet
+        LIMIT ?
+    """, (query_pattern, query_pattern, limit))
+    species = cursor.fetchall()
+
+    print(f"\nSearch results for '{query}':\n")
+
+    if genera:
+        print("GENERA:")
+        for row in genera:
+            subg = f" ({row[2]})" if row[2] else ""
+            classification = f"{row[6]}: {row[5]}" if row[6] else row[5]
+            print(f"  {row[1]}{subg} {row[3]},{row[4]} [{classification}]")
+
+    if species:
+        print("\nSPECIES:")
+        for row in species:
+            orig = f" (from {row[5]})" if row[5] else ""
+            print(f"  {row[1]} {row[2]} {row[3]},{row[4]}{orig}")
+
+    if not genera and not species:
+        print("  No results found.")
+
+    conn.close()
+
+
+def cmd_species(genus, epithet):
+    """Show species details with synonyms."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    # Get species info
+    cursor.execute("""
+        SELECT s.id, g.name, g.subgenus, s.epithet, s.author, s.year,
+               s.original_genus, s.status, t.name as tribe, sf.name as subfamily
+        FROM species s
+        JOIN genera g ON s.genus_id = g.id
+        LEFT JOIN tribes t ON g.tribe_id = t.id
+        LEFT JOIN subfamilies sf ON g.subfamily_id = sf.id
+        WHERE g.name = ? AND s.epithet = ?
+    """, (genus, epithet))
+    species = cursor.fetchone()
+
+    if not species:
+        print(f"Species not found: {genus} {epithet}")
+        conn.close()
+        return
+
+    species_id = species[0]
+
+    print(f"\n{species[1]} {species[3]} {species[4]},{species[5]}")
+    if species[6]:
+        print(f"  Originally described in: {species[6]}")
+    if species[9]:
+        print(f"  Subfamily: {species[9]}")
+    print(f"  Tribe: {species[8]}")
+    print(f"  Status: {species[7]}")
+
+    # Get synonyms
+    cursor.execute("""
+        SELECT synonym_epithet, author, year, original_genus, annotations
+        FROM species_synonyms
+        WHERE valid_species_id = ?
+        ORDER BY year
+    """, (species_id,))
+    synonyms = cursor.fetchall()
+
+    if synonyms:
+        print(f"\n  Synonyms ({len(synonyms)}):")
+        for syn in synonyms:
+            orig = f" ({syn[3]})" if syn[3] else ""
+            annot = ""
+            if syn[4]:
+                try:
+                    annot_list = json.loads(syn[4])
+                    if annot_list:
+                        annot = f" [{', '.join(annot_list)}]"
+                except:
+                    pass
+            author_str = f"{syn[1]},{syn[2]}" if syn[1] and syn[2] else syn[1] or ""
+            print(f"    = {syn[0]} {author_str}{orig}{annot}")
+
+    conn.close()
+
+
+def cmd_genus(name):
+    """Show genus details."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        SELECT g.id, g.name, g.subgenus, g.author, g.year, t.name as tribe, sf.name as subfamily
+        FROM genera g
+        LEFT JOIN tribes t ON g.tribe_id = t.id
+        LEFT JOIN subfamilies sf ON g.subfamily_id = sf.id
+        WHERE g.name = ?
+    """, (name,))
+    genera = cursor.fetchall()
+
+    if not genera:
+        print(f"Genus not found: {name}")
+        conn.close()
+        return
+
+    for genus in genera:
+        genus_id = genus[0]
+        subg = f" ({genus[2]})" if genus[2] else ""
+        print(f"\n{genus[1]}{subg} {genus[3]},{genus[4]}")
+        if genus[6]:
+            print(f"  Subfamily: {genus[6]}")
+        print(f"  Tribe: {genus[5]}")
+
+        # Get synonyms
+        cursor.execute("""
+            SELECT synonym_name, author, year, annotations
+            FROM genus_synonyms
+            WHERE valid_genus_id = ?
+        """, (genus_id,))
+        synonyms = cursor.fetchall()
+
+        if synonyms:
+            print(f"\n  Genus synonyms ({len(synonyms)}):")
+            for syn in synonyms:
+                annot = ""
+                if syn[3]:
+                    try:
+                        annot_list = json.loads(syn[3])
+                        if annot_list:
+                            annot = f" [{', '.join(annot_list)}]"
+                    except:
+                        pass
+                print(f"    = {syn[0]} {syn[1]},{syn[2]}{annot}")
+
+        # Count species
+        cursor.execute("""
+            SELECT COUNT(*) FROM species WHERE genus_id = ?
+        """, (genus_id,))
+        sp_count = cursor.fetchone()[0]
+        print(f"\n  Species count: {sp_count}")
+
+    conn.close()
+
+
+def cmd_hosts(genus, epithet):
+    """Show host records for a species."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        SELECT h.family, h.genus, h.species, h.plant_host
+        FROM host_records hr
+        JOIN host_taxa h ON hr.host_id = h.id
+        JOIN species s ON hr.parasitoid_species_id = s.id
+        JOIN genera g ON s.genus_id = g.id
+        WHERE g.name = ? AND s.epithet = ?
+        ORDER BY h.family, h.genus, h.species
+    """, (genus, epithet))
+    hosts = cursor.fetchall()
+
+    print(f"\nHost records for {genus} {epithet}:\n")
+
+    if hosts:
+        for h in hosts:
+            host_name = f"{h[1]} {h[2]}" if h[2] else h[1] or "unknown"
+            plant = f" on {h[3]}" if h[3] else ""
+            print(f"  {h[0]}: {host_name}{plant}")
+    else:
+        print("  No host records found.")
+
+    conn.close()
+
+
+def cmd_distribution(genus, epithet):
+    """Show distribution for a species."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        SELECT r.name, r.region_type
+        FROM distributions d
+        JOIN regions r ON d.region_id = r.id
+        JOIN species s ON d.species_id = s.id
+        JOIN genera g ON s.genus_id = g.id
+        WHERE g.name = ? AND s.epithet = ?
+        ORDER BY r.name
+    """, (genus, epithet))
+    regions = cursor.fetchall()
+
+    print(f"\nDistribution for {genus} {epithet}:\n")
+
+    if regions:
+        for r in regions:
+            print(f"  {r[0]}")
+    else:
+        print("  No distribution records found.")
+
+    conn.close()
+
+
+def cmd_stats():
+    """Show database statistics."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    print("\nDatabase Statistics:\n")
+
+    tables = [
+        ('sources', 'Literature sources'),
+        ('subfamilies', 'Subfamilies'),
+        ('tribes', 'Tribes'),
+        ('genera', 'Genera'),
+        ('species', 'Species'),
+        ('subspecies', 'Subspecies'),
+        ('genus_synonyms', 'Genus synonyms'),
+        ('species_synonyms', 'Species synonyms'),
+        ('regions', 'Geographic regions'),
+        ('distributions', 'Distribution records'),
+        ('host_taxa', 'Host taxa'),
+        ('host_records', 'Host records'),
+        ('type_designations', 'Type designations'),
+    ]
+
+    for table, label in tables:
+        cursor.execute(f"SELECT COUNT(*) FROM {table}")
+        count = cursor.fetchone()[0]
+        print(f"  {label}: {count:,}")
+
+    conn.close()
+
+
+def cmd_add_source(citation_key, authors, year, title):
+    """Add a literature source."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        INSERT INTO sources (citation_key, authors, year, title)
+        VALUES (?, ?, ?, ?)
+    """, (citation_key, authors, int(year), title))
+
+    conn.commit()
+    print(f"Added source: {citation_key}")
+    conn.close()
+
+
+def cmd_add_species(genus, epithet, author, year, source_key, original_genus=None):
+    """Add a new species."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    # Find the genus
+    cursor.execute("SELECT id FROM genera WHERE name = ?", (genus,))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Genus '{genus}' not found in database")
+        conn.close()
+        return
+
+    genus_id = result[0]
+
+    # Find the source
+    cursor.execute("SELECT id FROM sources WHERE citation_key = ?", (source_key,))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Source '{source_key}' not found. Add it first with: ichdb add-source")
+        conn.close()
+        return
+
+    source_id = result[0]
+
+    # Check if species already exists
+    cursor.execute("""
+        SELECT id FROM species WHERE genus_id = ? AND epithet = ?
+    """, (genus_id, epithet))
+    if cursor.fetchone():
+        print(f"Error: {genus} {epithet} already exists in database")
+        conn.close()
+        return
+
+    # Insert the species
+    cursor.execute("""
+        INSERT INTO species (genus_id, epithet, author, year, original_genus, source_id)
+        VALUES (?, ?, ?, ?, ?, ?)
+    """, (genus_id, epithet, author, int(year), original_genus, source_id))
+
+    conn.commit()
+    print(f"Added species: {genus} {epithet} {author},{year}")
+    conn.close()
+
+
+def cmd_add_synonym(genus, epithet, syn_epithet, syn_author, syn_year, source_key, original_genus=None):
+    """Add a synonym for an existing species."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    # Find the valid species
+    cursor.execute("""
+        SELECT s.id FROM species s
+        JOIN genera g ON s.genus_id = g.id
+        WHERE g.name = ? AND s.epithet = ?
+    """, (genus, epithet))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Species '{genus} {epithet}' not found in database")
+        conn.close()
+        return
+
+    species_id = result[0]
+
+    # Find the source
+    cursor.execute("SELECT id FROM sources WHERE citation_key = ?", (source_key,))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Source '{source_key}' not found. Add it first with: ichdb add-source")
+        conn.close()
+        return
+
+    source_id = result[0]
+
+    # Insert the synonym
+    cursor.execute("""
+        INSERT INTO species_synonyms
+        (valid_species_id, synonym_epithet, author, year, original_genus, source_id)
+        VALUES (?, ?, ?, ?, ?, ?)
+    """, (species_id, syn_epithet, syn_author, int(syn_year), original_genus, source_id))
+
+    conn.commit()
+    print(f"Added synonym: {syn_epithet} {syn_author},{syn_year} = {genus} {epithet}")
+    conn.close()
+
+
+def cmd_add_distribution(genus, epithet, region, source_key):
+    """Add a distribution record for a species."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    # Find the species
+    cursor.execute("""
+        SELECT s.id FROM species s
+        JOIN genera g ON s.genus_id = g.id
+        WHERE g.name = ? AND s.epithet = ?
+    """, (genus, epithet))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Species '{genus} {epithet}' not found in database")
+        conn.close()
+        return
+
+    species_id = result[0]
+
+    # Find or create the region
+    cursor.execute("SELECT id FROM regions WHERE name = ?", (region,))
+    result = cursor.fetchone()
+    if result:
+        region_id = result[0]
+    else:
+        cursor.execute("""
+            INSERT INTO regions (name, region_type) VALUES (?, 'unknown')
+        """, (region,))
+        region_id = cursor.lastrowid
+        print(f"Created new region: {region}")
+
+    # Find the source
+    cursor.execute("SELECT id FROM sources WHERE citation_key = ?", (source_key,))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Source '{source_key}' not found. Add it first with: ichdb add-source")
+        conn.close()
+        return
+
+    source_id = result[0]
+
+    # Insert the distribution
+    cursor.execute("""
+        INSERT OR IGNORE INTO distributions (species_id, region_id, source_id)
+        VALUES (?, ?, ?)
+    """, (species_id, region_id, source_id))
+
+    conn.commit()
+    print(f"Added distribution: {genus} {epithet} in {region}")
+    conn.close()
+
+
+def _get_source_id(cursor, source_key):
+    """Helper to look up source_id from citation_key."""
+    cursor.execute("SELECT id FROM sources WHERE citation_key = ?", (source_key,))
+    result = cursor.fetchone()
+    if not result:
+        print(f"Error: Source '{source_key}' not found. Add it first with: ichdb add-source")
+        return None
+    return result[0]
+
+
+def cmd_move_genus(genus_name, target_name, source_key, no_tribe=False, correction=False):
+    """Move a genus to a different tribe or subfamily."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    source_id = _get_source_id(cursor, source_key)
+    if not source_id:
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM genera WHERE name = ?", (genus_name,))
+    genus = cursor.fetchone()
+    if not genus:
+        print(f"Error: Genus '{genus_name}' not found")
+        conn.close()
+        return
+
+    if no_tribe:
+        # Target is a subfamily
+        cursor.execute("SELECT id FROM subfamilies WHERE name = ?", (target_name.upper(),))
+        sf = cursor.fetchone()
+        if not sf:
+            print(f"Error: Subfamily '{target_name}' not found")
+            conn.close()
+            return
+        result = _move_genus(conn, genus[0], None, sf[0], source_id,
+                             is_correction=correction)
+    else:
+        # Target is a tribe
+        cursor.execute("SELECT id, subfamily_id FROM tribes WHERE name = ?", (target_name.upper(),))
+        tribe = cursor.fetchone()
+        if not tribe:
+            print(f"Error: Tribe '{target_name}' not found")
+            conn.close()
+            return
+        result = _move_genus(conn, genus[0], tribe[0], tribe[1], source_id,
+                             is_correction=correction)
+
+    print(f"Moved genus {result['genus']} ({result['change_type']})")
+    conn.close()
+
+
+def cmd_move_species(genus, epithet, new_genus, source_key, correction=False):
+    """Transfer a species to a different genus."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    source_id = _get_source_id(cursor, source_key)
+    if not source_id:
+        conn.close()
+        return
+
+    cursor.execute("""
+        SELECT s.id FROM species s
+        JOIN genera g ON s.genus_id = g.id
+        WHERE g.name = ? AND s.epithet = ?
+    """, (genus, epithet))
+    sp = cursor.fetchone()
+    if not sp:
+        print(f"Error: Species '{genus} {epithet}' not found")
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM genera WHERE name = ?", (new_genus,))
+    ng = cursor.fetchone()
+    if not ng:
+        print(f"Error: Genus '{new_genus}' not found")
+        conn.close()
+        return
+
+    result = _move_species(conn, sp[0], ng[0], source_id, is_correction=correction)
+    print(f"Transferred {result['species']} ({result['change_type']})")
+    conn.close()
+
+
+def cmd_promote_tribe(tribe_name, author, year, source_key):
+    """Promote a tribe to subfamily rank."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    source_id = _get_source_id(cursor, source_key)
+    if not source_id:
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM tribes WHERE name = ?", (tribe_name.upper(),))
+    tribe = cursor.fetchone()
+    if not tribe:
+        print(f"Error: Tribe '{tribe_name}' not found")
+        conn.close()
+        return
+
+    result = _promote_tribe(conn, tribe[0], author, int(year), source_id)
+    print(f"Promoted {result['tribe']} to {result['new_subfamily']} ({result['genera_moved']} genera moved)")
+    conn.close()
+
+
+def cmd_demote_subfamily(sf_name, target_sf_name, author, year, source_key):
+    """Demote a subfamily to tribe rank."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    source_id = _get_source_id(cursor, source_key)
+    if not source_id:
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM subfamilies WHERE name = ?", (sf_name.upper(),))
+    sf = cursor.fetchone()
+    if not sf:
+        print(f"Error: Subfamily '{sf_name}' not found")
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM subfamilies WHERE name = ?", (target_sf_name.upper(),))
+    target = cursor.fetchone()
+    if not target:
+        print(f"Error: Target subfamily '{target_sf_name}' not found")
+        conn.close()
+        return
+
+    result = _demote_subfamily(conn, sf[0], target[0], author, int(year), source_id)
+    print(f"Demoted {result['subfamily']} to {result['new_tribe']} under {result['target_subfamily']} ({result['genera_moved']} genera moved)")
+    conn.close()
+
+
+def cmd_merge_tribes(source_tribe, surviving_tribe, source_key):
+    """Merge one tribe into another."""
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    source_id = _get_source_id(cursor, source_key)
+    if not source_id:
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM tribes WHERE name = ?", (source_tribe.upper(),))
+    src = cursor.fetchone()
+    if not src:
+        print(f"Error: Tribe '{source_tribe}' not found")
+        conn.close()
+        return
+
+    cursor.execute("SELECT id FROM tribes WHERE name = ?", (surviving_tribe.upper(),))
+    surv = cursor.fetchone()
+    if not surv:
+        print(f"Error: Tribe '{surviving_tribe}' not found")
+        conn.close()
+        return
+
+    result = _merge_tribes(conn, src[0], surv[0], source_id)
+    print(f"Merged {result['merged']} into {result['into']} ({result['genera_moved']} genera moved)")
+    conn.close()
+
+
+def cmd_changes(limit=20):
+    """Show recent taxonomic changes."""
+    conn = get_connection()
+    changes = get_recent_changes(conn, limit=limit)
+
+    print(f"\nRecent Taxonomic Changes:\n")
+
+    if changes:
+        for c in changes:
+            date = c["applied_at"][:10] if c["applied_at"] else "?"
+            notes = f" - {c['notes']}" if c["notes"] else ""
+            print(f"  [{date}] {c['change_type']:20s} {c['taxon_name']} (source: {c['citation_key']}){notes}")
+    else:
+        print("  No taxonomic changes recorded yet.")
+
+    conn.close()
+
+
+def print_help():
+    print(__doc__)
+
+
+def main():
+    if len(sys.argv) < 2:
+        print_help()
+        sys.exit(1)
+
+    command = sys.argv[1]
+
+    if command == 'search' and len(sys.argv) >= 3:
+        cmd_search(sys.argv[2])
+    elif command == 'species' and len(sys.argv) >= 4:
+        cmd_species(sys.argv[2], sys.argv[3])
+    elif command == 'genus' and len(sys.argv) >= 3:
+        cmd_genus(sys.argv[2])
+    elif command == 'hosts' and len(sys.argv) >= 4:
+        cmd_hosts(sys.argv[2], sys.argv[3])
+    elif command == 'distribution' and len(sys.argv) >= 4:
+        cmd_distribution(sys.argv[2], sys.argv[3])
+    elif command == 'stats':
+        cmd_stats()
+    elif command == 'add-source' and len(sys.argv) >= 6:
+        cmd_add_source(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
+    elif command == 'add-species' and len(sys.argv) >= 7:
+        # ichdb add-species <genus> <epithet> <author> <year> <source_key> [original_genus]
+        original_genus = sys.argv[7] if len(sys.argv) > 7 else None
+        cmd_add_species(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6], original_genus)
+    elif command == 'add-synonym' and len(sys.argv) >= 8:
+        # ichdb add-synonym <genus> <epithet> <syn_epithet> <syn_author> <syn_year> <source_key> [original_genus]
+        original_genus = sys.argv[8] if len(sys.argv) > 8 else None
+        cmd_add_synonym(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6], sys.argv[7], original_genus)
+    elif command == 'add-distribution' and len(sys.argv) >= 6:
+        # ichdb add-distribution <genus> <epithet> <region> <source_key>
+        cmd_add_distribution(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
+    elif command == 'move-genus' and len(sys.argv) >= 5:
+        # ichdb move-genus <genus> <tribe_or_subfamily> <source_key> [--no-tribe] [--correction]
+        no_tribe = '--no-tribe' in sys.argv
+        correction = '--correction' in sys.argv
+        cmd_move_genus(sys.argv[2], sys.argv[3], sys.argv[4],
+                       no_tribe=no_tribe, correction=correction)
+    elif command == 'move-species' and len(sys.argv) >= 6:
+        # ichdb move-species <genus> <epithet> <new_genus> <source_key> [--correction]
+        correction = '--correction' in sys.argv
+        cmd_move_species(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5],
+                         correction=correction)
+    elif command == 'promote-tribe' and len(sys.argv) >= 6:
+        # ichdb promote-tribe <tribe> <author> <year> <source_key>
+        cmd_promote_tribe(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5])
+    elif command == 'demote-subfamily' and len(sys.argv) >= 7:
+        # ichdb demote-subfamily <subfamily> <target_subfamily> <author> <year> <source_key>
+        cmd_demote_subfamily(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6])
+    elif command == 'merge-tribes' and len(sys.argv) >= 5:
+        # ichdb merge-tribes <tribe_to_absorb> <surviving_tribe> <source_key>
+        cmd_merge_tribes(sys.argv[2], sys.argv[3], sys.argv[4])
+    elif command == 'changes':
+        limit = int(sys.argv[2]) if len(sys.argv) >= 3 else 20
+        cmd_changes(limit)
+    elif command in ['help', '-h', '--help']:
+        print_help()
+    else:
+        print(f"Unknown command or missing arguments: {command}")
+        print_help()
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

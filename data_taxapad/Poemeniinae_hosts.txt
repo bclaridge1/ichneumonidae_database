@@ -1,0 +1,187 @@
+Statistics/Poemeniinae/host
+Bostrichidae-Bostrichus stenographus
+     Deuteroxorides elevator (Panzer,1799)
+Buprestidae-Agrilus cyaneoniger
+     Deuteroxorides orientalis (Uchida,1928)
+Buprestidae-Agrilus planipennis
+     Deuteroxorides orientalis (Uchida,1928)
+Buprestidae-Dicerea divaricata
+     Podoschistus vittifrons (Cresson,1868)
+Buprestidae-Lampra mirifica
+     Podoschistus scutellaris (Desvignes,1856)
+Buprestidae-Melanophila cyanea
+     Poemenia notata Holmgren,1859
+Buprestidae-Melanophila drummondi
+     Neoxorides borealis (Cresson,1870)
+Buprestidae-Ptosima undecimmaculata
+     Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Acanthocinus aedilis
+     Neoxorides collaris (Gravenhorst,1829); Poemenia notata Holmgren,1859
+Cerambycidae-Acanthocinus carinulatus
+     Neoxorides collaris (Gravenhorst,1829)
+Cerambycidae-Acanthocinus griseus
+     Neoxorides collaris (Gravenhorst,1829)
+Cerambycidae-Arhopalus rusticus
+     Poemenia notata Holmgren,1859
+Cerambycidae-Aromia moschata
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Asemum striatum
+     Neoxorides nitens (Gravenhorst,1829); Poemenia notata Holmgren,1859
+Cerambycidae-Atimia dorsalis
+     Neoxorides borealis (Cresson,1870)
+Cerambycidae-Batocera horsfieldi (Juglans regia)
+     Eugalta hubeiensis He,1996
+Cerambycidae-Callidium aeneum
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Chlorophorus diadema
+     Rodrigama longissima (Sheng & Sun,2010)
+Cerambycidae-Clytus arietis
+     Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Dorcaschema nigrum
+     Neoxorides caryae (Harrington,1891)
+Cerambycidae-Eutetrapha sedecempunctata
+     Podoschistus alpensis (Uchida,1928)
+Cerambycidae-Graphisurus fasciatus
+     Podoschistus vittifrons (Cresson,1868)
+Cerambycidae-Hylotrupes bajulus
+     Neoxorides borealis (Cresson,1870)
+Cerambycidae-Leioderus kollari
+     Deuteroxorides elevator (Panzer,1799); Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Leiopus nebulosus
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Leptura
+     Poemenia thoracica (Cresson,1879)
+Cerambycidae-Mesosa myops
+     Podoschistus alpensis (Uchida,1928)
+Cerambycidae-Moechotypa diphysis
+     Neoxorides longiacer Sheng,1998
+Cerambycidae-Molorchus minor
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Nothorhina punctata
+     Poemenia notata Holmgren,1859
+Cerambycidae-Obrium cantharinum
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Paratimia conicola
+     Poemenia americana (Cresson,1870)
+Cerambycidae-Paratimia conicola (Pinus attenuata)
+     Poemenia americana (Cresson,1870)
+Cerambycidae-Phymatodes maaki
+     Podoschistus alpensis (Uchida,1928)
+Cerambycidae-Phymatodes testaceus
+     Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Plagionotus arcuatus
+     Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Plagionotus detritus
+     Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Pogonocherus eugeniae
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Prionus coriarius
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Pyrrhidium sanguineum
+     Neoxorides nitens (Gravenhorst,1829)
+Cerambycidae-Rhagium
+     Neoxorides collaris (Gravenhorst,1829)
+Cerambycidae-Rhagium inquisitor
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829)
+Cerambycidae-Rhodopina lewisii
+     Cnastis vulgaris (Uchida,1928)
+Cerambycidae-Saperda carcharias
+     Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856)
+Cerambycidae-Saperda discoidea
+     Neoxorides caryae (Harrington,1891)
+Cerambycidae-Saperda populnea
+     Deuteroxorides elevator (Panzer,1799)
+Cerambycidae-Saperda tridentata
+     Neoxorides caryae (Harrington,1891)
+Cerambycidae-Semanotus ligneus
+     Neoxorides borealis (Cresson,1870)
+Cerambycidae-Tetropium
+     Neoxorides varipes (Holmgren,1860)
+Cerambycidae-Tetropium castaneum
+     Neoxorides collaris (Gravenhorst,1829); Neoxorides nitens (Gravenhorst,1829); Podoschistus scutellaris (Desvignes,1856)
+Cerambycidae-Tetropium fuscum
+     Deuteroxorides elevator (Panzer,1799); Neoxorides collaris (Gravenhorst,1829)
+Cerambycidae-Tetropium gabrieli
+     Neoxorides collaris (Gravenhorst,1829)
+Cerambycidae-Tetropium velutinum
+     Neoxorides borealis (Cresson,1870); Podoschistus vittifrons (Cresson,1868)
+Cerambycidae-Xylariopsis mimica
+     Poemenia hectica (Gravenhorst,1829)
+Cossidae-Zeuzera pyrina
+     Neoxorides nitens (Gravenhorst,1829)
+Curculionidae-Dendroctonus micans
+     Neoxorides collaris (Gravenhorst,1829)
+Curculionidae-Gasterocercus depressirostris
+     Neoxorides nitens (Gravenhorst,1829)
+Curculionidae-Mesites tardyi
+     Deuteroxorides elevator (Panzer,1799)
+Curculionidae-Pissodes harcyniae
+     Podoschistus scutellaris (Desvignes,1856)
+Curculionidae-Pissodes nitidus
+     Deuteroxorides orientalis (Uchida,1928)
+Curculionidae-Scolytus quadrispinosus
+     Neoxorides caryae (Harrington,1891)
+Cynipidae-Adleria kollari
+     Poemenia notata Holmgren,1859
+Cynipidae-Disholcaspis truckeensis
+     Poemenia pacifica Habeck & Townes,1960
+Ichneumonidae-Rhyssa persuasoria
+     Pseudorhyssa nigricornis (Ratzeburg,1852)
+Ichneumonidae-Rhyssella approximator (Xiphydria)
+     Pseudorhyssa alpestris (Holmgren,1860)
+Ichneumonidae-Rhyssella obliterata (Xiphydria)
+     Pseudorhyssa alpestris (Holmgren,1860)
+Megachilidae-Osmia
+     Poemenia americana (Cresson,1870)
+Megachilidae-Osmia lignaria propinqua
+     Poemenia thoracica (Cresson,1879)
+Raphidiidae-Phaeostigma notata
+     Poemenia hectica (Gravenhorst,1829)
+Sesiidae-Synanthedon formicaeformis
+     Deuteroxorides elevator (Panzer,1799)
+Siricidae-Sirex juvencus
+     Pseudorhyssa nigricornis (Ratzeburg,1852)
+Siricidae-Sirex noctilio
+     Pseudorhyssa alpestris (Holmgren,1860); Pseudorhyssa nigricornis (Ratzeburg,1852)
+Siricidae-Tremex columba
+     Podoschistus vittifrons (Cresson,1868)
+Siricidae-Urocerus phantoma
+     Pseudorhyssa alpestris (Holmgren,1860)
+Siricidae-Xeris spectrum
+     Poemenia hectica (Gravenhorst,1829)
+Sphecidae-Passaloecus borealis
+     Poemenia notata Holmgren,1859
+Sphecidae-Passaloecus corniger
+     Poemenia collaris (Haupt,1917); Poemenia notata Holmgren,1859
+Sphecidae-Passaloecus cuspidatus
+     Poemenia americana (Cresson,1870)
+Sphecidae-Passaloecus eremita
+     Poemenia notata Holmgren,1859
+Sphecidae-Passaloecus monilicornis
+     Poemenia hectica (Gravenhorst,1829)
+Sphecidae-Passaloecus relativus
+     Poemenia americana (Cresson,1870)
+Sphecidae-Trypoxylon figulum
+     Poemenia notata Holmgren,1859
+Tortricidae-Cydia
+     Poemenia americana (Cresson,1870)
+Tortricidae-Cydia piperana
+     Poemenia americana (Cresson,1870)
+Tortricidae-Cydia piperana (Cydia injectiva)
+     Poemenia americana (Cresson,1870)
+Tortricidae-Cydia piperana (Pinus jeffreyi)
+     Poemenia americana (Cresson,1870)
+Tortricidae-Cydia toreuta
+     Neoxorides borealis (Cresson,1870); Poemenia americana (Cresson,1870)
+Tortricidae-Rhyacionia buoliana
+     Poemenia notata Holmgren,1859
+Tortricidae-Rhyacionia pinivorana
+     Poemenia notata Holmgren,1859
+Tortricidae-Tortrix viridana
+     Poemenia hectica (Gravenhorst,1829)
+Xiphydriidae-Xiphydria camelus
+     Neoxorides varipes (Holmgren,1860); Pseudorhyssa alpestris (Holmgren,1860)
+Xiphydriidae-Xiphydria longicollis
+     Neoxorides nitens (Gravenhorst,1829); Pseudorhyssa alpestris (Holmgren,1860)
+Xiphydriidae-Xiphydria prolongata
+     Pseudorhyssa alpestris (Holmgren,1860)

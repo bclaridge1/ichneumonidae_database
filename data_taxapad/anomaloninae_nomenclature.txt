@@ -1,0 +1,1187 @@
+ANOMALONINAE Viereck,1918
+ANOMALONINI Viereck,1918
+
+Anomalon Panzer,1804
+    Trachynotus Gravenhorst,1829  [homonym]
+    Ochlerus Gistel,1848  [homonym]
+    Nototrachys Marshall,1872
+    Ophiononeura Cameron,1905
+    Anomalum Schulz,1906
+    Erythrophion Cameron,1906
+    Stictophion Cameron,1906
+    Neogreeneia Viereck,1912
+    Trachyopterus Morley,1912
+    Pseudonototrachys Meyer,1930
+    Microcremastus Hedwig,1961
+  acevedoi Gauld & Bradshaw,1997
+  afflictum Theobald,1937  [fossil]
+  almagorense Schnee,2014
+  ambonense Kusigemati,1984
+  amseli (Hedwig,1961) (Microcremastus)
+  anae Gauld & Bradshaw,1997
+  arcuatum Dasch,1984
+  arizonicum Dasch,1984
+  ashmeadi Townes,1966
+      nigrum (Ashmead,1894) (Nototrachys)  [homonym]
+  australense (Morley,1912) (Nototrachys)
+  avanzoi Gauld & Bradshaw,1997
+  californicum (Cresson,1879) (Nototrachys)
+  canadense (Provancher,1879) (Trachynotus)
+  canoae Gauld & Bradshaw,1997
+  carinimarginum Sheng & Sun,2013
+  cerdasi Gauld & Bradshaw,1997
+  chinense (Kokujev,1915) (Nototrachys)
+  concolor (Szépligeti,1906) (Nototrachys)
+  confertum Brues,1910  [fossil]
+  constrictum Dasch,1984
+  coreanum (Uchida,1928) (Nototrachys)
+  cotoi Gauld & Bradshaw,1997
+  cruentatum (Geoffroy,1785) (Ichneumon)
+      petiolatum (Geoffroy,1785) (Ichneumon)
+      foliator (Fabricius,1798) (Ophion)
+      cruentatum Panzer,1804  [homonym]
+      humerale (Brullé,1832) (Trachynotus)
+      nigerrimum (Strobl,1904) (Trachynotus)
+      rufoorbitale (Cameron,1906) (Nototrachys)
+      flavoorbitale (Cameron,1907) (Nototrachys)
+      epiphanii Izquierdo,1977
+  cuetoi Gauld & Bradshaw,1997
+  curvatum Dasch,1984
+  deletum Brues,1910  [fossil]
+  duniae Gauld & Bradshaw,1997
+  ejuncidum Say,1835
+      basale (Cresson,1865) (Trachynotus)
+      variegatum (Szépligeti,1906) (Nototrachys)
+  excisum Brues,1910  [fossil]
+  extenuator (Fabricius,1804) (Ophion)
+  fermini Gauld & Bradshaw,1997
+  flavolabes Townes,1966
+      flavomaculatum (Cameron,1909) (Eugnomus)  [homonym]
+  flavomaculatum (Cameron,1905) (Ophiononeura)
+      bidentatum (Cameron,1906) (Ophiononeura)
+      rufidens (Cameron,1906) (Ophiononeura)
+  floridanum Dasch,1984
+  flosmaculum Wang,1982
+  formosanum (Uchida,1928) (Nototrachys)
+  frontale Cushman,1937
+  fulvomaculum Wang,1982
+  fulvopedes Wang,1982
+  fuscatum (Cresson,1865) (Trachynotus)
+  fuscipenne (Tosquinet,1900) (Trachynotus)
+  fuscipes (Cameron,1886) (Ophiopterus)
+      striatifrons (Cameron,1886) (Ophiopterus)
+  glabrum Dasch,1984
+  guisellea Gauld & Bradshaw,1997
+  hengduanense Wang,1985
+  intermedium (Szépligeti,1906) (Nototrachys)
+  japonicum (Uchida,1928) (Nototrachys)  [homonym]
+      moiwanum Uchida,1958  [homonym]
+  karlae Gauld & Bradshaw,1997
+  kozlovi (Kokujev,1915) (Nototrachys)
+      pallidum (Meyer,1930) (Pseudonototrachys)
+  kurumense Kusigemati,1983
+  kusigematii Momoi,1968
+  laticeps Rudow,1883  [? status]
+  levipectus (Enderlein,1921) (Nototrachys)
+  luteum Rudow,1883  [? status]
+  menlongelum Wang,1982
+  menlongus Wang,1982
+  minimum (Ashmead,1894) (Nototrachys)
+  miocenicum Cockerell,1919  [fossil]
+  montanum Dasch,1984
+  morleyi Gauld,1976
+  nepalense Kusigemati,1987
+  nigribase Cushman,1937
+  nigrum (Cameron,1886) (Ophiopterus)
+  nirvanum (Morley,1926) (Nototrachys)
+  novemmaculatum Kusigemati,1991
+  novoguineense (Szépligeti,1906) (Nototrachys)
+      taparilense (Cheesman,1936) (Nototrachys)
+  ocellatum Dasch,1984
+  ohharai Kusigemati,1983
+  ovandoi Gauld & Bradshaw,1997
+  pabloi Gauld & Bradshaw,1997
+  palaeon Weyenbergh,1874  [fossil]
+  pardalus (Masi,1932) (Nototrachys)
+  petronae Gauld & Bradshaw,1997
+  picticorne (Viereck,1912) (Neogreeneia)
+  planobucca Lee,2007
+  primum (Morley,1912) (Trachyopterus)
+  protogaeum Heer,1850  [fossil]
+  punctatulum (Seyrig,1935) (Nototrachys)
+  reticulatum (Cresson,1865) (Trachynotus)
+  rufipes (Cameron,1906) (Stictophion)
+      ferrugineum (Cameron,1906) (Erythrophion)
+      nigricans (Cameron,1906) (Stictophion)
+  rufiventris Rudow,1883  [? status]
+  rufopetiolatum Kusigemati,1987
+  secernendum Costa,1886  [? status]
+      posticum Costa,1886
+  sinuatum (Morley,1912) (Nototrachys)
+  subxishuangum Wang,1982
+  teresscutella Lee,2007
+  texanum (Cresson,1872) (Trachynotus)
+  tisisthenes (Morley,1926) (Nototrachys)
+      flavomaculatum (Cameron,1905) (Nototrachys)  [homonym]
+      flavomaculatum (Cameron,1905) (Nototrachys)  [homonym]
+      callicrates (Morley,1926) (Nototrachys)
+  ugaldei Gauld & Bradshaw,1997
+  variistriatum (Morley,1912) (Nototrachys)
+      reticulatum (Cameron,1905) (Nototrachys)  [homonym]
+  venustulum (Tosquinet,1896) (Cremastus)
+      zimini (Meyer,1929) (Cremastus)
+  victorovi Momoi,1968
+  villegasi Gauld & Bradshaw,1997
+  vivum Cresson,1879  [? status]
+  xishuangus Wang,1982
+  yescai Gauld & Bradshaw,1997
+  yoshiyasui Kusigemati,1985
+
+Hiatensor Brues,1910
+  semirutus Brues,1910  [fossil]
+      funditus Brues,1910  [fossil]
+
+GRAVENHORSTIINI Enderlein,1912
+
+Agrypon Förster,1860
+    Trichionotus Cameron,1905
+    Trichonotus Cameron,1905  [homonym]
+    Agrypum Schulz,1906
+    Odontagrypon Cameron,1906
+    Paragrypon Uchida,1941
+    Dioborus Rao,1953
+  adiscoidellatum (Constantineanu & Petcu,1969) (Trichonotus)
+  agnatum (Cresson,1874) (Anomalon)
+  alaskense (Ashmead,1902) (Atrometus)
+  albiditarsum (Morley,1913) (Podogaster)
+  alpinum (Davis,1898) (Anomalon)
+  ambomum Gauld,1978
+  anale (Say,1829) (Ophion)
+  andalusiacum (Strobl,1904) (Anomalon)
+  angulatum Dasch,1984
+  annulare Dasch,1984
+  anomelas (Gravenhorst,1829) (Anomalon)
+      furtivum Förster,1860
+      trochanteratum (Holmgren,1860) (Anomalon)
+      rufipes Kiss,1926
+  anxium (Wesmael,1849) (Anomalon)
+      minutum (Bridgman,1884) (Anomalon)  [homonym]
+      minutum (Bridgman & Fitch,1884) (Anomalon)
+      pictum Kiss,1924
+      brachycerum Hellén,1950
+  apistum Gauld,1978
+  augrhantum Gauld,1978
+  basimarginatum Kusigemati,1987
+  batis (Ratzeburg,1855) (Anomalon)
+      serpentinum Förster,1860
+      stenostigma (Thomson,1892) (Anomalon)
+      segne (Tosquinet,1896) (Anomalon)
+  brunneum Dasch,1984
+  caliginosum (Tosquinet,1903) (Anomalon)
+      nigricans Szépligeti,1906
+  canaliculatum (Ratzeburg,1844) (Anomalon)
+  caribbaeum Bland,1984
+  carinatum Wang,1985
+  carinifer Schmid,1970
+  celastrinae Uchida,1954
+  celenellum Gauld,1978
+  chinense Wang,1984
+  chivense (Meyer,1929) (Labrorychus)
+  chlamidatum (Provancher,1886) (Anomalon)
+      flavifrons (Ashmead,1902) (Atrometus)  [nomen nudum]
+  clandestinum (Gravenhorst,1829) (Anomalon)
+      capillosum (Hartig,1838) (Anomalon)
+      affine (Holmgren,1857) (Anomalon)  [homonym]
+      brachypterum Förster,1860
+      clandestinum Förster,1860  [homonym]
+      boreale Ashmead,1890
+      ruficoxis (Szépligeti,1899) (Labrorychus)
+      flavopunctatum (Kiss,1933) (Blaptocampus)
+    clandestinum meridionator Aubert,1961
+  clathratum (Brullé,1846) (Anomalon)  [? status]
+  clavellatum Wang,1984
+  clivicolum Dasch,1984
+  coarctatum (Brullé,1846) (Anomalon)
+  concavum Dasch,1984
+  concinnum Dasch,1984
+  constantineanui Petcu,1971
+  contractum Dasch,1984
+  crassifemur Uchida,1958
+  cushmani Dasch,1984
+  daisetsuzanum Uchida,1928
+  delarvatum (Gravenhorst,1829) (Anomalon)
+      guttiger (Szépligeti,1899) (Anomalon)
+      nigrifrons (Szépligeti,1899) (Labrorychus)
+  depressum Dasch,1984
+  diminutum (Momoi,1970) (Trichonotus)
+  dioryctriae Dasch,1984
+  dozense Cheesman,1953
+  drepanae Dasch,1984
+  elongatum Uchida,1928
+  emeiense Wang,1984
+  erectiusculum Wang,1984
+  exrufum (Walkley,1958) (Anomalon)  [? status]
+      rufum (Provancher,1874) (Anomalon)  [homonym]
+  extensor Dasch,1984
+  facetum Enderlein,1921
+      taniguchiae Uchida,1956
+  faciale Szépligeti,1905
+  falcator (Smith,1860) (Anomalon)
+  favoniuse Uchida,1954
+  fennelli Gauld & Bradshaw,1997
+  ferale Atanasov,1977
+  ferrugineum Morley,1913
+  festivum Enderlein,1921
+  flaveolatum (Gravenhorst,1807) (Ophion)
+      cribrator (Thunberg,1822) (Ichneumon)
+      laedator (Thunberg,1822) (Ichneumon)
+      arquatum (Gravenhorst,1829) (Anomalon)
+      septentrionale (Holmgren,1857) (Anomalon)
+      aggressorium Förster,1860
+      confusum Förster,1860
+      elegantulum Förster,1860
+      rubricatum Förster,1860
+  flaviceps Cameron,1905
+  flavifrontatum (Dalla Torre,1901) (Anomalon)
+      flavifrons (Smith,1874) (Anomalon)  [homonym]
+  flaviventris Hellén,1950
+  flavomaculatum Wang,1984
+  flexorioides Schnee,1989
+  flexorium (Thunberg,1822) (Ichneumon)
+      tenuicorne (Gravenhorst,1829) (Anomalon)
+      subclavatum Förster,1860
+      anaitidis (Szépligeti,1899) (Labrorychus)
+      sibiricum (Shestakov,1923) (Labrorychus)
+      moravicum (Gregor,1940) (Labrorychus)  [infra-subspecies]
+    flexorium basideletum (Constantineanu & Petcu,1969) (Trichonotus)
+    flexorium holorufum (Constantineanu & Petcu,1969) (Trichonotus)
+    flexorium oppositum (Constantineanu & Petcu,1969) (Trichonotus)
+    flexorium rufithorax (Constantineanu & Petcu,1969) (Trichonotus)
+    flexorium rufum Aubert,1959
+    flexorium tricarenatum (Constantineanu & Petcu,1969) (Trichonotus)
+  fulvipilum Wang,1984
+  fumipenne (Cresson,1874) (Anomalon)
+  fuscicorne (Cameron,1902) (Anomalon)
+  garciai Gauld & Bradshaw,1997
+  gracilipes (Curtis,1839) (Therion)
+      debile (Wesmael,1849) (Anomalon)
+      meridionator Aubert,1964  [homonym]
+    gracilipes nigricaudum (Constantineanu,1967) (Labrorychus)
+  gratiosum Enderlein,1921
+  hainanense Wang,1984
+  hakusense Uchida,1958
+  halpee (Uchida,1958) (Labrorychus)
+  hancocki Gauld,1978
+  hilare (Tosquinet,1889) (Anomalon)
+      insigne (Tosquinet,1889) (Anomalon)
+      areolatum (Szépligeti,1899) (Atrometus)
+      meridionellator Aubert,1964
+  hyperetis Dasch,1984
+  illinois Dasch,1984
+  inclinatum Wang,1984
+  indicum Szépligeti,1906
+  insculptum Dasch,1984
+  interstitiale Schnee,1989
+  japonicum Uchida,1928
+  kikuchii (Uchida,1928) (Gongropelma)
+  laevifrons Dasch,1984
+  leptideae (Kusigemati,1986) (Trichionotus)
+  leucostomum (Cameron,1912) (Anomalon)
+      africanum (Morley,1913) (Podogaster)
+  lineiger Morley,1913
+  longipropodeum (Uchida,1958) (Labrorychus)
+  luteiceps Dasch,1984
+  lycaenae Dasch,1984
+  macrurum Förster,1860  [? status]
+  maderae Dasch,1984
+  maruyamense Uchida,1928
+  megadon Dasch,1984
+  megahemicyclon Kusigemati,1991
+  melleum (Cresson,1872) (Anomalon)
+  metallicum (Norton,1863) (Anomalon)
+  minisculum Wang,1992
+  nambui Uchida,1958
+  nelsoni Gauld & Bradshaw,1997
+  newcombi Dasch,1984
+  nigantennum Wang,1988
+  nigricorne Uchida,1958
+  niikunii (Uchida,1928) (Labrorychus)
+  nikkonis (Uchida,1928) (Labrorychus)
+  nox Morley,1913
+      indicum (Rao,1953) (Dioborus)  [homonym]
+  ohioense Dasch,1984
+  omabense Cheesman,1936
+  omum Gauld,1978
+  opaculum Heinrich,1952
+  operophterae Dasch,1984
+  orbitale (Morley,1913) (Heteropelma)
+  oyeyamense Uchida,1928
+  peritum (Cresson,1874) (Anomalon)
+  petilum Dasch,1984
+  phlogeum Gauld,1978
+  polyedricum Wang,1984
+  polyxenae (Szépligeti,1899) (Labrorychus)
+  postscutellare Morley,1913
+  primulum Kusigemati,1987
+  prismaticum (Norton,1863) (Anomalon)
+      canadense (Provancher,1874) (Anomalon)
+      filiforme (Provancher,1886) (Anomalon)
+      aestivale (Viereck,1921) (Labrorychus)
+  productor (Morley,1913) (Trichomma)
+  provancheri (Dalla Torre,1901) (Anomalon)
+      unicolor (Provancher,1886) (Anomalon)  [homonym]
+  pseudargioli (Howard,1889) (Anomalon)
+  punctatum Wang,1984
+  puncticulatum Wang,1984
+  residuum (Cresson,1874) (Anomalon)
+  reticulatum (Cameron,1905) (Trichonotus)
+      reticulatum (Cameron,1905) (Trichionotus)  [homonym]
+  rhamphidum Gauld,1978
+  ruficaudatum (Morley,1913) (Podogaster)
+  rugifer (Thomson,1894) (Anomalon)
+  sagivvarium (Atanasov,1975) (Trichionotus)
+  santanai Gauld & Bradshaw,1997
+  sapporense Uchida,1928
+  satoi Uchida,1958
+  schizurae Dasch,1984
+  scutellatum (Hellén,1926) (Habronyx)
+  seminigrum (Momoi,1970) (Trichonotus)
+  sericeum (Szépligeti,1906) (Atrometus)
+  seyrigi Gauld,1978
+  sichuanense Wang,1984
+  signatum Szépligeti,1908
+      primum Morley,1913
+  singaporense Szépligeti,1906
+  spilonotum (Cameron,1906) (Odontagrypon)
+      carinifrons (Cameron,1906) (Odontagrypon)
+  striatifrons Constantineanu & Petcu,1969
+  striatum Wang,1988
+  sulcosum Uchida,1937
+  suzukii (Matsumura,1912) (Anomalon)
+      nigrinotum Matsumura & Uchida,1926
+      nigromaculatum Uchida,1928
+  tainense (Uchida,1928) (Gongropelma)
+  tamahonum Uchida,1928
+  tenuipligatum Wang,1985
+  tibiale Kriechbaumer,1894
+      secundum Morley,1913
+  tosense (Uchida,1958) (Labrorychus)
+  toyamense (Uchida,1958) (Labrorychus)
+  triangulum Uchida,1958
+  tricarinatum Dasch,1984
+  tricolor (Brullé,1846) (Anomalon)  [? status]
+  trochanterale Cushman,1937
+  turgidulum (Kusigemati,1983) (Trichionotus)
+  uchidai (Townes, Momoi & Townes,1965) (Trichonotus)
+      tosense Uchida,1958  [homonym]
+  validum Dasch,1984
+  variegatum (Szépligeti,1899) (Labrorychus)
+  varitarsum (Wesmael,1849) (Anomalon)
+      cognatum Förster,1860
+      nigripes (Bridgman,1887) (Anomalon)
+      variitarsum Dalla Torre,1901  [homonym]
+  wushanense Wang,1997
+  xingshanense Wang,1997
+  xinjiangense Wang,1984
+  yanshanense Wang,1984
+  zabriskiei Dasch,1984
+  zebrinum Gauld,1978
+  zhongdianense Wang,1984
+
+Aphanistes Förster,1869
+    Anochilacrum Enderlein,1921
+  anaxeus Gauld,1978
+  arcei Gauld & Bradshaw,1997
+  basilicon (Davis,1898) (Anomalon)
+  bellicoides Uchida,1958
+  bellicosus (Wesmael,1849) (Anomalon)
+  carinifrons (Cameron,1899) (Anomalon)
+  colladoi Gauld & Bradshaw,1997
+  coreanus Uchida,1958
+  coxatus Hopper,1981
+  crassulus Hopper,1981
+  crepuscularis Hopper,1981
+  cuneatus Dasch,1984
+  decurvihastatus Hopper,1981
+  didii Gauld & Bradshaw,1997
+  dnopherus Gauld,1978
+  dreisbachi Hopper,1981
+  edemae (Davis,1898) (Anomalon)
+  elbae Gauld & Bradshaw,1997
+  enargiae Hopper,1981
+  eupterotes Cushman,1937
+  felixi Gauld & Bradshaw,1997
+  flavigena (Enderlein,1921) (Anochilacrum)
+  flaviscutellaris Hopper,1981
+  fuscipes Hopper,1981
+  gliscens (Hartig,1838) (Anomalon)
+      armatus (Wesmael,1849) (Anomalon)
+  gracilis Hopper,1981
+  guadamuzae Gauld & Bradshaw,1997
+  guatemalenus (Cameron,1886) (Anomalon)
+  heinrichi Hopper,1981
+  hopperi Dasch,1984
+  hyalinis (Norton,1863) (Anomalon)
+  iwatai Uchida,1958
+  jozankeanus (Matsumura,1912) (Habronyx)
+      nigricans Uchida,1928
+  kankonis Uchida,1928
+  klugii (Hartig,1838) (Anomalon)
+      sphingum (Ratzeburg,1848) (Anomalon)
+      schimitscheki Fahringer,1943
+      megasoma Heinrich,1949
+  limulus Gauld,1978
+  luscus Gauld,1978
+  manitobae Dasch,1984
+  martini Dasch,1984
+  masoni Hopper,1981
+  nexus Gauld,1978
+  nigrorufus (Norton,1863) (Anomalon)
+  nocturnus Lee & Choi,2004
+  nugalis (Tosquinet,1889) (Anomalon)
+  orchardae Gauld & Bradshaw,1997
+  paupus Gauld,1978
+  politus Hopper,1981
+  puparum (Ashmead,1890) (Agrypon)
+  rheumapterae Dasch,1984
+  ruficornis (Gravenhorst,1829) (Anomalon)
+      excavatus (Ratzeburg,1848) (Anomalon)
+      wesmaeli (Holmgren,1856) (Anomalon)
+      asahidakeanus Uchida,1928
+      orientalis Uchida,1928
+  sedlaceki Gauld,1978
+  stigmatus Dasch,1984
+  taiwanensis Kusigemati,1983
+  thoracicus (Brischke,1880) (Anomalon)
+  townesi Hopper,1981
+  transstriatus Kusigemati,1988
+  tricolor Uchida,1958
+  variicolor (Morley,1913) (Anomalon)
+  villosus (Tosquinet,1903) (Anomalon)  [homonym]
+  wadai Uchida,1958
+  walleyi Hopper,1981
+
+Atrometoides Fahringer,1922
+    Romanella Meyer,1935
+  nigerrimus Hellén,1949
+  winkleri Fahringer,1922
+      maracandicus (Meyer,1935) (Romanella)
+
+Atrometus Förster,1869
+  insignis Förster,1878
+      rubricatus Förster,1878  [homonym]
+      trachynotus (Brauns,1895) (Anomalon)
+      melanosoma Szépligeti,1899
+      pulchellator Aubert,1971
+
+Aubertiana Viktorov,1970
+    Aubertia Viktorov,1968  [homonym]
+  unidentator (Aubert,1964) (Romanella)
+
+Barylypa Förster,1869
+    Laphyctes Förster,1869  [homonym]
+    Sarntheinia Dalla Torre,1901
+    Hadromanus Szépligeti,1905
+    Magnibucca Morley,1913
+    Trochiscomerus Meyer,1931
+  amabilis (Tosquinet,1900) (Anomalon)
+      variabilis Greese,1927
+      chlorotica Meyer,1935
+      shach Meyer,1935
+      taurica Meyer,1935
+  apicalis (Cresson,1865) (Cremastus)
+      seminigra (Cresson,1865) (Cremastus)
+      hemimelas (Viereck,1905) (Anomalon)
+  apicate (Cameron,1905) (Anomalon)
+      apicalis (Morley,1913) (Anomalon)  [homonym]
+  arenicola Dasch,1984
+  arizonensis Dasch,1984
+  australis Dasch,1984
+  bipartita Morley,1913
+  broweri Gauld,2000
+  caroliniana Dasch,1984
+  caucasica (Meyer,1935) (Hadromanus)  [homonym]
+  clavata (Davis,1898) (Anomalon)
+  dakota Dasch,1984
+  delictor (Thunberg,1822) (Ichneumon)
+      perspicillator (Gravenhorst,1829) (Anomalon)
+      affinis (Lucas,1849) (Anomalon)
+      menyanthidis (Boie,1855) (Anomalon)
+      genalis (Thomson,1892) (Anomalon)
+      temporalis Meyer,1935
+    delictor rufipleuris Seyrig,1927
+  denticulata Dasch,1984
+  elongata (Davis,1898) (Anomalon)
+      bipartitana (Davis,1898) (Anomalon)
+  fahringeri (Heinrich,1953) (Labrorychus)
+  formosa (Schmiedeknecht,1900) (Anomalon)
+    formosa caucasica Meyer,1927
+  fulvescens (Cresson,1865) (Cremastus)
+  helleni Schnee,1989
+      rossica (Hellén,1950) (Agrypon)  [homonym]
+  huachucana Dasch,1984
+  imitata Dasch,1984
+  incompleta Dasch,1984
+  indianensis Dasch,1984
+  irona Grimble,1967
+  jacobsoni (Shestakov,1923) (Labrorychus)
+  jakovlevi Meyer,1935
+  laevicoxis (Schmiedeknecht,1900) (Anomalon)
+  leviensis Dasch,1984
+  meridionator Aubert,1963
+  mesozona (Förster,1878) (Laphyctes)
+      longicornis (Brauns,1895) (Anomalon)
+      frisiaca Habermehl,1922
+  minima Dasch,1984
+  mitchelli Dasch,1984
+  necator Dasch,1984
+  nigricans (Cresson,1865) (Cremastus)
+  notocarinata Petcu,1971
+  orbitalis (Cresson,1872) (Anomalon)
+  orestes Dasch,1984
+  paeneferruginea (Viereck,1905) (Anomalon)
+  pallida (Gravenhorst,1829) (Anomalon)
+      melanocneme (Vollenhoven,1878) (Anomalon)
+      exquisita (Tosquinet,1889) (Anomalon)
+      laticeps (Thomson,1892) (Anomalon)  [homonym]
+      discrepans (Brauns,1895) (Anomalon)
+      renidens (Tosquinet,1896) (Anomalon)
+      elegantula (Schmiedeknecht,1900) (Anomalon)
+      persicator Aubert,1966
+  pallitarsis (Cresson,1872) (Anomalon)
+      palliditarsis (Dalla Torre,1901) (Anomalon)
+  postpetiolis Schmid,1984
+  primigena Brues,1910  [fossil]
+  prolata Dasch,1984
+  propugnator (Förster,1855) (Anomalon)
+      insidiator (Förster,1878) (Laphyctes)
+      carinata (Brischke,1880) (Anomalon)
+      cylindrica (Bridgman,1884) (Anomalon)  [homonym]
+      cylindrica (Bridgman & Fitch,1884) (Anomalon)
+      ruficornis (Szépligeti,1899) (Erigorgus)
+      insidiatrix (Schulz,1906) (Sarntheinia)
+      roborowskii (Kokujev,1915) (Labrorychus)
+      rufa (Habermehl,1920) (Anomalon)  [homonym]
+      sibirica Meyer,1930
+      monticola Meyer,1935
+      semenovi Meyer,1935
+      massiliator Aubert,1964
+  relicta (Fabricius,1798) (Ophion)
+  rileyi Dasch,1984
+  rubricator (Szépligeti,1899) (Laphyctes)
+      rubricatrix (Schulz,1906) (Sarntheinia)
+      rossica Meyer,1935
+  rufa (Holmgren,1857) (Anomalon)
+      vicina (Förster,1855) (Anomalon)
+      humeralis (Brauns,1895) (Anomalon)  [homonym]
+      paradoxa (Brauns,1895) (Anomalon)
+  scelerosa (Cresson,1874) (Anomalon)
+  schmidi Dasch,1984
+  schmiedeknechti (Meyer,1931) (Trochiscomerus)
+  siccata Dasch,1984
+  simulata Dasch,1984
+  smithii (Davis,1898) (Anomalon)
+  subtilis Dasch,1984
+  sulcata (Provancher,1886) (Podogaster)
+  testacea (Morley,1913) (Magnibucca)
+  torquata Atanasov,1975
+  transcaspica (Kokujev,1903) (Labrorychus)
+      gansuana (Kokujev,1903) (Sarntheinia)
+      kiritshenkoi (Shestakov,1923) (Labrorychus)
+  unidentata Dasch,1984
+  uniguttata (Gravenhorst,1829) (Anomalon)
+      nigrifacies Constantineanu,1932  [infra-subspecies]
+      orbitalis Constantineanu,1942  [infra-subspecies] [homonym]
+  xanthomelas (Brullé,1846) (Anomalon)
+
+Bimentum Townes,1971
+  notatum Townes,1971
+
+Brachynervus Uchida,1955
+  anchorimaculus He & Chen,1994
+  beijingensis Wang,1983
+  confusus Gauld,1976
+  kulingensis He & Chen,1994
+  multimacularis Wang,1992
+  nigriapicalis Sheng & Sun,2013
+  paucimacularis Wang,1992
+  truncatus He & Chen,1994
+  tsunekii Uchida,1955
+
+Calcaneum Townes,1971
+  oporinum Townes,1971
+
+Castrosion Gauld & Bradshaw,1997
+  renei Gauld & Bradshaw,1997
+
+Cechenodes Townes,1971
+  oweni Townes,1971
+
+Clatha Cameron,1905
+  brunneola Sheng,2009
+  longipes Cameron,1905
+
+Clypeocampulum Gauld,1976
+  barbarae Schnee,2014
+  gauldi Schnee,2014
+  lubricum (Atanasov,1975) (Erigorgus)
+      tibiale Gauld,1976
+
+Corsoncus Townes,1971
+  curvulus Dasch,1984
+  fuscipennis Kasparyan & Ruíz-Cancino,2001
+  magus (Cresson,1874) (Anomalon)
+      concolor (Szépligeti,1906) (Agrypon)
+  marianoi Gauld & Bradshaw,1997
+  minori Gauld & Bradshaw,1997
+  trochanteratus Kasparyan & Ruíz-Cancino,2001
+
+Elaticarina Sheng,2012
+  recava Sheng,2012
+
+Encardia Tosquinet,1896
+    Herus Tosquinet,1903  [homonym]
+    Ctenotoma Cameron,1906
+    Ctenocaloides Fahringer,1936
+  picta Tosquinet,1896
+      saga (Tosquinet,1903) (Herus)
+      fuscipennis (Cameron,1906) (Ctenotoma)
+      nigriceps (Cameron,1906) (Ctenotoma)
+      ruficeps (Cameron,1906) (Ctenotoma)
+      anareolata (Fahringer,1936) (Ctenocaloides)
+      anthereae (Fahringer,1936) (Ctenocaloides)
+      rufa (Fahringer,1936) (Ctenocaloides)
+      bunaea Benoit,1952
+      burgeoni Benoit,1953
+      leiura Benoit,1964
+  rufantennata Benoit,1953
+
+Erigorgus Förster,1869
+    Sympratis Förster,1869
+    Paranomalon Viereck,1912
+  alpigenus Heinrich,1953
+  ambiguus (Norton,1863) (Anomalon)
+      propinquus (Cresson,1865) (Anomalon)
+  andinus (Brèthes,1913) (Anomalon)
+  annulitarsis (Thomson,1892) (Anomalon)
+  anthracinus Dasch,1984
+  apollinis Kriechbaumer,1900
+  aquilonius Dasch,1984
+  attenuatus Dasch,1984
+  bakeri Dasch,1984
+  barbaricus (Morley,1913) (Exochilum)
+  bilineatus Dasch,1984
+  borealis (Hellén,1926) (Anomalon)
+  brevifemur Dasch,1984
+  brooksi Dasch,1984
+  buccatus (Morley,1913) (Anomalon)
+  cerinops (Gravenhorst,1829) (Anomalon)
+      flavifrons (Gravenhorst,1807) (Ophion)  [homonym]
+      xanthus (Boie,1855) (Anomalon)
+      facialis (Boie,1857) (Campoplex)
+      lapponicus (Thomson,1892) (Anomalon)
+      rufofemoralis (Hellén,1926) (Anomalon)  [not available]
+      rufofemoralis (Schmiedeknecht,1936) (Anomalon)
+    cerinops graecator (Aubert,1966) (Gravenhorstia)
+  compressus Dasch,1984
+  concavus Kusigemati,1987
+  coreanus Uchida,1936
+  coreensis (Uchida,1955) (Anomalon)
+  cubitator Aubert,1960
+  curtus (Norton,1863) (Anomalon)
+      semirufus (Norton,1863) (Anomalon)
+      rufulus (Provancher,1886) (Anomalon)
+      eureka (Ashmead,1890) (Anomalon)
+      suburbis (Davis,1898) (Anomalon)
+  erythrocerus (Cameron,1906) (Barylypa)
+  femorator Aubert,1960
+  ferrugineus (Norton,1863) (Anomalon)
+  fibulator (Gravenhorst,1829) (Anomalon)
+      claripennis (Thomson,1892) (Anomalon)
+  foersteri (Mocsáry,1897) (Anomalon)
+      brevicornis (Förster,1855) (Anomalon)  [homonym]
+      foersteri (Dalla Torre,1901) (Anomalon)  [homonym]
+  garugawensis (Uchida,1928) (Anomalon)
+  hirayamaeus (Uchida,1928) (Anomalon)
+      yanagiwaraeum (Uchida,1928) (Anomalon)
+  idahoensis Dasch,1984
+  interstitialis (Cameron,1906) (Barylypa)  [homonym]
+  lacertosus Atanasov,1975
+  lateralis (Brullé,1846) (Anomalon)  [? status]
+  latro (Schrank,1781) (Ichneumon)
+      latrator (Olivier,1792) (Ichneumon)  [homonym]
+      pinastri (Hartig,1838) (Anomalon)
+      pyriformis (Ratzeburg,1852) (Anomalon)
+  leucopus (Szépligeti,1905) (Anomalon)
+  macilentus Dasch,1984
+  melanobatus (Gravenhorst,1829) (Anomalon)
+      ferrugator (Gravenhorst,1829) (Anomalon)
+      pubescens (Zetterstedt,1838) (Ophion)
+  melanops (Förster,1855) (Anomalon)
+      varians (Brauns,1895) (Anomalon)
+      flavimanus Szépligeti,1899
+      interstitialis Szépligeti,1899
+      similis Szépligeti,1899
+      purpuratae Kriechbaumer,1900
+  moiwanus (Uchida,1928) (Anomalon)
+  narkandensis (Gupta,1955) (Hymenobosmina)
+  neglectus (Morley,1913) (Exochilum)
+  nigritus (Norton,1863) (Anomalon)  [? status]
+  niveus Dasch,1984
+  nubilipennis Dasch,1984
+  ontariensis Dasch,1984
+  pilosellus (Cameron,1906) (Barylypa)
+      rufolineatus (Cameron,1906) (Barylypa)
+  planus Dasch,1984
+  procerus (Gravenhorst,1829) (Anomalon)
+  prolixus Atanasov,1975
+  pumilus Dasch,1984
+  punctatus Dasch,1984
+  romani (Hellén,1926) (Anomalon)
+  rotundus (Davis,1898) (Anomalon)
+  scitulus Dasch,1984
+  sinuosus Dasch,1984
+  sonorensis (Cameron,1886) (Heteropelma)
+  spinosus Dasch,1984
+  stenotus Dasch,1984
+  thomsonii (Dalla Torre,1901) (Anomalon)
+      orbitalis (Thomson,1892) (Anomalon)  [homonym]
+  tricostatus (Constantineanu & Petcu,1969) (Gravenhorstia)
+  tuolumnensis Dasch,1984
+  utahensis Dasch,1984
+  varicornis (Thomson,1894) (Anomalon)
+  variornatus (Cameron,1906) (Barylypa)
+  versutus Atanasov,1975
+  vestitus Atanasov,1975
+  villosus (Gravenhorst,1829) (Anomalon)
+      flavipennis (Brauns,1895) (Anomalon)
+      nigripes Meyer,1929
+  xanthopsis (Ashmead,1890) (Anomalon)
+  yasumatsui (Uchida,1952) (Anomalon)
+  yezonis (Uchida,1928) (Labrorychus)
+
+Gravenhorstia Boie,1836
+    Odontopsis Förster,1869
+  picta Boie,1836
+      fasciata (Giraud,1857) (Anomalon)
+      fasciata (Marshall,1873) (Anomalon)  [homonym]
+      septemfasciata (Taschenberg,1875) (Ophion)
+      picta (Rudow,1882) (Anomalon)  [homonym]
+
+Habrocampulum Gauld,1976
+  biguttatum (Gravenhorst,1829) (Anomalon)
+  marginatum Nuzhna,2012  [not available]
+  shikaribetsense (Uchida,1958) (Aphanistes)
+
+Habronyx (Habronyx) Förster,1869
+    Acanthostoma Kriechbaumer,1895
+    Macrostemma Shestakov,1923
+    Formosanomalon Uchida,1928
+  albifrons (Spinola,1851) (Cremastus)
+      niger Szépligeti,1906
+  australasiae (Morley,1913) (Exochilum)
+  baibarensis (Uchida,1928) (Formosanomalon)
+  citrinus Porter,2007
+  discoidellus (Sonan,1930) (Anomalon)
+  edwardsii (Cresson,1879) (Anomalon)
+  elegans (Shestakov,1923) (Macrostemma)
+  flavistigma Davis,1898  [? status]
+  foveolatus Dasch,1984
+  fulvipes Townes, Momoi & Townes,1965
+      chinensis Uchida,1955  [homonym]
+  heros (Wesmael,1849) (Anomalon)
+      mirabilis (Desvignes,1856) (Anomalon)
+      gravenhorstii Förster,1860
+      gigas (Kriechbaumer,1880) (Anomalon)
+      oti (Kriechbaumer,1895) (Anomalon)
+      matsukemushii Matsumura,1926
+  insidiator (Smith,1874) (Anomalon)
+      japonicus (Kriechbaumer,1895) (Acanthostoma)
+  kayi (Gauld,1980) (Aphanistes)
+  limbatus Dasch,1984
+  luteopectus (Norton,1863) (Anomalon)
+  magniceps (Cresson,1872) (Anomalon)
+      fuliginosus (Davis,1898) (Anomalon)
+  majorocellus Wang,1989
+  minutus Ward,2015
+  neomexicanus Dasch,1984
+  nigrifrons Alvarado,2015
+  punensis Porter,2007
+  pyretorum (Cameron,1912) (Anomalon)
+      chinensis (Morley,1913) (Exochilum)
+  regalis (Morley,1913) (Schizoloma)
+  saqsaywaman Alvarado,2015
+  severini Dasch,1984
+  subinsidiator Wang,1985
+
+Habronyx (Austranomalon) Gauld,1976
+  atropos Gauld,1976
+  clothos Gauld,1976
+  coarctatus (Ashmead,1900) (Barylypa)
+      transpositor (Morley,1913) (Exochilum)
+  lachesis Gauld,1976
+  pammi Gauld,1976
+  perturbans (Morley,1913) (Barylypa)
+  robustus (Morley,1913) (Exochilum)
+      partithorax (Girault,1925) (Ophion)
+  sulcator (Morley,1913) (Exochilum)
+  trilineatus (Cameron,1906) (Laphyctes)
+  victorianus (Morley,1913) (Barylypa)
+
+Habronyx (Camposcopus) Förster,1869
+    Labrorychus Förster,1869
+    Blaptocampus Thomson,1892
+  aclerivorus (Rohwer,1915) (Camposcopus)
+  amoenus Dasch,1984
+  ariasae Gauld & Bradshaw,1997
+  carmonai Gauld & Bradshaw,1997
+  columbianus Dasch,1984
+  flavus Alvarado,2015
+  latens (Brues,1910) (Labrorychus)  [fossil]
+  nigricornis (Wesmael,1849) (Anomalon)
+      melanomerus (Förster,1860) (Agrypon)
+      maidan (Shestakov,1923) (Blaptocampus)
+      maxillaris (Uchida,1958) (Blaptocampus)
+  oregonus Dasch,1984
+  peltatus Dasch,1984
+  perspicuus (Wesmael,1849) (Anomalon)
+  sonani (Uchida,1958) (Blaptocampus)
+  tonnaiensis (Uchida,1929) (Blaptocampus)
+
+Heteropelma Wesmael,1849
+    Schizoloma Wesmael,1849
+    Schizopoma Förster,1869
+    Tanypelma Townes,1971
+  aello Gauld,1976
+  amictum (Fabricius,1775) (Ichneumon)
+      xanthopus (Schrank,1781) (Ichneumon)
+      amictor (Thunberg,1822) (Ichneumon)
+      xanthopor (Thunberg,1822) (Ichneumon)
+      capitatum (Desvignes,1856) (Anomalon)
+      bucephalum (Vollenhoven,1858) (Anomalon)
+      bucephalum (Brauns,1898) (Schizoloma)  [homonym]
+      fulvicorne (Cameron,1899) (Schizoloma)
+      tinctipenne (Cameron,1899) (Anomalon)
+      sachalinense (Matsumura,1912) (Habronyx)
+      acheron (Morley,1913) (Exochilum)
+      scutellatum (Morley,1913) (Exochilum)
+      crassicalx (Enderlein,1921) (Schizoloma)
+      coreanum (Uchida,1928) (Schizoloma)
+      intermedium (Uchida,1928) (Schizoloma)
+      nigricoxale (Uchida,1928) (Schizoloma)
+  arcuatidorsum Wang,1984
+  babai Kusigemati,1988
+  celeno Gauld,1976
+  changwhani Lee & Kim,1983
+  crassoclypeum Wang,1984
+  datanae Riley,1888
+      flavicorne (Brullé,1846) (Anomalon)  [homonym]
+      fulvicorne Townes,1945  [homonym]
+  elongatum Uchida,1928
+  flaviorbitum Wang,1984
+  flaviscutellum Uchida,1928
+      tarsale Cushman,1937
+  flavitarse (Brullé,1846) (Anomalon)
+      trichiosomum (Cameron,1906) (Anomalon)
+  fulvitarse Cameron,1899
+      reticulatum Cameron,1899
+      binghami (Cameron,1907) (Anomalon)
+      grossator Shestakov,1923
+      perlongum Cushman,1937
+      parargis Heinrich,1953
+  hirsutum Gauld,1978
+  inclinum Wang,1984
+  megarthrum (Ratzeburg,1848) (Anomalon)
+      calcator Wesmael,1849
+      scabridum (Boie,1855) (Anomalon)
+      megalarthrum (Schulz,1906) (Anomalum)
+      nigriscutum (Fahringer,1941) (Anomalon)
+  nigricorne (Szépligeti,1906) (Schizoloma)
+  nigrum Lee & Kim,1983
+  ocypeta Gauld,1976
+  orbitale (Morley,1913) (Exochilum)
+  perniciosum (Turner,1919) (Exochilum)
+  perornatum (Cameron,1902) (Anomalon)
+  quodi (Vachal,1907) (Anomalon)
+  savaiiense (Fullaway,1940) (Therion)
+  scaposum (Morley,1913) (Exochilum)
+      atrichiosomum (Morley,1913) (Exochilum)
+  signatum (Gravenhorst,1829) (Anomalon)
+      flavitarse (Rudow,1883) (Anomalon)  [homonym]
+      lanator (Aubert,1989) (Erigorgus)
+  szepligetii Bajári,1964
+  townesi Gauld,1976
+  verticiconcavum Sheng & Sun,2013
+
+Indagrypon Nikam,1982
+  raoi Nikam,1982
+
+Kokujewiella Shestakov,1926
+    Nenethes Ceballos,1957
+  ibera (Ceballos,1957) (Nenethes)
+  vicaria Shestakov,1926
+      cingulata (Meyer,1929) (Trichomma)
+
+Liopterna Townes,1971
+  schlingeri Townes,1971
+
+Metoa Townes,1971
+  arida Dasch,1984
+  convergens Dasch,1984
+  desertorum Dasch,1984
+  exilis (Provancher,1874) (Anomalon)
+  incisa Dasch,1984
+  lata Dasch,1984
+  punctata Dasch,1984
+  uniformis Dasch,1984
+  verbosa (Cresson,1879) (Anomalon)
+
+Neohabronyx Dasch,1984
+  georgianus Dasch,1984
+
+Ophionellus Westwood,1874
+    Pharsalia Cresson,1872  [homonym]
+    Hymenopharsalia Morley,1913
+    Parophionellus Brues & Richardson,1913
+  albofacialis (Cameron,1887) (Pharsalia)
+      mexicanus (Morley,1913) (Hymenopharsalia)
+  annulipes (Cameron,1911) (Pharsalia)
+  arayai Gauld & Bradshaw,1997
+  bridwelli (Cushman,1922) (Hymenopharsalia)
+  carlosi Gauld & Bradshaw,1997
+  claviger Dasch,1984
+  danieli Gauld & Bradshaw,1997
+  deficiens Dasch,1984
+  ericki Gauld & Bradshaw,1997
+  foutsi (Cushman,1922) (Hymenopharsalia)
+  fragilis Westwood,1874
+  freddyi Gauld & Bradshaw,1997
+  harryi Gauld & Bradshaw,1997
+  imitatorius (Blanchard,1942) (Hymenopharsalia)
+  javieri Gauld & Bradshaw,1997
+  manni Brues,1912
+  marini Gauld & Bradshaw,1997
+  schwarzi (Cushman,1922) (Hymenopharsalia)
+  sihezari Gauld & Bradshaw,1997
+  texanus (Cresson,1872) (Pharsalia)
+  virginiensis (Cresson,1872) (Pharsalia)
+
+Ophiopterus Brullé,1846
+    Ophionopterus Schulz,1906
+    Ophionopterus Morley,1912  [homonym]
+  cincticornis (Cresson,1865) (Trachynotus)
+      ferrugineus Cresson,1874
+      annulicornis (Ashmead,1890) (Nototrachys)
+    cincticornis flavidus Dasch,1984
+  coarctatus Brullé,1846
+
+Parania Morley,1913
+  albitarsis (Enderlein,1921) (Podogaster)
+  albopilosella (Cameron,1909) (Atrometus)
+  badia (Schmid,1969) (Atrometus)
+  geniculata (Holmgren,1857) (Anomalon)
+      paediscae (Ashmead,1896) (Agrypon)
+      clavipes (Davis,1898) (Anomalon)
+      evetrivora (Rohwer,1914) (Podogaster)
+  obscura (Schmid,1969) (Atrometus)
+  peraltai Gauld & Bradshaw,1997
+  pizarroi Gauld & Bradshaw,1997
+  prima Gauld,1980
+  puerilis (Cushman,1937) (Atrometus)
+  pulchra Dasch,1984
+  secunda Gauld,1980
+  tricolor (Szépligeti,1906) (Atrometus)
+      nototrachoides Morley,1913
+      reticulata (Enderlein,1921) (Atrometus)
+
+Perisphincter Townes,1961
+  brevicollis (Wesmael,1849) (Anomalon)
+      flavitarsus (Brischke,1880) (Anomalon)
+      brischkei (Dalla Torre,1901) (Anomalon)
+      extrarius Viktorov & Atanasov,1974
+  chinensis Wang,1986
+  gracilicornis Schnee,1978
+  kiushuensis (Uchida,1928) (Agrypon)
+  tisiphone (Morley,1913) (Agrypon)
+  tooloomi Gauld,1976
+  toxeres Gauld,1978
+
+Phaenolabrorychus Viereck,1913
+  almendaresi Gauld & Bradshaw,1997
+  anisitsi Viereck,1913
+
+Podogaster Brullé,1846
+    Philodrymus Townes,1971
+  acostai Gauld & Bradshaw,1997
+  apicipennis (Spinola,1853) (Anomalon)
+  benignoi Gauld & Bradshaw,1997
+  cactorum Cushman,1927
+  coarctatus Brullé,1846
+  eldae Gauld & Bradshaw,1997
+  erasmoi Gauld & Bradshaw,1997
+  fallacious Gauld & Bradshaw,1997
+  guissellea Gauld & Bradshaw,1997
+  major Szépligeti,1905
+      major Szépligeti,1906  [homonym]
+  mariae Gauld & Bradshaw,1997
+  masisi Gauld & Bradshaw,1997
+  medius Szépligeti,1906
+  mexicanus (Cresson,1874) (Anomalon)
+  minor Szépligeti,1906
+  orozcoi Gauld & Bradshaw,1997
+  pinedai Gauld & Bradshaw,1997
+  rosteri Gauld & Bradshaw,1997
+  rufomaculatus Cameron,1911
+  ruthae Gauld & Bradshaw,1997
+  striatus Cameron,1887
+  townesi (Graf,1983) (Philodrymus)
+  tranae Gauld & Bradshaw,1997
+  ulisesi Gauld & Bradshaw,1997
+  variegatus Szépligeti,1906
+  vitticollis (Cresson,1874) (Anomalon)
+
+Porizonopteron Meyer,1931
+  schestakovi Meyer,1931
+
+Pseudagrypon Lee & Kim,1984
+  longipetiolum Lee & Kim,1984
+
+Pseudanomalon Szépligeti,1905
+  gracile Szépligeti,1905
+  hugin Gauld & Mitchell,1976
+  munin Gauld & Mitchell,1976
+  ocellatum Lee & Kim,1985
+  rectum (Morley,1912) (Ophion)
+
+Ribasia Ceballos,1920
+  erythrogaster Ceballos,1920
+
+Sphaeromanus Aubert,1979
+  metatarsator (Shaumar,1966) (Porizonopteron)
+      paradoxus (Schmiedeknecht,1900) (Anomalon)  [homonym]
+  pugnator Aubert,1979
+
+Spolas Townes,1961
+  citricinctus (Ashmead,1901) (Atrometus)
+  delicata (Ashmead,1901) (Atrometus)
+  flavifrons (Ashmead,1901) (Atrometus)
+  haleakalae (Ashmead,1901) (Atrometus)
+  hawaiiensis (Ashmead,1901) (Atrometus)
+  molokaiensis (Ashmead,1901) (Atrometus)
+  satelles (Perkins,1910) (Atrometus)
+  sociabilis (Perkins,1910) (Atrometus)
+  solitaria (Perkins,1910) (Atrometus)
+  tarsata (Ashmead,1901) (Atrometus)
+  tephrias (Perkins,1910) (Atrometus)
+
+Stangepelma Porter,1976
+  argentinum Porter,1976
+
+Therion Curtis,1829
+    Therium Agassiz,1846
+    Exochilum Wesmael,1849
+  brachypodicum Zhang, Sun & Zhang,1994  [fossil]
+  brevicorne (Gravenhorst,1829) (Anomalon)
+  circumflexum (Linnaeus,1758) (Ichneumon)
+      ramidulum (Christ,1791) (Ichneumon)  [homonym]
+      unicolor (Ratzeburg,1844) (Anomalon)
+      nigrum (Provancher,1879) (Anomalon)
+      occidentale (Cresson,1879) (Exochilum)
+      japonicum (Cameron,1906) (Anomalon)
+      callosum (Shestakov,1923) (Exochilum)
+      laricis (Matsumura,1926) (Exochilum)
+      nigroscutellatum (Hellén,1926) (Exochilum)  [not available]
+      rubropictum (Ulbricht,1926) (Exochilum)  [infra-subspecies]
+      nigroscutellatum (Uchida,1928) (Exochilum)
+      nipponicum (Uchida,1928) (Exochilum)
+      curticorne Bauer,1967
+  crassitarse (Meyer,1931) (Exochilum)
+  ericae Bauer,1967
+  fidalgoi Porter,2003
+  fuscipenne (Norton,1863) (Exochilum)
+      confusum (Ashmead,1890) (Schizoloma)
+      acronyctae (Ashmead,1896) (Exochilum)
+      verticale (Morley,1913) (Exochilum)
+  giganteum (Gravenhorst,1829) (Anomalon)
+      pyramidatum (Thomson,1894) (Anomalon)
+      dendrolimi (Matsumura,1926) (Exochilum)
+      dendrolimusi (Matsumura,1926) (Exochilum)
+  inusitatum (Brues,1910) (Exochilum)  [fossil]
+  longipes (Provancher,1886) (Heteropelma)
+      californicum (Cresson,1879) (Anomalon)  [homonym]
+      simile (Ashmead,1890) (Anomalon)
+      varicolor (Viereck,1903) (Exochilum)
+      nox (Morley,1913) (Heteropelma)
+      waccagum (Viereck,1917) (Exochilum)
+  magnum Dasch,1984
+  minutum Dasch,1984
+  morio (Fabricius,1781) (Ichneumon)
+      mundum (Say,1835) (Ophion)
+      flavipes (Brullé,1846) (Anomalon)
+      nigripennis (Provancher,1874) (Anomalon)
+  mussouriense (Cameron,1897) (Anomalon)
+  nigripes Dreisbach,1947
+  nigrovarium (Brullé,1846) (Anomalon)
+  petiolatum (Davis,1898) (Exochilum)
+  ranti Porter,1999
+  rufomaculatum (Uchida,1928) (Exochilum)
+  sassacus Viereck,1917
+  tarsatum (Shestakov,1923) (Exochilum)
+  tenuipes (Norton,1863) (Exochilum)
+      diabolum (Morley,1913) (Exochilum)
+  texanum (Ashmead,1890) (Exochilum)
+  unguiculum Gauld,1978
+  wileyi Porter,1999
+
+Trichomma Wesmael,1849
+    Trichomella Szépligeti,1910
+  albicoxum Morley,1913
+  atrum Dasch,1984
+  babai Uchida,1958
+  batistai Gauld & Bradshaw,1997
+  biroi (Szépligeti,1906) (Agrypon)
+      melanurum (Morley,1913) (Agrypon)
+  cheesmanae Gauld,1978
+  clavipes Krieger,1904
+      elegantulum Turner,1919
+  cnaphalocrocis Uchida,1928
+  conjunctum Wang,1997
+  cornula Wang,1985
+  decorum (Cameron,1897) (Anomalon)
+  dioryctri Gauld,1976
+  enecator (Rossi,1790) (Ichneumon)
+      ruficoxis Förster,1860
+  fujianense Wang,1985
+  fulvidens Wesmael,1849
+      bituberculatum Schmiedeknecht,1902
+      nigriscapus Constantineanu,1942  [infra-subspecies]
+  fumeum Dasch,1984
+  guilinense Wang,1985
+  insulare (Szépligeti,1910) (Trichomella)
+  intermedium Krieger,1904
+  koreanum Lee & Kim,1983
+  lepidum Wang,1988
+  maceratum (Cresson,1879) (Anomalon)
+      epischniae Viereck,1912
+      granitellae Viereck,1912
+  nigricans Cameron,1905
+  occisor Habermehl,1909
+    occisor iwatai Uchida,1958
+  pacificum Gauld,1978
+  politum Dasch,1984
+  reticulatum Davis,1898
+  shennongicum Wang,1985
+  spatia Wang,1997
+  subnigricans Wang,1985
+  tambourinum Gauld,1976
+  yunnanicum Wang,1985
+
+Vernamalon Gauld,1976
+  spilopterum (Morley,1913) (Podogaster)
+
+Helenanomalon Broad,2014
+  ashmolei Broad,2014
+  bonapartei Broad,2014
+
+Pseudospolas Ward,2015
+  dugdalei Ward,2015

@@ -1,0 +1,1041 @@
+Statistics/Cremastinae/host
+Agonoxenidae-Agonoxena argaula
+     Trathala flavoorbitalis (Cameron,1907)
+Agonoxenidae-Sinitinea pyrigalla
+     Pristomerus vulnerator (Panzer,1799)
+Alucitidae-Alucita objurgatella
+     Pristomerus hawaiiensis Perkins,1910
+Anthomyiidae-Anthomyia albimana
+     Pristomerus vulnerator (Panzer,1799)
+Arctiidae-Spilarctia obliqua
+     Trathala noxiosa (Morley,1913)
+Argyresthiidae-Argyresthia pilatella
+     Temelucha berkeleyensis Dasch,1979
+Batrachedridae-Batrachedra cuniculator
+     Trathala flavoorbitalis (Cameron,1907)
+Blastobasidae-Pseudohypatopa pulverea
+     Pristomerus sulci Mahdihassan & Kolubajiv,1932
+Blastobasidae-Pseudohypatopa pulverea (Laccifer lacca)
+     Pristomerus sulci Mahdihassan & Kolubajiv,1932
+Braconidae-Microgaster indica
+     Pristomerus microdon Cushman,1927
+Buprestidae-Chrysobothris mali
+     Cremastus chrysobothridis Dasch,1979
+Carposinidae-Carposina altronotata
+     Pristomerus hawaiiensis Perkins,1910
+Carposinidae-Carposina graminicolor
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Carposinidae-Carposina nigronotata
+     Pristomerus hawaiiensis Perkins,1910
+Carposinidae-Carposina niponensis
+     Pristomerus chinensis Ashmead,1906
+Carposinidae-Carposina trigonotata
+     Pristomerus hawaiiensis Perkins,1910
+Carposinidae-Heterocrossa trigononotata (Clermontia)
+     Pristomerus hawaiiensis Perkins,1910
+Cerambycidae-Crossidius pulchellus (Gutierrezia sarothrae)
+     Cremastus crossidii Gupta,1986
+Cerambycidae-Dorcaschema nigrum
+     Cremastus champlaini Cushman,1922; Cremastus dorcaschemae Cushman,1920
+Cerambycidae-Elaphidion
+     Cremastus champlaini Cushman,1922
+Cerambycidae-Molorchus bimaculatus
+     Trathala granulata (Davis,1898)
+Cerambycidae-Oberea ocellata
+     Cremastus amplocellus Dasch,1979
+Cerambycidae-Oberea schaumi
+     Cremastus nordi Townes,1965
+Cerambycidae-Oberea schaumi (Populus tremuloides)
+     Cremastus nordi Townes,1965
+Cerambycidae-Oberea tripunctata
+     Cremastus orbus (Davis,1898)
+Cerambycidae-Oberea tripunctata (Vaccinium corymbosum)
+     Temelucha forbesi (Weed,1887); Temelucha grapholithae (Cushman,1935)
+Cerambycidae-Purpuricenus dimidiatus
+     Cremastus chrysobothridis Dasch,1979
+Cerambycidae-Saperda populnea
+     Cremastus geminus Gravenhorst,1829
+Choreutidae-Tebenna carduiella
+     Temelucha platynotae (Cushman,1917)
+Chrysomelidae-Chlamisus (Rubus)
+     Trathala obesa (Cushman,1920)
+Chrysomelidae-Cladocera nigroornata
+     Belesica pictipennis (Tosquinet,1896)
+Chrysomelidae-Cryptocephalus moraei
+     Dimophora evanialis (Gravenhorst,1829)
+Chrysomelidae-Neochlamisus gibbosus
+     Trathala obesa (Cushman,1920)
+Cleridae-Enoclerus quadriguttatus
+     Trathala granulata (Davis,1898)
+Cleridae-Enoclerus sphegeus
+     Trathala granulata (Davis,1898)
+Cleridae-Enoclerus thoracicus
+     Trathala granulata (Davis,1898)
+Coccidae-Pulvinaria bigeloviae
+     Temelucha flaviceps (Cushman,1917)
+Coleophoridae-Coleophora
+     Cremastus protractus Cushman,1935
+Coleophoridae-Coleophora albistraminata
+     Temelucha caudata (Szépligeti,1899)
+Coleophoridae-Coleophora cartilaginella
+     Pristomerus armatus (Lucas,1849)
+Coleophoridae-Coleophora coracipennella
+     Pristomerus vulnerator (Panzer,1799)
+Coleophoridae-Coleophora cratipennella
+     Nothocremastus mellipes (Provancher,1875)
+Coleophoridae-Coleophora dignella
+     Temelucha caudata (Szépligeti,1899)
+Coleophoridae-Coleophora follicularis
+     Nothocremastus latistigmator Aubert,1983
+Coleophoridae-Coleophora frischella
+     Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799)
+Coleophoridae-Coleophora heinrichella
+     Temelucha rhyacioniae (Cushman,1930)
+Coleophoridae-Coleophora laricella
+     Nothocremastus funestus Dasch,1979; Pristomerus baumhoferi Cushman,1930
+Coleophoridae-Coleophora lixella
+     Temelucha annulata (Szépligeti,1899)
+Coleophoridae-Coleophora monardella
+     Temelucha rhyacioniae (Cushman,1930)
+Coleophoridae-Coleophora oriolella
+     Pristomerus kasparyani Narolsky,1986
+Coleophoridae-Coleophora prunifoliae
+     Pristomerus armatus (Lucas,1849); Pristomerus vulnerator (Panzer,1799)
+Coleophoridae-Coleophora serratella
+     Temelucha forbesi (Weed,1887)
+Cosmopterigidae-Ascalenia vanelloides
+     Temelucha anatolica (Sedivy,1959)
+Cosmopterigidae-Ithome concolorella
+     Pristomerus hawaiiensis Perkins,1910
+Cosmopterigidae-Limnaecia phragmitella
+     Temelucha gracilipes (Cushman,1917)
+Cosmopterigidae-Periploca ceanothiella
+     Pristomerus baumhoferi Cushman,1930; Pristomerus olamonus Viereck,1917
+Cosmopterigidae-Petrochroa dimorpha
+     Trathala flavoorbitalis (Cameron,1907)
+Cosmopterigidae-Pyroderces rileyi
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Cosmopterigidae-Walshia amorphella (Amorpha fruticosa)
+     Pristomerus euryptychiae Ashmead,1896
+Cossidae-Zeuzera coffeae
+     Pristomerus erythrothoracis Uchida,1933
+Cossidae-Zeuzera pyrina
+     Pristomerus vulnerator (Panzer,1799)
+Curculionidae-Anthonomus pomorum
+     Pristomerus vulnerator (Panzer,1799)
+Curculionidae-Anthonomus quadrigibbus
+     Pristomerus austrinus Townes & Townes,1951
+Curculionidae-Curculio glandium
+     Pristomerus armatus (Lucas,1849)
+Curculionidae-Pissodes strobi
+     Trathala granulata (Davis,1898)
+Curculionidae-Rhodobaenus tredecimpunctatus
+     Pristomerus euryptychiae Ashmead,1896
+Cynipidae-Andricus lucidus
+     Pristomerus vulnerator (Panzer,1799)
+Cynipidae-Disholcaspis quercusglobula
+     Trathala granulata (Davis,1898)
+Depressariidae-Agonopterix amyrisella
+     Temelucha depressariae Dasch,1979
+Depressariidae-Agonopterix heracliana
+     Pristomerus vulnerator (Panzer,1799)
+Depressariidae-Agonopterix nervosa
+     Pristomerus vulnerator (Panzer,1799)
+Depressariidae-Agonopterix ocellana
+     Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799)
+Depressariidae-Agonopterix pulvipennella
+     Nothocremastus mellipes (Provancher,1875); Trathala delicata (Cresson,1872)
+Depressariidae-Depressaria badiella
+     Temelucha decorata (Gravenhorst,1829)
+Depressariidae-Depressaria depressana
+     Pristomerus armatus (Lucas,1849)
+Depressariidae-Psilocorsis quercicella
+     Pristomerus euryptychiae Ashmead,1896; Trathala parallela Dasch,1979
+Depressariidae-Psilocorsis reflexella
+     Pristomerus euryptychiae Ashmead,1896
+Eumenidae-Pachodynerus argentinus
+     Temelucha platensis (Brèthes,1917)
+Gelechiidae-Anarsia lineatella
+     Pristomerus vulnerator (Panzer,1799)
+Gelechiidae-Aproaerema modicella (Arachis hypogaea)
+     Temelucha Förster,1869
+Gelechiidae-Aristotelia argentifera
+     Temelucha aristoteliae Dasch,1979
+Gelechiidae-Aroga trialbamaculella
+     Temelucha forbesi (Weed,1887)
+Gelechiidae-Aroga websteri
+     Temelucha arogae Dasch,1979
+Gelechiidae-Bilobata subsecivella
+     Temelucha minuta (Morley,1912)
+Gelechiidae-Brachmia triannulella
+     Trathala flavoorbitalis (Cameron,1907)
+Gelechiidae-Brachmia triannulella (Ipomoea batatas)
+     Trathala flavoorbitalis (Cameron,1907)
+Gelechiidae-Chionodes formosella
+     Temelucha forbesi (Weed,1887)
+Gelechiidae-Coleotechnites (Pinus radiata)
+     Temelucha berkeleyensis Dasch,1979
+Gelechiidae-Coleotechnites gibsonellus
+     Trathala recurvariae Dasch,1979
+Gelechiidae-Coleotechnites milleri
+     Pristomerus baumhoferi Cushman,1930; Pristomerus minutus Cushman,1920; Temelucha berkeleyensis Dasch,1979; Temelucha bimacula Dasch,1979
+Gelechiidae-Coleotechnites piceaella
+     Trathala delicata (Cresson,1872); Trathala recurvariae Dasch,1979
+Gelechiidae-Dichomeris derasella
+     Pristomerus rufiabdominalis Uchida,1928
+Gelechiidae-Dichomeris ligulella
+     Temelucha platynotae (Cushman,1917)
+Gelechiidae-Dichomeris marginella
+     Temelucha arenosa (Szépligeti,1899)
+Gelechiidae-Dichomeris metatoxa
+     Pristomerus marginicollis (Cameron,1907)
+Gelechiidae-Epidola barcinonella
+     Cremastus aegyptiacus Szépligeti,1905
+Gelechiidae-Exoteleia dodecella
+     Cremastus infirmus Gravenhorst,1829; Pristomerus dodecellae Sedivy,2001; Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799); Temelucha interruptor (Gravenhorst,1829)
+Gelechiidae-Filatima persicaeella
+     Temelucha forbesi (Weed,1887)
+Gelechiidae-Frumenta nundinella
+     Temelucha ferruginea (Davis,1898); Trathala delicata (Cresson,1872)
+Gelechiidae-Gelechia
+     Temelucha subnasuta (Thomson,1890)
+Gelechiidae-Gnorimoschema axenopis
+     Temelucha minor (Cushman,1917)
+Gelechiidae-Gnorimoschema euchthonia
+     Pristomerus procerus Bourquin,1939
+Gelechiidae-Gnorimoschema gallaesolidaginis
+     Cremastus gallaecola Cushman,1917; Pristomerus euryptychiae Ashmead,1896
+Gelechiidae-Helcystogramma adaequatum
+     Trathala flavoorbitalis (Cameron,1907)
+Gelechiidae-Helcystogramma macroscopum
+     Pristomerus erythrothoracis Uchida,1933; Trathala flavoorbitalis (Cameron,1907)
+Gelechiidae-Isophrictis rudbeckiella
+     Temelucha minor (Cushman,1917)
+Gelechiidae-Isophrictis similiella
+     Temelucha facilis (Cresson,1872)
+Gelechiidae-Keiferia lycopersicella
+     Pristomerus spinator (Fabricius,1804); Temelucha difficilis Dasch,1979
+Gelechiidae-Merimnetria compsodellta
+     Pristomerus hawaiiensis Perkins,1910
+Gelechiidae-Merimnetria elegantior
+     Pristomerus hawaiiensis Perkins,1910
+Gelechiidae-Nothris verbascella
+     Temelucha decorata (Gravenhorst,1829)
+Gelechiidae-Nothris verbascella (Verbascum densiflorum)
+     Temelucha decorata (Gravenhorst,1829); Temelucha interruptor (Gravenhorst,1829)
+Gelechiidae-Nothris verbascella (Verbascum sinuatum)
+     Temelucha decorata (Gravenhorst,1829); Temelucha interruptor (Gravenhorst,1829)
+Gelechiidae-Parachronistis albiceps
+     Pristomerus vulnerator (Panzer,1799)
+Gelechiidae-Pectinophora gossypiella
+     Pristomerus Curtis,1836; Pristomerus chinensis Ashmead,1906; Pristomerus erythrothoracis Uchida,1933; Pristomerus hawaiiensis Perkins,1910; Pristomerus taoi Sonan,1936; Pristomerus vulnerator (Panzer,1799); Temelucha decorata (Gravenhorst,1829); Temelucha platynotae (Cushman,1917); Trathala flavoorbitalis (Cameron,1907)
+Gelechiidae-Phthorimaea operculella
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus hawaiiensis Perkins,1910; Pristomerus rufiabdominalis Uchida,1928; Pristomerus spinator (Fabricius,1804); Pristomerus venda Rousse & van Noort,2015; Pristomerus vulnerator (Panzer,1799); Temelucha minuta (Morley,1912); Temelucha timberlakei Dasch,1979; Trathala flavoorbitalis (Cameron,1907); Trathala hapaliae (Cushman,1934)
+Gelechiidae-Phthorimaea operculella (Solanum tuberosum)
+     Temelucha decorata (Gravenhorst,1829)
+Gelechiidae-Platyedra (Hibiscus heterophyllus)
+     Pristomerus atrifemur Girault,1925
+Gelechiidae-Prolita atriplizella
+     Temelucha arenosa (Szépligeti,1899)
+Gelechiidae-Prolita ocellatella
+     Temelucha decorata (Gravenhorst,1829)
+Gelechiidae-Recurvaria
+     Temelucha undulata Dasch,1979
+Gelechiidae-Recurvaria leucatella
+     Pristomerus vulnerator (Panzer,1799)
+Gelechiidae-Recurvaria nanella
+     Pristomerus vulnerator (Panzer,1799)
+Gelechiidae-Recurvaria nigra
+     Trathala enigmatica Dasch,1979
+Gelechiidae-Scrobipalpa atriplicella
+     Cremastus infirmus Gravenhorst,1829; Pristomerus vulnerator (Panzer,1799); Temelucha arenosa (Szépligeti,1899); Temelucha interruptor (Gravenhorst,1829)
+Gelechiidae-Scrobipalpa ocellatella
+     Temelucha decorata (Gravenhorst,1829)
+Gelechiidae-Scrobipalpula absoluta
+     Eiphosoma dentator (Fabricius,1804); Temelucha anatolica (Sedivy,1959)
+Gelechiidae-Scrobipalpula absoluta (Solanum tuberosum)
+     Pristomerus Curtis,1836; Temelucha Förster,1869
+Gelechiidae-Scrobipalpula artemisiella
+     Temelucha minor (Cushman,1917)
+Gelechiidae-Stegasta bosqueella
+     Pristomerus spinator (Fabricius,1804)
+Gelechiidae-Stenolechia albiceps
+     Pristomerus vulnerator (Panzer,1799)
+Geometridae-Idaea aversata
+     Pristomerus vulnerator (Panzer,1799)
+Geometridae-Idaea ochrata
+     Cremastus crassicornis Thomson,1890
+Gracillariidae-Caloptilia negundella
+     Trathala enigmatica Dasch,1979
+Gracillariidae-Phodoryctis caerulea
+     Eucremastus cyphostichae Lal,1967
+Hesperiidae-Parnara guttata
+     Temelucha philippinensis Ashmead,1904
+Hesperiidae-Pholisora catullus
+     Temelucha pholisorae Dasch,1979
+Hyblaeidae-Hyblaea puera
+     Pristomerus microdon Cushman,1927
+Lasiocampidae-Dendrolimus pini
+     Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799)
+Lasiocampidae-Dendrolimus punctatus
+     Pristomerus vulnerator (Panzer,1799); Trathala matsumuraeana (Uchida,1932)
+Lasiocampidae-Trabala
+     Eurygenys ligulatus (Morley,1926)
+Limacodidae-Latoia albifrons
+     Eurygenys ricinorum Townes,1971
+Limacodidae-Parasa chloris (Uapaca bojeri)
+     Eurygenys kerlioretensis Rousse, Villemant & Seyrig,2011
+Limacodidae-Parasa ebenaui (Ricinus communis)
+     Eurygenys ricinorum Townes,1971
+Limacodidae-Parasa reginula (Sclerocarya birrea caffra)
+     Eurygenys ricinorum Townes,1971
+Lycaenidae-Jamides bochus
+     Pristomerus vulnerator (Panzer,1799)
+Lycaenidae-Jamides bochus ishigakianus
+     Pristomerus vulnerator (Panzer,1799)
+Lycaenidae-Lycaenidae (Crotalaria)
+     Pristomerus pallidus (Kriechbaumer,1884)
+Lycaenidae-Satyrium acaciae
+     Pristomerus vulnerator (Panzer,1799)
+Lymantriidae-Euproctis chrysorrhoea
+     Temelucha decorata (Gravenhorst,1829)
+Lymantriidae-Lymantria dispar
+     Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799)
+Momphidae-Mompha eloisella
+     Temelucha platynotae (Cushman,1917)
+Momphidae-Mompha epilobiella
+     Temelucha Förster,1869
+Mordellidae-Mordellistena aemula
+     Cremastus mordellistenae Cushman,1917
+Mordellidae-Mordellistena aethiops
+     Cremastus mordellistenae Cushman,1917
+Mordellidae-Mordellistena morula
+     Cremastus mordellistenae Cushman,1917
+Noctuidae-Agrotis subterranea
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Alabama argillacea (Gossypium hirsutum)
+     Eiphosoma laphygmae Costa Lima,1953
+Noctuidae-Anticarsia gemmatalis
+     Eiphosoma vitticolle Cresson,1865
+Noctuidae-Busseola fusca (Zea mays)
+     Temelucha picta (Holmgren,1868)
+Noctuidae-Eublemma amabilis
+     Pristomerus sulci Mahdihassan & Kolubajiv,1932
+Noctuidae-Helicoverpa armigera
+     Pristomerus erythrothoracis Uchida,1933; Pristomerus spinator (Fabricius,1804); Temelucha picta (Holmgren,1868)
+Noctuidae-Helicoverpa armigera (Gossypium hirsutum)
+     Pristomerus pallidus (Kriechbaumer,1884)
+Noctuidae-Helicoverpa zea
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Helicoverpa zea (Gossypium hirsutum)
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Heliothis virescens
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus spinator (Fabricius,1804)
+Noctuidae-Heliothis virescens (Nicotiana tabacum)
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Heliothis viriplaca (Glycine max)
+     Trathala flavoorbitalis (Cameron,1907)
+Noctuidae-Hypena scabra
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Leucania loreyi
+     Trathala flavoorbitalis (Cameron,1907)
+Noctuidae-Neogalea sunia
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Plagiomimicus spumosus (Helianthus annuus)
+     Pristomerus inaequidens Dasch,1979
+Noctuidae-Raghuva albipunctella
+     Pristomerus pallidus (Kriechbaumer,1884)
+Noctuidae-Schinia bina
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Schinia pallicincta
+     Cremastus hyalinipennis (Cresson,1872)
+Noctuidae-Sesamia inferens
+     Temelucha biguttula (Matsumura,1912); Trathala flavoorbitalis (Cameron,1907)
+Noctuidae-Spodoptera eridania
+     Eiphosoma dentator (Fabricius,1804)
+Noctuidae-Spodoptera exigua
+     Pristomerus pallidus (Kriechbaumer,1884); Pristomerus spinator (Fabricius,1804); Temelucha Förster,1869; Temelucha apicalis (Cresson,1865); Temelucha basimacula (Cameron,1907); Temelucha confluens (Gravenhorst,1829); Temelucha decorata (Gravenhorst,1829); Temelucha difficilis Dasch,1979; Temelucha observator Aubert,1966; Trathala flavoorbitalis (Cameron,1907)
+Noctuidae-Spodoptera exigua (Beta vulgaris)
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Spodoptera exigua (Lycopersicon esculentum)
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Spodoptera exigua (Medicago sativa)
+     Temelucha observator Aubert,1966
+Noctuidae-Spodoptera exigua (Zea mays)
+     Temelucha confluens (Gravenhorst,1829); Temelucha decorata (Gravenhorst,1829); Temelucha observator Aubert,1966
+Noctuidae-Spodoptera frugiperda
+     Eiphosoma dentator (Fabricius,1804); Eiphosoma laphygmae Costa Lima,1953; Eiphosoma vitticolle Cresson,1865; Pristomerus spinator (Fabricius,1804); Temelucha difficilis Dasch,1979; Temelucha grapholithae (Cushman,1935)
+Noctuidae-Spodoptera frugiperda (Sorghum bicolor)
+     Eiphosoma vitticolle Cresson,1865; Pristomerus spinator (Fabricius,1804); Temelucha grapholithae (Cushman,1935)
+Noctuidae-Spodoptera frugiperda (Zea mays)
+     Eiphosoma vitticolle Cresson,1865; Pristomerus spinator (Fabricius,1804); Temelucha grapholithae (Cushman,1935)
+Noctuidae-Spodoptera littoralis
+     Temelucha observator Aubert,1966
+Noctuidae-Spodoptera litura
+     Temelucha basimacula (Cameron,1907)
+Noctuidae-Spodoptera ornithogalli
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Spodoptera praefica
+     Pristomerus spinator (Fabricius,1804)
+Noctuidae-Trichoplusia ni
+     Pristomerus spinator (Fabricius,1804)
+Nolidae-Earias clorana
+     Pristomerus vulnerator (Panzer,1799)
+Nolidae-Earias cupreoviridis
+     Pristomerus taoi Sonan,1936
+Nolidae-Nola sorghiella
+     Temelucha minor (Cushman,1917)
+Nymphalidae-Vanessa atalanta
+     Pristomerus euryptychiae Ashmead,1896
+Oecophoridae-Hapaloteucha paragramma
+     Trathala flavoorbitalis (Cameron,1907)
+Oecophoridae-Stenoma catenifer
+     Xiphosomella stenomae Cushman,1924
+Pieridae-Aporia crataegi
+     Pristomerus vulnerator (Panzer,1799)
+Pieridae-Colias eurytheme
+     Pristomerus spinator (Fabricius,1804)
+Pieridae-Pieris rapae
+     Pristomerus erythrothoracis Uchida,1933
+Pieridae-Pontia daplidice
+     Pycnoflatsor pokozii (Narolsky & Protzenko,1993)
+Plutellidae-Plutella xylostella
+     Pristomerus hawaiiensis Perkins,1910; Pristomerus vulnerator (Panzer,1799); Temelucha decorata (Gravenhorst,1829)
+Plutellidae-Plutella xylostella (Brassica)
+     Pristomerus pallidus (Kriechbaumer,1884)
+Plutellidae-Plutella xylostella (Brassica oleracea)
+     Pristomerus rivier Rousse & Villemant,2012
+Psychidae-Bruandia raiblensis
+     Cremastus nasutor Aubert,1974
+Psychidae-Cremastopsyche pendula (Elaeis guineensis)
+     Temelucha Förster,1869
+Psychidae-Hyalarcta huebneri
+     Temelucha australiensis (Szépligeti,1906)
+Psychidae-Lomera
+     Temelucha nivalis Kerrich,1959
+Psychidae-Lomera caespitosae
+     Temelucha nivalis Kerrich,1959
+Psychidae-Megalophanes stetinensis
+     Cremastus crassicornis Thomson,1890; Temelucha subnasuta (Thomson,1890)
+Psychidae-Megalophanes turatii
+     Cremastus crassicornis Thomson,1890
+Psychidae-Megalophanes viciella
+     Cremastus bellicosus Gravenhorst,1829; Cremastus crassicornis Thomson,1890; Cremastus spectator Gravenhorst,1829
+Psychidae-Pachythelia villosella
+     Cremastus cephalotes Sedivy,1970
+Psychidae-Phalacropterix calberlae
+     Cremastus crassicornis Thomson,1890
+Psychidae-Phalacropterix graslinella
+     Cremastus crassicornis Thomson,1890; Cremastus spectator Gravenhorst,1829
+Psychidae-Phalacropterix praecellens
+     Cremastus cephalotes Sedivy,1970
+Psychidae-Psyche casta
+     Cremastus crassicornis Thomson,1890
+Psychidae-Sterrhopterix calvella
+     Cremastus infirmus Gravenhorst,1829; Temelucha interruptor (Gravenhorst,1829)
+Psychidae-Sterrhopterix hirsutella
+     Cremastus infirmus Gravenhorst,1829; Temelucha interruptor (Gravenhorst,1829)
+Psychidae-Sterrhopterix standfussi
+     Cremastus spectator Gravenhorst,1829
+Pterophoridae-Oidaematophorus kellicottii
+     Temelucha pterophori (Cushman,1930)
+Pterophoridae-Oidaematophorus lacteodactylus
+     Temelucha pterophori (Cushman,1930)
+Pterophoridae-Stenoptilodes taprobanes
+     Pristomerus hawaiiensis Perkins,1910
+Pyralidae-Achyra bifidalis
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Achyra rantalis
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Acrobasis
+     Pristomerus euryptychiae Ashmead,1896
+Pyralidae-Acrobasis caryae
+     Pristomerus euryptychiae Ashmead,1896; Temelucha grapholithae (Cushman,1935)
+Pyralidae-Acrobasis caryae (Carya illinoinensis)
+     Pristomerus euryptychiae Ashmead,1896
+Pyralidae-Acrobasis caryivorella
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus euryptychiae Ashmead,1896; Pristomerus spinator (Fabricius,1804)
+Pyralidae-Acrobasis consociella
+     Pristomerus vulnerator (Panzer,1799)
+Pyralidae-Acrobasis indigenella
+     Pristomerus euryptychiae Ashmead,1896
+Pyralidae-Acrobasis juglandis
+     Pristomerus euryptychiae Ashmead,1896; Trathala delicata (Cresson,1872)
+Pyralidae-Acrobasis ostryella
+     Trathala acrobasis Dasch,1979
+Pyralidae-Acrobasis pyrivorella
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Acrobasis vaccinii
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus spinator (Fabricius,1804)
+Pyralidae-Alatuncusia (Capparis frondosa)
+     Eiphosoma nigrovittatum Cresson,1865
+Pyralidae-Ancylosis
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Ancylostomia stercorea
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Ancylostomia stercorea (Cajanus cajan)
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Antigastra catalaunalis
+     Temelucha decorata (Gravenhorst,1829); Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Antigastra catalaunalis (Sesamum indicum)
+     Temelucha biguttula (Matsumura,1912); Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Apomyelois ceratoniae
+     Pristomerus vulnerator (Panzer,1799)
+Pyralidae-Apomyelois ceratoniae (Punica granatum)
+     Temelucha decorata (Gravenhorst,1829)
+Pyralidae-Ategumia ebulealis (Clidemia hirta)
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Audeoudia haltica (Spirostachys africana)
+     Temelucha boops (Cushman,1934)
+Pyralidae-Cactobrosis strigalis
+     Temelucha sinuata (Cushman,1926)
+Pyralidae-Chilo (Oryza sativa)
+     Pristomerus pallidus (Kriechbaumer,1884)
+Pyralidae-Chilo auricilius
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Chilo partellus
+     Pristomerus Curtis,1836; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Chilo suppressalis
+     Pristomerus chilonis Kusigemati,1988; Pristomerus chinensis Ashmead,1906; Temelucha biguttula (Matsumura,1912); Temelucha philippinensis Ashmead,1904; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Chilo suppressalis (Oryza sativa)
+     Temelucha biguttula (Matsumura,1912); Temelucha philippinensis Ashmead,1904; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Chilo zonellus
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Chilozela bifilalis
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Chrysoteuchia hortuella
+     Temelucha facilis (Cresson,1872); Temelucha ferruginea (Davis,1898)
+Pyralidae-Chrysoteuchia topiaria
+     Temelucha facilis (Cresson,1872)
+Pyralidae-Cnaphalocrocis exigua
+     Temelucha philippinensis Ashmead,1904
+Pyralidae-Cnaphalocrocis exigua (Oryza sativa)
+     Temelucha philippinensis Ashmead,1904; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Cnaphalocrocis medinalis
+     Temelucha biguttula (Matsumura,1912); Temelucha philippinensis Ashmead,1904; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Cnaphalocrocis medinalis (Oryza sativa)
+     Temelucha philippinensis Ashmead,1904; Temelucha stangli (Ashmead,1904)
+Pyralidae-Cnaphalocrocis patnalis
+     Temelucha philippinensis Ashmead,1904
+Pyralidae-Conobathra repandana
+     Pristomerus vulnerator (Panzer,1799)
+Pyralidae-Conogethes punctiferalis
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Crocidophora evenoralis
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Desmia (Psychotria horizontalis)
+     Eiphosoma macrum (Enderlein,1921)
+Pyralidae-Desmia (Psychotria nervosa)
+     Eiphosoma macrum (Enderlein,1921)
+Pyralidae-Diaphania hyalinata
+     Eiphosoma dentator (Fabricius,1804); Eiphosoma kelpanum Gauld,2000; Eiphosoma nigrovittatum Cresson,1865; Pristomerus spinator (Fabricius,1804)
+Pyralidae-Diaphania hyalinata (Eruca sativa)
+     Eiphosoma oyafusoi Onody, Melo, Penteado-Dias & Dias-Filho,2009
+Pyralidae-Diaphania indica
+     Pristomerus erythrothoracis Uchida,1933; Pristomerus testaceus Morley,1913; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Diaphania indica (Sicydium schiedeanum)
+     Eiphosoma nigrovittatum Cresson,1865
+Pyralidae-Diaphania nitidalis
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Diaphania pyloalis
+     Pristomerus erythrothoracis Uchida,1933; Pristomerus scutellaris Uchida,1932
+Pyralidae-Diatraea crambidoides
+     Temelucha ferruginea (Davis,1898)
+Pyralidae-Diatraea crambidoides (Zea mays)
+     Temelucha ferruginea (Davis,1898)
+Pyralidae-Diatraea saccharalis
+     Temelucha difficilis Dasch,1979
+Pyralidae-Dicymolomia julianalis
+     Temelucha facilis (Cresson,1872); Temelucha gracilipes (Cushman,1917)
+Pyralidae-Dicymolomia julianalis (Typha latifolia)
+     Temelucha gracilipes (Cushman,1917)
+Pyralidae-Dioryctria abietella
+     Trathala recurvariae Dasch,1979
+Pyralidae-Dioryctria auranticella
+     Temelucha platynotae (Cushman,1917)
+Pyralidae-Dioryctria pineae
+     Temelucha decorata (Gravenhorst,1829)
+Pyralidae-Dioryctria splendidella
+     Pristomerus chinensis Ashmead,1906
+Pyralidae-Donacaula melinella
+     Pseuderipternus brevicauda Cushman,1917
+Pyralidae-Edulicodes inoueella (Ligustrum japonicum)
+     Pristomerus yoshiyasui Kusigemati,1990
+Pyralidae-Elasmopalpus lignosellus
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Elasmopalpus lignosellus (Arachis hypogaea)
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Epascestria frustalis
+     Temelucha picta (Holmgren,1868)
+Pyralidae-Etiella
+     Pristomerus naitoi Kusigemati,1985; Temelucha etiellae Kusigemati,1985
+Pyralidae-Etiella behrii
+     Temelucha cycnea Kerrich,1959; Temelucha minuta (Morley,1912)
+Pyralidae-Etiella zinckenella
+     Pristomerus armatus (Lucas,1849); Pristomerus vulnerator (Panzer,1799); Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Etiella zinckenella (Glycine max)
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Euchromius ocelleus
+     Temelucha obliqua Dasch,1979
+Pyralidae-Eurhodope pirivorella
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Eurrhyparodes tricoloralis
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Euzophera perticella
+     Pristomerus euzopherae Viereck,1912; Pristomerus testaceus Morley,1913; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Fundella pellucens
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Genophantis iodora
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Genophantis leahi
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Glaucocharis reniella
+     Temelucha philippinensis Ashmead,1904
+Pyralidae-Glyphodes pulverulentalis (Morus alba)
+     Pristomerus secundus (Morley,1913)
+Pyralidae-Haritalodes derogata
+     Temelucha philippinensis Ashmead,1904; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Hellula chytropa
+     Pristomerus hawaiiensis Perkins,1910
+Pyralidae-Hellula micacea
+     Pristomerus hawaiiensis Perkins,1910
+Pyralidae-Hellula phidilealis (Cleome viscosa)
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Hellula undalis
+     Temelucha facilis (Cresson,1872); Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Hendecasis duplifascialis
+     Pristomerus testaceus Morley,1913
+Pyralidae-Herpetogramma perusiale
+     Eiphosoma nigrovittatum Cresson,1865
+Pyralidae-Homoeosoma electellum
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus euryptychiae Ashmead,1896; Temelucha platynotae (Cushman,1917)
+Pyralidae-Homoeosoma electellum (Helianthus annuus)
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Homoeosoma nebulella
+     Eiphosoma dentator (Fabricius,1804); Temelucha decorata (Gravenhorst,1829)
+Pyralidae-Isauria dilucidella
+     Temelucha lucida (Szépligeti,1899)
+Pyralidae-Leucinodes orbonalis
+     Pristomerus testaceus Morley,1913; Trathala Cameron,1899; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Leucinodes orbonalis (Solanum melongena)
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Lineodes integer
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Loxomorpha flavidissimalis
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Loxostege
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Loxostege sticticalis
+     Pristomerus spinator (Fabricius,1804); Temelucha decorata (Gravenhorst,1829); Temelucha discoidalis (Szépligeti,1899)
+Pyralidae-Maliarpha separatella
+     Pristomerus caris Fitton,1994; Pristomerus pallidus (Kriechbaumer,1884)
+Pyralidae-Maliarpha separatella (Oryza sativa)
+     Pristomerus bullis Fitton,1994
+Pyralidae-Maruca vitrata
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Megastes
+     Eiphosoma kelpanum Gauld,2000
+Pyralidae-Melitara dentata
+     Temelucha neomexicana Dasch,1979
+Pyralidae-Melitara prodenialis
+     Temelucha sinuata (Cushman,1926)
+Pyralidae-Meroptera pravella
+     Trathala delicata (Cresson,1872)
+Pyralidae-Nephopterix angustella
+     Temelucha decorata (Gravenhorst,1829)
+Pyralidae-Nymphula
+     Trathala martini Dasch,1979
+Pyralidae-Occidentalia comptulatalis
+     Temelucha chilonis (Cushman,1935)
+Pyralidae-Oenobotys venotinctalis
+     Temelucha ferruginea (Davis,1898)
+Pyralidae-Omiodes accepta
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes blackburni
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes blackburni (Cocos nucifera)
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes diemenalis
+     Pristomerus fumipennis (Wilkinson,1927)
+Pyralidae-Omiodes indicata
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes localis
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes meyricki
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes monogona
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes musicola
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omiodes scotaea
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Omphisa anastomosalis
+     Pristomerus hawaiiensis Perkins,1910
+Pyralidae-Ostrinia furnacalis
+     Pristomerus chinensis Ashmead,1906; Temelucha Förster,1869; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Ostrinia nubilalis
+     Pristomerus orbitalis Holmgren,1860; Pristomerus spinator (Fabricius,1804); Pristomerus vulnerator (Panzer,1799); Temelucha decorata (Gravenhorst,1829); Temelucha minor (Cushman,1917); Trathala flavoorbitalis (Cameron,1907); Trathala hierochontica (Schmiedeknecht,1910)
+Pyralidae-Ostrinia obumbratalis
+     Temelucha facilis (Cresson,1872); Temelucha gracilis (Cushman,1917)
+Pyralidae-Ostrinia penitalis
+     Temelucha facilis (Cresson,1872); Temelucha gracilis (Cushman,1917)
+Pyralidae-Ostrinia zealis varialis
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Palpita machaeralis
+     Pristomerus microdon Cushman,1927; Trathala flavoorbitalis (Cameron,1907); Trathala hapaliae (Cushman,1934)
+Pyralidae-Palpusia plumipes (Guettarda macrosperma)
+     Eiphosoma macrum (Enderlein,1921)
+Pyralidae-Petrophila confusalis
+     Tanychela pilosa Dasch,1979
+Pyralidae-Phlyctaenia calcophanes
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Phlyctaenia campylotheca
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Phlyctaenia iocrossa
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Phlyctaenia platyleuca
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Phostria metalobalis (Genipa americana)
+     Eiphosoma macrum (Enderlein,1921)
+Pyralidae-Pleuroptya ruralis
+     Temelucha decorata (Gravenhorst,1829)
+Pyralidae-Pleuroptya ruralis (Glycine max)
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Pleuroptya ruralis (Urtica dioica)
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Pococera aplastella
+     Trathala delicata (Cresson,1872)
+Pyralidae-Pococera asperatella
+     Trathala delicata (Cresson,1872); Trathala furvescens Dasch,1979
+Pyralidae-Pococera robustella
+     Trathala delicata (Cresson,1872)
+Pyralidae-Pococera subcanalis
+     Trathala tetralophae (Cushman,1917)
+Pyralidae-Proceratia caesariella
+     Pharetrophora iranica Narolsky & Schönitzer,2003
+Pyralidae-Prophantis smaragdina (Coffea arabica)
+     Pristomerus rivier Rousse & Villemant,2012
+Pyralidae-Pycnarmon cribrata
+     Pristomerus fumipennis (Wilkinson,1927)
+Pyralidae-Pyrausta cerata
+     Eiphosoma nigrovittatum Cresson,1865
+Pyralidae-Pyrausta expandalis
+     Temelucha ophthalmica (Holmgren,1860)
+Pyralidae-Pyrausta orphisalis
+     Pristomerus spinator (Fabricius,1804)
+Pyralidae-Rumatha glaucatella
+     Temelucha sinuata (Cushman,1926)
+Pyralidae-Samea multiplicalis
+     Temelucha ferruginea (Davis,1898)
+Pyralidae-Scirpophaga incertulas
+     Temelucha biguttula (Matsumura,1912); Temelucha philippinensis Ashmead,1904; Temelucha stangli (Ashmead,1904); Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Scirpophaga incertulas (Oryza sativa)
+     Temelucha philippinensis Ashmead,1904; Temelucha stangli (Ashmead,1904)
+Pyralidae-Scirpophaga nivella
+     Temelucha nigromaculata (Cameron,1907)
+Pyralidae-Sclerocona acutella
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Spoladea recurvalis
+     Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Stericta albifasciata (Ocotea veraguensis)
+     Eiphosoma nigrum (Szépligeti,1906)
+Pyralidae-Symphysa sulphuralis (Crateva tapia)
+     Eiphosoma nigrovittatum Cresson,1865
+Pyralidae-Terastia meticulosalis
+     Eiphosoma batatae Cushman,1931
+Pyralidae-Thaumatopsis pectinifer
+     Cremastus scitulus Dasch,1979
+Pyralidae-Thopeutis forbesellus
+     Temelucha chilonis (Cushman,1935)
+Pyralidae-Trachycera advenella
+     Pristomerus vulnerator (Panzer,1799)
+Pyralidae-Udea stellata
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Udea stellata (Pipturus albidus)
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Udea stellata (Pipturus kauaiensis)
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Pyralidae-Ufa rubedinella
+     Eiphosoma dentator (Fabricius,1804)
+Pyralidae-Ufa rubedinella (Cajanus cajan)
+     Eiphosoma dentator (Fabricius,1804)
+Scythridae-Mapsidius auspicata
+     Pristomerus hawaiiensis Perkins,1910
+Scythridae-Scythris eboracensis
+     Cremastus californicus (Provancher,1888)
+Scythridae-Scythris limbella
+     Cremastus kratochvili Sedivy,1970
+Sesiidae-Paranthrene tabaniformis
+     Pristomerus rufiabdominalis Uchida,1928; Pristomerus vulnerator (Panzer,1799)
+Sesiidae-Paranthrene tabaniformis (Populus)
+     Pristomerus vulnerator (Panzer,1799)
+Sesiidae-Synanthedon myopaeformis
+     Pristomerus vulnerator (Panzer,1799)
+Sesiidae-Synanthedon tipuliformis
+     Pristomerus vulnerator (Panzer,1799)
+Sesiidae-Synanthedon vespiformis
+     Pristomerus vulnerator (Panzer,1799)
+Tenthredinidae-Caliroa cerasi (Pyrus communis)
+     Pristomerus vulnerator (Panzer,1799)
+Tenthredinidae-Cladius pectinicornis
+     Pristomerus vulnerator (Panzer,1799)
+Tenthredinidae-Pikonema dimmocki
+     Trathala recurvariae Dasch,1979
+Tenthredinidae-Stauronematus compressicornis
+     Trathala flavoorbitalis (Cameron,1907)
+Tephritidae-Rhagoletis pomonella
+     Cremastus incompletus (Provancher,1875)
+Tineidae-Erechthias flavistriata
+     Trathala flavoorbitalis (Cameron,1907)
+Tineidae-Erechthias minuscula
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Acleris minuta
+     Temelucha forbesi (Weed,1887)
+Tortricidae-Acleris variana
+     Trathala delicata (Cresson,1872); Trathala peroneae Dasch,1979
+Tortricidae-Acleris variegana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Adoxophyes orana
+     Pristomerus chinensis Ashmead,1906; Pristomerus erythrothoracis Uchida,1933; Pristomerus testaceus Morley,1913; Pristomerus vulnerator (Panzer,1799); Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Aethes francillana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Aethes olibra
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Aethes rutilana
+     Trathala recurvariae Dasch,1979
+Tortricidae-Ancylis comptana
+     Pristomerus euryptychiae Ashmead,1896; Pristomerus spinator (Fabricius,1804); Temelucha cookii (Weed,1888); Temelucha forbesi (Weed,1887); Temelucha minor (Cushman,1917); Temelucha rhyacioniae (Cushman,1930)
+Tortricidae-Ancylis comptana (Fragaria x ananassa)
+     Temelucha cookii (Weed,1888)
+Tortricidae-Ancylis maritima
+     Temelucha maritima Dasch,1979
+Tortricidae-Archips
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Archips cerasivorana
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Archips fervidana
+     Trathala delicata (Cresson,1872)
+Tortricidae-Archips oporana (Malus domestica)
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Archips rosana
+     Pristomerus armatus (Lucas,1849)
+Tortricidae-Archips xylosteana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Argyrotaenia citrana
+     Temelucha timberlakei Dasch,1979
+Tortricidae-Argyrotaenia pinatubana
+     Trathala extensor Dasch,1979; Trathala leptomera Dasch,1979
+Tortricidae-Argyrotaenia velutinana
+     Temelucha forbesi (Weed,1887)
+Tortricidae-Bactra straminea
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Blastesthia turionella
+     Pristomerus armatus (Lucas,1849); Temelucha variipes (Szépligeti,1899)
+Tortricidae-Capua reynoldsiana
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Capua reynoldsiana (Reynoldsia sandwicensis)
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Capua santalata
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Choristoneura fumiferana
+     Pristomerus baumhoferi Cushman,1930; Temelucha forbesi (Weed,1887)
+Tortricidae-Choristoneura murinana
+     Temelucha decorata (Gravenhorst,1829)
+Tortricidae-Choristoneura occidentalis
+     Pristomerus baumhoferi Cushman,1930; Temelucha evetriae (Cushman,1917); Temelucha rhyacioniae (Cushman,1930)
+Tortricidae-Choristoneura pinus
+     Temelucha forbesi (Weed,1887); Temelucha platynotae (Cushman,1917); Temelucha rhyacioniae (Cushman,1930)
+Tortricidae-Choristoneura rosaceana (Malus sylvestris)
+     Temelucha forbesi (Weed,1887)
+Tortricidae-Cochylis atricapitana
+     Temelucha interruptor (Gravenhorst,1829)
+Tortricidae-Crocidosema marcidella
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Crocidosema plebejana
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Croesia bergmanniana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Cryptophlebia illepida
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Cryptophlebia illepida (Acacia koa)
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Cryptophlebia illepida (Macadamia integrifolia)
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Cydia (Sophora chrysophylla)
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Cydia caryana
+     Pristomerus austrinus Townes & Townes,1951; Temelucha grapholithae (Cushman,1935)
+Tortricidae-Cydia conspicua
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Cydia falsifalcella
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Cydia funebrana
+     Pristomerus chinensis Ashmead,1906; Pristomerus rufiabdominalis Uchida,1928; Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Cydia nigricana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Cydia plicata
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Cydia pomonella
+     Pristomerus armatus (Lucas,1849); Pristomerus austrinus Townes & Townes,1951; Pristomerus columbiensis Dasch,1979; Pristomerus euryptychiae Ashmead,1896; Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799); Temelucha carpocapsae (Cushman,1930); Temelucha coloradana Dasch,1979; Temelucha decorata (Gravenhorst,1829); Temelucha minor (Cushman,1917); Temelucha platynotae (Cushman,1917); Trathala rubeo (López Cristóbal,1938)
+Tortricidae-Cydia pomonella (Malus)
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Cydia pomonella (Malus domestica)
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Cydia rufipennis
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Cydia servillana
+     Temelucha decorata (Gravenhorst,1829)
+Tortricidae-Cydia splendana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Cydia walsinghamii
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Eccoptocera foetorivorans
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Ecdytolopha aurantiana (Macadamia)
+     Pristomerus Curtis,1836
+Tortricidae-Ecdytolopha insiticiana
+     Pristomerus euryptychiae Ashmead,1896
+Tortricidae-Endothenia albolineana
+     Trathala enigmatica Dasch,1979; Trathala recurvariae Dasch,1979
+Tortricidae-Endothenia remigera
+     Pristomerus erythrothoracis Uchida,1933
+Tortricidae-Epagoge infaustana
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Epiblema otiosana
+     Pristomerus euryptychiae Ashmead,1896
+Tortricidae-Epiblema otiosana (Bidens frondosa)
+     Pristomerus euryptychiae Ashmead,1896
+Tortricidae-Epiblema scudderiana
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus euryptychiae Ashmead,1896
+Tortricidae-Epiblema strenuana
+     Pristomerus euryptychiae Ashmead,1896; Temelucha forbesi (Weed,1887); Temelucha gracilipes (Cushman,1917); Temelucha maritima Dasch,1979; Temelucha minor (Cushman,1917); Temelucha platynotae (Cushman,1917)
+Tortricidae-Epiblema strenuana (Ambrosia artemisiifolia)
+     Pristomerus euryptychiae Ashmead,1896; Temelucha minor (Cushman,1917); Temelucha platynotae (Cushman,1917)
+Tortricidae-Epinotia aporema
+     Trathala Cameron,1899
+Tortricidae-Epinotia lantana
+     Pristomerus hawaiiensis Perkins,1910; Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Epinotia nanana
+     Trathala enigmatica Dasch,1979; Trathala recurvariae Dasch,1979
+Tortricidae-Epinotia septemberana
+     Trathala delicata (Cresson,1872)
+Tortricidae-Epiphyas postvittana
+     Temelucha minuta (Morley,1912)
+Tortricidae-Episimus argutanus
+     Temelucha forbesi (Weed,1887)
+Tortricidae-Grapholita molesta
+     Pristomerus armatus (Lucas,1849); Pristomerus austrinus Townes & Townes,1951; Pristomerus chinensis Ashmead,1906; Pristomerus erythrothoracis Uchida,1933; Pristomerus euryptychiae Ashmead,1896; Pristomerus vulnerator (Panzer,1799); Temelucha carpocapsae (Cushman,1930); Temelucha confusa Momoi,1970; Temelucha cookii (Weed,1888); Temelucha ferruginea (Davis,1898); Temelucha forbesi (Weed,1887); Temelucha gracilipes (Cushman,1917); Temelucha grapholithae (Cushman,1935); Temelucha minor (Cushman,1917); Temelucha platensis (Brèthes,1917); Temelucha platynotae (Cushman,1917); Temelucha recta (Provancher,1874); Temelucha rhyacioniae (Cushman,1930); Trathala enigmatica Dasch,1979; Trathala flavoorbitalis (Cameron,1907); Trathala rubeo (López Cristóbal,1938)
+Tortricidae-Grapholita molesta (Prunus persica)
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus euryptychiae Ashmead,1896; Temelucha forbesi (Weed,1887); Temelucha grapholithae (Cushman,1935); Temelucha minor (Cushman,1917); Temelucha platynotae (Cushman,1917)
+Tortricidae-Gravitarmata retiferana
+     Temelucha retiferanae Momoi,1962
+Tortricidae-Gretchena bolliana
+     Pristomerus austrinus Townes & Townes,1951
+Tortricidae-Gypsonoma aceriana
+     Pristomerus rufiabdominalis Uchida,1928; Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Gypsonoma dealbana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Gypsonoma haimbachiana
+     Pristomerus austrinus Townes & Townes,1951; Pristomerus euryptychiae Ashmead,1896
+Tortricidae-Gypsonoma minutana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Gypsonoma sociana
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Hedya nubiferana
+     Pristomerus armatus (Lucas,1849); Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Homona magnanima
+     Pristomerus chinensis Ashmead,1906
+Tortricidae-Leguminivora glycinivorella
+     Pristomerus chinensis Ashmead,1906
+Tortricidae-Lobesia botrana
+     Pristomerus vulnerator (Panzer,1799); Temelucha decorata (Gravenhorst,1829)
+Tortricidae-Lobesia botrana (Vitis vinifera)
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Lobesia carduana
+     Pristomerus euryptychiae Ashmead,1896
+Tortricidae-Olethreutes morivora
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Olethreutes paragramma
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Pammenopsis critica
+     Temelucha minuta (Morley,1912)
+Tortricidae-Pandemis cerasana
+     Pristomerus armatus (Lucas,1849)
+Tortricidae-Pandemis heparana
+     Pristomerus armatus (Lucas,1849); Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Petrova comstockiana
+     Trathala delicata (Cresson,1872)
+Tortricidae-Petrova cristata
+     Temelucha kanamitsui Momoi,1973; Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Petrova salweenensis
+     Pristomerus petrovae Kusigemati,1988
+Tortricidae-Phtheochroa oenotherana
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Phtheochroa oenotherana (Oenothera)
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Platynota flavedana
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Platynota stultana
+     Temelucha platynotae (Cushman,1917); Trathala enigmatica Dasch,1979
+Tortricidae-Platynota stultana (Gossypium hirsutum)
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Proteoteras willingana
+     Pristomerus euryptychiae Ashmead,1896; Trathala enigmatica Dasch,1979
+Tortricidae-Proteoteras willingana (Acer negundo)
+     Pristomerus euryptychiae Ashmead,1896; Trathala delicata (Cresson,1872)
+Tortricidae-Ptycholoma lecheana
+     Pristomerus armatus (Lucas,1849)
+Tortricidae-Rhopobota myrtillana
+     Temelucha forbesi (Weed,1887); Temelucha minor (Cushman,1917)
+Tortricidae-Rhopobota naevana
+     Pristomerus scutellaris Uchida,1932; Pristomerus vulnerator (Panzer,1799); Temelucha forbesi (Weed,1887); Temelucha minor (Cushman,1917)
+Tortricidae-Rhyacionia buoliana
+     Pristomerus armatus (Lucas,1849); Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799); Temelucha arenosa (Szépligeti,1899); Temelucha confluens (Gravenhorst,1829); Temelucha decorata (Gravenhorst,1829); Temelucha discoidalis (Szépligeti,1899); Temelucha interruptor (Gravenhorst,1829); Temelucha lucida (Szépligeti,1899); Temelucha minor (Cushman,1917); Temelucha platynotae (Cushman,1917); Temelucha signata (Holmgren,1860); Temelucha variipes (Szépligeti,1899)
+Tortricidae-Rhyacionia buoliana (Pinus nigra)
+     Temelucha confluens (Gravenhorst,1829)
+Tortricidae-Rhyacionia buoliana (Pinus sylvestris)
+     Temelucha confluens (Gravenhorst,1829)
+Tortricidae-Rhyacionia bushnelli
+     Pristomerus baumhoferi Cushman,1930; Temelucha evetriae (Cushman,1917); Temelucha forbesi (Weed,1887); Temelucha platynotae (Cushman,1917); Temelucha rhyacioniae (Cushman,1930)
+Tortricidae-Rhyacionia duplana simulata
+     Temelucha kanamitsui Momoi,1973; Temelucha retiferanae Momoi,1962
+Tortricidae-Rhyacionia frustrana
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Rhyacionia frustrana (Pinus taeda)
+     Temelucha platynotae (Cushman,1917); Temelucha rhyacioniae (Cushman,1930)
+Tortricidae-Rhyacionia pinivorana
+     Temelucha interruptor (Gravenhorst,1829)
+Tortricidae-Rhyacionia resinella
+     Pristomerus armatus (Lucas,1849); Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Rhyacionia rigidana
+     Trathala delicata (Cresson,1872)
+Tortricidae-Rhyacionia subtropica
+     Temelucha difficilis Dasch,1979
+Tortricidae-Sparganothis sulfureana
+     Temelucha difficilis Dasch,1979; Temelucha forbesi (Weed,1887); Temelucha platynotae (Cushman,1917)
+Tortricidae-Sparganothis umbrana
+     Temelucha platynotae (Cushman,1917)
+Tortricidae-Spheterista pleonectes
+     Pristomerus hawaiiensis Perkins,1910
+Tortricidae-Spilonota ocellana
+     Pristomerus armatus (Lucas,1849); Pristomerus orbitalis Holmgren,1860; Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Suleima helianthana
+     Pristomerus euryptychiae Ashmead,1896; Temelucha platynotae (Cushman,1917)
+Tortricidae-Tortricodes alternella
+     Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Tortrix metallurgica
+     Trathala flavoorbitalis (Cameron,1907)
+Tortricidae-Tortrix viridana
+     Pristomerus armatus (Lucas,1849); Pristomerus vulnerator (Panzer,1799)
+Tortricidae-Zeiraphera griseana
+     Pristomerus vulnerator (Panzer,1799)
+Trogossitidae-Temnoscheila virescens
+     Trathala granulata (Davis,1898)
+Yponomeutidae-Xyrosaris lichneuta
+     Temelucha melanopsammae Kusigemati,1981
+Yponomeutidae-Yponomeuta malinella
+     Pristomerus vulnerator (Panzer,1799)
+Yponomeutidae-Yponomeuta vigintipunctata
+     Pristomerus vulnerator (Panzer,1799)
+Zygaenidae-Zygaena lonicerae
+     Pristomerus orbitalis Holmgren,1860

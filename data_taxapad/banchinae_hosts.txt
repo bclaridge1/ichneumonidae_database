@@ -1,0 +1,1625 @@
+Statistics/Banchinae/host
+Adelidae-Nemophora minimella
+     Lissonota rufitarsis Szépligeti,1899
+Anobiidae-Anobium
+     Cryptopimpla arvicola (Gravenhorst,1829)
+Anobiidae-Ptilinus pectinicornis
+     Cryptopimpla arvicola (Gravenhorst,1829)
+Araneidae-Araneus diadema
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Araneus diadematus
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Araniella cucurbitina
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Araniella cucurbitina opistographa
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Chinestela umbratica
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Cyclosa conica
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Mangora acalypha
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Zygiella calophylla
+     Lissonota oculatoria (Fabricius,1798)
+Araneidae-Zygiella x-notata
+     Lissonota oculatoria (Fabricius,1798)
+Arctiidae-Arctia caja
+     Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Arctiidae-Cisthene faustinula
+     Lissonota dakrumae (Ashmead,1896)
+Arctiidae-Hyphantria cunea (Carya illinoinensis)
+     Diradops hyphantriae Kasparyan & Pinson,2007
+Arctiidae-Rhyparia purpurata
+     Exetastes fornicator (Fabricius,1781)
+Arctiidae-Spilosoma lubricipedum
+     Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Arctiidae-Utetheisa jacobaeae
+     Exetastes illusor Gravenhorst,1829
+Arctiidae-Zobida bipuncta
+     Lissonota versicolor Holmgren,1860
+Argyresthiidae-Argyresthia bergiella
+     Lissonota impressor Gravenhorst,1829
+Argyresthiidae-Argyresthia illuminatella
+     Lissonota Gravenhorst,1829; Lissonota impressor Gravenhorst,1829
+Argyresthiidae-Argyresthia laricella
+     Helotorus argyresthiae (Walley,1961)
+Argyresthiidae-Argyresthia oreasella
+     Lissonota acrobasidis (Ashmead,1896)
+Attelabidae-Byctiscus betulae
+     Apophua cicatricosa (Ratzeburg,1848)
+Attelabidae-Byctiscus populi
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848)
+Batrachedridae-Batrachedra praeangusta
+     Lissonota populi Townes,1978
+Batrachedridae-Batrachedra salicipomonella
+     Lissonota dakrumae (Ashmead,1896)
+Blastobasidae-Blastobasis glandulella
+     Lissonota acrobasidis (Ashmead,1896); Lissonota conferta Townes,1978
+Blastobasidae-Holcocera
+     Lissonota dakrumae (Ashmead,1896)
+Blastodacnidae-Blastodacna
+     Lissonota barbator Aubert,1972
+Brachodidae-Procerata sacchariphaga
+     Syzeuctus gaullei Seyrig,1932
+Buprestidae-Agrilus biguttatus
+     Lissonota lineolaris (Gmelin,1790)
+Cecidosidae-Cecidoses eremita
+     Cecidopimpla ronnai Brèthes,1920
+Cephidae-Hartigia linearis
+     Glypta nigrina Desvignes,1856
+Cephidae-Janus integer
+     Glypta mutica Cushman,1919
+Cerambycidae-Aromia moschata
+     Lissonota setosa (Geoffroy,1785)
+Cerambycidae-Callidium aeneum
+     Lissonota nigra Brischke,1880
+Cerambycidae-Callidium violaceum
+     Lissonota nigra Brischke,1880
+Cerambycidae-Molorchus umbellatarum (Malus domestica)
+     Apophua bipunctoria (Thunberg,1822)
+Cerambycidae-Olenecamptus octopustulatus (Crataegus pinnatifida major)
+     Lissonota serrulota Sheng,2000
+Cerambycidae-Paratimia conicola
+     Lissonota maculiventris (Rohwer,1913)
+Cerambycidae-Phymatodes testaceus
+     Lissonota impressor Gravenhorst,1829
+Cerambycidae-Saperda concolor
+     Glypta saperdae Dasch,1988
+Cerambycidae-Saperda populnea
+     Diblastomorpha cylindrator (Fabricius,1787); Glypta monoceros Gravenhorst,1829; Glypta teres Gravenhorst,1829
+Cerambycidae-Saperda scalaris
+     Exetastes rufifemur Horstmann & Yu,1999; Lissonota histrio (Fabricius,1798)
+Cerambycidae-Tetropium castaneum
+     Lissonota buccator (Thunberg,1822)
+Cerambycidae-Tetropium gabrieli
+     Lissonota buccator (Thunberg,1822)
+Choreutidae-Choreutis pariana
+     Apophua bipunctoria (Thunberg,1822); Glypta varicoxa Thomson,1889
+Chrysididae-Pseudochrysis neglecta
+     Alloplasta piceator (Thunberg,1822)
+Chrysomelidae-Hydrothassa marginella
+     Lissonota lineolaris (Gmelin,1790)
+Cimbicidae-Trichiosoma sorbi
+     Exetastes fornicator (Fabricius,1781)
+Coleophoridae-Coleophora betulella
+     Apophua bipunctoria (Thunberg,1822)
+Coleophoridae-Coleophora dahurica
+     Lissonota carbonaria Holmgren,1860
+Coleophoridae-Coleophora laricella
+     Lissonota acrobasidis (Ashmead,1896)
+Coleophoridae-Coleophora laricella (Larix)
+     Lissonota parva (Cresson,1870)
+Coleophoridae-Coleophora ochrea
+     Lissonota saturator (Thunberg,1822)
+Cossidae-Comadia redtenbacheri
+     Lissonota fascipennis Townes,1978
+Cossidae-Cossus cossus
+     Lissonota setosa (Geoffroy,1785)
+Cossidae-Holcocerus hippophaecolus
+     Lissonota setosa (Geoffroy,1785)
+Cossidae-Holcocerus hippophaecolus (Hippophae rhamnoides)
+     Lissonota holcocerica Sheng,2012
+Cossidae-Prionoxystus
+     Lissonota prionoxysti (Rohwer,1915)
+Cossidae-Zeuzera pyrina
+     Glypta concolor Ratzeburg,1844; Lissonota setosa (Geoffroy,1785)
+Curculionidae-Anthonomus pomorum
+     Apophua bipunctoria (Thunberg,1822); Glypta pedata Desvignes,1856; Lissonota dubia Holmgren,1856
+Curculionidae-Cryptorhynchus lapathi
+     Lissonota histrio (Fabricius,1798); Lissonota pimplator (Zetterstedt,1838); Lissonota punctulata Szépligeti,1899
+Curculionidae-Curculio nucum
+     Lissonota oculatoria (Fabricius,1798)
+Curculionidae-Larinus planus
+     Lissonota pleuralis Brischke,1880
+Curculionidae-Lixus scrobicollis
+     Glypta animosa Cresson,1870
+Curculionidae-Magdalis violacea
+     Glypta concolor Ratzeburg,1844
+Curculionidae-Pissodes validirostris
+     Lissonota sapinea Townes, Momoi & Townes,1965
+Curculionidae-Scolytus ratzeburgi
+     Lissonota punctiventris Thomson,1877
+Cynipidae-Andricus lignicola
+     Lissonota carbonaria Holmgren,1860
+Cynipidae-Cynips quercus
+     Lissonota buolianae Hartig,1838
+Cynipidae-Cynips quercusfolii
+     Lissonota folii Thomson,1877; Lissonota pleuralis Brischke,1880
+Depressariidae-Agonopterix kaekeritziana
+     Glypta ceratites Gravenhorst,1829; Lissonota fundator (Thunberg,1822)
+Depressariidae-Agonopterix nervosa
+     Glypta monoceros Gravenhorst,1829; Lissonota bistrigata Holmgren,1860
+Depressariidae-Agonopterix ocellana
+     Lissonota bistrigata Holmgren,1860
+Depressariidae-Agonopterix silerella
+     Lissonota carbonaria Holmgren,1860
+Depressariidae-Agonopterix thapsiella
+     Lissonota accusator (Fabricius,1793)
+Depressariidae-Nites grotella
+     Apophua simplicipes (Cresson,1870)
+Depressariidae-Psilocorsis quercicella
+     Sphelodon phoxopteridis (Weed,1888)
+Depressariidae-Psilocorsis reflexella
+     Meniscomorpha michiganensis (Davis,1894)
+Diapriidae-Belyta brachyptera
+     Alloplasta piceator (Thunberg,1822)
+Diprionidae-Diprion pini
+     Banchus falcatorius (Fabricius,1775); Lissonota breviseta Ratzeburg,1852
+Diprionidae-Gilpinia hercyniae
+     Glypta albifaciens Dasch,1988
+Diprionidae-Neodiprion sertifer
+     Lissonota dubia Holmgren,1856
+Eumenidae-Odynerus spinipes
+     Alloplasta piceator (Thunberg,1822)
+Gelechiidae-Amblypalpis tamaricella
+     Himertosoma superbum Schmiedeknecht,1900
+Gelechiidae-Anacampsis fragariella
+     Glypta tricincta Provancher,1890
+Gelechiidae-Anacampsis innocuella
+     Glypta rufiscutellaris Cresson,1870; Glypta variegata Dasch,1988; Lissonota acrobasidis (Ashmead,1896)
+Gelechiidae-Anacampsis niveopulvella
+     Lissonota acrobasidis (Ashmead,1896); Lissonota parva (Cresson,1870)
+Gelechiidae-Anacampsis populella
+     Diblastomorpha cylindrator (Fabricius,1787); Glypta teres Gravenhorst,1829; Lissonota folii Thomson,1877; Lissonota quinqueangularis Ratzeburg,1852
+Gelechiidae-Anacampsis temerella
+     Glypta scalaris Gravenhorst,1829; Glypta teres Gravenhorst,1829
+Gelechiidae-Aroga trialbamaculella
+     Meniscomorpha mirabilis (Cresson,1870)
+Gelechiidae-Arogalea cristifasciella
+     Lissonota jacobi (Walley,1942); Lissonota xanthophrys Townes,1978
+Gelechiidae-Chionodes formosella
+     Lissonota acrobasidis (Ashmead,1896); Meniscomorpha mirabilis (Cresson,1870)
+Gelechiidae-Chionodes formosella (Quercus)
+     Meniscomorpha mirabilis (Cresson,1870)
+Gelechiidae-Chionodes tragicella
+     Lissonota buolianae Hartig,1838; Lissonota histrio (Fabricius,1798); Lissonota variabilis Holmgren,1860
+Gelechiidae-Coleotechnites apicitripunctellus
+     Lissonota acrobasidis (Ashmead,1896)
+Gelechiidae-Coleotechnites atrupictellus
+     Glypta griseldae Dasch,1988
+Gelechiidae-Coleotechnites canusella
+     Lissonota jacobi (Walley,1942)
+Gelechiidae-Coleotechnites piceaella
+     Lissonota acrobasidis (Ashmead,1896); Lissonota parva (Cresson,1870); Lissonota sexcincta (Ashmead,1890)
+Gelechiidae-Compsolechia temerella
+     Glypta teres Gravenhorst,1829
+Gelechiidae-Dichomeris flavocostella
+     Lissonota marginata (Provancher,1873)
+Gelechiidae-Dichomeris inserrata
+     Glypta vulgaris Cresson,1870
+Gelechiidae-Dichomeris juncidella
+     Glypta animosa Cresson,1870; Glypta vulgaris Cresson,1870
+Gelechiidae-Dichomeris levisella
+     Lissonota marginata (Provancher,1873)
+Gelechiidae-Dichomeris ligulella
+     Meniscomorpha mirabilis (Cresson,1870)
+Gelechiidae-Dichomeris ochripalpella
+     Lissonota marginata (Provancher,1873)
+Gelechiidae-Exoteleia dodecella
+     Lissonota acrobasidis (Ashmead,1896); Lissonota parva (Cresson,1870)
+Gelechiidae-Filatima pseudacaciella
+     Lissonota scutellaris (Cresson,1870); Meniscomorpha mirabilis (Cresson,1870)
+Gelechiidae-Gelechia lynceella
+     Lissonota acrobasidis (Ashmead,1896)
+Gelechiidae-Gelechia sororealella
+     Apophua bipunctoria (Thunberg,1822)
+Gelechiidae-Gelechia turpella
+     Lissonota accusator (Fabricius,1793)
+Gelechiidae-Gnorimoschema baccharisella
+     Lissonota xanthomus Townes,1978
+Gelechiidae-Gnorimoschema gallaesolidaginis
+     Glypta caulicola Cushman,1933; Lissonota acrobasidis (Ashmead,1896)
+Gelechiidae-Gnorimoschema gallaesolidaginis (Solidago)
+     Glypta caulicola Cushman,1933
+Gelechiidae-Gnorimoschema octomaculella
+     Lissonota dakrumae (Ashmead,1896)
+Gelechiidae-Metzneria metzneriella
+     Glypta resinanae Hartig,1838
+Gelechiidae-Mirificarma lentiginosella
+     Lissonota fletcheri Bridgman,1882
+Gelechiidae-Parapodia tamaricicola
+     Himertosoma superbum Schmiedeknecht,1900
+Gelechiidae-Pseudotelphusa fuscopunctella
+     Lissonota acrobasidis (Ashmead,1896)
+Gelechiidae-Psoricoptera gibbosella
+     Lissonota carbonaria Holmgren,1860
+Gelechiidae-Scrobipalpa artemisiella
+     Lissonota variabilis Holmgren,1860
+Gelechiidae-Sinoe robiniella
+     Meniscomorpha mirabilis (Cresson,1870)
+Gelechiidae-Syncopacma nigrella
+     Glypta franciscana Dasch,1988
+Geometridae-Anticlea badiata
+     Cryptopimpla arvicola (Gravenhorst,1829); Cryptopimpla caligata (Gravenhorst,1829)
+Geometridae-Biston betularia
+     Exetastes laevigator (Villers,1789); Glypta consimilis Holmgren,1860
+Geometridae-Biston strataria
+     Lissonota saturator (Thunberg,1822)
+Geometridae-Bupalus piniarius
+     Banchus falcatorius (Fabricius,1775); Exetastes illusor Gravenhorst,1829; Glypta bifoveolata Gravenhorst,1829; Glypta longicauda Hartig,1838; Teleutaea brischkei (Holmgren,1860)
+Geometridae-Catarhoe cuculata
+     Cryptopimpla errabunda (Gravenhorst,1829)
+Geometridae-Catarhoe rubidata
+     Cryptopimpla errabunda (Gravenhorst,1829)
+Geometridae-Dysstroma truncata
+     Cryptopimpla sordida (Hedwig,1932)
+Geometridae-Ectropis crepuscularia
+     Glypta conflictanae Dasch,1988; Glypta erratica Cresson,1870
+Geometridae-Ematurga atomaria
+     Glypta sculpturata Gravenhorst,1829
+Geometridae-Ennomos quercinaria
+     Lissonota buolianae Hartig,1838; Lissonota carbonaria Holmgren,1860; Lissonota folii Thomson,1877
+Geometridae-Ennomos subsignaria
+     Apophua simplicipes (Cresson,1870); Lissonota acrobasidis (Ashmead,1896)
+Geometridae-Entephria caesiata
+     Cryptopimpla hertrichi Heinrich,1952
+Geometridae-Entephria flavicinctata
+     Cryptopimpla anomala (Holmgren,1860); Exetastes gracilicornis Gravenhorst,1829
+Geometridae-Epirrhoe galiata
+     Cryptopimpla errabunda (Gravenhorst,1829)
+Geometridae-Epirrita autumnata
+     Lissonota fundator (Thunberg,1822)
+Geometridae-Eulithis populata
+     Cryptopimpla sordida (Hedwig,1932)
+Geometridae-Eupithecia abietaria
+     Exetastes atrator (Forster,1771)
+Geometridae-Eupithecia actaeata
+     Lissonota albicoxis Kriechbaumer,1888
+Geometridae-Eupithecia pusillata
+     Lissonota carbonaria Holmgren,1860
+Geometridae-Hydriomena ruberata
+     Glypta parvicaudata Bridgman,1889
+Geometridae-Minoa murinata
+     Apophua bipunctoria (Thunberg,1822)
+Geometridae-Operophtera brumata
+     Exetastes laevigator (Villers,1789); Glypta consimilis Holmgren,1860; Glypta teres Gravenhorst,1829; Lissonota biguttata Holmgren,1860; Lissonota punctiventris Thomson,1877
+Geometridae-Operophtera fagata
+     Lissonota biguttata Holmgren,1860
+Geometridae-Opisthograptis luteolata
+     Banchus volutatorius (Linnaeus,1758)
+Geometridae-Paralaea beggaria
+     Philogalleria sextuberculata Cameron,1912
+Geometridae-Pero morrisonaria
+     Glypta griseldae Dasch,1988
+Geometridae-Phigalia pilosaria
+     Arenetra pilosella (Gravenhorst,1829)
+Geometridae-Phigalia titea
+     Lissonota acrobasidis (Ashmead,1896)
+Geometridae-Rheumaptera undulata
+     Exetastes adpressorius (Thunberg,1822)
+Geometridae-Scotopteryx chenopodiata
+     Diblastomorpha cylindrator (Fabricius,1787); Lissonota clypeator (Gravenhorst,1820)
+Geometridae-Scotopteryx luridata plumbaria
+     Diblastomorpha cylindrator (Fabricius,1787)
+Geometridae-Selenia dentaria
+     Banchus pictus Fabricius,1798
+Geometridae-Selenia lunularia
+     Banchus pictus Fabricius,1798
+Geometridae-Spargania luctuata
+     Cryptopimpla genalis (Thomson,1877)
+Geometridae-Thalaina selenaea
+     Philogalleria sextuberculata Cameron,1912
+Hesperiidae-Parnara guttata
+     Leptobatopsis indica (Cameron,1897)
+Hyblaeidae-Hyblaea puera
+     Teleutaea gracilis Cushman,1933
+Ichneumonidae-Banchus hastator
+     Alloplasta piceator (Thunberg,1822)
+Ichneumonidae-Glypta caudata (Ancylis selenana)
+     Glypta similis Bridgman,1886
+Lasiocampidae-Euthrix potatoria
+     Apophua bipunctoria (Thunberg,1822)
+Lasiocampidae-Lasiocampa quercus
+     Lissonota frontalis (Desvignes,1856); Lissonota impressor Gravenhorst,1829; Lissonota manca Brauns,1896
+Lasiocampidae-Malacosoma americanum
+     Apophua simplicipes (Cresson,1870)
+Lasiocampidae-Malacosoma californicum
+     Glypta conflictanae Dasch,1988; Glypta erratica Cresson,1870
+Lasiocampidae-Malacosoma disstria
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870
+Lasiocampidae-Malacosoma neustria
+     Apophua bipunctoria (Thunberg,1822); Glypta nigrina Desvignes,1856; Lissonota culiciformis Gravenhorst,1829; Lissonota impressor Gravenhorst,1829; Lissonota variabilis Holmgren,1860
+Lasiocampidae-Odonestis pruni
+     Apophua bipunctoria (Thunberg,1822); Glypta mensurator (Fabricius,1775)
+Lecithoceridae-Rhizosthenes falciformis
+     Teleutaea orientalis Kuslitzky,1973
+Lycaenidae-Lycaena gorgon
+     Glypta franciscana Dasch,1988
+Lycaenidae-Lycaena phlaeas daimio
+     Teleutaea striata (Gravenhorst,1829)
+Lymantriidae-Calliteara fascelina
+     Banchus falcatorius (Fabricius,1775)
+Lymantriidae-Calliteara pudibunda
+     Glypta teres Gravenhorst,1829
+Lymantriidae-Euproctis chrysorrhoea
+     Banchus dilatatorius (Thunberg,1822); Exetastes atrator (Forster,1771); Exetastes inquisitor Gravenhorst,1829
+Lymantriidae-Euproctis similis
+     Banchus dilatatorius (Thunberg,1822); Banchus falcatorius (Fabricius,1775)
+Lymantriidae-Leucoma salicis
+     Apophua simplicipes (Cresson,1870); Glypta conflictanae Dasch,1988; Lissonota folii Thomson,1877
+Lymantriidae-Lymantria dispar
+     Alloplasta piceator (Thunberg,1822); Banchus falcatorius (Fabricius,1775); Banchus hastator (Fabricius,1793); Lissonota punctiventris Thomson,1877
+Lymantriidae-Orgyia pseudotsugata
+     Glypta fumiferanae (Viereck,1912)
+Micryphantidae-Gongylidium rufipes
+     Lissonota oculatoria (Fabricius,1798)
+Momphidae-Mompha eloisella
+     Glypta rufofasciata Cresson,1870
+Neopseustidae-Apoplania penai
+     Glypta exophthalmus Kriechbaumer,1887; Glypta similis Bridgman,1886
+Noctuidae-Abagrotis alternata
+     Exetastes bituminosus Cushman,1937; Exetastes fornicator (Fabricius,1781)
+Noctuidae-Achatodes zeae
+     Lissonota brunnea Cresson,1868
+Noctuidae-Acronicta cinerea
+     Lissonota conflagrata Gravenhorst,1829
+Noctuidae-Acronicta megacephala
+     Alloplasta plantaria (Gravenhorst,1829); Banchus falcatorius (Fabricius,1775)
+Noctuidae-Agrochola circellaris
+     Banchus pictus Fabricius,1798
+Noctuidae-Agrotis exclamationis
+     Banchus falcatorius (Fabricius,1775); Exetastes inquisitor Gravenhorst,1829
+Noctuidae-Agrotis gladiaria
+     Exetastes obscurus Cresson,1865
+Noctuidae-Agrotis ipsilon
+     Exetastes atrator (Forster,1771); Exetastes robustus Gravenhorst,1829
+Noctuidae-Agrotis malefida
+     Exetastes bifenestratus Cushman,1937
+Noctuidae-Agrotis segetum
+     Banchus falcatorius (Fabricius,1775); Banchus pictus Fabricius,1798; Banchus volutatorius (Linnaeus,1758); Exetastes illusor Gravenhorst,1829; Exetastes inquisitor Gravenhorst,1829; Exetastes laevigator (Villers,1789); Lissonota nitida (Gravenhorst,1829)
+Noctuidae-Agrotis vestigialis
+     Banchus dilatatorius (Thunberg,1822); Exetastes nigripes Gravenhorst,1829; Exetastes notatus Holmgren,1860; Exetastes robustus Gravenhorst,1829
+Noctuidae-Agrotis vetusta
+     Exetastes obscurus Cresson,1865
+Noctuidae-Amphipoea oculea
+     Lissonota variabilis Holmgren,1860
+Noctuidae-Amphipyra pyramidoides
+     Apophua simplicipes (Cresson,1870)
+Noctuidae-Anarta myrtilli
+     Banchus palpalis Ruthe,1859; Banchus volutatorius (Linnaeus,1758)
+Noctuidae-Anarta myrtilli (Calluna vulgaris)
+     Banchus volutatorius (Linnaeus,1758)
+Noctuidae-Apamea anceps
+     Lissonota nitida (Gravenhorst,1829)
+Noctuidae-Apamea crenata
+     Lissonota lineolaris (Gmelin,1790)
+Noctuidae-Apamea devastator
+     Lissonota clypeator (Gravenhorst,1820)
+Noctuidae-Apamea obscuroides
+     Lissonota clypeator (Gravenhorst,1820)
+Noctuidae-Apamea obscuroides (Poa)
+     Lissonota clypeator (Gravenhorst,1820)
+Noctuidae-Apamea sordens
+     Lissonota nitida (Gravenhorst,1829)
+Noctuidae-Archanara geminipuncta
+     Lissonota ulbrichtii (Ulbricht,1909)
+Noctuidae-Atethmia ambusta
+     Banchus pictus Fabricius,1798
+Noctuidae-Autographa gamma
+     Exetastes gracilicornis Gravenhorst,1829
+Noctuidae-Axylia putris
+     Exetastes illusor Gravenhorst,1829
+Noctuidae-Blepharita solieri
+     Exetastes fornicator (Fabricius,1781)
+Noctuidae-Calophasia lunula
+     Lissonota histrio (Fabricius,1798); Lissonota lineata Gravenhorst,1829
+Noctuidae-Caradrina kadenii
+     Exetastes adpressorius (Thunberg,1822)
+Noctuidae-Catabena lineolata
+     Exetastes septum Cushman,1937
+Noctuidae-Chortodes elymi
+     Diblastomorpha cylindrator (Fabricius,1787); Lissonota clypeator (Gravenhorst,1820); Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829
+Noctuidae-Cirrhophanus triangulifer
+     Agathilla bradleyi (Viereck,1905)
+Noctuidae-Colocasia coryli
+     Exetastes crassus Gravenhorst,1829
+Noctuidae-Cucullia absinthii
+     Exetastes albiger Kriechbaumer,1886
+Noctuidae-Cucullia argentea
+     Exetastes notatus Holmgren,1860
+Noctuidae-Cucullia artemisiae
+     Exetastes nigripes Gravenhorst,1829; Exetastes notatus Holmgren,1860
+Noctuidae-Cucullia asteris
+     Exetastes fornicator (Fabricius,1781)
+Noctuidae-Cucullia asteroides
+     Exetastes suaveolens Walsh,1873
+Noctuidae-Cucullia balsamitae
+     Exetastes fornicator (Fabricius,1781)
+Noctuidae-Cucullia dracunculi
+     Exetastes albiger Kriechbaumer,1886
+Noctuidae-Cucullia fraudatrix
+     Exetastes notatus Holmgren,1860
+Noctuidae-Cucullia lactucae
+     Exetastes fornicator (Fabricius,1781)
+Noctuidae-Cucullia scopariae
+     Exetastes notatus Holmgren,1860
+Noctuidae-Diadochia malitiosa
+     Exetastes alexejevi Kuslitzky,2007
+Noctuidae-Discestra trifolii
+     Banchus pictus Fabricius,1798; Exetastes atrator (Forster,1771); Exetastes gracilicornis Gravenhorst,1829
+Noctuidae-Egira dolosa
+     Glypta conflictanae Dasch,1988
+Noctuidae-Eublemma minutata
+     Syzeuctus irrisorius (Rossi,1794)
+Noctuidae-Eublemma pannonica
+     Syzeuctus irrisorius (Rossi,1794)
+Noctuidae-Euxoa auxiliaris
+     Arenetra canadensis Cresson,1868; Exetastes lasius Cushman,1937
+Noctuidae-Euxoa messoria
+     Arenetra rufipes Cresson,1870
+Noctuidae-Euxoa nigricans
+     Banchus dilatatorius (Thunberg,1822)
+Noctuidae-Euxoa ochrogaster
+     Arenetra fumipennis Townes,1978; Arenetra rufipes Cresson,1870; Exetastes obscurus Cresson,1865
+Noctuidae-Feltia jaculifera
+     Exetastes angustoralis Cushman,1937
+Noctuidae-Gortyna flavago
+     Lissonota conflagrata Gravenhorst,1829; Lissonota digestor (Thunberg,1822); Lissonota thuringiaca (Schmiedeknecht,1900)
+Noctuidae-Hadena albimacula
+     Exetastes degener (Gravenhorst,1829)
+Noctuidae-Hadena compta
+     Exetastes rufifemur Horstmann & Yu,1999
+Noctuidae-Hadena filigramma
+     Exetastes degener (Gravenhorst,1829)
+Noctuidae-Hecatera dysodea
+     Glypta mensurator (Fabricius,1775)
+Noctuidae-Helicoverpa armigera
+     Banchopsis ruficornis (Cameron,1905)
+Noctuidae-Helicoverpa armigera (Lablab purpureus)
+     Leptobatopsis indica (Cameron,1897)
+Noctuidae-Heliothis viriplaca
+     Banchus volutatorius (Linnaeus,1758); Exetastes atrator (Forster,1771); Exetastes robustus Gravenhorst,1829
+Noctuidae-Hoplodrina ambigua
+     Exetastes adpressorius (Thunberg,1822)
+Noctuidae-Hoplodrina octogenaria
+     Exetastes adpressorius (Thunberg,1822)
+Noctuidae-Hydraecia petasitis
+     Lissonota thuringiaca (Schmiedeknecht,1900)
+Noctuidae-Lacanobia atlantica
+     Banchus flavescens Cresson,1868
+Noctuidae-Lacanobia contigua
+     Banchus volutatorius (Linnaeus,1758); Exetastes atrator (Forster,1771); Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Noctuidae-Lacanobia oleracea
+     Banchus volutatorius (Linnaeus,1758); Exetastes albiger Kriechbaumer,1886; Exetastes atrator (Forster,1771); Exetastes fornicator (Fabricius,1781); Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Noctuidae-Lacanobia pisi
+     Exetastes atrator (Forster,1771); Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Noctuidae-Lacanobia suasa
+     Banchus volutatorius (Linnaeus,1758); Exetastes atrator (Forster,1771); Exetastes gracilicornis Gravenhorst,1829
+Noctuidae-Luperina testacea
+     Lissonota frontalis (Desvignes,1856); Lissonota impressor Gravenhorst,1829
+Noctuidae-Lycophotia porphyrea
+     Banchus dilatatorius (Thunberg,1822); Banchus volutatorius (Linnaeus,1758)
+Noctuidae-Lygephila pastinum
+     Exetastes adpressorius (Thunberg,1822)
+Noctuidae-Mamestra brassicae
+     Banchus volutatorius (Linnaeus,1758); Exetastes atrator (Forster,1771); Exetastes fornicator (Fabricius,1781); Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829; Exetastes robustus Gravenhorst,1829
+Noctuidae-Mamestra brassicae (Althaea rosea)
+     Exetastes atrator (Forster,1771)
+Noctuidae-Mamestra configurata
+     Banchus flavescens Cresson,1868
+Noctuidae-Mamestra configurata (Brassica)
+     Banchus flavescens Cresson,1868
+Noctuidae-Mamestra curialis
+     Banchus flavescens Cresson,1868
+Noctuidae-Melanchra persicariae
+     Exetastes atrator (Forster,1771); Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Noctuidae-Mesapamea secalis
+     Lissonota impressor Gravenhorst,1829
+Noctuidae-Mesapamea stipata
+     Lissonota brunnea Cresson,1868
+Noctuidae-Mesoligia furuncula
+     Exetastes atrator (Forster,1771)
+Noctuidae-Mesoligia literosa
+     Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829
+Noctuidae-Micrathetis triplex
+     Glypta rufiscutellaris Cresson,1870
+Noctuidae-Mniotype adustus
+     Banchus dilatatorius (Thunberg,1822); Banchus volutatorius (Linnaeus,1758)
+Noctuidae-Moma alpium
+     Cryptopimpla errabunda (Gravenhorst,1829)
+Noctuidae-Morrisonia latex
+     Alloplasta superba (Provancher,1874)
+Noctuidae-Noctua fimbriata
+     Lissonota fundator (Thunberg,1822)
+Noctuidae-Nycteola cinereana
+     Apophua simplicipes (Cresson,1870)
+Noctuidae-Ochropleura fennica
+     Arenetra canadensis Cresson,1868; Arenetra rufipes Cresson,1870
+Noctuidae-Oligia fractilinea
+     Lissonota tegularis (Cresson,1870)
+Noctuidae-Oligia strigilis
+     Diblastomorpha cylindrator (Fabricius,1787)
+Noctuidae-Orthosia gothica
+     Alloplasta piceator (Thunberg,1822)
+Noctuidae-Orthosia gracilis
+     Alloplasta piceator (Thunberg,1822)
+Noctuidae-Orthosia incerta
+     Alloplasta piceator (Thunberg,1822)
+Noctuidae-Orthosia miniosa
+     Alloplasta piceator (Thunberg,1822); Apophua genalis (Möller,1883)
+Noctuidae-Orthosia populeti
+     Alloplasta plantaria (Gravenhorst,1829)
+Noctuidae-Panolis flammea
+     Alloplasta piceator (Thunberg,1822); Banchus dilatatorius (Thunberg,1822); Banchus falcatorius (Fabricius,1775); Banchus hastator (Fabricius,1793); Banchus palpalis Ruthe,1859; Banchus pictus Fabricius,1798; Banchus volutatorius (Linnaeus,1758); Diblastomorpha cylindrator (Fabricius,1787); Lissonota fulvipes (Desvignes,1856); Teleutaea brischkei (Holmgren,1860)
+Noctuidae-Papaipema cataphracta
+     Lissonota brunnea Cresson,1868
+Noctuidae-Papaipema nebris
+     Lissonota brunnea Cresson,1868
+Noctuidae-Periphanes delphinii
+     Exetastes crassus Gravenhorst,1829
+Noctuidae-Phlogophora meticulosa
+     Banchus dilatatorius (Thunberg,1822)
+Noctuidae-Photedes minima
+     Diblastomorpha cylindrator (Fabricius,1787); Lissonota clypeator (Gravenhorst,1820)
+Noctuidae-Protoschinia scutosa
+     Exetastes gracilicornis Gravenhorst,1829
+Noctuidae-Shargacucullia caninae
+     Exetastes crassus Gravenhorst,1829
+Noctuidae-Shargacucullia lychnitis
+     Exetastes crassus Gravenhorst,1829
+Noctuidae-Shargacucullia scrophulariae
+     Exetastes crassus Gravenhorst,1829; Exetastes segmentarius Pérez,1895
+Noctuidae-Shargacucullia verbasci
+     Exetastes atrator (Forster,1771)
+Noctuidae-Simyra albovenosa
+     Exetastes nigripes Gravenhorst,1829
+Noctuidae-Syngrapha alias
+     Glypta kukakensis Ashmead,1902
+Noctuidae-Trichoplusia ni
+     Banchus flavescens Cresson,1868
+Noctuidae-Trichordestra legitima
+     Banchus inermis Provancher,1874
+Noctuidae-Trichordestra tacoma
+     Banchus flavescens Cresson,1868
+Noctuidae-Trigonophora flammea
+     Banchus hastator (Fabricius,1793); Banchus pictus Fabricius,1798
+Noctuidae-Xestia c-nigrum
+     Banchus flavescens Cresson,1868; Exetastes atrator (Forster,1771); Exetastes laevigator (Villers,1789)
+Noctuidae-Xestia castanea
+     Glypta bifoveolata Gravenhorst,1829
+Noctuidae-Xestia collina
+     Exetastes bilineatus Gravenhorst,1829
+Noctuidae-Xestia xanthographa
+     Exetastes maurus Desvignes,1856
+Noctuidae-Zotheca tranquilla
+     Apophua simplicipes (Cresson,1870)
+Nolidae-Bena prasinana
+     Apophua evanescens (Ratzeburg,1848); Banchus volutatorius (Linnaeus,1758)
+Nolidae-Earias clorana
+     Glypta ceratites Gravenhorst,1829; Lissonota variabilis Holmgren,1860
+Nolidae-Pseudoips fagana
+     Apophua evanescens (Ratzeburg,1848)
+Notodontidae-Clostera
+     Syzeuctus elegans (Cresson,1870)
+Notodontidae-Eligmodonta ziczac
+     Exetastes crassus Gravenhorst,1829
+Notodontidae-Lochmaeus bilineata
+     Apophua simplicipes (Cresson,1870)
+Notodontidae-Lochmaeus manteo
+     Diradops bethunei (Cresson,1869)
+Notodontidae-Phalera bucephala
+     Banchus pictus Fabricius,1798
+Notodontidae-Symmerista albifrons
+     Apophua simplicipes (Cresson,1870)
+Nymphalidae-Brenthis daphne
+     Teleutaea striata (Gravenhorst,1829)
+Nymphalidae-Polygonia comma
+     Glypta erratica Cresson,1870
+Oecophoridae-Antaeotricha leucillana
+     Meniscomorpha michiganensis (Davis,1894)
+Oecophoridae-Antaeotricha schlaegeri
+     Meniscomorpha michiganensis (Davis,1894)
+Oecophoridae-Cacochroa permixtella
+     Lissonota superbator Aubert,1967
+Oecophoridae-Crassa unitella
+     Lissonota deversor Gravenhorst,1829
+Oecophoridae-Diurnea fagella
+     Glypta ceratites Gravenhorst,1829; Glypta pictipes Taschenberg,1863
+Oecophoridae-Esperia sulphurella
+     Lissonota semirufa (Desvignes,1856)
+Oecophoridae-Harpella forficella
+     Lissonota carbonaria Holmgren,1860; Lissonota quadrinotata Gravenhorst,1829
+Oecophoridae-Timocratica palpalis
+     Meniscomorpha Schmiedeknecht,1907
+Pamphiliidae-Neurotoma fasciata
+     Alloplasta superba (Provancher,1874)
+Pamphiliidae-Pamphilius betulae
+     Alloplasta tomentosa (Gravenhorst,1829)
+Pieridae-Aporia crataegi
+     Lissonota versicolor Holmgren,1860
+Pieridae-Pieris brassicae
+     Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Plutellidae-Plutella xylostella
+     Lissonota quadrinotata Gravenhorst,1829
+Prodoxidae-Lampronia intermediella
+     Lissonota obsoleta Bridgman,1889
+Psychidae-Bacotia claustrella
+     Apophua cicatricosa (Ratzeburg,1848)
+Psychidae-Epichnopterix plumella
+     Lissonota coracina (Gmelin,1790)
+Psychidae-Loebelia crassicornis
+     Lissonota linearis Gravenhorst,1829
+Psychidae-Luffia lapidella
+     Lissonota luffiator Aubert,1969
+Psychidae-Masonia crassiorella
+     Lissonota nigridens Thomson,1889
+Psychidae-Paramictoides febretta
+     Syzeuctus fuscator (Panzer,1809)
+Psychidae-Pseudobankesia alpestrella
+     Lissonota alpinistor Aubert,1978
+Psychidae-Psyche casta
+     Lissonota lineata Gravenhorst,1829; Lissonota nigridens Thomson,1889; Lissonota obsoleta Bridgman,1889
+Psychidae-Whittleia retiella
+     Lissonota proxima Fonscolombe,1854
+Pyralidae-Acrobasis betulella
+     Apophua simplicipes (Cresson,1870)
+Pyralidae-Acrobasis consociella
+     Glypta consimilis Holmgren,1860; Lissonota halidayi Holmgren,1860
+Pyralidae-Acrobasis indigenella
+     Lissonota acrobasidis (Ashmead,1896)
+Pyralidae-Agriphila inquinatella
+     Lissonota histrio (Fabricius,1798)
+Pyralidae-Agriphila vulgivagella
+     Lissonota coracina (Gmelin,1790); Lissonota imitatrix (Walsh,1873)
+Pyralidae-Ancylosis ulmiarrosorella
+     Lissonota parva (Cresson,1870)
+Pyralidae-Anerastia lotella
+     Glypta parvicaudata Bridgman,1889
+Pyralidae-Assara terebrella
+     Lissonota carbonaria Holmgren,1860; Lissonota impressor Gravenhorst,1829
+Pyralidae-Boiea murana
+     Lissonota variabilis Holmgren,1860
+Pyralidae-Bradyrrhoa gilveolella
+     Syzeuctus Förster,1869; Syzeuctus tenuifasciatus Schmiedeknecht,1900
+Pyralidae-Cadra cautella
+     Lissonota conocola Rohwer,1920; Syzeuctus zairensis Benoit,1959
+Pyralidae-Catoptria falsella
+     Lissonota variabilis Holmgren,1860
+Pyralidae-Chilo orichalcociliellus
+     Syzeuctus gaullei Seyrig,1932; Syzeuctus ruberrimus Benoit,1959; Syzeuctus tonganus (Kriechbaumer,1894)
+Pyralidae-Chilo orichalcociliellus (Zea mays)
+     Syzeuctus ruberrimus Benoit,1959; Syzeuctus tonganus (Kriechbaumer,1894)
+Pyralidae-Chilo partellus
+     Syzeuctus gaullei Seyrig,1932; Syzeuctus ruberrimus Benoit,1959
+Pyralidae-Chilo partellus (Pennisetum purpureum)
+     Syzeuctus ruberrimus Benoit,1959
+Pyralidae-Chilo partellus (Sorghum bicolor)
+     Syzeuctus tonganus (Kriechbaumer,1894)
+Pyralidae-Chilo partellus (Zea mays)
+     Syzeuctus ruberrimus Benoit,1959
+Pyralidae-Chilo phaeosema (Chloris gayana)
+     Syzeuctus ruberrimus Benoit,1959
+Pyralidae-Chilo pyrocaustalis
+     Syzeuctus senegalensis Benoit,1959
+Pyralidae-Chilo suppressalis
+     Lissonota mandschurica (Uchida,1942)
+Pyralidae-Chilo suppressalis (Oryza sativa)
+     Lissonota mandschurica (Uchida,1942)
+Pyralidae-Cnaphalocrocis exigua
+     Leptobatopsis indica (Cameron,1897)
+Pyralidae-Cnaphalocrocis medinalis
+     Leptobatopsis indica (Cameron,1897)
+Pyralidae-Coniesta ignefusalis
+     Syzeuctus senegalensis Benoit,1959
+Pyralidae-Coniesta ignefusalis (Panicum miliaceum)
+     Syzeuctus senegalensis Benoit,1959
+Pyralidae-Crambus
+     Lissonota laticincta Townes,1978; Lissonota rubrica (Cresson,1870)
+Pyralidae-Crambus perlellus
+     Lissonota coracina (Gmelin,1790)
+Pyralidae-Dichocrocis leptalis
+     Syzeuctus zanthorius (Cameron,1902)
+Pyralidae-Dioryctria abietella
+     Lissonota acrobasidis (Ashmead,1896); Lissonota buccator (Thunberg,1822); Lissonota buolianae Hartig,1838; Lissonota nishiguchii (Momoi,1962); Lissonota sapinea Townes, Momoi & Townes,1965; Syzeuctus zanthorius (Cameron,1902)
+Pyralidae-Dioryctria abietivorella
+     Glypta longipalpus Dasch,1988; Lissonota acrobasidis (Ashmead,1896); Lissonota parva (Cresson,1870); Lissonota reniculellae Townes,1978
+Pyralidae-Dioryctria abietivorella (Picea glauca)
+     Glypta fumiferanae (Viereck,1912); Lissonota parva (Cresson,1870)
+Pyralidae-Dioryctria amatella
+     Lissonota amatellae Townes,1978
+Pyralidae-Dioryctria amatella (Pinus elliottii)
+     Lissonota amatellae Townes,1978
+Pyralidae-Dioryctria auranticella
+     Lissonota dakrumae (Ashmead,1896)
+Pyralidae-Dioryctria auranticella (Pinus attenuata)
+     Lissonota dakrumae (Ashmead,1896)
+Pyralidae-Dioryctria castanea
+     Lissonota castaneae Chandra & Gupta,1977
+Pyralidae-Dioryctria mendacella
+     Lissonota buolianae Hartig,1838
+Pyralidae-Dioryctria reniculelloides
+     Glypta fumiferanae (Viereck,1912)
+Pyralidae-Dioryctria rubella
+     Leptobatopsis indica (Cameron,1897); Lissonota sapinea Townes, Momoi & Townes,1965
+Pyralidae-Dioryctria schuetzeella
+     Lissonota dubia Holmgren,1856
+Pyralidae-Dioryctria splendidella
+     Lissonota sapinea Townes, Momoi & Townes,1965
+Pyralidae-Dioryctria zimmermani
+     Lissonota maculiventris (Rohwer,1913)
+Pyralidae-Eldana saccharina
+     Syzeuctus cribrosus (Kriechbaumer,1894)
+Pyralidae-Ephestia artemisiella
+     Lissonota hortorum Gravenhorst,1829
+Pyralidae-Epischnia banksiella
+     Syzeuctus bicolor Szépligeti,1899
+Pyralidae-Eudonia angustea
+     Lissonota variabilis Holmgren,1860
+Pyralidae-Eudonia lineola
+     Lissonota halidayi Holmgren,1860; Lissonota versicolor Holmgren,1860
+Pyralidae-Eudonia mercurella
+     Lissonota variabilis Holmgren,1860
+Pyralidae-Eudonia truncicolella
+     Lissonota dubia Holmgren,1856
+Pyralidae-Galleria mellonella
+     Philogalleria sextuberculata Cameron,1912
+Pyralidae-Herculia thymetusalis
+     Glypta longipalpus Dasch,1988; Lissonota acrobasidis (Ashmead,1896)
+Pyralidae-Herpetogramma licarsisale
+     Leptobatopsis indica (Cameron,1897)
+Pyralidae-Homoeosoma (Artemisia desertorum)
+     Glypta rufata Bridgman,1887
+Pyralidae-Leucinodes orbonalis
+     Syzeuctus cribrosus (Kriechbaumer,1894)
+Pyralidae-Loxostege sticticalis
+     Lissonota histrio (Fabricius,1798)
+Pyralidae-Mecyna asinalis
+     Lissonota coracina (Gmelin,1790); Lissonota subaciculata Bridgman,1886
+Pyralidae-Meroptera pravella
+     Lissonota acrobasidis (Ashmead,1896); Syzeuctus elegans (Cresson,1870)
+Pyralidae-Mitopoda punctalis
+     Lissonota cruentator (Panzer,1809)
+Pyralidae-Ortholepis betulae
+     Apophua bipunctoria (Thunberg,1822); Glypta ceratites Gravenhorst,1829
+Pyralidae-Ortholepis vacciniella
+     Glypta ceratites Gravenhorst,1829; Glypta scalaris Gravenhorst,1829
+Pyralidae-Ostrinia nubilalis
+     Exetastes illusor Gravenhorst,1829
+Pyralidae-Ostrinia obumbratalis
+     Glypta rufiscutellaris Cresson,1870
+Pyralidae-Palpita quadristigmalis
+     Glypta vulgaris Cresson,1870
+Pyralidae-Pediasia aridella
+     Lissonota carbonaria Holmgren,1860
+Pyralidae-Pediasia contaminella
+     Lissonota carbonaria Holmgren,1860; Lissonota lineata Gravenhorst,1829; Lissonota variabilis Holmgren,1860
+Pyralidae-Pediasia luteella
+     Lissonota histrio (Fabricius,1798)
+Pyralidae-Pediasia truncatella
+     Glypta resinanae Hartig,1838
+Pyralidae-Pempelia
+     Syzeuctus zairensis Benoit,1959
+Pyralidae-Pempelia genistella
+     Lissonota halidayi Holmgren,1860; Syzeuctus bicolor Szépligeti,1899; Syzeuctus fuscator (Panzer,1809)
+Pyralidae-Phycita diaphana
+     Syzeuctus tonganus (Kriechbaumer,1894)
+Pyralidae-Pima granitella
+     Syzeuctus epischniae Cushman,1926
+Pyralidae-Pleuroptya ruralis
+     Diblastomorpha cylindrator (Fabricius,1787)
+Pyralidae-Pococera aplastella
+     Syzeuctus elegans (Cresson,1870)
+Pyralidae-Pococera asperatella
+     Meniscomorpha mirabilis (Cresson,1870); Syzeuctus elegans (Cresson,1870)
+Pyralidae-Pococera robustella
+     Syzeuctus elegans (Cresson,1870)
+Pyralidae-Pyralis rostralis
+     Lissonota culiciformis Gravenhorst,1829
+Pyralidae-Pyrausta insequalis
+     Glypta vulgaris Cresson,1870
+Pyralidae-Pyrausta rubellalis
+     Leptobatopsis v-maculata (Cameron,1907)
+Pyralidae-Pyrausta straminea
+     Leptobatopsis v-maculata (Cameron,1907)
+Pyralidae-Samea multiplicalis
+     Leptobatopsis indica (Cameron,1897)
+Pyralidae-Scirpophaga incertulas
+     Leptobatopsis indica (Cameron,1897)
+Pyralidae-Scirpophaga nivella
+     Syzeuctus apicipennis (Cameron,1902)
+Saturniidae-Hemileuca lucina
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870
+Saturniidae-Hemileuca maia
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870
+Saturniidae-Hylesia continua (Croton schiedeanus)
+     Hylesicida crassitarsus (Cresson,1874)
+Saturniidae-Saturnia pavonia
+     Exetastes illusor Gravenhorst,1829; Exetastes nigripes Gravenhorst,1829
+Sesiidae-Bembecia hungarica
+     Lissonota Gravenhorst,1829; Lissonota impressor Gravenhorst,1829
+Sesiidae-Bembecia scopigera
+     Lissonota pimplator (Zetterstedt,1838)
+Sesiidae-Carmenta texana
+     Cryptopimpla pleuralis (Cresson,1870)
+Sesiidae-Chamaesphecia euceraeformis
+     Lissonota pimplator (Zetterstedt,1838)
+Sesiidae-Chamaesphecia leucopsiformis
+     Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829
+Sesiidae-Chamaesphecia nigrifrons
+     Lissonota pimplator (Zetterstedt,1838)
+Sesiidae-Paranthrene tabaniformis
+     Lissonota bilineata Gravenhorst,1829; Lissonota culiciformis Gravenhorst,1829; Lissonota hildae (Györfi,1941); Lissonota nigra Brischke,1880; Lissonota pimplator (Zetterstedt,1838); Lissonota setosa (Geoffroy,1785)
+Sesiidae-Paranthrene tabaniformis (Populus)
+     Lissonota culiciformis Gravenhorst,1829
+Sesiidae-Pennisetia hylaeiformis
+     Lissonota bilineata Gravenhorst,1829; Lissonota impressor Gravenhorst,1829; Lissonota nigra Brischke,1880; Lissonota pimplator (Zetterstedt,1838); Lissonota transversostriata (Smits van Burgst,1921)
+Sesiidae-Podosesia syringae
+     Cryptopimpla pleuralis (Cresson,1870); Lissonota occidentalis (Cresson,1870); Lissonota vincta Townes,1978
+Sesiidae-Pyropteron muscaeformis
+     Lissonota impressor Gravenhorst,1829
+Sesiidae-Sesia
+     Lissonota freyi (Hellén,1915)
+Sesiidae-Sesia apiformis
+     Lissonota impressor Gravenhorst,1829; Syzeuctus irrisorius (Rossi,1794)
+Sesiidae-Sesia bembeciformis
+     Lissonota frontalis (Desvignes,1856); Lissonota fulvipes (Desvignes,1856); Lissonota setosa (Geoffroy,1785)
+Sesiidae-Sesia bembeciformis (Salix)
+     Lissonota setosa (Geoffroy,1785)
+Sesiidae-Sesia spheciformis
+     Exetastes gracilicornis Gravenhorst,1829; Lissonota bilineata Gravenhorst,1829; Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829; Lissonota nigra Brischke,1880; Lissonota pimplator (Zetterstedt,1838)
+Sesiidae-Synanthedon acerni
+     Lissonota costulata Townes,1978; Lissonota insita (Cresson,1870)
+Sesiidae-Synanthedon acerrubri
+     Lissonota insita (Cresson,1870)
+Sesiidae-Synanthedon andrenaeformis
+     Lissonota freyi (Hellén,1915); Lissonota frontalis (Desvignes,1856); Lissonota nitida (Gravenhorst,1829); Lissonota pimplator (Zetterstedt,1838)
+Sesiidae-Synanthedon cephiformis
+     Lissonota deversor Gravenhorst,1829; Lissonota folii Thomson,1877
+Sesiidae-Synanthedon culiciformis
+     Lissonota bilineata Gravenhorst,1829; Lissonota clypeator (Gravenhorst,1820); Lissonota frontalis (Desvignes,1856); Lissonota nitida (Gravenhorst,1829); Lissonota pimplator (Zetterstedt,1838)
+Sesiidae-Synanthedon flaviventris
+     Lissonota freyi (Hellén,1915)
+Sesiidae-Synanthedon formicaeformis
+     Lissonota bilineata Gravenhorst,1829; Lissonota frontalis (Desvignes,1856); Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829; Lissonota nitida (Gravenhorst,1829); Lissonota pimplator (Zetterstedt,1838); Lissonota rufipes Brischke,1865
+Sesiidae-Synanthedon myopaeformis
+     Lissonota setosa (Geoffroy,1785)
+Sesiidae-Synanthedon polaris
+     Lissonota freyi (Hellén,1915)
+Sesiidae-Synanthedon proxima
+     Lissonota vincta Townes,1978
+Sesiidae-Synanthedon pyri
+     Cryptopimpla pleuralis (Cresson,1870); Lissonota costulata Townes,1978
+Sesiidae-Synanthedon rhododendri
+     Lissonota acrobasidis (Ashmead,1896)
+Sesiidae-Synanthedon scitula
+     Lissonota costulata Townes,1978; Lissonota insita (Cresson,1870); Lissonota occidentalis (Cresson,1870); Lissonota vincta Townes,1978
+Sesiidae-Synanthedon scoliaeformis
+     Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829
+Sesiidae-Synanthedon spheciformis
+     Lissonota accusator (Fabricius,1793); Lissonota bilineata Gravenhorst,1829; Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829; Lissonota pimplator (Zetterstedt,1838); Lissonota rufipes Brischke,1865
+Sesiidae-Synanthedon tipuliformis
+     Lissonota coracina (Gmelin,1790); Lissonota fundator (Thunberg,1822); Lissonota impressor Gravenhorst,1829; Lissonota nitida (Gravenhorst,1829); Lissonota pimplator (Zetterstedt,1838); Lissonota scutellaris (Cresson,1870)
+Sesiidae-Synanthedon vespiformis
+     Syzeuctus irrisorius (Rossi,1794)
+Simaethidae-Anthophila fabriciana
+     Lissonota stigmator Aubert,1972
+Sphingidae-Agrius convolvuli
+     Banchus pictus Fabricius,1798
+Sphingidae-Choerocampa porcellus
+     Banchus falcatorius (Fabricius,1775); Banchus volutatorius (Linnaeus,1758)
+Sphingidae-Deilephila elpenor
+     Banchus volutatorius (Linnaeus,1758)
+Sphingidae-Laothoe populi
+     Banchus pictus Fabricius,1798
+Sphingidae-Mimas tiliae
+     Exetastes fornicator (Fabricius,1781)
+Tachinidae-Gymnocheta viridis
+     Diblastomorpha cylindrator (Fabricius,1787)
+Tachinidae-Nemorilla floralis
+     Lissonota buccator (Thunberg,1822)
+Tenthredinidae-Cladius pectinicornis
+     Cryptopimpla arvicola (Gravenhorst,1829)
+Tenthredinidae-Nematinus unicolor
+     Glypta exartemae Walley,1934
+Tenthredinidae-Nematus ribesii
+     Lissonota angusta Taschenberg,1863
+Tenthredinidae-Pachynematus extensicornis
+     Lissonota coracina (Gmelin,1790)
+Tenthredinidae-Pachynematus itoi
+     Arenetra genangusta Sheng, Zhang & Yang,1997
+Tenthredinidae-Pontania
+     Lissonota alpinistor Aubert,1978
+Tenthredinidae-Pontania proxima
+     Lissonota angusta Taschenberg,1863; Lissonota coracina (Gmelin,1790)
+Tenthredinidae-Pristiphora abietina
+     Lissonota folii Thomson,1877
+Tenthredinidae-Tenthredo scrophulariae
+     Glypta elongata Holmgren,1860
+Tephritidae-Rhagoletis alternata
+     Lissonota carbonaria Holmgren,1860; Lissonota impressor Gravenhorst,1829
+Thaumetopoeidae-Thaumetopoea pityocampa
+     Exetastes adpressorius (Thunberg,1822)
+Thaumetopoeidae-Thaumetopoea processionea
+     Diblastomorpha cylindrator (Fabricius,1787); Lissonota clypeator (Gravenhorst,1820); Lissonota coracina (Gmelin,1790); Lissonota lineolaris (Gmelin,1790); Lissonota palpalis Thomson,1889; Lissonota subaciculata Bridgman,1886
+Theridiidae-Steatoda castanea
+     Glypta bifoveolata Gravenhorst,1829
+Thomisidae-Misumenops tricuspidatus
+     Lissonota oculatoria (Fabricius,1798)
+Thomisidae-Philodromus aureolus
+     Lissonota oculatoria (Fabricius,1798)
+Thomisidae-Philodromus cespitum
+     Lissonota oculatoria (Fabricius,1798)
+Thomisidae-Tibellus oblongus
+     Lissonota oculatoria (Fabricius,1798)
+Tineidae-Morophaga choragella
+     Lissonota punctiventris Thomson,1877
+Tineidae-Nemapogon clematella (Hypoxylon cohaerens)
+     Lissonota punctiventris Thomson,1877
+Tineidae-Nemapogon cloacella
+     Lissonota accusator (Fabricius,1793); Lissonota buccator (Thunberg,1822)
+Tineidae-Nemapogon defectella
+     Lissonota conocola Rohwer,1920
+Tineidae-Nemapogon variatella
+     Lissonota buccator (Thunberg,1822)
+Tineidae-Nemaxera betulinella (Stereum rugosum)
+     Lissonota buccator (Thunberg,1822)
+Tineidae-Tineola bisselliella
+     Lissonota clypealis Thomson,1877
+Tineidae-Triaxomera parasitella
+     Lissonota angusta Taschenberg,1863; Lissonota punctiventrator Aubert,1977; Lissonota punctiventris Thomson,1877; Lissonota variabilis Holmgren,1860
+Tineidae-Triaxomera parasitella (Bjerkandera adusta)
+     Lissonota parasitellae Horstmann,2003
+Tineidae-Triaxomera parasitella (Stereum rugosum)
+     Lissonota parasitellae Horstmann,2003
+Tineidae-Triaxomera parasitella (Trametes)
+     Lissonota parasitellae Horstmann,2003
+Tipulidae-Tipula oleracea
+     Glypta bifoveolata Gravenhorst,1829
+Tortricidae-Acleris
+     Apophua honmai Momoi,1978; Glypta severa Dasch,1988
+Tortricidae-Acleris alnivora
+     Apophua sugaharai Momoi,1978
+Tortricidae-Acleris askoldana
+     Apophua bipunctoria (Thunberg,1822)
+Tortricidae-Acleris cervinana
+     Glypta albonotata Dasch,1988
+Tortricidae-Acleris comariana
+     Lissonota saturator (Thunberg,1822)
+Tortricidae-Acleris cornana
+     Glypta cesta Dasch,1988
+Tortricidae-Acleris emargana
+     Lissonota buccator (Thunberg,1822)
+Tortricidae-Acleris enitescens
+     Glypta cymolomiae Uchida,1932
+Tortricidae-Acleris ferrugana
+     Glypta dentifera Thomson,1889
+Tortricidae-Acleris hyemana
+     Glypta parvicaudata Bridgman,1889
+Tortricidae-Acleris implexana
+     Glypta albonotata Dasch,1988
+Tortricidae-Acleris kochiella
+     Glypta cymolomiae Uchida,1932
+Tortricidae-Acleris logiana
+     Glypta albonotata Dasch,1988
+Tortricidae-Acleris minuta
+     Apophua simplicipes (Cresson,1870)
+Tortricidae-Acleris minuta (Kalmia)
+     Glypta aclerivora Dasch,1988
+Tortricidae-Acleris quercinana
+     Apophua evanescens (Ratzeburg,1848)
+Tortricidae-Acleris rhombana
+     Glypta pictipes Taschenberg,1863
+Tortricidae-Acleris robinsoniana
+     Glypta rufofasciata Cresson,1870; Glypta vulgaris Cresson,1870
+Tortricidae-Acleris schalleriana
+     Glypta pedata Desvignes,1856
+Tortricidae-Acleris semiannula
+     Glypta abrupta Dasch,1988
+Tortricidae-Acleris sparsana
+     Lissonota buccator (Thunberg,1822)
+Tortricidae-Acleris variana
+     Apophua simplicipes (Cresson,1870); Glypta albonotata Dasch,1988; Glypta erratica Cresson,1870; Glypta fumiferanae (Viereck,1912); Glypta lirata Dasch,1988; Glypta longipalpus Dasch,1988; Glypta mutica Cushman,1919; Glypta tortricis Dasch,1988; Glypta varianae Dasch,1988
+Tortricidae-Adoxophyes orana
+     Apophua bipunctoria (Thunberg,1822); Apophua sugaharai Momoi,1978; Glypta nigrina Desvignes,1856; Teleutaea minamikawai Momoi,1963; Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Adoxophyes orana (Malus domestica)
+     Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Aethes margarotana
+     Glypta longispinis (Gmelin,1790)
+Tortricidae-Aleimma loeflingiana
+     Glypta nigrina Desvignes,1856
+Tortricidae-Amorbia humerosana
+     Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Ancylis comptana
+     Apophua simplicipes (Cresson,1870); Glypta rufiscutellaris Cresson,1870; Glypta rufofasciata Cresson,1870; Glypta tricincta Provancher,1890; Glypta vulgaris Cresson,1870; Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Ancylis divisana
+     Glypta pulchripes Cresson,1870
+Tortricidae-Ancylis mitterbacheriana
+     Glypta parvicaudata Bridgman,1889
+Tortricidae-Ancylis selenana
+     Glypta caudata Thomson,1889
+Tortricidae-Aphelia alleniana
+     Glypta rufofasciata Cresson,1870
+Tortricidae-Aphelia viburnana
+     Apophua bipunctoria (Thunberg,1822); Apophua genalis (Möller,1883); Glypta ceratites Gravenhorst,1829; Glypta elongata Holmgren,1860
+Tortricidae-Apotomis capreana
+     Apophua evanescens (Ratzeburg,1848); Glypta nigrina Desvignes,1856
+Tortricidae-Apotomis lineana
+     Glypta incisa Gravenhorst,1829; Lissonota variabilis Holmgren,1860
+Tortricidae-Apotomis sauciana
+     Glypta parvicaudata Bridgman,1889
+Tortricidae-Archips alberta
+     Glypta longipalpus Dasch,1988
+Tortricidae-Archips argyrospila
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870
+Tortricidae-Archips betulana
+     Apophua genalis (Möller,1883)
+Tortricidae-Archips breviplicanus
+     Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Archips capsigerana
+     Teleutaea brischkei (Holmgren,1860); Teleutaea orientalis Kuslitzky,1973
+Tortricidae-Archips crataegana
+     Apophua cicatricosa (Ratzeburg,1848)
+Tortricidae-Archips fuscocupreanus
+     Cephaloglypta murinanae (Bauer,1941); Lissonota saturator (Thunberg,1822)
+Tortricidae-Archips oporana
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848); Apophua tobensis (Uchida,1928); Lissonota complicator Aubert,1967; Lissonota dubia Holmgren,1856; Lissonota punctiventris Thomson,1877; Lissonota saturator (Thunberg,1822); Teleutaea mishae Kuslitzky,1973
+Tortricidae-Archips packardiana
+     Glypta erratica Cresson,1870; Glypta sulcata Dasch,1988; Glypta tortricis Dasch,1988
+Tortricidae-Archips pulchra
+     Apophua tobensis (Uchida,1928)
+Tortricidae-Archips purpurana
+     Glypta erratica Cresson,1870; Glypta purpuranae Dasch,1988
+Tortricidae-Archips rosana
+     Apophua bipunctoria (Thunberg,1822); Cephaloglypta murinanae (Bauer,1941); Glypta albonotata Dasch,1988; Glypta extincta Ratzeburg,1852; Lissonota accusator (Fabricius,1793); Lissonota amabilis Habermehl,1918; Lissonota bistrigata Holmgren,1860; Lissonota complicator Aubert,1967; Lissonota culiciformis Gravenhorst,1829; Lissonota gracilipes Thomson,1877; Lissonota punctiventris Thomson,1877; Lissonota saturator (Thunberg,1822)
+Tortricidae-Archips rosana (Ribes nigrum)
+     Apophua bipunctoria (Thunberg,1822); Lissonota complicator Aubert,1967
+Tortricidae-Archips strianus
+     Glypta conflictanae Dasch,1988; Glypta tortricis Dasch,1988
+Tortricidae-Archips viola
+     Teleutaea minamikawai Momoi,1963
+Tortricidae-Archips xylosteana
+     Apophua bipunctoria (Thunberg,1822); Lissonota accusator (Fabricius,1793); Lissonota dubia Holmgren,1856; Lissonota folii Thomson,1877; Lissonota punctiventris Thomson,1877; Lissonota sardanator Aubert,1969; Lissonota saturator (Thunberg,1822)
+Tortricidae-Argyrotaenia ljungiana
+     Cryptopimpla caligata (Gravenhorst,1829)
+Tortricidae-Argyrotaenia mariana
+     Glypta erratica Cresson,1870; Glypta maculata Dasch,1988; Glypta marianae Dasch,1988
+Tortricidae-Argyrotaenia occultana
+     Glypta erratica Cresson,1870; Glypta imitator Dasch,1988
+Tortricidae-Argyrotaenia pinatubana
+     Glypta imitator Dasch,1988
+Tortricidae-Argyrotaenia tabulana
+     Glypta argyrotaeniae Dasch,1988; Glypta imitator Dasch,1988
+Tortricidae-Argyrotaenia velutinana
+     Cryptopimpla pleuralis (Cresson,1870); Glypta erratica Cresson,1870; Glypta exartemae Walley,1934; Glypta imitator Dasch,1988; Glypta polita Dasch,1988; Glypta variegata Dasch,1988; Glypta vulgaris Cresson,1870
+Tortricidae-Bactra lanceolana
+     Glypta elongata Holmgren,1860
+Tortricidae-Barbara colfaxiana
+     Glypta evetriae Cushman,1917
+Tortricidae-Barbara colfaxiana (Pseudotsuga menziesii)
+     Glypta evetriae Cushman,1917; Lissonota conocola Rohwer,1920
+Tortricidae-Barbara colfaxiana taxifoliella
+     Glypta evetriae Cushman,1917; Lissonota evetriae Rohwer,1920
+Tortricidae-Blastesthia posticana
+     Glypta resinanae Hartig,1838; Lissonota folii Thomson,1877
+Tortricidae-Blastesthia turionella
+     Glypta femorator Desvignes,1856; Glypta haesitator Gravenhorst,1829; Glypta incisa Gravenhorst,1829; Glypta resinanae Hartig,1838; Lissonota carbonaria Holmgren,1860
+Tortricidae-Cacoecimorpha pronubana
+     Lissonota saturator (Thunberg,1822)
+Tortricidae-Carolella (Garrya elliptica)
+     Glypta carolellae Dasch,1988
+Tortricidae-Celypha lacunana
+     Glypta ceratites Gravenhorst,1829
+Tortricidae-Celypha siderana
+     Glypta maruyamensis Uchida,1928
+Tortricidae-Celypha siderana (Spiraea miyabei)
+     Glypta biauriculata Strobl,1901
+Tortricidae-Choristoneura conflictana
+     Glypta conflictanae Dasch,1988; Glypta erratica Cresson,1870; Glypta rufiscutellaris Cresson,1870; Lissonota acrobasidis (Ashmead,1896)
+Tortricidae-Choristoneura conflictana (Populus tremuloides)
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura coniferana
+     Glypta kamijoi Momoi,1966; Teleutaea sachalinensis Uchida,1928
+Tortricidae-Choristoneura diversana
+     Cephaloglypta murinanae (Bauer,1941); Lissonota saturator (Thunberg,1822)
+Tortricidae-Choristoneura diversana (Abies sachalinensis)
+     Apophua tobensis (Uchida,1928); Cephaloglypta murinanae (Bauer,1941); Teleutaea brischkei (Holmgren,1860)
+Tortricidae-Choristoneura fumiferana
+     Glypta albonotata Dasch,1988; Glypta choristoneurae Dasch,1988; Glypta conflictanae Dasch,1988; Glypta erratica Cresson,1870; Glypta fumiferanae (Viereck,1912); Glypta longipalpus Dasch,1988; Glypta partita Dasch,1988; Glypta pilula Dasch,1988; Glypta rufofasciata Cresson,1870; Glypta transversa Dasch,1988; Glypta tricincta Provancher,1890; Lissonota acrobasidis (Ashmead,1896)
+Tortricidae-Choristoneura fumiferana (Abies balsamea)
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura hebenstreitella
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848); Lissonota dubia Holmgren,1856
+Tortricidae-Choristoneura jezoensis
+     Lissonota saturator (Thunberg,1822)
+Tortricidae-Choristoneura lambertiana
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura lambertiana ponderosana
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura murinana
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848); Apophua genalis (Möller,1883); Cephaloglypta murinanae (Bauer,1941); Glypta nigrina Desvignes,1856; Glypta resinanae Hartig,1838; Lissonota dubia Holmgren,1856; Lissonota folii Thomson,1877; Lissonota variabilis Holmgren,1860
+Tortricidae-Choristoneura murinana (Abies alba)
+     Cephaloglypta murinanae (Bauer,1941)
+Tortricidae-Choristoneura murinana (Abies cilicica)
+     Apophua bipunctoria (Thunberg,1822)
+Tortricidae-Choristoneura occidentalis
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura occidentalis (Pseudotsuga menziesii)
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura pinus
+     Glypta erratica Cresson,1870; Glypta fumiferanae (Viereck,1912); Glypta imitator Dasch,1988; Glypta tricincta Provancher,1890
+Tortricidae-Choristoneura pinus (Pinus banksiana)
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura retiniana
+     Glypta fumiferanae (Viereck,1912)
+Tortricidae-Choristoneura rosaceana
+     Apophua simplicipes (Cresson,1870); Glypta alberta Dasch,1988; Glypta albonotata Dasch,1988; Glypta conflictanae Dasch,1988; Glypta erratica Cresson,1870; Glypta fumiferanae (Viereck,1912); Glypta infrequens Dasch,1988; Glypta longiventris Cresson,1870; Glypta rufofasciata Cresson,1870; Glypta tortricis Dasch,1988; Glypta tricincta Provancher,1890; Glypta variegata Dasch,1988; Lissonota acrobasidis (Ashmead,1896); Meniscomorpha mirabilis (Cresson,1870); Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Clepsis clemensiana
+     Glypta rufofasciata Cresson,1870
+Tortricidae-Clepsis clemensiana (Aster novae-angliae)
+     Glypta rufofasciata Cresson,1870
+Tortricidae-Clepsis costana
+     Glypta monoceros Gravenhorst,1829; Glypta parvicaudata Bridgman,1889
+Tortricidae-Clepsis persicana
+     Glypta albonotata Dasch,1988; Glypta conflictanae Dasch,1988; Glypta erratica Cresson,1870; Glypta fumiferanae (Viereck,1912)
+Tortricidae-Clepsis senecionana
+     Glypta fronticornis Gravenhorst,1829
+Tortricidae-Clepsis spectrana
+     Glypta fronticornis Gravenhorst,1829; Glypta monoceros Gravenhorst,1829; Glypta parvicaudata Bridgman,1889
+Tortricidae-Cnephasia asseclana
+     Cryptopimpla errabunda (Gravenhorst,1829)
+Tortricidae-Cnephasia longana
+     Glypta erratica Cresson,1870
+Tortricidae-Cnephasia nubilana
+     Apophua bipunctoria (Thunberg,1822)
+Tortricidae-Cochylimorpha hilarana
+     Glypta vulnerator Gravenhorst,1829
+Tortricidae-Cochylis hybridella
+     Glypta mensurator (Fabricius,1775)
+Tortricidae-Commophila aeneana
+     Glypta heterocera Thomson,1889
+Tortricidae-Cornicacoecia lafauryana
+     Apophua suturalis (Morley,1914)
+Tortricidae-Croesia bergmanniana
+     Apophua bipunctoria (Thunberg,1822); Lissonota buccator (Thunberg,1822)
+Tortricidae-Croesia semipurpurana
+     Glypta albonotata Dasch,1988; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Croesia semipurpurana (Quercus coccinea)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Croesia semipurpurana (Quercus rubra)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Cryptophlebia leucotreta
+     Apophua leucotretae (Wilkinson,1931)
+Tortricidae-Cudonigera houstonana
+     Glypta cudonigerae Dasch,1988
+Tortricidae-Cydia amplana
+     Lissonota impressor Gravenhorst,1829
+Tortricidae-Cydia caryana
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Cydia caryana (Carya ovata)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Cydia conterminana
+     Glypta microcera Thomson,1889
+Tortricidae-Cydia cosmophorana
+     Glypta ceratites Gravenhorst,1829; Glypta schneideri Krieger,1897
+Tortricidae-Cydia fletcherana
+     Glypta amoena Dasch,1988
+Tortricidae-Cydia funebrana
+     Glypta mensurator (Fabricius,1775); Lissonota carbonaria Holmgren,1860
+Tortricidae-Cydia grunertiana
+     Glypta varicoxa Thomson,1889; Lissonota carbonaria Holmgren,1860
+Tortricidae-Cydia latiferreana
+     Glypta animosa Cresson,1870; Glypta rufiscutellaris Cresson,1870; Lissonota inconstans Cushman,1940
+Tortricidae-Cydia latiferreana (Quercus rubra)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Cydia leguminana
+     Lissonota carbonaria Holmgren,1860
+Tortricidae-Cydia nebritana
+     Glypta haesitator Gravenhorst,1829
+Tortricidae-Cydia nigricana
+     Glypta haesitator Gravenhorst,1829; Glypta scalaris Gravenhorst,1829
+Tortricidae-Cydia pactolana
+     Glypta concolor Ratzeburg,1844; Glypta incisa Gravenhorst,1829; Glypta pedata Desvignes,1856; Glypta resinanae Hartig,1838; Glypta varicoxa Thomson,1889; Lissonota carbonaria Holmgren,1860
+Tortricidae-Cydia pomonella
+     Exetastes septum Cushman,1937; Glypta femorator Desvignes,1856; Glypta rufiscutellaris Cresson,1870; Glypta truncata (Provancher,1883); Glypta varipes Cresson,1865; Glypta vulgaris Cresson,1870; Himertosoma stramineum (Morley,1926); Lissonota carbonaria Holmgren,1860; Lissonota insita (Cresson,1870); Lissonota oculatoria (Fabricius,1798); Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Cydia servillana
+     Lissonota carbonaria Holmgren,1860
+Tortricidae-Cydia splendana
+     Glypta parvicaudata Bridgman,1889; Glypta resinanae Hartig,1838; Lissonota carbonaria Holmgren,1860; Lissonota coracina (Gmelin,1790)
+Tortricidae-Cydia strobilella
+     Glypta similis Bridgman,1886; Lissonota dubia Holmgren,1856; Lissonota qilianica Sheng,2006
+Tortricidae-Cydia zebeana
+     Glypta varicoxa Thomson,1889
+Tortricidae-Cymolomia hartigiana
+     Glypta kamijoi Momoi,1966
+Tortricidae-Dichrorampha simpliciana
+     Glypta bifoveolata Gravenhorst,1829
+Tortricidae-Ditula angustiorana
+     Glypta ceratites Gravenhorst,1829; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Eccopsis wahlbergiana
+     Syzeuctus elongatus Benoit,1959; Syzeuctus tonganus (Kriechbaumer,1894)
+Tortricidae-Enarmonia formosana
+     Lissonota versicolor Holmgren,1860
+Tortricidae-Endothenia albolineana
+     Glypta tortricis Dasch,1988; Lissonota acrobasidis (Ashmead,1896); Lissonota cephalotes Townes,1978
+Tortricidae-Endothenia gentianaeana
+     Glypta ceratites Gravenhorst,1829; Glypta woerzi (Hedwig,1952)
+Tortricidae-Endothenia lapideana
+     Glypta tegularis Thomson,1889
+Tortricidae-Endothenia nigricostana
+     Glypta ceratites Gravenhorst,1829
+Tortricidae-Endothenia oblongana
+     Glypta woerzi (Hedwig,1952)
+Tortricidae-Epiblema foenella
+     Glypta bifoveolata Gravenhorst,1829; Glypta vulnerator Gravenhorst,1829
+Tortricidae-Epiblema grandaevana
+     Glypta exophthalmus Kriechbaumer,1887
+Tortricidae-Epiblema obfuscana
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epiblema obfuscana (Solidago altissima)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epiblema scudderiana
+     Glypta animosa Cresson,1870; Glypta caulicola Cushman,1933; Glypta epiblemae Dasch,1988; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epiblema scudderiana (Solidago altissima)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epiblema scutulana
+     Glypta consimilis Holmgren,1860; Glypta resinanae Hartig,1838; Glypta similis Bridgman,1886; Glypta tenuicornis Thomson,1889
+Tortricidae-Epiblema strenuana
+     Glypta animosa Cresson,1870; Glypta caulicola Cushman,1933; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epiblema strenuana (Ambrosia artemisiifolia)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epinotia abbreviana
+     Lissonota folii Thomson,1877
+Tortricidae-Epinotia caprana
+     Lissonota coracina (Gmelin,1790)
+Tortricidae-Epinotia celtisana
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epinotia criddleana
+     Glypta conflictanae Dasch,1988; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epinotia cruciana
+     Lissonota buccator (Thunberg,1822)
+Tortricidae-Epinotia cruciana (Salix caprea)
+     Lissonota punctiventris Thomson,1877
+Tortricidae-Epinotia ferrugana
+     Glypta pedata Desvignes,1856
+Tortricidae-Epinotia fraternana
+     Lissonota dubia Holmgren,1856
+Tortricidae-Epinotia kasloana (Simmondsia chinensis)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Epinotia margarotana
+     Lissonota impressor Gravenhorst,1829
+Tortricidae-Epinotia meritana
+     Glypta meritanae Yarger,1976
+Tortricidae-Epinotia nanana
+     Glypta tenuicornis Thomson,1889; Lissonota acrobasidis (Ashmead,1896); Lissonota parva (Cresson,1870)
+Tortricidae-Epinotia nigricana
+     Lissonota buolianae Hartig,1838; Lissonota coracina (Gmelin,1790); Lissonota dubia Holmgren,1856; Lissonota folii Thomson,1877; Lissonota nigra Brischke,1880; Lissonota punctiventris Thomson,1877
+Tortricidae-Epinotia nisella
+     Lissonota punctiventris Thomson,1877
+Tortricidae-Epinotia pulsatillana
+     Glypta evetriae Cushman,1917
+Tortricidae-Epinotia pusillana
+     Lissonota dubia Holmgren,1856
+Tortricidae-Epinotia radicana
+     Glypta griseldae Dasch,1988
+Tortricidae-Epinotia solandriana
+     Glypta epinotiae Dasch,1988; Glypta nigrina Desvignes,1856; Glypta rufiscutellaris Cresson,1870; Glypta truncata (Provancher,1883)
+Tortricidae-Epinotia sordidana
+     Lissonota oculatoria (Fabricius,1798)
+Tortricidae-Epinotia tedella
+     Glypta tenuicornis Thomson,1889; Lissonota buccator (Thunberg,1822); Lissonota dubia Holmgren,1856; Lissonota folii Thomson,1877
+Tortricidae-Epiphyas postvittana
+     Australoglypta latrobei Gauld,1977; Glypta franciscana Dasch,1988
+Tortricidae-Eucosma bobana
+     Lissonota nigricornis (Provancher,1873)
+Tortricidae-Eucosma cana
+     Glypta haesitator Gravenhorst,1829; Glypta mensurator (Fabricius,1775); Glypta vulnerator Gravenhorst,1829
+Tortricidae-Eucosma cocana
+     Glypta eucosmae Walley & Barron,1977
+Tortricidae-Eucosma gloriola
+     Glypta eucosmae Walley & Barron,1977
+Tortricidae-Eucosma monitorana
+     Glypta eucosmae Walley & Barron,1977
+Tortricidae-Eucosma recissoriana
+     Lissonota conocola Rohwer,1920; Lissonota laeviceps Townes,1978
+Tortricidae-Eucosma similana
+     Glypta rubripes Cresson,1870
+Tortricidae-Eucosma sonomana
+     Glypta eucosmae Walley & Barron,1977
+Tortricidae-Eupoecilia ambiguella
+     Lissonota carbonaria Holmgren,1860
+Tortricidae-Evora hemidesma
+     Glypta canadensis Cresson,1870; Glypta rufofasciata Cresson,1870
+Tortricidae-Exapate duratella
+     Lissonota folii Thomson,1877
+Tortricidae-Grapholita interstinctana
+     Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Grapholita molesta
+     Cryptopimpla pleuralis (Cresson,1870); Glypta animosa Cresson,1870; Glypta cymolomiae Uchida,1932; Glypta rufiscutellaris Cresson,1870; Glypta varipes Cresson,1865; Glypta vulgaris Cresson,1870; Lissonota buolianae Hartig,1838; Lissonota folii Thomson,1877; Lissonota gracilenta Holmgren,1860; Lissonota histrio (Fabricius,1798); Meniscomorpha lopezi (Blanchard,1935); Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Grapholita molesta (Prunus persica)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Grapholita packardi
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Grapholita prunivora
+     Glypta rufiscutellaris Cresson,1870; Glypta varipes Cresson,1865
+Tortricidae-Grapholita prunivora (Pyrus coronaria)
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Gretchena deludana
+     Glypta vulgaris Cresson,1870
+Tortricidae-Gynnidomorpha alismana
+     Glypta pedata Desvignes,1856
+Tortricidae-Gypsonoma aceriana
+     Glypta lineata Desvignes,1856
+Tortricidae-Hedya nubiferana
+     Lissonota saturator (Thunberg,1822)
+Tortricidae-Hedya salicella
+     Glypta bifoveolata Gravenhorst,1829
+Tortricidae-Homona coffearia
+     Teleutaea gracilis Cushman,1933; Teleutaea minamikawai Momoi,1963
+Tortricidae-Homona issikii
+     Apophua tobensis (Uchida,1928)
+Tortricidae-Homona magnanima
+     Teleutaea minamikawai Momoi,1963
+Tortricidae-Homonopsis illotana
+     Apophua honmai Momoi,1978
+Tortricidae-Hoshinoa longicellana
+     Apophua bipunctoria (Thunberg,1822); Teleutaea minamikawai Momoi,1963
+Tortricidae-Lathronympha strigana
+     Lissonota carbonaria Holmgren,1860
+Tortricidae-Lobesia botrana
+     Banchus falcatorius (Fabricius,1775); Lissonota carbonaria Holmgren,1860
+Tortricidae-Lobesia viteana
+     Glypta animosa Cresson,1870; Glypta munda Dasch,1988; Glypta mutica Cushman,1919; Glypta vulgaris Cresson,1870
+Tortricidae-Lobesia viteana (Vitis)
+     Glypta mutica Cushman,1919
+Tortricidae-Lozotaenia forsterana
+     Apophua genalis (Möller,1883)
+Tortricidae-Metendothenia atropunctana
+     Glypta scalaris Gravenhorst,1829
+Tortricidae-Metendothenia separatana
+     Glypta tricincta Provancher,1890
+Tortricidae-Notocelia cynosbatella
+     Apophua bipunctoria (Thunberg,1822); Glypta similis Bridgman,1886; Lissonota buccator (Thunberg,1822)
+Tortricidae-Notocelia tetragonana
+     Glypta resinanae Hartig,1838
+Tortricidae-Olethreutes
+     Glypta exartemae Walley,1934
+Tortricidae-Olethreutes appendicea
+     Glypta exartemae Walley,1934; Glypta lenis Dasch,1988
+Tortricidae-Olethreutes arcuella
+     Lissonota punctiventris Thomson,1877
+Tortricidae-Olethreutes dalecarliana
+     Glypta ceratites Gravenhorst,1829; Glypta woerzi (Hedwig,1952)
+Tortricidae-Olethreutes electana
+     Teleutaea ussuriensis (Golovisnin,1928)
+Tortricidae-Olethreutes footiana
+     Apophua simplicipes (Cresson,1870); Glypta rubripes Cresson,1870
+Tortricidae-Olethreutes fraternana
+     Glypta exartemae Walley,1934
+Tortricidae-Olethreutes hercyniana
+     Glypta tenuicornis Thomson,1889
+Tortricidae-Olethreutes inornatana
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870
+Tortricidae-Olethreutes inornatana (Prunus serotina)
+     Apophua simplicipes (Cresson,1870)
+Tortricidae-Olethreutes inornatana (Prunus virginiana)
+     Apophua simplicipes (Cresson,1870)
+Tortricidae-Olethreutes lediana
+     Glypta lapponica Holmgren,1860
+Tortricidae-Olethreutes moderata
+     Glypta media Momoi,1963; Glypta shigaensis Watanabe & Maeto,2014
+Tortricidae-Olethreutes mori
+     Glypta cymolomiae Uchida,1932
+Tortricidae-Olethreutes nigrana
+     Glypta longiventris Cresson,1870
+Tortricidae-Olethreutes punctana
+     Glypta erratica Cresson,1870; Glypta rufofasciata Cresson,1870; Glypta vulgaris Cresson,1870
+Tortricidae-Olethreutes rivulana
+     Glypta ceratites Gravenhorst,1829; Glypta lapponica Holmgren,1860
+Tortricidae-Olethreutes viburnana
+     Glypta exartemae Walley,1934
+Tortricidae-Olethreutes viburnana (Viburnum lentago)
+     Glypta exartemae Walley,1934
+Tortricidae-Olethreutes zelleriana
+     Glypta exartemae Walley,1934
+Tortricidae-Olethreutinae (Sarracenia purpurea)
+     Glypta palustra Dasch,1988
+Tortricidae-Orthotaenia undulana
+     Glypta ceratites Gravenhorst,1829; Glypta erratica Cresson,1870
+Tortricidae-Pammene albuginana
+     Lissonota oculatoria (Fabricius,1798)
+Tortricidae-Pammene amygdalana
+     Lissonota oculatoria (Fabricius,1798)
+Tortricidae-Pammene fasciana
+     Lissonota buolianae Hartig,1838
+Tortricidae-Pammene gallicana
+     Glypta vulnerator Gravenhorst,1829
+Tortricidae-Pammene gallicolana
+     Lissonota carbonaria Holmgren,1860; Lissonota distincta Bridgman,1889; Lissonota oculatoria (Fabricius,1798); Lissonota punctiventris Thomson,1877
+Tortricidae-Pandemis canadana
+     Apophua simplicipes (Cresson,1870); Glypta albifaciens Dasch,1988; Glypta cesta Dasch,1988; Glypta erratica Cresson,1870; Glypta rufofasciata Cresson,1870
+Tortricidae-Pandemis cerasana
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848); Lissonota breviseta Ratzeburg,1852; Lissonota complicator Aubert,1967; Lissonota culiciformis Gravenhorst,1829; Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Pandemis cinnamomeana
+     Apophua evanescens (Ratzeburg,1848)
+Tortricidae-Pandemis corylana
+     Apophua bipunctoria (Thunberg,1822); Apophua evanescens (Ratzeburg,1848); Apophua simplicipes (Cresson,1870)
+Tortricidae-Pandemis dumetana
+     Apophua bipunctoria (Thunberg,1822)
+Tortricidae-Pandemis heparana
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848); Apophua evanescens (Ratzeburg,1848); Apophua honmai Momoi,1978; Apophua simplicipes (Cresson,1870); Apophua sugaharai Momoi,1978; Glypta dubia Ratzeburg,1852; Glypta nigrina Desvignes,1856; Lissonota dubia Holmgren,1856; Lissonota saturator (Thunberg,1822); Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Pandemis limitata
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870; Glypta tricincta Provancher,1890
+Tortricidae-Petrova cristata
+     Lissonota castaneae Chandra & Gupta,1977; Lissonota sapinea Townes, Momoi & Townes,1965
+Tortricidae-Petrova cristata (Pinus thunbergii)
+     Lissonota sapinea Townes, Momoi & Townes,1965
+Tortricidae-Phalonidia curvistrigana
+     Glypta varicoxa Thomson,1889
+Tortricidae-Phalonidia manniana
+     Glypta pedata Desvignes,1856; Glypta pictipes Taschenberg,1863; Glypta rufata Bridgman,1887; Glypta varicoxa Thomson,1889
+Tortricidae-Phaneta
+     Glypta phanetae Dasch,1988
+Tortricidae-Phaneta dorsiatomana
+     Glypta dorsiatomanae Dasch,1988; Glypta verticalis Dasch,1988
+Tortricidae-Phaneta pupillana
+     Lissonota carbonaria Holmgren,1860
+Tortricidae-Phaneta tomonana
+     Glypta truncata (Provancher,1883)
+Tortricidae-Phtheochroa hospes
+     Glypta prognatha Dasch,1988
+Tortricidae-Phtheochroa hospes (Helianthus annuus)
+     Glypta prognatha Dasch,1988
+Tortricidae-Phtheochroa straminoides
+     Glypta angusta Dasch,1988
+Tortricidae-Platphalonidia felix
+     Glypta californica Provancher,1886
+Tortricidae-Platynota
+     Glypta platynotae Dasch,1988
+Tortricidae-Platynota flavedana
+     Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Platynota idaeusalis (Malus domestica)
+     Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Platynota rostrana
+     Sphelodon phoxopteridis (Weed,1888)
+Tortricidae-Pristerognatha penthinana
+     Glypta haesitator Gravenhorst,1829
+Tortricidae-Proteoteras aesculana
+     Glypta animosa Cresson,1870; Glypta militaris Cresson,1870; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Pseudexentera mali
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Pseudexentera oregonana
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Pseudosciaphila branderiana
+     Lissonota punctiventris Thomson,1877
+Tortricidae-Pseudosciaphila duplex
+     Glypta conflictanae Dasch,1988; Glypta fumiferanae (Viereck,1912); Glypta rufiscutellaris Cresson,1870; Lissonota acrobasidis (Ashmead,1896)
+Tortricidae-Ptycholoma lecheana
+     Apophua bipunctoria (Thunberg,1822); Apophua sugaharai Momoi,1978; Glypta femorator Desvignes,1856; Glypta nigrina Desvignes,1856; Lissonota saturator (Thunberg,1822); Teleutaea orientalis Kuslitzky,1973; Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Ptycholoma lecheana (Malus domestica)
+     Glypta nigrina Desvignes,1856
+Tortricidae-Ptycholomoides aeriferanus
+     Cephaloglypta murinanae (Bauer,1941)
+Tortricidae-Rhyacionia buoliana
+     Apophua bipunctoria (Thunberg,1822); Cryptopimpla errabunda (Gravenhorst,1829); Exetastes atrator (Forster,1771); Glypta buolianae Dasch,1988; Glypta eucosmae Walley & Barron,1977; Glypta haesitator Gravenhorst,1829; Glypta incisa Gravenhorst,1829; Glypta resinanae Hartig,1838; Lissonota acrobasidis (Ashmead,1896); Lissonota buolianae Hartig,1838; Lissonota carbonaria Holmgren,1860; Lissonota culiciformis Gravenhorst,1829; Lissonota folii Thomson,1877; Lissonota humerella Thomson,1877; Lissonota nigra Brischke,1880; Lissonota punctiventris Thomson,1877; Lissonota robusta Ratzeburg,1852
+Tortricidae-Rhyacionia bushnelli
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Rhyacionia duplana
+     Lissonota dubia Holmgren,1856; Lissonota folii Thomson,1877; Lissonota sapinea Townes, Momoi & Townes,1965
+Tortricidae-Rhyacionia duplana simulata
+     Lissonota sapinea Townes, Momoi & Townes,1965
+Tortricidae-Rhyacionia frustrana
+     Glypta eucosmae Walley & Barron,1977; Glypta rhyacioniae Walley & Barron,1977; Glypta varipes Cresson,1865
+Tortricidae-Rhyacionia frustrana (Pinus mughus)
+     Glypta rhyacioniae Walley & Barron,1977
+Tortricidae-Rhyacionia frustrana (Pinus resinosa)
+     Glypta rhyacioniae Walley & Barron,1977
+Tortricidae-Rhyacionia frustrana (Pinus rigida)
+     Glypta rhyacioniae Walley & Barron,1977
+Tortricidae-Rhyacionia neomexicana
+     Lissonota conocola Rohwer,1920
+Tortricidae-Rhyacionia pinicolana
+     Exetastes atrator (Forster,1771); Lissonota bilineata Gravenhorst,1829; Lissonota punctiventris Thomson,1877
+Tortricidae-Rhyacionia resinella
+     Apophua bipunctoria (Thunberg,1822); Glypta incisa Gravenhorst,1829; Glypta mensurator (Fabricius,1775); Glypta nigricornis Thomson,1889; Glypta resinanae Hartig,1838; Glypta tenuicornis Thomson,1889; Lissonota buccator (Thunberg,1822); Lissonota histrio (Fabricius,1798); Lissonota hortorum Gravenhorst,1829; Lissonota sapinea Townes, Momoi & Townes,1965; Lissonota variabilis Holmgren,1860
+Tortricidae-Rhyacionia zozana
+     Glypta zozanae Walley & Barron,1977
+Tortricidae-Rhyacionia zozana (Pinus ponderosa)
+     Glypta zozanae Walley & Barron,1977
+Tortricidae-Sonia vovana
+     Glypta californica Provancher,1886
+Tortricidae-Sparganocosma docsturnerorum (Asplundia microphylla)
+     Sphelodon wardae Godoy & Gauld,2002
+Tortricidae-Sparganocosma docsturnerorum (Asplundia utilis)
+     Sphelodon wardae Godoy & Gauld,2002
+Tortricidae-Sparganothis acerivorana
+     Glypta erratica Cresson,1870
+Tortricidae-Sparganothis directana
+     Glypta vulgaris Cresson,1870
+Tortricidae-Sparganothis pettitana
+     Glypta pettitanae Dasch,1988
+Tortricidae-Sparganothis pilleriana
+     Glypta fronticornis Gravenhorst,1829
+Tortricidae-Sparganothis sulfureana
+     Glypta rufofasciata Cresson,1870
+Tortricidae-Sparganothis umbrana
+     Apophua simplicipes (Cresson,1870); Glypta erratica Cresson,1870; Glypta tricincta Provancher,1890
+Tortricidae-Spilonota ocellana
+     Apophua bipunctoria (Thunberg,1822); Glypta erratica Cresson,1870; Glypta femorator Desvignes,1856; Glypta haesitator Gravenhorst,1829; Glypta nigrina Desvignes,1856; Glypta pedata Desvignes,1856; Glypta scutellaris Thomson,1889; Glypta varicoxa Thomson,1889; Lissonota carbonaria Holmgren,1860; Lissonota culiciformis Gravenhorst,1829; Lissonota folii Thomson,1877
+Tortricidae-Stictea mygindiana
+     Glypta ceratites Gravenhorst,1829; Glypta consimilis Holmgren,1860; Glypta gracilis Hellén,1915
+Tortricidae-Suleima helianthana
+     Glypta rufiscutellaris Cresson,1870
+Tortricidae-Synalocha gutierreziae
+     Glypta albitibia Dasch,1988
+Tortricidae-Syndemis musculana (Malus domestica)
+     Glypta varicoxa Thomson,1889; Teleutaea striata (Gravenhorst,1829)
+Tortricidae-Synnoma lynosyrana
+     Glypta albitibia Dasch,1988; Glypta synnomae Dasch,1988
+Tortricidae-Tortrix (Salix viminalis)
+     Lissonota fissa Brischke,1865
+Tortricidae-Tortrix viridana
+     Apophua bipunctoria (Thunberg,1822); Apophua cicatricosa (Ratzeburg,1848); Apophua genalis (Möller,1883); Glypta ceratites Gravenhorst,1829; Glypta monoceros Gravenhorst,1829; Glypta nigrina Desvignes,1856; Lissonota complicator Aubert,1967; Lissonota dubia Holmgren,1856; Lissonota variabilis Holmgren,1860
+Tortricidae-Tortrix viridana (Quercus trojana)
+     Apophua cicatricosa (Ratzeburg,1848)
+Tortricidae-Triedris paleana
+     Diblastomorpha cylindrator (Fabricius,1787)
+Tortricidae-Xenotemna pallorana
+     Apophua simplicipes (Cresson,1870); Glypta rufofasciata Cresson,1870
+Tortricidae-Zeiraphera canadensis
+     Glypta choristoneurae Dasch,1988; Glypta rufiscutellaris Cresson,1870
+Tortricidae-Zeiraphera fortunana
+     Lissonota cephalotes Townes,1978; Lissonota folii Thomson,1877
+Tortricidae-Zeiraphera griseana
+     Apophua evanescens (Ratzeburg,1848); Glypta bifoveolata Gravenhorst,1829; Glypta nigricornis Thomson,1889; Lissonota alpinistor Aubert,1978; Lissonota buolianae Hartig,1838; Lissonota folii Thomson,1877; Lissonota saturator (Thunberg,1822); Lissonota variabilis Holmgren,1860
+Tortricidae-Zeiraphera ratzeburgiana
+     Lissonota acrobasidis (Ashmead,1896); Lissonota folii Thomson,1877
+Tortricidae-Zeiraphera rufimitrana
+     Lissonota dubia Holmgren,1856; Lissonota folii Thomson,1877
+Tortricidae-Zomaria
+     Glypta zomariae Dasch,1988
+Tortricidae-Zomaria interruptolineana
+     Glypta erratica Cresson,1870; Glypta flavomaculata Dasch,1988; Glypta vulgaris Cresson,1870
+Xiphydriidae-Xiphydria prolongata
+     Lissonota conflagrata Gravenhorst,1829
+Yponomeutidae-Prays oleae
+     Himertosoma superbum Schmiedeknecht,1900; Lissonota superbator Aubert,1967
+Yponomeutidae-Yponomeuta cagnagella
+     Lissonota variabilis Holmgren,1860
+Yponomeutidae-Yponomeuta irrorella
+     Glypta parvicaudata Bridgman,1889
+Yponomeutidae-Yponomeuta malinella
+     Apophua bipunctoria (Thunberg,1822); Glypta mensurator (Fabricius,1775)
+Yponomeutidae-Yponomeuta padella
+     Lissonota oculatoria (Fabricius,1798); Lissonota punctiventris Thomson,1877; Lissonota variabilis Holmgren,1860
+Ypsolophidae-Ochsenheimeria taurella
+     Diblastomorpha cylindrator (Fabricius,1787); Lissonota fundator (Thunberg,1822)
+Ypsolophidae-Ochsenheimeria urella
+     Lissonota clypeator (Gravenhorst,1820)
+Ypsolophidae-Ypsolopha alpella
+     Lissonota deversor Gravenhorst,1829; Lissonota linearis Gravenhorst,1829
+Ypsolophidae-Ypsolopha dentella
+     Lissonota quadrinotata Gravenhorst,1829
+Ypsolophidae-Ypsolopha parenthesella
+     Lissonota palpalis Thomson,1889
+Ypsolophidae-Ypsolopha persicella
+     Lissonota linearis Gravenhorst,1829
+Ypsolophidae-Ypsolopha scabrella
+     Lissonota buccator (Thunberg,1822)
+Zygaenidae-Chrysocaleopsis sarah
+     Apophua evanescens (Ratzeburg,1848)
+Zygaenidae-Lictoria loti
+     Exetastes degener (Gravenhorst,1829)
+Zygaenidae-Zygaena carniolica
+     Lissonota histrio (Fabricius,1798)
+Zygaenidae-Zygaena filipendulae
+     Glypta bifoveolata Gravenhorst,1829; Lissonota impressor Gravenhorst,1829
